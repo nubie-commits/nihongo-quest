@@ -1,0 +1,59 @@
+import type { BossFile, Question, QuestionType, StageFile } from '../content/schema'
+import { shuffle, type Rng } from './random'
+
+export interface DrawOptions {
+  /** Question ids seen in the previous attempt: used only if the pool runs short. */
+  recent?: ReadonlySet<string>
+  /** Question types to leave out (e.g. listening when no Japanese voice is installed). */
+  excludeTypes?: ReadonlySet<QuestionType>
+  rng?: Rng
+}
+
+/** Gives a question fresh option order without mutating the content object. */
+export function withShuffledOptions(q: Question, rng: Rng = Math.random): Question {
+  return q.options ? { ...q, options: shuffle(q.options, rng) } : q
+}
+
+/**
+ * Draws `count` questions: unseen ones first, never the same prompt twice in one attempt,
+ * and no two identical prompts back to back.
+ */
+export function drawQuestions(pool: readonly Question[], count: number, opts: DrawOptions = {}): Question[] {
+  const rng = opts.rng ?? Math.random
+  const usable = pool.filter((q) => !opts.excludeTypes?.has(q.type))
+  const fresh = shuffle(usable.filter((q) => !opts.recent?.has(q.id)), rng)
+  const seen = shuffle(usable.filter((q) => opts.recent?.has(q.id)), rng)
+  const picked: Question[] = []
+  const prompts = new Set<string>()
+  for (const q of [...fresh, ...seen]) {
+    if (picked.length >= count) break
+    const key = `${q.type}:${q.prompt}`
+    if (prompts.has(key)) continue
+    prompts.add(key)
+    picked.push(q)
+  }
+  // Same kana shown twice in a row feels repetitive: nudge such neighbours apart.
+  for (let i = 1; i < picked.length; i++) {
+    if (picked[i].prompt === picked[i - 1].prompt) {
+      const j = picked.findIndex((q, k) => k > i && q.prompt !== picked[i - 1].prompt)
+      if (j > 0) [picked[i], picked[j]] = [picked[j], picked[i]]
+    }
+  }
+  return picked.map((q) => withShuffledOptions(q, rng))
+}
+
+export interface BossQuestion extends Question {
+  section: BossFile['sections'][number]['key']
+}
+
+/** Builds a boss test: each section draws from the matching question types of its stages. */
+export function drawBoss(boss: BossFile, stages: readonly StageFile[], opts: DrawOptions = {}): BossQuestion[] {
+  const out: BossQuestion[] = []
+  for (const section of boss.sections) {
+    const from = section.fromStages.length ? stages.filter((s) => section.fromStages.includes(s.id)) : stages
+    const types = new Set(section.types)
+    const pool = from.flatMap((s) => s.questions).filter((q) => types.has(q.type))
+    for (const q of drawQuestions(pool, section.count, opts)) out.push({ ...q, section: section.key })
+  }
+  return out
+}

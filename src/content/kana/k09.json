@@ -1,0 +1,3301 @@
+{
+ "id": "k09",
+ "level": "kana",
+ "title": {
+  "id": "Kombinasi: キャ シャ チャ",
+  "en": "Combinations: キャ シャ チャ"
+ },
+ "intro": {
+  "id": "Kombinasi katakana dengan ャ/ュ/ョ kecil.",
+  "en": "Katakana combinations with a small ャ/ュ/ョ."
+ },
+ "drawCount": 12,
+ "questions": [
+  {
+   "id": "k09-q001",
+   "type": "kana_to_romaji",
+   "prompt": "キャ",
+   "audioText": "キャ",
+   "options": [
+    "hya",
+    "kyo",
+    "mya",
+    "kya"
+   ],
+   "answer": "kya",
+   "explanation_id": "キャ dibaca \"kya\".",
+   "explanation_en": "キャ is read \"kya\".",
+   "distractorNotes": {
+    "hya": {
+     "id": "\"hya\" adalah bacaan ヒャ.",
+     "en": "\"hya\" is the reading of ヒャ."
+    },
+    "mya": {
+     "id": "\"mya\" adalah bacaan ミャ.",
+     "en": "\"mya\" is the reading of ミャ."
+    },
+    "kyo": {
+     "id": "\"kyo\" adalah bacaan キョ.",
+     "en": "\"kyo\" is the reading of キョ."
+    }
+   },
+   "example": {
+    "jp": "キャベツ",
+    "romaji": "kyabetsu",
+    "id": "kol",
+    "en": "cabbage"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:キャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q002",
+   "type": "romaji_to_kana",
+   "prompt": "kya",
+   "options": [
+    "カ",
+    "ニャ",
+    "キャ",
+    "キュ"
+   ],
+   "answer": "キャ",
+   "explanation_id": "\"kya\" ditulis キャ dalam katakana.",
+   "explanation_en": "\"kya\" is written キャ in katakana.",
+   "distractorNotes": {
+    "キュ": {
+     "id": "キュ dibaca \"kyu\".",
+     "en": "キュ is read \"kyu\"."
+    },
+    "カ": {
+     "id": "カ dibaca \"ka\".",
+     "en": "カ is read \"ka\"."
+    },
+    "ニャ": {
+     "id": "ニャ dibaca \"nya\".",
+     "en": "ニャ is read \"nya\"."
+    }
+   },
+   "example": {
+    "jp": "キャベツ",
+    "romaji": "kyabetsu",
+    "id": "kol",
+    "en": "cabbage"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:キャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q003",
+   "type": "kana_typed",
+   "prompt": "キャ",
+   "audioText": "キャ",
+   "answer": [
+    "kya"
+   ],
+   "explanation_id": "キャ dibaca \"kya\".",
+   "explanation_en": "キャ is read \"kya\".",
+   "example": {
+    "jp": "キャベツ",
+    "romaji": "kyabetsu",
+    "id": "kol",
+    "en": "cabbage"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:キャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q004",
+   "type": "listening",
+   "prompt": "キャ",
+   "audioText": "キャ",
+   "options": [
+    "キャ",
+    "キュ",
+    "ヤ",
+    "キョ"
+   ],
+   "answer": "キャ",
+   "explanation_id": "Yang diucapkan adalah キャ (kya).",
+   "explanation_en": "The sound was キャ (kya).",
+   "distractorNotes": {
+    "ヤ": {
+     "id": "ヤ dibaca \"ya\".",
+     "en": "ヤ is read \"ya\"."
+    },
+    "キュ": {
+     "id": "キュ dibaca \"kyu\".",
+     "en": "キュ is read \"kyu\"."
+    },
+    "キョ": {
+     "id": "キョ dibaca \"kyo\".",
+     "en": "キョ is read \"kyo\"."
+    }
+   },
+   "example": {
+    "jp": "キャベツ",
+    "romaji": "kyabetsu",
+    "id": "kol",
+    "en": "cabbage"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:キャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q005",
+   "type": "kana_to_romaji",
+   "prompt": "キュ",
+   "audioText": "キュ",
+   "options": [
+    "ryu",
+    "yu",
+    "kyu",
+    "hyu"
+   ],
+   "answer": "kyu",
+   "explanation_id": "キュ dibaca \"kyu\".",
+   "explanation_en": "キュ is read \"kyu\".",
+   "distractorNotes": {
+    "ryu": {
+     "id": "\"ryu\" adalah bacaan リュ.",
+     "en": "\"ryu\" is the reading of リュ."
+    },
+    "yu": {
+     "id": "\"yu\" adalah bacaan ユ.",
+     "en": "\"yu\" is the reading of ユ."
+    },
+    "hyu": {
+     "id": "\"hyu\" adalah bacaan ヒュ.",
+     "en": "\"hyu\" is the reading of ヒュ."
+    }
+   },
+   "example": {
+    "jp": "バーベキュー",
+    "romaji": "baabekyuu",
+    "id": "barbekyu",
+    "en": "barbecue"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:キュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q006",
+   "type": "romaji_to_kana",
+   "prompt": "kyu",
+   "options": [
+    "キュ",
+    "ミュ",
+    "ユ",
+    "リュ"
+   ],
+   "answer": "キュ",
+   "explanation_id": "\"kyu\" ditulis キュ dalam katakana.",
+   "explanation_en": "\"kyu\" is written キュ in katakana.",
+   "distractorNotes": {
+    "ミュ": {
+     "id": "ミュ dibaca \"myu\".",
+     "en": "ミュ is read \"myu\"."
+    },
+    "リュ": {
+     "id": "リュ dibaca \"ryu\".",
+     "en": "リュ is read \"ryu\"."
+    },
+    "ユ": {
+     "id": "ユ dibaca \"yu\".",
+     "en": "ユ is read \"yu\"."
+    }
+   },
+   "example": {
+    "jp": "バーベキュー",
+    "romaji": "baabekyuu",
+    "id": "barbekyu",
+    "en": "barbecue"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:キュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q007",
+   "type": "kana_typed",
+   "prompt": "キュ",
+   "audioText": "キュ",
+   "answer": [
+    "kyu"
+   ],
+   "explanation_id": "キュ dibaca \"kyu\".",
+   "explanation_en": "キュ is read \"kyu\".",
+   "example": {
+    "jp": "バーベキュー",
+    "romaji": "baabekyuu",
+    "id": "barbekyu",
+    "en": "barbecue"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:キュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q008",
+   "type": "listening",
+   "prompt": "キュ",
+   "audioText": "キュ",
+   "options": [
+    "チュ",
+    "キュ",
+    "ニュ",
+    "キャ"
+   ],
+   "answer": "キュ",
+   "explanation_id": "Yang diucapkan adalah キュ (kyu).",
+   "explanation_en": "The sound was キュ (kyu).",
+   "distractorNotes": {
+    "キャ": {
+     "id": "キャ dibaca \"kya\".",
+     "en": "キャ is read \"kya\"."
+    },
+    "チュ": {
+     "id": "チュ dibaca \"chu\".",
+     "en": "チュ is read \"chu\"."
+    },
+    "ニュ": {
+     "id": "ニュ dibaca \"nyu\".",
+     "en": "ニュ is read \"nyu\"."
+    }
+   },
+   "example": {
+    "jp": "バーベキュー",
+    "romaji": "baabekyuu",
+    "id": "barbekyu",
+    "en": "barbecue"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:キュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q009",
+   "type": "kana_to_romaji",
+   "prompt": "キョ",
+   "audioText": "キョ",
+   "options": [
+    "hyo",
+    "kyo",
+    "nyo",
+    "ko"
+   ],
+   "answer": "kyo",
+   "explanation_id": "キョ dibaca \"kyo\".",
+   "explanation_en": "キョ is read \"kyo\".",
+   "distractorNotes": {
+    "hyo": {
+     "id": "\"hyo\" adalah bacaan ヒョ.",
+     "en": "\"hyo\" is the reading of ヒョ."
+    },
+    "nyo": {
+     "id": "\"nyo\" adalah bacaan ニョ.",
+     "en": "\"nyo\" is the reading of ニョ."
+    },
+    "ko": {
+     "id": "\"ko\" adalah bacaan コ.",
+     "en": "\"ko\" is the reading of コ."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:キョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q010",
+   "type": "romaji_to_kana",
+   "prompt": "kyo",
+   "options": [
+    "ヨ",
+    "リョ",
+    "キュ",
+    "キョ"
+   ],
+   "answer": "キョ",
+   "explanation_id": "\"kyo\" ditulis キョ dalam katakana.",
+   "explanation_en": "\"kyo\" is written キョ in katakana.",
+   "distractorNotes": {
+    "キュ": {
+     "id": "キュ dibaca \"kyu\".",
+     "en": "キュ is read \"kyu\"."
+    },
+    "リョ": {
+     "id": "リョ dibaca \"ryo\".",
+     "en": "リョ is read \"ryo\"."
+    },
+    "ヨ": {
+     "id": "ヨ dibaca \"yo\".",
+     "en": "ヨ is read \"yo\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:キョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q011",
+   "type": "kana_typed",
+   "prompt": "キョ",
+   "audioText": "キョ",
+   "answer": [
+    "kyo"
+   ],
+   "explanation_id": "キョ dibaca \"kyo\".",
+   "explanation_en": "キョ is read \"kyo\".",
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:キョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q012",
+   "type": "listening",
+   "prompt": "キョ",
+   "audioText": "キョ",
+   "options": [
+    "キュ",
+    "ヒョ",
+    "キャ",
+    "キョ"
+   ],
+   "answer": "キョ",
+   "explanation_id": "Yang diucapkan adalah キョ (kyo).",
+   "explanation_en": "The sound was キョ (kyo).",
+   "distractorNotes": {
+    "ヒョ": {
+     "id": "ヒョ dibaca \"hyo\".",
+     "en": "ヒョ is read \"hyo\"."
+    },
+    "キャ": {
+     "id": "キャ dibaca \"kya\".",
+     "en": "キャ is read \"kya\"."
+    },
+    "キュ": {
+     "id": "キュ dibaca \"kyu\".",
+     "en": "キュ is read \"kyu\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:キョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q013",
+   "type": "kana_to_romaji",
+   "prompt": "シャ",
+   "audioText": "シャ",
+   "options": [
+    "sha",
+    "shi",
+    "cha",
+    "shu"
+   ],
+   "answer": "sha",
+   "explanation_id": "シャ dibaca \"sha\".",
+   "explanation_en": "シャ is read \"sha\".",
+   "distractorNotes": {
+    "cha": {
+     "id": "\"cha\" adalah bacaan チャ.",
+     "en": "\"cha\" is the reading of チャ."
+    },
+    "shu": {
+     "id": "\"shu\" adalah bacaan シュ.",
+     "en": "\"shu\" is the reading of シュ."
+    },
+    "shi": {
+     "id": "\"shi\" adalah bacaan シ.",
+     "en": "\"shi\" is the reading of シ."
+    }
+   },
+   "example": {
+    "jp": "シャツ",
+    "romaji": "shatsu",
+    "id": "kemeja",
+    "en": "shirt"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:シャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q014",
+   "type": "romaji_to_kana",
+   "prompt": "sha",
+   "options": [
+    "ワ",
+    "ハ",
+    "シャ",
+    "シュ"
+   ],
+   "answer": "シャ",
+   "explanation_id": "\"sha\" ditulis シャ dalam katakana.",
+   "explanation_en": "\"sha\" is written シャ in katakana.",
+   "distractorNotes": {
+    "ハ": {
+     "id": "ハ dibaca \"ha\".",
+     "en": "ハ is read \"ha\"."
+    },
+    "シュ": {
+     "id": "シュ dibaca \"shu\".",
+     "en": "シュ is read \"shu\"."
+    },
+    "ワ": {
+     "id": "ワ dibaca \"wa\".",
+     "en": "ワ is read \"wa\"."
+    }
+   },
+   "example": {
+    "jp": "シャツ",
+    "romaji": "shatsu",
+    "id": "kemeja",
+    "en": "shirt"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:シャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q015",
+   "type": "kana_typed",
+   "prompt": "シャ",
+   "audioText": "シャ",
+   "answer": [
+    "sha",
+    "sya"
+   ],
+   "explanation_id": "シャ dibaca \"sha\". Ejaan lain yang juga diterima: sya.",
+   "explanation_en": "シャ is read \"sha\". Also accepted: sya.",
+   "example": {
+    "jp": "シャツ",
+    "romaji": "shatsu",
+    "id": "kemeja",
+    "en": "shirt"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:シャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q016",
+   "type": "listening",
+   "prompt": "シャ",
+   "audioText": "シャ",
+   "options": [
+    "シャ",
+    "シュ",
+    "ショ",
+    "シ"
+   ],
+   "answer": "シャ",
+   "explanation_id": "Yang diucapkan adalah シャ (sha).",
+   "explanation_en": "The sound was シャ (sha).",
+   "distractorNotes": {
+    "シ": {
+     "id": "シ dibaca \"shi\".",
+     "en": "シ is read \"shi\"."
+    },
+    "シュ": {
+     "id": "シュ dibaca \"shu\".",
+     "en": "シュ is read \"shu\"."
+    },
+    "ショ": {
+     "id": "ショ dibaca \"sho\".",
+     "en": "ショ is read \"sho\"."
+    }
+   },
+   "example": {
+    "jp": "シャツ",
+    "romaji": "shatsu",
+    "id": "kemeja",
+    "en": "shirt"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:シャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q017",
+   "type": "kana_to_romaji",
+   "prompt": "シュ",
+   "audioText": "シュ",
+   "options": [
+    "nu",
+    "shu",
+    "su",
+    "shi"
+   ],
+   "answer": "shu",
+   "explanation_id": "シュ dibaca \"shu\".",
+   "explanation_en": "シュ is read \"shu\".",
+   "distractorNotes": {
+    "shi": {
+     "id": "\"shi\" adalah bacaan シ.",
+     "en": "\"shi\" is the reading of シ."
+    },
+    "su": {
+     "id": "\"su\" adalah bacaan ス.",
+     "en": "\"su\" is the reading of ス."
+    },
+    "nu": {
+     "id": "\"nu\" adalah bacaan ヌ.",
+     "en": "\"nu\" is the reading of ヌ."
+    }
+   },
+   "example": {
+    "jp": "シューズ",
+    "romaji": "shuuzu",
+    "id": "sepatu",
+    "en": "shoes"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:シュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q018",
+   "type": "romaji_to_kana",
+   "prompt": "shu",
+   "options": [
+    "シ",
+    "シャ",
+    "ショ",
+    "シュ"
+   ],
+   "answer": "シュ",
+   "explanation_id": "\"shu\" ditulis シュ dalam katakana.",
+   "explanation_en": "\"shu\" is written シュ in katakana.",
+   "distractorNotes": {
+    "シャ": {
+     "id": "シャ dibaca \"sha\".",
+     "en": "シャ is read \"sha\"."
+    },
+    "ショ": {
+     "id": "ショ dibaca \"sho\".",
+     "en": "ショ is read \"sho\"."
+    },
+    "シ": {
+     "id": "シ dibaca \"shi\".",
+     "en": "シ is read \"shi\"."
+    }
+   },
+   "example": {
+    "jp": "シューズ",
+    "romaji": "shuuzu",
+    "id": "sepatu",
+    "en": "shoes"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:シュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q019",
+   "type": "kana_typed",
+   "prompt": "シュ",
+   "audioText": "シュ",
+   "answer": [
+    "shu",
+    "syu"
+   ],
+   "explanation_id": "シュ dibaca \"shu\". Ejaan lain yang juga diterima: syu.",
+   "explanation_en": "シュ is read \"shu\". Also accepted: syu.",
+   "example": {
+    "jp": "シューズ",
+    "romaji": "shuuzu",
+    "id": "sepatu",
+    "en": "shoes"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:シュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q020",
+   "type": "listening",
+   "prompt": "シュ",
+   "audioText": "シュ",
+   "options": [
+    "シャ",
+    "シ",
+    "シュ",
+    "ショ"
+   ],
+   "answer": "シュ",
+   "explanation_id": "Yang diucapkan adalah シュ (shu).",
+   "explanation_en": "The sound was シュ (shu).",
+   "distractorNotes": {
+    "シ": {
+     "id": "シ dibaca \"shi\".",
+     "en": "シ is read \"shi\"."
+    },
+    "シャ": {
+     "id": "シャ dibaca \"sha\".",
+     "en": "シャ is read \"sha\"."
+    },
+    "ショ": {
+     "id": "ショ dibaca \"sho\".",
+     "en": "ショ is read \"sho\"."
+    }
+   },
+   "example": {
+    "jp": "シューズ",
+    "romaji": "shuuzu",
+    "id": "sepatu",
+    "en": "shoes"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:シュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q021",
+   "type": "kana_to_romaji",
+   "prompt": "ショ",
+   "audioText": "ショ",
+   "options": [
+    "sho",
+    "shu",
+    "ho",
+    "so"
+   ],
+   "answer": "sho",
+   "explanation_id": "ショ dibaca \"sho\".",
+   "explanation_en": "ショ is read \"sho\".",
+   "distractorNotes": {
+    "so": {
+     "id": "\"so\" adalah bacaan ソ.",
+     "en": "\"so\" is the reading of ソ."
+    },
+    "ho": {
+     "id": "\"ho\" adalah bacaan ホ.",
+     "en": "\"ho\" is the reading of ホ."
+    },
+    "shu": {
+     "id": "\"shu\" adalah bacaan シュ.",
+     "en": "\"shu\" is the reading of シュ."
+    }
+   },
+   "example": {
+    "jp": "ショッピング",
+    "romaji": "shoppingu",
+    "id": "belanja",
+    "en": "shopping"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ショ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q022",
+   "type": "romaji_to_kana",
+   "prompt": "sho",
+   "options": [
+    "ソ",
+    "シ",
+    "ショ",
+    "ニョ"
+   ],
+   "answer": "ショ",
+   "explanation_id": "\"sho\" ditulis ショ dalam katakana.",
+   "explanation_en": "\"sho\" is written ショ in katakana.",
+   "distractorNotes": {
+    "ソ": {
+     "id": "ソ dibaca \"so\".",
+     "en": "ソ is read \"so\"."
+    },
+    "シ": {
+     "id": "シ dibaca \"shi\".",
+     "en": "シ is read \"shi\"."
+    },
+    "ニョ": {
+     "id": "ニョ dibaca \"nyo\".",
+     "en": "ニョ is read \"nyo\"."
+    }
+   },
+   "example": {
+    "jp": "ショッピング",
+    "romaji": "shoppingu",
+    "id": "belanja",
+    "en": "shopping"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ショ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q023",
+   "type": "kana_typed",
+   "prompt": "ショ",
+   "audioText": "ショ",
+   "answer": [
+    "sho",
+    "syo"
+   ],
+   "explanation_id": "ショ dibaca \"sho\". Ejaan lain yang juga diterima: syo.",
+   "explanation_en": "ショ is read \"sho\". Also accepted: syo.",
+   "example": {
+    "jp": "ショッピング",
+    "romaji": "shoppingu",
+    "id": "belanja",
+    "en": "shopping"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ショ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q024",
+   "type": "listening",
+   "prompt": "ショ",
+   "audioText": "ショ",
+   "options": [
+    "ショ",
+    "ソ",
+    "ホ",
+    "シ"
+   ],
+   "answer": "ショ",
+   "explanation_id": "Yang diucapkan adalah ショ (sho).",
+   "explanation_en": "The sound was ショ (sho).",
+   "distractorNotes": {
+    "ソ": {
+     "id": "ソ dibaca \"so\".",
+     "en": "ソ is read \"so\"."
+    },
+    "シ": {
+     "id": "シ dibaca \"shi\".",
+     "en": "シ is read \"shi\"."
+    },
+    "ホ": {
+     "id": "ホ dibaca \"ho\".",
+     "en": "ホ is read \"ho\"."
+    }
+   },
+   "example": {
+    "jp": "ショッピング",
+    "romaji": "shoppingu",
+    "id": "belanja",
+    "en": "shopping"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ショ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q025",
+   "type": "kana_to_romaji",
+   "prompt": "チャ",
+   "audioText": "チャ",
+   "options": [
+    "cha",
+    "chi",
+    "chu",
+    "sha"
+   ],
+   "answer": "cha",
+   "explanation_id": "チャ dibaca \"cha\".",
+   "explanation_en": "チャ is read \"cha\".",
+   "distractorNotes": {
+    "chi": {
+     "id": "\"chi\" adalah bacaan チ.",
+     "en": "\"chi\" is the reading of チ."
+    },
+    "sha": {
+     "id": "\"sha\" adalah bacaan シャ.",
+     "en": "\"sha\" is the reading of シャ."
+    },
+    "chu": {
+     "id": "\"chu\" adalah bacaan チュ.",
+     "en": "\"chu\" is the reading of チュ."
+    }
+   },
+   "example": {
+    "jp": "チャンス",
+    "romaji": "chansu",
+    "id": "kesempatan",
+    "en": "chance"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:チャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q026",
+   "type": "romaji_to_kana",
+   "prompt": "cha",
+   "options": [
+    "ワ",
+    "チャ",
+    "ハ",
+    "チ"
+   ],
+   "answer": "チャ",
+   "explanation_id": "\"cha\" ditulis チャ dalam katakana.",
+   "explanation_en": "\"cha\" is written チャ in katakana.",
+   "distractorNotes": {
+    "ワ": {
+     "id": "ワ dibaca \"wa\".",
+     "en": "ワ is read \"wa\"."
+    },
+    "ハ": {
+     "id": "ハ dibaca \"ha\".",
+     "en": "ハ is read \"ha\"."
+    },
+    "チ": {
+     "id": "チ dibaca \"chi\".",
+     "en": "チ is read \"chi\"."
+    }
+   },
+   "example": {
+    "jp": "チャンス",
+    "romaji": "chansu",
+    "id": "kesempatan",
+    "en": "chance"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:チャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q027",
+   "type": "kana_typed",
+   "prompt": "チャ",
+   "audioText": "チャ",
+   "answer": [
+    "cha",
+    "tya",
+    "cya"
+   ],
+   "explanation_id": "チャ dibaca \"cha\". Ejaan lain yang juga diterima: tya, cya.",
+   "explanation_en": "チャ is read \"cha\". Also accepted: tya, cya.",
+   "example": {
+    "jp": "チャンス",
+    "romaji": "chansu",
+    "id": "kesempatan",
+    "en": "chance"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:チャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q028",
+   "type": "listening",
+   "prompt": "チャ",
+   "audioText": "チャ",
+   "options": [
+    "チュ",
+    "ハ",
+    "チャ",
+    "シ"
+   ],
+   "answer": "チャ",
+   "explanation_id": "Yang diucapkan adalah チャ (cha).",
+   "explanation_en": "The sound was チャ (cha).",
+   "distractorNotes": {
+    "チュ": {
+     "id": "チュ dibaca \"chu\".",
+     "en": "チュ is read \"chu\"."
+    },
+    "ハ": {
+     "id": "ハ dibaca \"ha\".",
+     "en": "ハ is read \"ha\"."
+    },
+    "シ": {
+     "id": "シ dibaca \"shi\".",
+     "en": "シ is read \"shi\"."
+    }
+   },
+   "example": {
+    "jp": "チャンス",
+    "romaji": "chansu",
+    "id": "kesempatan",
+    "en": "chance"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:チャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q029",
+   "type": "kana_to_romaji",
+   "prompt": "チュ",
+   "audioText": "チュ",
+   "options": [
+    "cho",
+    "ru",
+    "shu",
+    "chu"
+   ],
+   "answer": "chu",
+   "explanation_id": "チュ dibaca \"chu\".",
+   "explanation_en": "チュ is read \"chu\".",
+   "distractorNotes": {
+    "ru": {
+     "id": "\"ru\" adalah bacaan ル.",
+     "en": "\"ru\" is the reading of ル."
+    },
+    "cho": {
+     "id": "\"cho\" adalah bacaan チョ.",
+     "en": "\"cho\" is the reading of チョ."
+    },
+    "shu": {
+     "id": "\"shu\" adalah bacaan シュ.",
+     "en": "\"shu\" is the reading of シュ."
+    }
+   },
+   "example": {
+    "jp": "チューリップ",
+    "romaji": "chuurippu",
+    "id": "bunga tulip",
+    "en": "tulip"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:チュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q030",
+   "type": "romaji_to_kana",
+   "prompt": "chu",
+   "options": [
+    "シュ",
+    "チュ",
+    "チョ",
+    "ハ"
+   ],
+   "answer": "チュ",
+   "explanation_id": "\"chu\" ditulis チュ dalam katakana.",
+   "explanation_en": "\"chu\" is written チュ in katakana.",
+   "distractorNotes": {
+    "ハ": {
+     "id": "ハ dibaca \"ha\".",
+     "en": "ハ is read \"ha\"."
+    },
+    "チョ": {
+     "id": "チョ dibaca \"cho\".",
+     "en": "チョ is read \"cho\"."
+    },
+    "シュ": {
+     "id": "シュ dibaca \"shu\".",
+     "en": "シュ is read \"shu\"."
+    }
+   },
+   "example": {
+    "jp": "チューリップ",
+    "romaji": "chuurippu",
+    "id": "bunga tulip",
+    "en": "tulip"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:チュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q031",
+   "type": "kana_typed",
+   "prompt": "チュ",
+   "audioText": "チュ",
+   "answer": [
+    "chu",
+    "tyu",
+    "cyu"
+   ],
+   "explanation_id": "チュ dibaca \"chu\". Ejaan lain yang juga diterima: tyu, cyu.",
+   "explanation_en": "チュ is read \"chu\". Also accepted: tyu, cyu.",
+   "example": {
+    "jp": "チューリップ",
+    "romaji": "chuurippu",
+    "id": "bunga tulip",
+    "en": "tulip"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:チュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q032",
+   "type": "listening",
+   "prompt": "チュ",
+   "audioText": "チュ",
+   "options": [
+    "チュ",
+    "チ",
+    "シュ",
+    "チャ"
+   ],
+   "answer": "チュ",
+   "explanation_id": "Yang diucapkan adalah チュ (chu).",
+   "explanation_en": "The sound was チュ (chu).",
+   "distractorNotes": {
+    "チャ": {
+     "id": "チャ dibaca \"cha\".",
+     "en": "チャ is read \"cha\"."
+    },
+    "チ": {
+     "id": "チ dibaca \"chi\".",
+     "en": "チ is read \"chi\"."
+    },
+    "シュ": {
+     "id": "シュ dibaca \"shu\".",
+     "en": "シュ is read \"shu\"."
+    }
+   },
+   "example": {
+    "jp": "チューリップ",
+    "romaji": "chuurippu",
+    "id": "bunga tulip",
+    "en": "tulip"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:チュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q033",
+   "type": "kana_to_romaji",
+   "prompt": "チョ",
+   "audioText": "チョ",
+   "options": [
+    "chu",
+    "ho",
+    "cho",
+    "cha"
+   ],
+   "answer": "cho",
+   "explanation_id": "チョ dibaca \"cho\".",
+   "explanation_en": "チョ is read \"cho\".",
+   "distractorNotes": {
+    "cha": {
+     "id": "\"cha\" adalah bacaan チャ.",
+     "en": "\"cha\" is the reading of チャ."
+    },
+    "ho": {
+     "id": "\"ho\" adalah bacaan ホ.",
+     "en": "\"ho\" is the reading of ホ."
+    },
+    "chu": {
+     "id": "\"chu\" adalah bacaan チュ.",
+     "en": "\"chu\" is the reading of チュ."
+    }
+   },
+   "example": {
+    "jp": "チョコレート",
+    "romaji": "chokoreeto",
+    "id": "cokelat",
+    "en": "chocolate"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:チョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q034",
+   "type": "romaji_to_kana",
+   "prompt": "cho",
+   "options": [
+    "チョ",
+    "チ",
+    "ショ",
+    "チャ"
+   ],
+   "answer": "チョ",
+   "explanation_id": "\"cho\" ditulis チョ dalam katakana.",
+   "explanation_en": "\"cho\" is written チョ in katakana.",
+   "distractorNotes": {
+    "ショ": {
+     "id": "ショ dibaca \"sho\".",
+     "en": "ショ is read \"sho\"."
+    },
+    "チャ": {
+     "id": "チャ dibaca \"cha\".",
+     "en": "チャ is read \"cha\"."
+    },
+    "チ": {
+     "id": "チ dibaca \"chi\".",
+     "en": "チ is read \"chi\"."
+    }
+   },
+   "example": {
+    "jp": "チョコレート",
+    "romaji": "chokoreeto",
+    "id": "cokelat",
+    "en": "chocolate"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:チョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q035",
+   "type": "kana_typed",
+   "prompt": "チョ",
+   "audioText": "チョ",
+   "answer": [
+    "cho",
+    "tyo",
+    "cyo"
+   ],
+   "explanation_id": "チョ dibaca \"cho\". Ejaan lain yang juga diterima: tyo, cyo.",
+   "explanation_en": "チョ is read \"cho\". Also accepted: tyo, cyo.",
+   "example": {
+    "jp": "チョコレート",
+    "romaji": "chokoreeto",
+    "id": "cokelat",
+    "en": "chocolate"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:チョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q036",
+   "type": "listening",
+   "prompt": "チョ",
+   "audioText": "チョ",
+   "options": [
+    "ショ",
+    "チャ",
+    "チョ",
+    "ホ"
+   ],
+   "answer": "チョ",
+   "explanation_id": "Yang diucapkan adalah チョ (cho).",
+   "explanation_en": "The sound was チョ (cho).",
+   "distractorNotes": {
+    "ホ": {
+     "id": "ホ dibaca \"ho\".",
+     "en": "ホ is read \"ho\"."
+    },
+    "チャ": {
+     "id": "チャ dibaca \"cha\".",
+     "en": "チャ is read \"cha\"."
+    },
+    "ショ": {
+     "id": "ショ dibaca \"sho\".",
+     "en": "ショ is read \"sho\"."
+    }
+   },
+   "example": {
+    "jp": "チョコレート",
+    "romaji": "chokoreeto",
+    "id": "cokelat",
+    "en": "chocolate"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:チョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q037",
+   "type": "kana_to_romaji",
+   "prompt": "ニャ",
+   "audioText": "ニャ",
+   "options": [
+    "nya",
+    "nyo",
+    "hya",
+    "ya"
+   ],
+   "answer": "nya",
+   "explanation_id": "ニャ dibaca \"nya\".",
+   "explanation_en": "ニャ is read \"nya\".",
+   "distractorNotes": {
+    "ya": {
+     "id": "\"ya\" adalah bacaan ヤ.",
+     "en": "\"ya\" is the reading of ヤ."
+    },
+    "hya": {
+     "id": "\"hya\" adalah bacaan ヒャ.",
+     "en": "\"hya\" is the reading of ヒャ."
+    },
+    "nyo": {
+     "id": "\"nyo\" adalah bacaan ニョ.",
+     "en": "\"nyo\" is the reading of ニョ."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ニャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q038",
+   "type": "romaji_to_kana",
+   "prompt": "nya",
+   "options": [
+    "ニャ",
+    "キャ",
+    "ニョ",
+    "ナ"
+   ],
+   "answer": "ニャ",
+   "explanation_id": "\"nya\" ditulis ニャ dalam katakana.",
+   "explanation_en": "\"nya\" is written ニャ in katakana.",
+   "distractorNotes": {
+    "ニョ": {
+     "id": "ニョ dibaca \"nyo\".",
+     "en": "ニョ is read \"nyo\"."
+    },
+    "キャ": {
+     "id": "キャ dibaca \"kya\".",
+     "en": "キャ is read \"kya\"."
+    },
+    "ナ": {
+     "id": "ナ dibaca \"na\".",
+     "en": "ナ is read \"na\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ニャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q039",
+   "type": "kana_typed",
+   "prompt": "ニャ",
+   "audioText": "ニャ",
+   "answer": [
+    "nya"
+   ],
+   "explanation_id": "ニャ dibaca \"nya\".",
+   "explanation_en": "ニャ is read \"nya\".",
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ニャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q040",
+   "type": "listening",
+   "prompt": "ニャ",
+   "audioText": "ニャ",
+   "options": [
+    "ニャ",
+    "リャ",
+    "ヒャ",
+    "キャ"
+   ],
+   "answer": "ニャ",
+   "explanation_id": "Yang diucapkan adalah ニャ (nya).",
+   "explanation_en": "The sound was ニャ (nya).",
+   "distractorNotes": {
+    "ヒャ": {
+     "id": "ヒャ dibaca \"hya\".",
+     "en": "ヒャ is read \"hya\"."
+    },
+    "キャ": {
+     "id": "キャ dibaca \"kya\".",
+     "en": "キャ is read \"kya\"."
+    },
+    "リャ": {
+     "id": "リャ dibaca \"rya\".",
+     "en": "リャ is read \"rya\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ニャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q041",
+   "type": "kana_to_romaji",
+   "prompt": "ニュ",
+   "audioText": "ニュ",
+   "options": [
+    "nyu",
+    "nya",
+    "nyo",
+    "hyu"
+   ],
+   "answer": "nyu",
+   "explanation_id": "ニュ dibaca \"nyu\".",
+   "explanation_en": "ニュ is read \"nyu\".",
+   "distractorNotes": {
+    "nyo": {
+     "id": "\"nyo\" adalah bacaan ニョ.",
+     "en": "\"nyo\" is the reading of ニョ."
+    },
+    "hyu": {
+     "id": "\"hyu\" adalah bacaan ヒュ.",
+     "en": "\"hyu\" is the reading of ヒュ."
+    },
+    "nya": {
+     "id": "\"nya\" adalah bacaan ニャ.",
+     "en": "\"nya\" is the reading of ニャ."
+    }
+   },
+   "example": {
+    "jp": "ニュース",
+    "romaji": "nyuusu",
+    "id": "berita",
+    "en": "news"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ニュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q042",
+   "type": "romaji_to_kana",
+   "prompt": "nyu",
+   "options": [
+    "ニュ",
+    "リュ",
+    "ユ",
+    "キュ"
+   ],
+   "answer": "ニュ",
+   "explanation_id": "\"nyu\" ditulis ニュ dalam katakana.",
+   "explanation_en": "\"nyu\" is written ニュ in katakana.",
+   "distractorNotes": {
+    "キュ": {
+     "id": "キュ dibaca \"kyu\".",
+     "en": "キュ is read \"kyu\"."
+    },
+    "リュ": {
+     "id": "リュ dibaca \"ryu\".",
+     "en": "リュ is read \"ryu\"."
+    },
+    "ユ": {
+     "id": "ユ dibaca \"yu\".",
+     "en": "ユ is read \"yu\"."
+    }
+   },
+   "example": {
+    "jp": "ニュース",
+    "romaji": "nyuusu",
+    "id": "berita",
+    "en": "news"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ニュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q043",
+   "type": "kana_typed",
+   "prompt": "ニュ",
+   "audioText": "ニュ",
+   "answer": [
+    "nyu"
+   ],
+   "explanation_id": "ニュ dibaca \"nyu\".",
+   "explanation_en": "ニュ is read \"nyu\".",
+   "example": {
+    "jp": "ニュース",
+    "romaji": "nyuusu",
+    "id": "berita",
+    "en": "news"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ニュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q044",
+   "type": "listening",
+   "prompt": "ニュ",
+   "audioText": "ニュ",
+   "options": [
+    "ニャ",
+    "ニュ",
+    "ヌ",
+    "ヒュ"
+   ],
+   "answer": "ニュ",
+   "explanation_id": "Yang diucapkan adalah ニュ (nyu).",
+   "explanation_en": "The sound was ニュ (nyu).",
+   "distractorNotes": {
+    "ヌ": {
+     "id": "ヌ dibaca \"nu\".",
+     "en": "ヌ is read \"nu\"."
+    },
+    "ヒュ": {
+     "id": "ヒュ dibaca \"hyu\".",
+     "en": "ヒュ is read \"hyu\"."
+    },
+    "ニャ": {
+     "id": "ニャ dibaca \"nya\".",
+     "en": "ニャ is read \"nya\"."
+    }
+   },
+   "example": {
+    "jp": "ニュース",
+    "romaji": "nyuusu",
+    "id": "berita",
+    "en": "news"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ニュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q045",
+   "type": "kana_to_romaji",
+   "prompt": "ニョ",
+   "audioText": "ニョ",
+   "options": [
+    "nyo",
+    "no",
+    "yo",
+    "kyo"
+   ],
+   "answer": "nyo",
+   "explanation_id": "ニョ dibaca \"nyo\".",
+   "explanation_en": "ニョ is read \"nyo\".",
+   "distractorNotes": {
+    "yo": {
+     "id": "\"yo\" adalah bacaan ヨ.",
+     "en": "\"yo\" is the reading of ヨ."
+    },
+    "no": {
+     "id": "\"no\" adalah bacaan ノ.",
+     "en": "\"no\" is the reading of ノ."
+    },
+    "kyo": {
+     "id": "\"kyo\" adalah bacaan キョ.",
+     "en": "\"kyo\" is the reading of キョ."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ニョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q046",
+   "type": "romaji_to_kana",
+   "prompt": "nyo",
+   "options": [
+    "ノ",
+    "ニョ",
+    "ミョ",
+    "ニュ"
+   ],
+   "answer": "ニョ",
+   "explanation_id": "\"nyo\" ditulis ニョ dalam katakana.",
+   "explanation_en": "\"nyo\" is written ニョ in katakana.",
+   "distractorNotes": {
+    "ノ": {
+     "id": "ノ dibaca \"no\".",
+     "en": "ノ is read \"no\"."
+    },
+    "ニュ": {
+     "id": "ニュ dibaca \"nyu\".",
+     "en": "ニュ is read \"nyu\"."
+    },
+    "ミョ": {
+     "id": "ミョ dibaca \"myo\".",
+     "en": "ミョ is read \"myo\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ニョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q047",
+   "type": "kana_typed",
+   "prompt": "ニョ",
+   "audioText": "ニョ",
+   "answer": [
+    "nyo"
+   ],
+   "explanation_id": "ニョ dibaca \"nyo\".",
+   "explanation_en": "ニョ is read \"nyo\".",
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ニョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q048",
+   "type": "listening",
+   "prompt": "ニョ",
+   "audioText": "ニョ",
+   "options": [
+    "リョ",
+    "ノ",
+    "ニョ",
+    "ニュ"
+   ],
+   "answer": "ニョ",
+   "explanation_id": "Yang diucapkan adalah ニョ (nyo).",
+   "explanation_en": "The sound was ニョ (nyo).",
+   "distractorNotes": {
+    "リョ": {
+     "id": "リョ dibaca \"ryo\".",
+     "en": "リョ is read \"ryo\"."
+    },
+    "ニュ": {
+     "id": "ニュ dibaca \"nyu\".",
+     "en": "ニュ is read \"nyu\"."
+    },
+    "ノ": {
+     "id": "ノ dibaca \"no\".",
+     "en": "ノ is read \"no\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ニョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q049",
+   "type": "kana_to_romaji",
+   "prompt": "ヒャ",
+   "audioText": "ヒャ",
+   "options": [
+    "ya",
+    "hya",
+    "kya",
+    "hyo"
+   ],
+   "answer": "hya",
+   "explanation_id": "ヒャ dibaca \"hya\".",
+   "explanation_en": "ヒャ is read \"hya\".",
+   "distractorNotes": {
+    "hyo": {
+     "id": "\"hyo\" adalah bacaan ヒョ.",
+     "en": "\"hyo\" is the reading of ヒョ."
+    },
+    "ya": {
+     "id": "\"ya\" adalah bacaan ヤ.",
+     "en": "\"ya\" is the reading of ヤ."
+    },
+    "kya": {
+     "id": "\"kya\" adalah bacaan キャ.",
+     "en": "\"kya\" is the reading of キャ."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ヒャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q050",
+   "type": "romaji_to_kana",
+   "prompt": "hya",
+   "options": [
+    "ミャ",
+    "ヒャ",
+    "リャ",
+    "キャ"
+   ],
+   "answer": "ヒャ",
+   "explanation_id": "\"hya\" ditulis ヒャ dalam katakana.",
+   "explanation_en": "\"hya\" is written ヒャ in katakana.",
+   "distractorNotes": {
+    "キャ": {
+     "id": "キャ dibaca \"kya\".",
+     "en": "キャ is read \"kya\"."
+    },
+    "リャ": {
+     "id": "リャ dibaca \"rya\".",
+     "en": "リャ is read \"rya\"."
+    },
+    "ミャ": {
+     "id": "ミャ dibaca \"mya\".",
+     "en": "ミャ is read \"mya\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ヒャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q051",
+   "type": "kana_typed",
+   "prompt": "ヒャ",
+   "audioText": "ヒャ",
+   "answer": [
+    "hya"
+   ],
+   "explanation_id": "ヒャ dibaca \"hya\".",
+   "explanation_en": "ヒャ is read \"hya\".",
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ヒャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q052",
+   "type": "listening",
+   "prompt": "ヒャ",
+   "audioText": "ヒャ",
+   "options": [
+    "ヒャ",
+    "キャ",
+    "リャ",
+    "ニャ"
+   ],
+   "answer": "ヒャ",
+   "explanation_id": "Yang diucapkan adalah ヒャ (hya).",
+   "explanation_en": "The sound was ヒャ (hya).",
+   "distractorNotes": {
+    "リャ": {
+     "id": "リャ dibaca \"rya\".",
+     "en": "リャ is read \"rya\"."
+    },
+    "ニャ": {
+     "id": "ニャ dibaca \"nya\".",
+     "en": "ニャ is read \"nya\"."
+    },
+    "キャ": {
+     "id": "キャ dibaca \"kya\".",
+     "en": "キャ is read \"kya\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ヒャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q053",
+   "type": "kana_to_romaji",
+   "prompt": "ヒュ",
+   "audioText": "ヒュ",
+   "options": [
+    "hyo",
+    "kyu",
+    "ryu",
+    "hyu"
+   ],
+   "answer": "hyu",
+   "explanation_id": "ヒュ dibaca \"hyu\".",
+   "explanation_en": "ヒュ is read \"hyu\".",
+   "distractorNotes": {
+    "kyu": {
+     "id": "\"kyu\" adalah bacaan キュ.",
+     "en": "\"kyu\" is the reading of キュ."
+    },
+    "ryu": {
+     "id": "\"ryu\" adalah bacaan リュ.",
+     "en": "\"ryu\" is the reading of リュ."
+    },
+    "hyo": {
+     "id": "\"hyo\" adalah bacaan ヒョ.",
+     "en": "\"hyo\" is the reading of ヒョ."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ヒュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q054",
+   "type": "romaji_to_kana",
+   "prompt": "hyu",
+   "options": [
+    "ヒョ",
+    "ヒュ",
+    "ヒャ",
+    "キュ"
+   ],
+   "answer": "ヒュ",
+   "explanation_id": "\"hyu\" ditulis ヒュ dalam katakana.",
+   "explanation_en": "\"hyu\" is written ヒュ in katakana.",
+   "distractorNotes": {
+    "キュ": {
+     "id": "キュ dibaca \"kyu\".",
+     "en": "キュ is read \"kyu\"."
+    },
+    "ヒョ": {
+     "id": "ヒョ dibaca \"hyo\".",
+     "en": "ヒョ is read \"hyo\"."
+    },
+    "ヒャ": {
+     "id": "ヒャ dibaca \"hya\".",
+     "en": "ヒャ is read \"hya\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ヒュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q055",
+   "type": "kana_typed",
+   "prompt": "ヒュ",
+   "audioText": "ヒュ",
+   "answer": [
+    "hyu"
+   ],
+   "explanation_id": "ヒュ dibaca \"hyu\".",
+   "explanation_en": "ヒュ is read \"hyu\".",
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ヒュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q056",
+   "type": "listening",
+   "prompt": "ヒュ",
+   "audioText": "ヒュ",
+   "options": [
+    "リュ",
+    "ニュ",
+    "ヒュ",
+    "ユ"
+   ],
+   "answer": "ヒュ",
+   "explanation_id": "Yang diucapkan adalah ヒュ (hyu).",
+   "explanation_en": "The sound was ヒュ (hyu).",
+   "distractorNotes": {
+    "リュ": {
+     "id": "リュ dibaca \"ryu\".",
+     "en": "リュ is read \"ryu\"."
+    },
+    "ユ": {
+     "id": "ユ dibaca \"yu\".",
+     "en": "ユ is read \"yu\"."
+    },
+    "ニュ": {
+     "id": "ニュ dibaca \"nyu\".",
+     "en": "ニュ is read \"nyu\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ヒュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q057",
+   "type": "kana_to_romaji",
+   "prompt": "ヒョ",
+   "audioText": "ヒョ",
+   "options": [
+    "no",
+    "nyo",
+    "ryo",
+    "hyo"
+   ],
+   "answer": "hyo",
+   "explanation_id": "ヒョ dibaca \"hyo\".",
+   "explanation_en": "ヒョ is read \"hyo\".",
+   "distractorNotes": {
+    "ryo": {
+     "id": "\"ryo\" adalah bacaan リョ.",
+     "en": "\"ryo\" is the reading of リョ."
+    },
+    "nyo": {
+     "id": "\"nyo\" adalah bacaan ニョ.",
+     "en": "\"nyo\" is the reading of ニョ."
+    },
+    "no": {
+     "id": "\"no\" adalah bacaan ノ.",
+     "en": "\"no\" is the reading of ノ."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ヒョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q058",
+   "type": "romaji_to_kana",
+   "prompt": "hyo",
+   "options": [
+    "ホ",
+    "ミョ",
+    "ヒョ",
+    "リョ"
+   ],
+   "answer": "ヒョ",
+   "explanation_id": "\"hyo\" ditulis ヒョ dalam katakana.",
+   "explanation_en": "\"hyo\" is written ヒョ in katakana.",
+   "distractorNotes": {
+    "ミョ": {
+     "id": "ミョ dibaca \"myo\".",
+     "en": "ミョ is read \"myo\"."
+    },
+    "リョ": {
+     "id": "リョ dibaca \"ryo\".",
+     "en": "リョ is read \"ryo\"."
+    },
+    "ホ": {
+     "id": "ホ dibaca \"ho\".",
+     "en": "ホ is read \"ho\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ヒョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q059",
+   "type": "kana_typed",
+   "prompt": "ヒョ",
+   "audioText": "ヒョ",
+   "answer": [
+    "hyo"
+   ],
+   "explanation_id": "ヒョ dibaca \"hyo\".",
+   "explanation_en": "ヒョ is read \"hyo\".",
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ヒョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q060",
+   "type": "listening",
+   "prompt": "ヒョ",
+   "audioText": "ヒョ",
+   "options": [
+    "ヒュ",
+    "リョ",
+    "ヒョ",
+    "ヨ"
+   ],
+   "answer": "ヒョ",
+   "explanation_id": "Yang diucapkan adalah ヒョ (hyo).",
+   "explanation_en": "The sound was ヒョ (hyo).",
+   "distractorNotes": {
+    "リョ": {
+     "id": "リョ dibaca \"ryo\".",
+     "en": "リョ is read \"ryo\"."
+    },
+    "ヨ": {
+     "id": "ヨ dibaca \"yo\".",
+     "en": "ヨ is read \"yo\"."
+    },
+    "ヒュ": {
+     "id": "ヒュ dibaca \"hyu\".",
+     "en": "ヒュ is read \"hyu\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ヒョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q061",
+   "type": "kana_to_romaji",
+   "prompt": "ミャ",
+   "audioText": "ミャ",
+   "options": [
+    "ya",
+    "mya",
+    "nya",
+    "myu"
+   ],
+   "answer": "mya",
+   "explanation_id": "ミャ dibaca \"mya\".",
+   "explanation_en": "ミャ is read \"mya\".",
+   "distractorNotes": {
+    "nya": {
+     "id": "\"nya\" adalah bacaan ニャ.",
+     "en": "\"nya\" is the reading of ニャ."
+    },
+    "ya": {
+     "id": "\"ya\" adalah bacaan ヤ.",
+     "en": "\"ya\" is the reading of ヤ."
+    },
+    "myu": {
+     "id": "\"myu\" adalah bacaan ミュ.",
+     "en": "\"myu\" is the reading of ミュ."
+    }
+   },
+   "example": {
+    "jp": "ミャンマー",
+    "romaji": "myanmaa",
+    "id": "Myanmar",
+    "en": "Myanmar"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ミャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q062",
+   "type": "romaji_to_kana",
+   "prompt": "mya",
+   "options": [
+    "ニャ",
+    "ミャ",
+    "ミュ",
+    "キャ"
+   ],
+   "answer": "ミャ",
+   "explanation_id": "\"mya\" ditulis ミャ dalam katakana.",
+   "explanation_en": "\"mya\" is written ミャ in katakana.",
+   "distractorNotes": {
+    "ニャ": {
+     "id": "ニャ dibaca \"nya\".",
+     "en": "ニャ is read \"nya\"."
+    },
+    "ミュ": {
+     "id": "ミュ dibaca \"myu\".",
+     "en": "ミュ is read \"myu\"."
+    },
+    "キャ": {
+     "id": "キャ dibaca \"kya\".",
+     "en": "キャ is read \"kya\"."
+    }
+   },
+   "example": {
+    "jp": "ミャンマー",
+    "romaji": "myanmaa",
+    "id": "Myanmar",
+    "en": "Myanmar"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ミャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q063",
+   "type": "kana_typed",
+   "prompt": "ミャ",
+   "audioText": "ミャ",
+   "answer": [
+    "mya"
+   ],
+   "explanation_id": "ミャ dibaca \"mya\".",
+   "explanation_en": "ミャ is read \"mya\".",
+   "example": {
+    "jp": "ミャンマー",
+    "romaji": "myanmaa",
+    "id": "Myanmar",
+    "en": "Myanmar"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ミャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q064",
+   "type": "listening",
+   "prompt": "ミャ",
+   "audioText": "ミャ",
+   "options": [
+    "ミュ",
+    "マ",
+    "ミャ",
+    "キャ"
+   ],
+   "answer": "ミャ",
+   "explanation_id": "Yang diucapkan adalah ミャ (mya).",
+   "explanation_en": "The sound was ミャ (mya).",
+   "distractorNotes": {
+    "ミュ": {
+     "id": "ミュ dibaca \"myu\".",
+     "en": "ミュ is read \"myu\"."
+    },
+    "マ": {
+     "id": "マ dibaca \"ma\".",
+     "en": "マ is read \"ma\"."
+    },
+    "キャ": {
+     "id": "キャ dibaca \"kya\".",
+     "en": "キャ is read \"kya\"."
+    }
+   },
+   "example": {
+    "jp": "ミャンマー",
+    "romaji": "myanmaa",
+    "id": "Myanmar",
+    "en": "Myanmar"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ミャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q065",
+   "type": "kana_to_romaji",
+   "prompt": "ミュ",
+   "audioText": "ミュ",
+   "options": [
+    "hyu",
+    "myu",
+    "mu",
+    "ryu"
+   ],
+   "answer": "myu",
+   "explanation_id": "ミュ dibaca \"myu\".",
+   "explanation_en": "ミュ is read \"myu\".",
+   "distractorNotes": {
+    "hyu": {
+     "id": "\"hyu\" adalah bacaan ヒュ.",
+     "en": "\"hyu\" is the reading of ヒュ."
+    },
+    "mu": {
+     "id": "\"mu\" adalah bacaan ム.",
+     "en": "\"mu\" is the reading of ム."
+    },
+    "ryu": {
+     "id": "\"ryu\" adalah bacaan リュ.",
+     "en": "\"ryu\" is the reading of リュ."
+    }
+   },
+   "example": {
+    "jp": "ミュージック",
+    "romaji": "myuujikku",
+    "id": "musik",
+    "en": "music"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ミュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q066",
+   "type": "romaji_to_kana",
+   "prompt": "myu",
+   "options": [
+    "ミュ",
+    "ユ",
+    "ヒュ",
+    "キュ"
+   ],
+   "answer": "ミュ",
+   "explanation_id": "\"myu\" ditulis ミュ dalam katakana.",
+   "explanation_en": "\"myu\" is written ミュ in katakana.",
+   "distractorNotes": {
+    "キュ": {
+     "id": "キュ dibaca \"kyu\".",
+     "en": "キュ is read \"kyu\"."
+    },
+    "ユ": {
+     "id": "ユ dibaca \"yu\".",
+     "en": "ユ is read \"yu\"."
+    },
+    "ヒュ": {
+     "id": "ヒュ dibaca \"hyu\".",
+     "en": "ヒュ is read \"hyu\"."
+    }
+   },
+   "example": {
+    "jp": "ミュージック",
+    "romaji": "myuujikku",
+    "id": "musik",
+    "en": "music"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ミュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q067",
+   "type": "kana_typed",
+   "prompt": "ミュ",
+   "audioText": "ミュ",
+   "answer": [
+    "myu"
+   ],
+   "explanation_id": "ミュ dibaca \"myu\".",
+   "explanation_en": "ミュ is read \"myu\".",
+   "example": {
+    "jp": "ミュージック",
+    "romaji": "myuujikku",
+    "id": "musik",
+    "en": "music"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ミュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q068",
+   "type": "listening",
+   "prompt": "ミュ",
+   "audioText": "ミュ",
+   "options": [
+    "ユ",
+    "ヒュ",
+    "ミュ",
+    "ニュ"
+   ],
+   "answer": "ミュ",
+   "explanation_id": "Yang diucapkan adalah ミュ (myu).",
+   "explanation_en": "The sound was ミュ (myu).",
+   "distractorNotes": {
+    "ニュ": {
+     "id": "ニュ dibaca \"nyu\".",
+     "en": "ニュ is read \"nyu\"."
+    },
+    "ユ": {
+     "id": "ユ dibaca \"yu\".",
+     "en": "ユ is read \"yu\"."
+    },
+    "ヒュ": {
+     "id": "ヒュ dibaca \"hyu\".",
+     "en": "ヒュ is read \"hyu\"."
+    }
+   },
+   "example": {
+    "jp": "ミュージック",
+    "romaji": "myuujikku",
+    "id": "musik",
+    "en": "music"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ミュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q069",
+   "type": "kana_to_romaji",
+   "prompt": "ミョ",
+   "audioText": "ミョ",
+   "options": [
+    "mya",
+    "hyo",
+    "myo",
+    "nyo"
+   ],
+   "answer": "myo",
+   "explanation_id": "ミョ dibaca \"myo\".",
+   "explanation_en": "ミョ is read \"myo\".",
+   "distractorNotes": {
+    "mya": {
+     "id": "\"mya\" adalah bacaan ミャ.",
+     "en": "\"mya\" is the reading of ミャ."
+    },
+    "hyo": {
+     "id": "\"hyo\" adalah bacaan ヒョ.",
+     "en": "\"hyo\" is the reading of ヒョ."
+    },
+    "nyo": {
+     "id": "\"nyo\" adalah bacaan ニョ.",
+     "en": "\"nyo\" is the reading of ニョ."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ミョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q070",
+   "type": "romaji_to_kana",
+   "prompt": "myo",
+   "options": [
+    "ニョ",
+    "ミョ",
+    "ミャ",
+    "リョ"
+   ],
+   "answer": "ミョ",
+   "explanation_id": "\"myo\" ditulis ミョ dalam katakana.",
+   "explanation_en": "\"myo\" is written ミョ in katakana.",
+   "distractorNotes": {
+    "ミャ": {
+     "id": "ミャ dibaca \"mya\".",
+     "en": "ミャ is read \"mya\"."
+    },
+    "ニョ": {
+     "id": "ニョ dibaca \"nyo\".",
+     "en": "ニョ is read \"nyo\"."
+    },
+    "リョ": {
+     "id": "リョ dibaca \"ryo\".",
+     "en": "リョ is read \"ryo\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ミョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q071",
+   "type": "kana_typed",
+   "prompt": "ミョ",
+   "audioText": "ミョ",
+   "answer": [
+    "myo"
+   ],
+   "explanation_id": "ミョ dibaca \"myo\".",
+   "explanation_en": "ミョ is read \"myo\".",
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ミョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q072",
+   "type": "listening",
+   "prompt": "ミョ",
+   "audioText": "ミョ",
+   "options": [
+    "ミュ",
+    "ミョ",
+    "リョ",
+    "ミャ"
+   ],
+   "answer": "ミョ",
+   "explanation_id": "Yang diucapkan adalah ミョ (myo).",
+   "explanation_en": "The sound was ミョ (myo).",
+   "distractorNotes": {
+    "ミャ": {
+     "id": "ミャ dibaca \"mya\".",
+     "en": "ミャ is read \"mya\"."
+    },
+    "ミュ": {
+     "id": "ミュ dibaca \"myu\".",
+     "en": "ミュ is read \"myu\"."
+    },
+    "リョ": {
+     "id": "リョ dibaca \"ryo\".",
+     "en": "リョ is read \"ryo\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:ミョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q073",
+   "type": "kana_to_romaji",
+   "prompt": "リャ",
+   "audioText": "リャ",
+   "options": [
+    "rya",
+    "kya",
+    "hya",
+    "ya"
+   ],
+   "answer": "rya",
+   "explanation_id": "リャ dibaca \"rya\".",
+   "explanation_en": "リャ is read \"rya\".",
+   "distractorNotes": {
+    "ya": {
+     "id": "\"ya\" adalah bacaan ヤ.",
+     "en": "\"ya\" is the reading of ヤ."
+    },
+    "kya": {
+     "id": "\"kya\" adalah bacaan キャ.",
+     "en": "\"kya\" is the reading of キャ."
+    },
+    "hya": {
+     "id": "\"hya\" adalah bacaan ヒャ.",
+     "en": "\"hya\" is the reading of ヒャ."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:リャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q074",
+   "type": "romaji_to_kana",
+   "prompt": "rya",
+   "options": [
+    "ニャ",
+    "ヒャ",
+    "ラ",
+    "リャ"
+   ],
+   "answer": "リャ",
+   "explanation_id": "\"rya\" ditulis リャ dalam katakana.",
+   "explanation_en": "\"rya\" is written リャ in katakana.",
+   "distractorNotes": {
+    "ニャ": {
+     "id": "ニャ dibaca \"nya\".",
+     "en": "ニャ is read \"nya\"."
+    },
+    "ラ": {
+     "id": "ラ dibaca \"ra\".",
+     "en": "ラ is read \"ra\"."
+    },
+    "ヒャ": {
+     "id": "ヒャ dibaca \"hya\".",
+     "en": "ヒャ is read \"hya\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:リャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q075",
+   "type": "kana_typed",
+   "prompt": "リャ",
+   "audioText": "リャ",
+   "answer": [
+    "rya"
+   ],
+   "explanation_id": "リャ dibaca \"rya\".",
+   "explanation_en": "リャ is read \"rya\".",
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:リャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q076",
+   "type": "listening",
+   "prompt": "リャ",
+   "audioText": "リャ",
+   "options": [
+    "リャ",
+    "リュ",
+    "ヒャ",
+    "キャ"
+   ],
+   "answer": "リャ",
+   "explanation_id": "Yang diucapkan adalah リャ (rya).",
+   "explanation_en": "The sound was リャ (rya).",
+   "distractorNotes": {
+    "リュ": {
+     "id": "リュ dibaca \"ryu\".",
+     "en": "リュ is read \"ryu\"."
+    },
+    "ヒャ": {
+     "id": "ヒャ dibaca \"hya\".",
+     "en": "ヒャ is read \"hya\"."
+    },
+    "キャ": {
+     "id": "キャ dibaca \"kya\".",
+     "en": "キャ is read \"kya\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:リャ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q077",
+   "type": "kana_to_romaji",
+   "prompt": "リュ",
+   "audioText": "リュ",
+   "options": [
+    "myu",
+    "ryu",
+    "hyu",
+    "ru"
+   ],
+   "answer": "ryu",
+   "explanation_id": "リュ dibaca \"ryu\".",
+   "explanation_en": "リュ is read \"ryu\".",
+   "distractorNotes": {
+    "myu": {
+     "id": "\"myu\" adalah bacaan ミュ.",
+     "en": "\"myu\" is the reading of ミュ."
+    },
+    "hyu": {
+     "id": "\"hyu\" adalah bacaan ヒュ.",
+     "en": "\"hyu\" is the reading of ヒュ."
+    },
+    "ru": {
+     "id": "\"ru\" adalah bacaan ル.",
+     "en": "\"ru\" is the reading of ル."
+    }
+   },
+   "example": {
+    "jp": "リュック",
+    "romaji": "ryukku",
+    "id": "ransel",
+    "en": "backpack"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:リュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q078",
+   "type": "romaji_to_kana",
+   "prompt": "ryu",
+   "options": [
+    "キュ",
+    "ニュ",
+    "リュ",
+    "リョ"
+   ],
+   "answer": "リュ",
+   "explanation_id": "\"ryu\" ditulis リュ dalam katakana.",
+   "explanation_en": "\"ryu\" is written リュ in katakana.",
+   "distractorNotes": {
+    "リョ": {
+     "id": "リョ dibaca \"ryo\".",
+     "en": "リョ is read \"ryo\"."
+    },
+    "キュ": {
+     "id": "キュ dibaca \"kyu\".",
+     "en": "キュ is read \"kyu\"."
+    },
+    "ニュ": {
+     "id": "ニュ dibaca \"nyu\".",
+     "en": "ニュ is read \"nyu\"."
+    }
+   },
+   "example": {
+    "jp": "リュック",
+    "romaji": "ryukku",
+    "id": "ransel",
+    "en": "backpack"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:リュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q079",
+   "type": "kana_typed",
+   "prompt": "リュ",
+   "audioText": "リュ",
+   "answer": [
+    "ryu"
+   ],
+   "explanation_id": "リュ dibaca \"ryu\".",
+   "explanation_en": "リュ is read \"ryu\".",
+   "example": {
+    "jp": "リュック",
+    "romaji": "ryukku",
+    "id": "ransel",
+    "en": "backpack"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:リュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q080",
+   "type": "listening",
+   "prompt": "リュ",
+   "audioText": "リュ",
+   "options": [
+    "ミュ",
+    "リョ",
+    "リャ",
+    "リュ"
+   ],
+   "answer": "リュ",
+   "explanation_id": "Yang diucapkan adalah リュ (ryu).",
+   "explanation_en": "The sound was リュ (ryu).",
+   "distractorNotes": {
+    "リャ": {
+     "id": "リャ dibaca \"rya\".",
+     "en": "リャ is read \"rya\"."
+    },
+    "リョ": {
+     "id": "リョ dibaca \"ryo\".",
+     "en": "リョ is read \"ryo\"."
+    },
+    "ミュ": {
+     "id": "ミュ dibaca \"myu\".",
+     "en": "ミュ is read \"myu\"."
+    }
+   },
+   "example": {
+    "jp": "リュック",
+    "romaji": "ryukku",
+    "id": "ransel",
+    "en": "backpack"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:リュ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q081",
+   "type": "kana_to_romaji",
+   "prompt": "リョ",
+   "audioText": "リョ",
+   "options": [
+    "hyo",
+    "myo",
+    "nyo",
+    "ryo"
+   ],
+   "answer": "ryo",
+   "explanation_id": "リョ dibaca \"ryo\".",
+   "explanation_en": "リョ is read \"ryo\".",
+   "distractorNotes": {
+    "hyo": {
+     "id": "\"hyo\" adalah bacaan ヒョ.",
+     "en": "\"hyo\" is the reading of ヒョ."
+    },
+    "myo": {
+     "id": "\"myo\" adalah bacaan ミョ.",
+     "en": "\"myo\" is the reading of ミョ."
+    },
+    "nyo": {
+     "id": "\"nyo\" adalah bacaan ニョ.",
+     "en": "\"nyo\" is the reading of ニョ."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:リョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q082",
+   "type": "romaji_to_kana",
+   "prompt": "ryo",
+   "options": [
+    "リョ",
+    "リュ",
+    "ミョ",
+    "ロ"
+   ],
+   "answer": "リョ",
+   "explanation_id": "\"ryo\" ditulis リョ dalam katakana.",
+   "explanation_en": "\"ryo\" is written リョ in katakana.",
+   "distractorNotes": {
+    "ミョ": {
+     "id": "ミョ dibaca \"myo\".",
+     "en": "ミョ is read \"myo\"."
+    },
+    "リュ": {
+     "id": "リュ dibaca \"ryu\".",
+     "en": "リュ is read \"ryu\"."
+    },
+    "ロ": {
+     "id": "ロ dibaca \"ro\".",
+     "en": "ロ is read \"ro\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:リョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q083",
+   "type": "kana_typed",
+   "prompt": "リョ",
+   "audioText": "リョ",
+   "answer": [
+    "ryo"
+   ],
+   "explanation_id": "リョ dibaca \"ryo\".",
+   "explanation_en": "リョ is read \"ryo\".",
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:リョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q084",
+   "type": "listening",
+   "prompt": "リョ",
+   "audioText": "リョ",
+   "options": [
+    "リャ",
+    "リュ",
+    "ヨ",
+    "リョ"
+   ],
+   "answer": "リョ",
+   "explanation_id": "Yang diucapkan adalah リョ (ryo).",
+   "explanation_en": "The sound was リョ (ryo).",
+   "distractorNotes": {
+    "ヨ": {
+     "id": "ヨ dibaca \"yo\".",
+     "en": "ヨ is read \"yo\"."
+    },
+    "リャ": {
+     "id": "リャ dibaca \"rya\".",
+     "en": "リャ is read \"rya\"."
+    },
+    "リュ": {
+     "id": "リュ dibaca \"ryu\".",
+     "en": "リュ is read \"ryu\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoon",
+    "char:リョ"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q085",
+   "type": "kana_to_romaji",
+   "prompt": "シャツ",
+   "audioText": "シャツ",
+   "promptTranslation": {
+    "id": "kemeja",
+    "en": "shirt"
+   },
+   "options": [
+    "shiyatsu",
+    "satsu",
+    "shatsu",
+    "chatsu"
+   ],
+   "answer": "shatsu",
+   "explanation_id": "シャツ dibaca \"shatsu\" dan artinya \"kemeja\".",
+   "explanation_en": "シャツ is read \"shatsu\" and means \"shirt\".",
+   "distractorNotes": {
+    "shiyatsu": {
+     "id": "シヤツ dibaca \"shiyatsu\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "シヤツ is read \"shiyatsu\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "chatsu": {
+     "id": "チャツ dibaca \"chatsu\" (bukan kata yang dimaksud).",
+     "en": "チャツ is read \"chatsu\" (not the word asked for)."
+    },
+    "satsu": {
+     "id": "サツ dibaca \"satsu\" (bukan kata yang dimaksud).",
+     "en": "サツ is read \"satsu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "キャベツ",
+    "romaji": "kyabetsu",
+    "id": "kol",
+    "en": "cabbage"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q086",
+   "type": "romaji_to_kana",
+   "prompt": "shatsu",
+   "promptTranslation": {
+    "id": "kemeja",
+    "en": "shirt"
+   },
+   "options": [
+    "チャツ",
+    "シャツ",
+    "サツ",
+    "シヤツ"
+   ],
+   "answer": "シャツ",
+   "explanation_id": "\"shatsu\" (kemeja) ditulis シャツ.",
+   "explanation_en": "\"shatsu\" (shirt) is written シャツ.",
+   "distractorNotes": {
+    "シヤツ": {
+     "id": "シヤツ dibaca \"shiyatsu\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "シヤツ is read \"shiyatsu\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "チャツ": {
+     "id": "チャツ dibaca \"chatsu\" (bukan kata yang dimaksud).",
+     "en": "チャツ is read \"chatsu\" (not the word asked for)."
+    },
+    "サツ": {
+     "id": "サツ dibaca \"satsu\" (bukan kata yang dimaksud).",
+     "en": "サツ is read \"satsu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "キャベツ",
+    "romaji": "kyabetsu",
+    "id": "kol",
+    "en": "cabbage"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q087",
+   "type": "kana_to_romaji",
+   "prompt": "キャベツ",
+   "audioText": "キャベツ",
+   "promptTranslation": {
+    "id": "kol",
+    "en": "cabbage"
+   },
+   "options": [
+    "kyubetsu",
+    "kyabetsu",
+    "yabetsu",
+    "kiyabetsu"
+   ],
+   "answer": "kyabetsu",
+   "explanation_id": "キャベツ dibaca \"kyabetsu\" dan artinya \"kol\".",
+   "explanation_en": "キャベツ is read \"kyabetsu\" and means \"cabbage\".",
+   "distractorNotes": {
+    "kiyabetsu": {
+     "id": "キヤベツ dibaca \"kiyabetsu\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "キヤベツ is read \"kiyabetsu\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "kyubetsu": {
+     "id": "キュベツ dibaca \"kyubetsu\" (bukan kata yang dimaksud).",
+     "en": "キュベツ is read \"kyubetsu\" (not the word asked for)."
+    },
+    "yabetsu": {
+     "id": "ヤベツ dibaca \"yabetsu\" (bukan kata yang dimaksud).",
+     "en": "ヤベツ is read \"yabetsu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "シャツ",
+    "romaji": "shatsu",
+    "id": "kemeja",
+    "en": "shirt"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q088",
+   "type": "romaji_to_kana",
+   "prompt": "kyabetsu",
+   "promptTranslation": {
+    "id": "kol",
+    "en": "cabbage"
+   },
+   "options": [
+    "ヤベツ",
+    "キヤベツ",
+    "キャベツ",
+    "キュベツ"
+   ],
+   "answer": "キャベツ",
+   "explanation_id": "\"kyabetsu\" (kol) ditulis キャベツ.",
+   "explanation_en": "\"kyabetsu\" (cabbage) is written キャベツ.",
+   "distractorNotes": {
+    "キヤベツ": {
+     "id": "キヤベツ dibaca \"kiyabetsu\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "キヤベツ is read \"kiyabetsu\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "キュベツ": {
+     "id": "キュベツ dibaca \"kyubetsu\" (bukan kata yang dimaksud).",
+     "en": "キュベツ is read \"kyubetsu\" (not the word asked for)."
+    },
+    "ヤベツ": {
+     "id": "ヤベツ dibaca \"yabetsu\" (bukan kata yang dimaksud).",
+     "en": "ヤベツ is read \"yabetsu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "シャツ",
+    "romaji": "shatsu",
+    "id": "kemeja",
+    "en": "shirt"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q089",
+   "type": "kana_to_romaji",
+   "prompt": "チョコ",
+   "audioText": "チョコ",
+   "promptTranslation": {
+    "id": "cokelat",
+    "en": "chocolate"
+   },
+   "options": [
+    "chako",
+    "shoko",
+    "choko",
+    "chiyoko"
+   ],
+   "answer": "choko",
+   "explanation_id": "チョコ dibaca \"choko\" dan artinya \"cokelat\".",
+   "explanation_en": "チョコ is read \"choko\" and means \"chocolate\".",
+   "distractorNotes": {
+    "chiyoko": {
+     "id": "チヨコ dibaca \"chiyoko\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "チヨコ is read \"chiyoko\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "chako": {
+     "id": "チャコ dibaca \"chako\" (bukan kata yang dimaksud).",
+     "en": "チャコ is read \"chako\" (not the word asked for)."
+    },
+    "shoko": {
+     "id": "ショコ dibaca \"shoko\" (bukan kata yang dimaksud).",
+     "en": "ショコ is read \"shoko\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "シャツ",
+    "romaji": "shatsu",
+    "id": "kemeja",
+    "en": "shirt"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q090",
+   "type": "romaji_to_kana",
+   "prompt": "choko",
+   "promptTranslation": {
+    "id": "cokelat",
+    "en": "chocolate"
+   },
+   "options": [
+    "ショコ",
+    "チヨコ",
+    "チョコ",
+    "チャコ"
+   ],
+   "answer": "チョコ",
+   "explanation_id": "\"choko\" (cokelat) ditulis チョコ.",
+   "explanation_en": "\"choko\" (chocolate) is written チョコ.",
+   "distractorNotes": {
+    "チヨコ": {
+     "id": "チヨコ dibaca \"chiyoko\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "チヨコ is read \"chiyoko\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "チャコ": {
+     "id": "チャコ dibaca \"chako\" (bukan kata yang dimaksud).",
+     "en": "チャコ is read \"chako\" (not the word asked for)."
+    },
+    "ショコ": {
+     "id": "ショコ dibaca \"shoko\" (bukan kata yang dimaksud).",
+     "en": "ショコ is read \"shoko\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "シャツ",
+    "romaji": "shatsu",
+    "id": "kemeja",
+    "en": "shirt"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q091",
+   "type": "kana_to_romaji",
+   "prompt": "チャンス",
+   "audioText": "チャンス",
+   "promptTranslation": {
+    "id": "kesempatan",
+    "en": "chance"
+   },
+   "options": [
+    "chonsu",
+    "chansu",
+    "hansu",
+    "chiyansu"
+   ],
+   "answer": "chansu",
+   "explanation_id": "チャンス dibaca \"chansu\" dan artinya \"kesempatan\".",
+   "explanation_en": "チャンス is read \"chansu\" and means \"chance\".",
+   "distractorNotes": {
+    "chiyansu": {
+     "id": "チヤンス dibaca \"chiyansu\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "チヤンス is read \"chiyansu\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "chonsu": {
+     "id": "チョンス dibaca \"chonsu\" (bukan kata yang dimaksud).",
+     "en": "チョンス is read \"chonsu\" (not the word asked for)."
+    },
+    "hansu": {
+     "id": "ハンス dibaca \"hansu\" (bukan kata yang dimaksud).",
+     "en": "ハンス is read \"hansu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "シャツ",
+    "romaji": "shatsu",
+    "id": "kemeja",
+    "en": "shirt"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  },
+  {
+   "id": "k09-q092",
+   "type": "romaji_to_kana",
+   "prompt": "chansu",
+   "promptTranslation": {
+    "id": "kesempatan",
+    "en": "chance"
+   },
+   "options": [
+    "チャンス",
+    "チヤンス",
+    "チョンス",
+    "ハンス"
+   ],
+   "answer": "チャンス",
+   "explanation_id": "\"chansu\" (kesempatan) ditulis チャンス.",
+   "explanation_en": "\"chansu\" (chance) is written チャンス.",
+   "distractorNotes": {
+    "チヤンス": {
+     "id": "チヤンス dibaca \"chiyansu\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "チヤンス is read \"chiyansu\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "チョンス": {
+     "id": "チョンス dibaca \"chonsu\" (bukan kata yang dimaksud).",
+     "en": "チョンス is read \"chonsu\" (not the word asked for)."
+    },
+    "ハンス": {
+     "id": "ハンス dibaca \"hansu\" (bukan kata yang dimaksud).",
+     "en": "ハンス is read \"hansu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "シャツ",
+    "romaji": "shatsu",
+    "id": "kemeja",
+    "en": "shirt"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "k09"
+  }
+ ]
+}

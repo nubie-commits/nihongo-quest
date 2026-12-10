@@ -1,0 +1,2100 @@
+{
+ "id": "k08",
+ "level": "kana",
+ "title": {
+  "id": "Handakuten: パ + ulangan",
+  "en": "Handakuten: パ + review"
+ },
+ "intro": {
+  "id": "Baris パ ditambah ulangan dakuten.",
+  "en": "The パ row plus a dakuten review."
+ },
+ "drawCount": 12,
+ "questions": [
+  {
+   "id": "k08-q001",
+   "type": "kana_to_romaji",
+   "prompt": "パ",
+   "audioText": "パ",
+   "options": [
+    "ba",
+    "za",
+    "pa",
+    "ha"
+   ],
+   "answer": "pa",
+   "explanation_id": "パ dibaca \"pa\".",
+   "explanation_en": "パ is read \"pa\".",
+   "distractorNotes": {
+    "za": {
+     "id": "\"za\" adalah bacaan ザ.",
+     "en": "\"za\" is the reading of ザ."
+    },
+    "ha": {
+     "id": "\"ha\" adalah bacaan ハ. Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "\"ha\" is the reading of ハ. The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "ba": {
+     "id": "\"ba\" adalah bacaan バ. Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "\"ba\" is the reading of バ. The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    }
+   },
+   "example": {
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:パ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q002",
+   "type": "romaji_to_kana",
+   "prompt": "pa",
+   "options": [
+    "パ",
+    "ア",
+    "ガ",
+    "ハ"
+   ],
+   "answer": "パ",
+   "explanation_id": "\"pa\" ditulis パ dalam katakana.",
+   "explanation_en": "\"pa\" is written パ in katakana.",
+   "distractorNotes": {
+    "ガ": {
+     "id": "ガ dibaca \"ga\".",
+     "en": "ガ is read \"ga\"."
+    },
+    "ハ": {
+     "id": "ハ dibaca \"ha\". Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ハ is read \"ha\". The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "ア": {
+     "id": "ア dibaca \"a\".",
+     "en": "ア is read \"a\"."
+    }
+   },
+   "example": {
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:パ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q003",
+   "type": "kana_typed",
+   "prompt": "パ",
+   "audioText": "パ",
+   "answer": [
+    "pa"
+   ],
+   "explanation_id": "パ dibaca \"pa\".",
+   "explanation_en": "パ is read \"pa\".",
+   "example": {
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:パ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q004",
+   "type": "listening",
+   "prompt": "パ",
+   "audioText": "パ",
+   "options": [
+    "パ",
+    "ポ",
+    "バ",
+    "ピ"
+   ],
+   "answer": "パ",
+   "explanation_id": "Yang diucapkan adalah パ (pa).",
+   "explanation_en": "The sound was パ (pa).",
+   "distractorNotes": {
+    "バ": {
+     "id": "バ dibaca \"ba\". Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "バ is read \"ba\". The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "ピ": {
+     "id": "ピ dibaca \"pi\".",
+     "en": "ピ is read \"pi\"."
+    },
+    "ポ": {
+     "id": "ポ dibaca \"po\".",
+     "en": "ポ is read \"po\"."
+    }
+   },
+   "example": {
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:パ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q005",
+   "type": "kana_to_romaji",
+   "prompt": "ピ",
+   "audioText": "ピ",
+   "options": [
+    "bi",
+    "pu",
+    "ri",
+    "pi"
+   ],
+   "answer": "pi",
+   "explanation_id": "ピ dibaca \"pi\".",
+   "explanation_en": "ピ is read \"pi\".",
+   "distractorNotes": {
+    "ri": {
+     "id": "\"ri\" adalah bacaan リ.",
+     "en": "\"ri\" is the reading of リ."
+    },
+    "pu": {
+     "id": "\"pu\" adalah bacaan プ.",
+     "en": "\"pu\" is the reading of プ."
+    },
+    "bi": {
+     "id": "\"bi\" adalah bacaan ビ. Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "\"bi\" is the reading of ビ. The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    }
+   },
+   "example": {
+    "jp": "ピアノ",
+    "romaji": "piano",
+    "id": "piano",
+    "en": "piano"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:ピ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q006",
+   "type": "romaji_to_kana",
+   "prompt": "pi",
+   "options": [
+    "ピ",
+    "ビ",
+    "ヒ",
+    "ギ"
+   ],
+   "answer": "ピ",
+   "explanation_id": "\"pi\" ditulis ピ dalam katakana.",
+   "explanation_en": "\"pi\" is written ピ in katakana.",
+   "distractorNotes": {
+    "ギ": {
+     "id": "ギ dibaca \"gi\".",
+     "en": "ギ is read \"gi\"."
+    },
+    "ヒ": {
+     "id": "ヒ dibaca \"hi\". Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ヒ is read \"hi\". The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "ビ": {
+     "id": "ビ dibaca \"bi\". Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ビ is read \"bi\". The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    }
+   },
+   "example": {
+    "jp": "ピアノ",
+    "romaji": "piano",
+    "id": "piano",
+    "en": "piano"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:ピ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q007",
+   "type": "kana_typed",
+   "prompt": "ピ",
+   "audioText": "ピ",
+   "answer": [
+    "pi"
+   ],
+   "explanation_id": "ピ dibaca \"pi\".",
+   "explanation_en": "ピ is read \"pi\".",
+   "example": {
+    "jp": "ピアノ",
+    "romaji": "piano",
+    "id": "piano",
+    "en": "piano"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:ピ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q008",
+   "type": "listening",
+   "prompt": "ピ",
+   "audioText": "ピ",
+   "options": [
+    "ピ",
+    "ヒ",
+    "ポ",
+    "イ"
+   ],
+   "answer": "ピ",
+   "explanation_id": "Yang diucapkan adalah ピ (pi).",
+   "explanation_en": "The sound was ピ (pi).",
+   "distractorNotes": {
+    "ヒ": {
+     "id": "ヒ dibaca \"hi\". Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ヒ is read \"hi\". The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "ポ": {
+     "id": "ポ dibaca \"po\".",
+     "en": "ポ is read \"po\"."
+    },
+    "イ": {
+     "id": "イ dibaca \"i\".",
+     "en": "イ is read \"i\"."
+    }
+   },
+   "example": {
+    "jp": "ピアノ",
+    "romaji": "piano",
+    "id": "piano",
+    "en": "piano"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:ピ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q009",
+   "type": "kana_to_romaji",
+   "prompt": "プ",
+   "audioText": "プ",
+   "options": [
+    "yu",
+    "fu",
+    "pi",
+    "pu"
+   ],
+   "answer": "pu",
+   "explanation_id": "プ dibaca \"pu\".",
+   "explanation_en": "プ is read \"pu\".",
+   "distractorNotes": {
+    "pi": {
+     "id": "\"pi\" adalah bacaan ピ.",
+     "en": "\"pi\" is the reading of ピ."
+    },
+    "fu": {
+     "id": "\"fu\" adalah bacaan フ. Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "\"fu\" is the reading of フ. The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "yu": {
+     "id": "\"yu\" adalah bacaan ユ.",
+     "en": "\"yu\" is the reading of ユ."
+    }
+   },
+   "example": {
+    "jp": "プール",
+    "romaji": "puuru",
+    "id": "kolam renang",
+    "en": "swimming pool"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:プ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q010",
+   "type": "romaji_to_kana",
+   "prompt": "pu",
+   "options": [
+    "プ",
+    "フ",
+    "ク",
+    "ズ"
+   ],
+   "answer": "プ",
+   "explanation_id": "\"pu\" ditulis プ dalam katakana.",
+   "explanation_en": "\"pu\" is written プ in katakana.",
+   "distractorNotes": {
+    "ズ": {
+     "id": "ズ dibaca \"zu\".",
+     "en": "ズ is read \"zu\"."
+    },
+    "ク": {
+     "id": "ク dibaca \"ku\".",
+     "en": "ク is read \"ku\"."
+    },
+    "フ": {
+     "id": "フ dibaca \"fu\". Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "フ is read \"fu\". The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    }
+   },
+   "example": {
+    "jp": "プール",
+    "romaji": "puuru",
+    "id": "kolam renang",
+    "en": "swimming pool"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:プ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q011",
+   "type": "kana_typed",
+   "prompt": "プ",
+   "audioText": "プ",
+   "answer": [
+    "pu"
+   ],
+   "explanation_id": "プ dibaca \"pu\".",
+   "explanation_en": "プ is read \"pu\".",
+   "example": {
+    "jp": "プール",
+    "romaji": "puuru",
+    "id": "kolam renang",
+    "en": "swimming pool"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:プ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q012",
+   "type": "listening",
+   "prompt": "プ",
+   "audioText": "プ",
+   "options": [
+    "プ",
+    "ポ",
+    "ル",
+    "フ"
+   ],
+   "answer": "プ",
+   "explanation_id": "Yang diucapkan adalah プ (pu).",
+   "explanation_en": "The sound was プ (pu).",
+   "distractorNotes": {
+    "フ": {
+     "id": "フ dibaca \"fu\". Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "フ is read \"fu\". The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "ル": {
+     "id": "ル dibaca \"ru\".",
+     "en": "ル is read \"ru\"."
+    },
+    "ポ": {
+     "id": "ポ dibaca \"po\".",
+     "en": "ポ is read \"po\"."
+    }
+   },
+   "example": {
+    "jp": "プール",
+    "romaji": "puuru",
+    "id": "kolam renang",
+    "en": "swimming pool"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:プ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q013",
+   "type": "kana_to_romaji",
+   "prompt": "ペ",
+   "audioText": "ペ",
+   "options": [
+    "pe",
+    "ge",
+    "he",
+    "pi"
+   ],
+   "answer": "pe",
+   "explanation_id": "ペ dibaca \"pe\".",
+   "explanation_en": "ペ is read \"pe\".",
+   "distractorNotes": {
+    "pi": {
+     "id": "\"pi\" adalah bacaan ピ.",
+     "en": "\"pi\" is the reading of ピ."
+    },
+    "he": {
+     "id": "\"he\" adalah bacaan ヘ. Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "\"he\" is the reading of ヘ. The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "ge": {
+     "id": "\"ge\" adalah bacaan ゲ.",
+     "en": "\"ge\" is the reading of ゲ."
+    }
+   },
+   "example": {
+    "jp": "ペン",
+    "romaji": "pen",
+    "id": "pena",
+    "en": "pen"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:ペ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q014",
+   "type": "romaji_to_kana",
+   "prompt": "pe",
+   "options": [
+    "ヘ",
+    "デ",
+    "ペ",
+    "ネ"
+   ],
+   "answer": "ペ",
+   "explanation_id": "\"pe\" ditulis ペ dalam katakana.",
+   "explanation_en": "\"pe\" is written ペ in katakana.",
+   "distractorNotes": {
+    "ネ": {
+     "id": "ネ dibaca \"ne\".",
+     "en": "ネ is read \"ne\"."
+    },
+    "デ": {
+     "id": "デ dibaca \"de\".",
+     "en": "デ is read \"de\"."
+    },
+    "ヘ": {
+     "id": "ヘ dibaca \"he\". Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ヘ is read \"he\". The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    }
+   },
+   "example": {
+    "jp": "ペン",
+    "romaji": "pen",
+    "id": "pena",
+    "en": "pen"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:ペ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q015",
+   "type": "kana_typed",
+   "prompt": "ペ",
+   "audioText": "ペ",
+   "answer": [
+    "pe"
+   ],
+   "explanation_id": "ペ dibaca \"pe\".",
+   "explanation_en": "ペ is read \"pe\".",
+   "example": {
+    "jp": "ペン",
+    "romaji": "pen",
+    "id": "pena",
+    "en": "pen"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:ペ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q016",
+   "type": "listening",
+   "prompt": "ペ",
+   "audioText": "ペ",
+   "options": [
+    "ヘ",
+    "ベ",
+    "ペ",
+    "ネ"
+   ],
+   "answer": "ペ",
+   "explanation_id": "Yang diucapkan adalah ペ (pe).",
+   "explanation_en": "The sound was ペ (pe).",
+   "distractorNotes": {
+    "ネ": {
+     "id": "ネ dibaca \"ne\".",
+     "en": "ネ is read \"ne\"."
+    },
+    "ヘ": {
+     "id": "ヘ dibaca \"he\". Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ヘ is read \"he\". The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "ベ": {
+     "id": "ベ dibaca \"be\". Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ベ is read \"be\". The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    }
+   },
+   "example": {
+    "jp": "ペン",
+    "romaji": "pen",
+    "id": "pena",
+    "en": "pen"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:ペ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q017",
+   "type": "kana_to_romaji",
+   "prompt": "ポ",
+   "audioText": "ポ",
+   "options": [
+    "bo",
+    "do",
+    "o",
+    "po"
+   ],
+   "answer": "po",
+   "explanation_id": "ポ dibaca \"po\".",
+   "explanation_en": "ポ is read \"po\".",
+   "distractorNotes": {
+    "do": {
+     "id": "\"do\" adalah bacaan ド.",
+     "en": "\"do\" is the reading of ド."
+    },
+    "bo": {
+     "id": "\"bo\" adalah bacaan ボ. Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "\"bo\" is the reading of ボ. The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "o": {
+     "id": "\"o\" adalah bacaan オ.",
+     "en": "\"o\" is the reading of オ."
+    }
+   },
+   "example": {
+    "jp": "ポスト",
+    "romaji": "posuto",
+    "id": "kotak pos",
+    "en": "postbox"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:ポ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q018",
+   "type": "romaji_to_kana",
+   "prompt": "po",
+   "options": [
+    "ポ",
+    "ロ",
+    "コ",
+    "ボ"
+   ],
+   "answer": "ポ",
+   "explanation_id": "\"po\" ditulis ポ dalam katakana.",
+   "explanation_en": "\"po\" is written ポ in katakana.",
+   "distractorNotes": {
+    "コ": {
+     "id": "コ dibaca \"ko\".",
+     "en": "コ is read \"ko\"."
+    },
+    "ロ": {
+     "id": "ロ dibaca \"ro\".",
+     "en": "ロ is read \"ro\"."
+    },
+    "ボ": {
+     "id": "ボ dibaca \"bo\". Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ボ is read \"bo\". The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    }
+   },
+   "example": {
+    "jp": "ポスト",
+    "romaji": "posuto",
+    "id": "kotak pos",
+    "en": "postbox"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:ポ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q019",
+   "type": "kana_typed",
+   "prompt": "ポ",
+   "audioText": "ポ",
+   "answer": [
+    "po"
+   ],
+   "explanation_id": "ポ dibaca \"po\".",
+   "explanation_en": "ポ is read \"po\".",
+   "example": {
+    "jp": "ポスト",
+    "romaji": "posuto",
+    "id": "kotak pos",
+    "en": "postbox"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:ポ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q020",
+   "type": "listening",
+   "prompt": "ポ",
+   "audioText": "ポ",
+   "options": [
+    "プ",
+    "ボ",
+    "ポ",
+    "モ"
+   ],
+   "answer": "ポ",
+   "explanation_id": "Yang diucapkan adalah ポ (po).",
+   "explanation_en": "The sound was ポ (po).",
+   "distractorNotes": {
+    "モ": {
+     "id": "モ dibaca \"mo\".",
+     "en": "モ is read \"mo\"."
+    },
+    "ボ": {
+     "id": "ボ dibaca \"bo\". Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ボ is read \"bo\". The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "プ": {
+     "id": "プ dibaca \"pu\".",
+     "en": "プ is read \"pu\"."
+    }
+   },
+   "example": {
+    "jp": "ポスト",
+    "romaji": "posuto",
+    "id": "kotak pos",
+    "en": "postbox"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:p",
+    "char:ポ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q021",
+   "type": "kana_typed",
+   "prompt": "ガ",
+   "audioText": "ガ",
+   "answer": [
+    "ga"
+   ],
+   "explanation_id": "ガ dibaca \"ga\".",
+   "explanation_en": "ガ is read \"ga\".",
+   "example": {
+    "jp": "ガム",
+    "romaji": "gamu",
+    "id": "permen karet",
+    "en": "chewing gum"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ガ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q022",
+   "type": "kana_typed",
+   "prompt": "ギ",
+   "audioText": "ギ",
+   "answer": [
+    "gi"
+   ],
+   "explanation_id": "ギ dibaca \"gi\".",
+   "explanation_en": "ギ is read \"gi\".",
+   "example": {
+    "jp": "ギター",
+    "romaji": "gitaa",
+    "id": "gitar",
+    "en": "guitar"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ギ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q023",
+   "type": "listening",
+   "prompt": "グ",
+   "audioText": "グ",
+   "options": [
+    "ヌ",
+    "ギ",
+    "グ",
+    "ユ"
+   ],
+   "answer": "グ",
+   "explanation_id": "Yang diucapkan adalah グ (gu).",
+   "explanation_en": "The sound was グ (gu).",
+   "distractorNotes": {
+    "ユ": {
+     "id": "ユ dibaca \"yu\".",
+     "en": "ユ is read \"yu\"."
+    },
+    "ヌ": {
+     "id": "ヌ dibaca \"nu\".",
+     "en": "ヌ is read \"nu\"."
+    },
+    "ギ": {
+     "id": "ギ dibaca \"gi\".",
+     "en": "ギ is read \"gi\"."
+    }
+   },
+   "example": {
+    "jp": "グラス",
+    "romaji": "gurasu",
+    "id": "gelas",
+    "en": "glass"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:グ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q024",
+   "type": "listening",
+   "prompt": "ゲ",
+   "audioText": "ゲ",
+   "options": [
+    "ゲ",
+    "エ",
+    "グ",
+    "ゼ"
+   ],
+   "answer": "ゲ",
+   "explanation_id": "Yang diucapkan adalah ゲ (ge).",
+   "explanation_en": "The sound was ゲ (ge).",
+   "distractorNotes": {
+    "ゼ": {
+     "id": "ゼ dibaca \"ze\".",
+     "en": "ゼ is read \"ze\"."
+    },
+    "エ": {
+     "id": "エ dibaca \"e\".",
+     "en": "エ is read \"e\"."
+    },
+    "グ": {
+     "id": "グ dibaca \"gu\".",
+     "en": "グ is read \"gu\"."
+    }
+   },
+   "example": {
+    "jp": "ゲーム",
+    "romaji": "geemu",
+    "id": "permainan, gim",
+    "en": "game"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ゲ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q025",
+   "type": "romaji_to_kana",
+   "prompt": "go",
+   "options": [
+    "グ",
+    "ゴ",
+    "ボ",
+    "ポ"
+   ],
+   "answer": "ゴ",
+   "explanation_id": "\"go\" ditulis ゴ dalam katakana.",
+   "explanation_en": "\"go\" is written ゴ in katakana.",
+   "distractorNotes": {
+    "ポ": {
+     "id": "ポ dibaca \"po\".",
+     "en": "ポ is read \"po\"."
+    },
+    "ボ": {
+     "id": "ボ dibaca \"bo\".",
+     "en": "ボ is read \"bo\"."
+    },
+    "グ": {
+     "id": "グ dibaca \"gu\".",
+     "en": "グ is read \"gu\"."
+    }
+   },
+   "example": {
+    "jp": "ゴルフ",
+    "romaji": "gorufu",
+    "id": "golf",
+    "en": "golf"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ゴ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q026",
+   "type": "kana_to_romaji",
+   "prompt": "ザ",
+   "audioText": "ザ",
+   "options": [
+    "ze",
+    "sa",
+    "pa",
+    "za"
+   ],
+   "answer": "za",
+   "explanation_id": "ザ dibaca \"za\".",
+   "explanation_en": "ザ is read \"za\".",
+   "distractorNotes": {
+    "pa": {
+     "id": "\"pa\" adalah bacaan パ.",
+     "en": "\"pa\" is the reading of パ."
+    },
+    "sa": {
+     "id": "\"sa\" adalah bacaan サ. Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "\"sa\" is the reading of サ. The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ze": {
+     "id": "\"ze\" adalah bacaan ゼ.",
+     "en": "\"ze\" is the reading of ゼ."
+    }
+   },
+   "example": {
+    "jp": "デザイン",
+    "romaji": "dezain",
+    "id": "desain",
+    "en": "design"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ザ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q027",
+   "type": "listening",
+   "prompt": "ジ",
+   "audioText": "ジ",
+   "options": [
+    "ピ",
+    "リ",
+    "ジ",
+    "ギ"
+   ],
+   "answer": "ジ",
+   "explanation_id": "Yang diucapkan adalah ジ (ji). Dibaca \"ji\" seperti dalam kata \"jika\".",
+   "explanation_en": "The sound was ジ (ji). Read \"ji\" as in \"jeep\".",
+   "distractorNotes": {
+    "ギ": {
+     "id": "ギ dibaca \"gi\".",
+     "en": "ギ is read \"gi\"."
+    },
+    "リ": {
+     "id": "リ dibaca \"ri\".",
+     "en": "リ is read \"ri\"."
+    },
+    "ピ": {
+     "id": "ピ dibaca \"pi\".",
+     "en": "ピ is read \"pi\"."
+    }
+   },
+   "example": {
+    "jp": "ジュース",
+    "romaji": "juusu",
+    "id": "jus",
+    "en": "juice"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ジ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q028",
+   "type": "listening",
+   "prompt": "ズ",
+   "audioText": "ズ",
+   "options": [
+    "ク",
+    "ズ",
+    "ス",
+    "ル"
+   ],
+   "answer": "ズ",
+   "explanation_id": "Yang diucapkan adalah ズ (zu).",
+   "explanation_en": "The sound was ズ (zu).",
+   "distractorNotes": {
+    "ク": {
+     "id": "ク dibaca \"ku\".",
+     "en": "ク is read \"ku\"."
+    },
+    "ル": {
+     "id": "ル dibaca \"ru\".",
+     "en": "ル is read \"ru\"."
+    },
+    "ス": {
+     "id": "ス dibaca \"su\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ス is read \"su\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "チーズ",
+    "romaji": "chiizu",
+    "id": "keju",
+    "en": "cheese"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ズ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q029",
+   "type": "kana_to_romaji",
+   "prompt": "ゼ",
+   "audioText": "ゼ",
+   "options": [
+    "zo",
+    "ze",
+    "me",
+    "he"
+   ],
+   "answer": "ze",
+   "explanation_id": "ゼ dibaca \"ze\".",
+   "explanation_en": "ゼ is read \"ze\".",
+   "distractorNotes": {
+    "he": {
+     "id": "\"he\" adalah bacaan ヘ.",
+     "en": "\"he\" is the reading of ヘ."
+    },
+    "zo": {
+     "id": "\"zo\" adalah bacaan ゾ.",
+     "en": "\"zo\" is the reading of ゾ."
+    },
+    "me": {
+     "id": "\"me\" adalah bacaan メ.",
+     "en": "\"me\" is the reading of メ."
+    }
+   },
+   "example": {
+    "jp": "ゼロ",
+    "romaji": "zero",
+    "id": "nol",
+    "en": "zero"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ゼ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q030",
+   "type": "kana_to_romaji",
+   "prompt": "ゾ",
+   "audioText": "ゾ",
+   "options": [
+    "no",
+    "zo",
+    "ko",
+    "so"
+   ],
+   "answer": "zo",
+   "explanation_id": "ゾ dibaca \"zo\".",
+   "explanation_en": "ゾ is read \"zo\".",
+   "distractorNotes": {
+    "ko": {
+     "id": "\"ko\" adalah bacaan コ.",
+     "en": "\"ko\" is the reading of コ."
+    },
+    "no": {
+     "id": "\"no\" adalah bacaan ノ.",
+     "en": "\"no\" is the reading of ノ."
+    },
+    "so": {
+     "id": "\"so\" adalah bacaan ソ. Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "\"so\" is the reading of ソ. The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "ゾーン",
+    "romaji": "zoon",
+    "id": "zona",
+    "en": "zone"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ゾ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q031",
+   "type": "kana_typed",
+   "prompt": "ダ",
+   "audioText": "ダ",
+   "answer": [
+    "da"
+   ],
+   "explanation_id": "ダ dibaca \"da\".",
+   "explanation_en": "ダ is read \"da\".",
+   "example": {
+    "jp": "ダンス",
+    "romaji": "dansu",
+    "id": "tarian",
+    "en": "dance"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:ダ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q032",
+   "type": "kana_to_romaji",
+   "prompt": "ヂ",
+   "audioText": "ヂ",
+   "options": [
+    "bi",
+    "mi",
+    "i",
+    "ji"
+   ],
+   "answer": "ji",
+   "explanation_id": "ヂ dibaca \"ji\". Dibaca \"ji\", sama seperti じ. Jarang dipakai; contohnya はなぢ (mimisan).",
+   "explanation_en": "ヂ is read \"ji\". Read \"ji\", same as じ. Rare; e.g. はなぢ (nosebleed).",
+   "distractorNotes": {
+    "i": {
+     "id": "\"i\" adalah bacaan イ.",
+     "en": "\"i\" is the reading of イ."
+    },
+    "bi": {
+     "id": "\"bi\" adalah bacaan ビ.",
+     "en": "\"bi\" is the reading of ビ."
+    },
+    "mi": {
+     "id": "\"mi\" adalah bacaan ミ.",
+     "en": "\"mi\" is the reading of ミ."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:ヂ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q033",
+   "type": "kana_typed",
+   "prompt": "ヅ",
+   "audioText": "ヅ",
+   "answer": [
+    "zu",
+    "du"
+   ],
+   "explanation_id": "ヅ dibaca \"zu\". Ejaan lain yang juga diterima: du. Dibaca \"zu\", sama seperti ず. Jarang dipakai; contohnya つづく (berlanjut).",
+   "explanation_en": "ヅ is read \"zu\". Also accepted: du. Read \"zu\", same as ず. Rare; e.g. つづく (to continue).",
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:ヅ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q034",
+   "type": "kana_to_romaji",
+   "prompt": "デ",
+   "audioText": "デ",
+   "options": [
+    "de",
+    "pe",
+    "da",
+    "ne"
+   ],
+   "answer": "de",
+   "explanation_id": "デ dibaca \"de\".",
+   "explanation_en": "デ is read \"de\".",
+   "distractorNotes": {
+    "da": {
+     "id": "\"da\" adalah bacaan ダ.",
+     "en": "\"da\" is the reading of ダ."
+    },
+    "ne": {
+     "id": "\"ne\" adalah bacaan ネ.",
+     "en": "\"ne\" is the reading of ネ."
+    },
+    "pe": {
+     "id": "\"pe\" adalah bacaan ペ.",
+     "en": "\"pe\" is the reading of ペ."
+    }
+   },
+   "example": {
+    "jp": "デパート",
+    "romaji": "depaato",
+    "id": "toserba (department store)",
+    "en": "department store"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:デ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q035",
+   "type": "listening",
+   "prompt": "ド",
+   "audioText": "ド",
+   "options": [
+    "ド",
+    "モ",
+    "ト",
+    "ボ"
+   ],
+   "answer": "ド",
+   "explanation_id": "Yang diucapkan adalah ド (do).",
+   "explanation_en": "The sound was ド (do).",
+   "distractorNotes": {
+    "ト": {
+     "id": "ト dibaca \"to\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ト is read \"to\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "モ": {
+     "id": "モ dibaca \"mo\".",
+     "en": "モ is read \"mo\"."
+    },
+    "ボ": {
+     "id": "ボ dibaca \"bo\".",
+     "en": "ボ is read \"bo\"."
+    }
+   },
+   "example": {
+    "jp": "ドア",
+    "romaji": "doa",
+    "id": "pintu",
+    "en": "door"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:ド"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q036",
+   "type": "romaji_to_kana",
+   "prompt": "ba",
+   "options": [
+    "バ",
+    "ハ",
+    "ダ",
+    "パ"
+   ],
+   "answer": "バ",
+   "explanation_id": "\"ba\" ditulis バ dalam katakana.",
+   "explanation_en": "\"ba\" is written バ in katakana.",
+   "distractorNotes": {
+    "ハ": {
+     "id": "ハ dibaca \"ha\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ハ is read \"ha\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "パ": {
+     "id": "パ dibaca \"pa\". Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "パ is read \"pa\". The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "ダ": {
+     "id": "ダ dibaca \"da\".",
+     "en": "ダ is read \"da\"."
+    }
+   },
+   "example": {
+    "jp": "バス",
+    "romaji": "basu",
+    "id": "bus",
+    "en": "bus"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:バ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q037",
+   "type": "romaji_to_kana",
+   "prompt": "bi",
+   "options": [
+    "ヒ",
+    "ジ",
+    "ビ",
+    "ギ"
+   ],
+   "answer": "ビ",
+   "explanation_id": "\"bi\" ditulis ビ dalam katakana.",
+   "explanation_en": "\"bi\" is written ビ in katakana.",
+   "distractorNotes": {
+    "ジ": {
+     "id": "ジ dibaca \"ji\".",
+     "en": "ジ is read \"ji\"."
+    },
+    "ヒ": {
+     "id": "ヒ dibaca \"hi\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ヒ is read \"hi\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ギ": {
+     "id": "ギ dibaca \"gi\".",
+     "en": "ギ is read \"gi\"."
+    }
+   },
+   "example": {
+    "jp": "ビル",
+    "romaji": "biru",
+    "id": "gedung",
+    "en": "building"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ビ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q038",
+   "type": "kana_typed",
+   "prompt": "ブ",
+   "audioText": "ブ",
+   "answer": [
+    "bu"
+   ],
+   "explanation_id": "ブ dibaca \"bu\".",
+   "explanation_en": "ブ is read \"bu\".",
+   "example": {
+    "jp": "ブラシ",
+    "romaji": "burashi",
+    "id": "sikat",
+    "en": "brush"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ブ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q039",
+   "type": "romaji_to_kana",
+   "prompt": "be",
+   "options": [
+    "レ",
+    "ベ",
+    "ヘ",
+    "バ"
+   ],
+   "answer": "ベ",
+   "explanation_id": "\"be\" ditulis ベ dalam katakana.",
+   "explanation_en": "\"be\" is written ベ in katakana.",
+   "distractorNotes": {
+    "レ": {
+     "id": "レ dibaca \"re\".",
+     "en": "レ is read \"re\"."
+    },
+    "バ": {
+     "id": "バ dibaca \"ba\".",
+     "en": "バ is read \"ba\"."
+    },
+    "ヘ": {
+     "id": "ヘ dibaca \"he\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ヘ is read \"he\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "ベッド",
+    "romaji": "beddo",
+    "id": "tempat tidur",
+    "en": "bed"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ベ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q040",
+   "type": "kana_typed",
+   "prompt": "ボ",
+   "audioText": "ボ",
+   "answer": [
+    "bo"
+   ],
+   "explanation_id": "ボ dibaca \"bo\".",
+   "explanation_en": "ボ is read \"bo\".",
+   "example": {
+    "jp": "ボール",
+    "romaji": "booru",
+    "id": "bola",
+    "en": "ball"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ボ"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q041",
+   "type": "kana_to_romaji",
+   "prompt": "パン",
+   "audioText": "パン",
+   "promptTranslation": {
+    "id": "roti",
+    "en": "bread"
+   },
+   "options": [
+    "pan",
+    "paso",
+    "ban",
+    "pae"
+   ],
+   "answer": "pan",
+   "explanation_id": "パン dibaca \"pan\" dan artinya \"roti\".",
+   "explanation_en": "パン is read \"pan\" and means \"bread\".",
+   "distractorNotes": {
+    "paso": {
+     "id": "パソ dibaca \"paso\" (bukan kata yang dimaksud). ソ (so): coretan pendek di atas, garis panjang dari atas ke bawah. ン (n): titik di kiri, garis panjang dari bawah ke atas.",
+     "en": "パソ is read \"paso\" (not the word asked for). ソ (so): short stroke on top, long stroke drawn downward. ン (n): dot on the left, long stroke drawn upward."
+    },
+    "ban": {
+     "id": "バン dibaca \"ban\" (bukan kata yang dimaksud). Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "バン is read \"ban\" (not the word asked for). The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "pae": {
+     "id": "パエ dibaca \"pae\" (bukan kata yang dimaksud).",
+     "en": "パエ is read \"pae\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ペン",
+    "romaji": "pen",
+    "id": "pena",
+    "en": "pen"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q042",
+   "type": "romaji_to_kana",
+   "prompt": "pan",
+   "promptTranslation": {
+    "id": "roti",
+    "en": "bread"
+   },
+   "options": [
+    "パソ",
+    "パン",
+    "パエ",
+    "バン"
+   ],
+   "answer": "パン",
+   "explanation_id": "\"pan\" (roti) ditulis パン.",
+   "explanation_en": "\"pan\" (bread) is written パン.",
+   "distractorNotes": {
+    "パソ": {
+     "id": "パソ dibaca \"paso\" (bukan kata yang dimaksud). ソ (so): coretan pendek di atas, garis panjang dari atas ke bawah. ン (n): titik di kiri, garis panjang dari bawah ke atas.",
+     "en": "パソ is read \"paso\" (not the word asked for). ソ (so): short stroke on top, long stroke drawn downward. ン (n): dot on the left, long stroke drawn upward."
+    },
+    "バン": {
+     "id": "バン dibaca \"ban\" (bukan kata yang dimaksud). Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "バン is read \"ban\" (not the word asked for). The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "パエ": {
+     "id": "パエ dibaca \"pae\" (bukan kata yang dimaksud).",
+     "en": "パエ is read \"pae\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ペン",
+    "romaji": "pen",
+    "id": "pena",
+    "en": "pen"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q043",
+   "type": "kana_to_romaji",
+   "prompt": "ペン",
+   "audioText": "ペン",
+   "promptTranslation": {
+    "id": "pena",
+    "en": "pen"
+   },
+   "options": [
+    "peso",
+    "hen",
+    "pene",
+    "pen"
+   ],
+   "answer": "pen",
+   "explanation_id": "ペン dibaca \"pen\" dan artinya \"pena\".",
+   "explanation_en": "ペン is read \"pen\" and means \"pen\".",
+   "distractorNotes": {
+    "hen": {
+     "id": "ヘン dibaca \"hen\" (bukan kata yang dimaksud). Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ヘン is read \"hen\" (not the word asked for). The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "peso": {
+     "id": "ペソ dibaca \"peso\" (bukan kata yang dimaksud). ソ (so): coretan pendek di atas, garis panjang dari atas ke bawah. ン (n): titik di kiri, garis panjang dari bawah ke atas.",
+     "en": "ペソ is read \"peso\" (not the word asked for). ソ (so): short stroke on top, long stroke drawn downward. ン (n): dot on the left, long stroke drawn upward."
+    },
+    "pene": {
+     "id": "ペネ dibaca \"pene\" (bukan kata yang dimaksud).",
+     "en": "ペネ is read \"pene\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q044",
+   "type": "romaji_to_kana",
+   "prompt": "pen",
+   "promptTranslation": {
+    "id": "pena",
+    "en": "pen"
+   },
+   "options": [
+    "ヘン",
+    "ペソ",
+    "ペネ",
+    "ペン"
+   ],
+   "answer": "ペン",
+   "explanation_id": "\"pen\" (pena) ditulis ペン.",
+   "explanation_en": "\"pen\" (pen) is written ペン.",
+   "distractorNotes": {
+    "ヘン": {
+     "id": "ヘン dibaca \"hen\" (bukan kata yang dimaksud). Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ヘン is read \"hen\" (not the word asked for). The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "ペソ": {
+     "id": "ペソ dibaca \"peso\" (bukan kata yang dimaksud). ソ (so): coretan pendek di atas, garis panjang dari atas ke bawah. ン (n): titik di kiri, garis panjang dari bawah ke atas.",
+     "en": "ペソ is read \"peso\" (not the word asked for). ソ (so): short stroke on top, long stroke drawn downward. ン (n): dot on the left, long stroke drawn upward."
+    },
+    "ペネ": {
+     "id": "ペネ dibaca \"pene\" (bukan kata yang dimaksud).",
+     "en": "ペネ is read \"pene\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q045",
+   "type": "kana_to_romaji",
+   "prompt": "ピアノ",
+   "audioText": "ピアノ",
+   "promptTranslation": {
+    "id": "piano",
+    "en": "piano"
+   },
+   "options": [
+    "piano",
+    "piame",
+    "paano",
+    "pinano"
+   ],
+   "answer": "piano",
+   "explanation_id": "ピアノ dibaca \"piano\" dan artinya \"piano\".",
+   "explanation_en": "ピアノ is read \"piano\" and means \"piano\".",
+   "distractorNotes": {
+    "piame": {
+     "id": "ピアメ dibaca \"piame\" (bukan kata yang dimaksud). メ (me) = ノ (no) + coretan yang menyilang.",
+     "en": "ピアメ is read \"piame\" (not the word asked for). メ (me) = ノ (no) + a crossing stroke."
+    },
+    "paano": {
+     "id": "パアノ dibaca \"paano\" (bukan kata yang dimaksud).",
+     "en": "パアノ is read \"paano\" (not the word asked for)."
+    },
+    "pinano": {
+     "id": "ピナノ dibaca \"pinano\" (bukan kata yang dimaksud).",
+     "en": "ピナノ is read \"pinano\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q046",
+   "type": "romaji_to_kana",
+   "prompt": "piano",
+   "promptTranslation": {
+    "id": "piano",
+    "en": "piano"
+   },
+   "options": [
+    "ピアノ",
+    "ピナノ",
+    "パアノ",
+    "ピアメ"
+   ],
+   "answer": "ピアノ",
+   "explanation_id": "\"piano\" (piano) ditulis ピアノ.",
+   "explanation_en": "\"piano\" (piano) is written ピアノ.",
+   "distractorNotes": {
+    "ピアメ": {
+     "id": "ピアメ dibaca \"piame\" (bukan kata yang dimaksud). メ (me) = ノ (no) + coretan yang menyilang.",
+     "en": "ピアメ is read \"piame\" (not the word asked for). メ (me) = ノ (no) + a crossing stroke."
+    },
+    "パアノ": {
+     "id": "パアノ dibaca \"paano\" (bukan kata yang dimaksud).",
+     "en": "パアノ is read \"paano\" (not the word asked for)."
+    },
+    "ピナノ": {
+     "id": "ピナノ dibaca \"pinano\" (bukan kata yang dimaksud).",
+     "en": "ピナノ is read \"pinano\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q047",
+   "type": "kana_to_romaji",
+   "prompt": "パソコン",
+   "audioText": "パソコン",
+   "promptTranslation": {
+    "id": "komputer pribadi (PC)",
+    "en": "personal computer"
+   },
+   "options": [
+    "pasogon",
+    "pasokon",
+    "pankon",
+    "pasokoni"
+   ],
+   "answer": "pasokon",
+   "explanation_id": "パソコン dibaca \"pasokon\" dan artinya \"komputer pribadi (PC)\".",
+   "explanation_en": "パソコン is read \"pasokon\" and means \"personal computer\".",
+   "distractorNotes": {
+    "pankon": {
+     "id": "パンコン dibaca \"pankon\" (bukan kata yang dimaksud). ソ (so): coretan pendek di atas, garis panjang dari atas ke bawah. ン (n): titik di kiri, garis panjang dari bawah ke atas.",
+     "en": "パンコン is read \"pankon\" (not the word asked for). ソ (so): short stroke on top, long stroke drawn downward. ン (n): dot on the left, long stroke drawn upward."
+    },
+    "pasogon": {
+     "id": "パソゴン dibaca \"pasogon\" (bukan kata yang dimaksud). Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "パソゴン is read \"pasogon\" (not the word asked for). The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "pasokoni": {
+     "id": "パソコニ dibaca \"pasokoni\" (bukan kata yang dimaksud).",
+     "en": "パソコニ is read \"pasokoni\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q048",
+   "type": "romaji_to_kana",
+   "prompt": "pasokon",
+   "promptTranslation": {
+    "id": "komputer pribadi (PC)",
+    "en": "personal computer"
+   },
+   "options": [
+    "パソコン",
+    "パンコン",
+    "パソゴン",
+    "パソコニ"
+   ],
+   "answer": "パソコン",
+   "explanation_id": "\"pasokon\" (komputer pribadi (PC)) ditulis パソコン.",
+   "explanation_en": "\"pasokon\" (personal computer) is written パソコン.",
+   "distractorNotes": {
+    "パンコン": {
+     "id": "パンコン dibaca \"pankon\" (bukan kata yang dimaksud). ソ (so): coretan pendek di atas, garis panjang dari atas ke bawah. ン (n): titik di kiri, garis panjang dari bawah ke atas.",
+     "en": "パンコン is read \"pankon\" (not the word asked for). ソ (so): short stroke on top, long stroke drawn downward. ン (n): dot on the left, long stroke drawn upward."
+    },
+    "パソゴン": {
+     "id": "パソゴン dibaca \"pasogon\" (bukan kata yang dimaksud). Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "パソゴン is read \"pasogon\" (not the word asked for). The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "パソコニ": {
+     "id": "パソコニ dibaca \"pasokoni\" (bukan kata yang dimaksud).",
+     "en": "パソコニ is read \"pasokoni\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q049",
+   "type": "kana_to_romaji",
+   "prompt": "プリン",
+   "audioText": "プリン",
+   "promptTranslation": {
+    "id": "puding",
+    "en": "pudding"
+   },
+   "options": [
+    "pumin",
+    "purin",
+    "murin",
+    "urin"
+   ],
+   "answer": "purin",
+   "explanation_id": "プリン dibaca \"purin\" dan artinya \"puding\".",
+   "explanation_en": "プリン is read \"purin\" and means \"pudding\".",
+   "distractorNotes": {
+    "urin": {
+     "id": "ウリン dibaca \"urin\" (bukan kata yang dimaksud).",
+     "en": "ウリン is read \"urin\" (not the word asked for)."
+    },
+    "pumin": {
+     "id": "プミン dibaca \"pumin\" (bukan kata yang dimaksud).",
+     "en": "プミン is read \"pumin\" (not the word asked for)."
+    },
+    "murin": {
+     "id": "ムリン dibaca \"murin\" (bukan kata yang dimaksud).",
+     "en": "ムリン is read \"murin\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q050",
+   "type": "romaji_to_kana",
+   "prompt": "purin",
+   "promptTranslation": {
+    "id": "puding",
+    "en": "pudding"
+   },
+   "options": [
+    "ウリン",
+    "ムリン",
+    "プミン",
+    "プリン"
+   ],
+   "answer": "プリン",
+   "explanation_id": "\"purin\" (puding) ditulis プリン.",
+   "explanation_en": "\"purin\" (pudding) is written プリン.",
+   "distractorNotes": {
+    "ウリン": {
+     "id": "ウリン dibaca \"urin\" (bukan kata yang dimaksud).",
+     "en": "ウリン is read \"urin\" (not the word asked for)."
+    },
+    "プミン": {
+     "id": "プミン dibaca \"pumin\" (bukan kata yang dimaksud).",
+     "en": "プミン is read \"pumin\" (not the word asked for)."
+    },
+    "ムリン": {
+     "id": "ムリン dibaca \"murin\" (bukan kata yang dimaksud).",
+     "en": "ムリン is read \"murin\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q051",
+   "type": "kana_to_romaji",
+   "prompt": "ポスト",
+   "audioText": "ポスト",
+   "promptTranslation": {
+    "id": "kotak pos",
+    "en": "postbox"
+   },
+   "options": [
+    "bosuto",
+    "posuro",
+    "posuto",
+    "posuso"
+   ],
+   "answer": "posuto",
+   "explanation_id": "ポスト dibaca \"posuto\" dan artinya \"kotak pos\".",
+   "explanation_en": "ポスト is read \"posuto\" and means \"postbox\".",
+   "distractorNotes": {
+    "posuso": {
+     "id": "ポスソ dibaca \"posuso\" (bukan kata yang dimaksud).",
+     "en": "ポスソ is read \"posuso\" (not the word asked for)."
+    },
+    "bosuto": {
+     "id": "ボスト dibaca \"bosuto\" (bukan kata yang dimaksud). Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ボスト is read \"bosuto\" (not the word asked for). The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "posuro": {
+     "id": "ポスロ dibaca \"posuro\" (bukan kata yang dimaksud).",
+     "en": "ポスロ is read \"posuro\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q052",
+   "type": "romaji_to_kana",
+   "prompt": "posuto",
+   "promptTranslation": {
+    "id": "kotak pos",
+    "en": "postbox"
+   },
+   "options": [
+    "ポスロ",
+    "ボスト",
+    "ポスト",
+    "ポスソ"
+   ],
+   "answer": "ポスト",
+   "explanation_id": "\"posuto\" (kotak pos) ditulis ポスト.",
+   "explanation_en": "\"posuto\" (postbox) is written ポスト.",
+   "distractorNotes": {
+    "ポスソ": {
+     "id": "ポスソ dibaca \"posuso\" (bukan kata yang dimaksud).",
+     "en": "ポスソ is read \"posuso\" (not the word asked for)."
+    },
+    "ボスト": {
+     "id": "ボスト dibaca \"bosuto\" (bukan kata yang dimaksud). Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ボスト is read \"bosuto\" (not the word asked for). The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "ポスロ": {
+     "id": "ポスロ dibaca \"posuro\" (bukan kata yang dimaksud).",
+     "en": "ポスロ is read \"posuro\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q053",
+   "type": "kana_to_romaji",
+   "prompt": "ピザ",
+   "audioText": "ピザ",
+   "promptTranslation": {
+    "id": "pizza",
+    "en": "pizza"
+   },
+   "options": [
+    "pizu",
+    "pima",
+    "piza",
+    "biza"
+   ],
+   "answer": "piza",
+   "explanation_id": "ピザ dibaca \"piza\" dan artinya \"pizza\".",
+   "explanation_en": "ピザ is read \"piza\" and means \"pizza\".",
+   "distractorNotes": {
+    "pizu": {
+     "id": "ピズ dibaca \"pizu\" (bukan kata yang dimaksud).",
+     "en": "ピズ is read \"pizu\" (not the word asked for)."
+    },
+    "biza": {
+     "id": "ビザ dibaca \"biza\" (bukan kata yang dimaksud). Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ビザ is read \"biza\" (not the word asked for). The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "pima": {
+     "id": "ピマ dibaca \"pima\" (bukan kata yang dimaksud).",
+     "en": "ピマ is read \"pima\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  },
+  {
+   "id": "k08-q054",
+   "type": "romaji_to_kana",
+   "prompt": "piza",
+   "promptTranslation": {
+    "id": "pizza",
+    "en": "pizza"
+   },
+   "options": [
+    "ピザ",
+    "ピズ",
+    "ピマ",
+    "ビザ"
+   ],
+   "answer": "ピザ",
+   "explanation_id": "\"piza\" (pizza) ditulis ピザ.",
+   "explanation_en": "\"piza\" (pizza) is written ピザ.",
+   "distractorNotes": {
+    "ピズ": {
+     "id": "ピズ dibaca \"pizu\" (bukan kata yang dimaksud).",
+     "en": "ピズ is read \"pizu\" (not the word asked for)."
+    },
+    "ビザ": {
+     "id": "ビザ dibaca \"biza\" (bukan kata yang dimaksud). Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ビザ is read \"biza\" (not the word asked for). The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    },
+    "ピマ": {
+     "id": "ピマ dibaca \"pima\" (bukan kata yang dimaksud).",
+     "en": "ピマ is read \"pima\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k08"
+  }
+ ]
+}

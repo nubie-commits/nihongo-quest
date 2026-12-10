@@ -1,0 +1,41 @@
+{
+ "id": "kana-boss",
+ "level": "kana",
+ "title": {
+  "id": "Ujian Bos: Kana",
+  "en": "Boss Test: Kana"
+ },
+ "intro": {
+  "id": "30 soal campuran hiragana dan katakana, tanpa nyawa. Nilai minimal 70% untuk membuka Level N5.",
+  "en": "30 mixed hiragana and katakana questions, no hearts. Score at least 70% to unlock Level N5."
+ },
+ "passPercent": 70,
+ "sections": [
+  {
+   "key": "moji_goi",
+   "title": {
+    "id": "文字・語彙 Huruf & kosakata",
+    "en": "文字・語彙 Script & vocabulary"
+   },
+   "count": 20,
+   "fromStages": [],
+   "types": [
+    "kana_to_romaji",
+    "romaji_to_kana",
+    "kana_typed"
+   ]
+  },
+  {
+   "key": "choukai",
+   "title": {
+    "id": "聴解 Menyimak",
+    "en": "聴解 Listening"
+   },
+   "count": 10,
+   "fromStages": [],
+   "types": [
+    "listening"
+   ]
+  }
+ ]
+}

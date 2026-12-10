@@ -1,0 +1,2409 @@
+{
+ "id": "h11",
+ "level": "kana",
+ "title": {
+  "id": "っ kecil & vokal panjang",
+  "en": "Small っ & long vowels"
+ },
+ "intro": {
+  "id": "っ kecil menggandakan konsonan berikutnya (きって = kitte). Vokal panjang diucapkan dua ketukan (おばあさん ≠ おばさん).",
+  "en": "A small っ doubles the next consonant (きって = kitte). Long vowels last two beats (おばあさん ≠ おばさん)."
+ },
+ "drawCount": 12,
+ "questions": [
+  {
+   "id": "h11-q001",
+   "type": "kana_to_romaji",
+   "prompt": "きって",
+   "audioText": "きって",
+   "promptTranslation": {
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "options": [
+    "kittee",
+    "kiitte",
+    "kite",
+    "kitte"
+   ],
+   "answer": "kitte",
+   "explanation_id": "きって dibaca \"kitte\" dan artinya \"perangko\".",
+   "explanation_en": "きって is read \"kitte\" and means \"postage stamp\".",
+   "distractorNotes": {
+    "kite": {
+     "id": "きて dibaca \"kite\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "きて is read \"kite\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    },
+    "kiitte": {
+     "id": "きいって dibaca \"kiitte\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "きいって is read \"kiitte\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "kittee": {
+     "id": "きってえ dibaca \"kittee\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "きってえ is read \"kittee\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きいて",
+    "romaji": "kiite",
+    "id": "dengarkan",
+    "en": "listen"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q002",
+   "type": "romaji_to_kana",
+   "prompt": "kitte",
+   "promptTranslation": {
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "options": [
+    "きいって",
+    "きて",
+    "きって",
+    "きってえ"
+   ],
+   "answer": "きって",
+   "explanation_id": "\"kitte\" (perangko) ditulis きって.",
+   "explanation_en": "\"kitte\" (postage stamp) is written きって.",
+   "distractorNotes": {
+    "きて": {
+     "id": "きて dibaca \"kite\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "きて is read \"kite\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    },
+    "きいって": {
+     "id": "きいって dibaca \"kiitte\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "きいって is read \"kiitte\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "きってえ": {
+     "id": "きってえ dibaca \"kittee\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "きってえ is read \"kittee\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きいて",
+    "romaji": "kiite",
+    "id": "dengarkan",
+    "en": "listen"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q003",
+   "type": "listening",
+   "prompt": "きって",
+   "audioText": "きって",
+   "options": [
+    "きってえ",
+    "きいって",
+    "きて",
+    "きって"
+   ],
+   "answer": "きって",
+   "explanation_id": "\"kitte\" (perangko) ditulis きって.",
+   "explanation_en": "\"kitte\" (postage stamp) is written きって.",
+   "distractorNotes": {
+    "きて": {
+     "id": "きて dibaca \"kite\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "きて is read \"kite\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    },
+    "きいって": {
+     "id": "きいって dibaca \"kiitte\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "きいって is read \"kiitte\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "きってえ": {
+     "id": "きってえ dibaca \"kittee\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "きってえ is read \"kittee\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きいて",
+    "romaji": "kiite",
+    "id": "dengarkan",
+    "en": "listen"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q004",
+   "type": "kana_to_romaji",
+   "prompt": "きいて",
+   "audioText": "きいて",
+   "promptTranslation": {
+    "id": "dengarkan",
+    "en": "listen"
+   },
+   "options": [
+    "kiite",
+    "kiitte",
+    "kite",
+    "kiiite"
+   ],
+   "answer": "kiite",
+   "explanation_id": "きいて dibaca \"kiite\" dan artinya \"dengarkan\".",
+   "explanation_en": "きいて is read \"kiite\" and means \"listen\".",
+   "distractorNotes": {
+    "kite": {
+     "id": "きて dibaca \"kite\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "きて is read \"kite\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "kiiite": {
+     "id": "きいいて dibaca \"kiiite\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "きいいて is read \"kiiite\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "kiitte": {
+     "id": "きいって dibaca \"kiitte\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "きいって is read \"kiitte\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q005",
+   "type": "romaji_to_kana",
+   "prompt": "kiite",
+   "promptTranslation": {
+    "id": "dengarkan",
+    "en": "listen"
+   },
+   "options": [
+    "きいいて",
+    "きいって",
+    "きて",
+    "きいて"
+   ],
+   "answer": "きいて",
+   "explanation_id": "\"kiite\" (dengarkan) ditulis きいて.",
+   "explanation_en": "\"kiite\" (listen) is written きいて.",
+   "distractorNotes": {
+    "きて": {
+     "id": "きて dibaca \"kite\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "きて is read \"kite\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "きいいて": {
+     "id": "きいいて dibaca \"kiiite\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "きいいて is read \"kiiite\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "きいって": {
+     "id": "きいって dibaca \"kiitte\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "きいって is read \"kiitte\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q006",
+   "type": "listening",
+   "prompt": "きいて",
+   "audioText": "きいて",
+   "options": [
+    "きて",
+    "きいて",
+    "きいって",
+    "きいいて"
+   ],
+   "answer": "きいて",
+   "explanation_id": "\"kiite\" (dengarkan) ditulis きいて.",
+   "explanation_en": "\"kiite\" (listen) is written きいて.",
+   "distractorNotes": {
+    "きて": {
+     "id": "きて dibaca \"kite\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "きて is read \"kite\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "きいいて": {
+     "id": "きいいて dibaca \"kiiite\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "きいいて is read \"kiiite\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "きいって": {
+     "id": "きいって dibaca \"kiitte\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "きいって is read \"kiitte\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q007",
+   "type": "kana_to_romaji",
+   "prompt": "おばあさん",
+   "audioText": "おばあさん",
+   "promptTranslation": {
+    "id": "nenek",
+    "en": "grandmother"
+   },
+   "options": [
+    "obaaasan",
+    "obaasan",
+    "oobaasan",
+    "obasan"
+   ],
+   "answer": "obaasan",
+   "explanation_id": "おばあさん dibaca \"obaasan\" dan artinya \"nenek\".",
+   "explanation_en": "おばあさん is read \"obaasan\" and means \"grandmother\".",
+   "distractorNotes": {
+    "obasan": {
+     "id": "おばさん dibaca \"obasan\" dan artinya \"bibi, tante\". Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おばさん is read \"obasan\" and means \"aunt\". Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "oobaasan": {
+     "id": "おおばあさん dibaca \"oobaasan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおばあさん is read \"oobaasan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "obaaasan": {
+     "id": "おばああさん dibaca \"obaaasan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おばああさん is read \"obaaasan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q008",
+   "type": "romaji_to_kana",
+   "prompt": "obaasan",
+   "promptTranslation": {
+    "id": "nenek",
+    "en": "grandmother"
+   },
+   "options": [
+    "おばさん",
+    "おばああさん",
+    "おばあさん",
+    "おおばあさん"
+   ],
+   "answer": "おばあさん",
+   "explanation_id": "\"obaasan\" (nenek) ditulis おばあさん.",
+   "explanation_en": "\"obaasan\" (grandmother) is written おばあさん.",
+   "distractorNotes": {
+    "おばさん": {
+     "id": "おばさん dibaca \"obasan\" dan artinya \"bibi, tante\". Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おばさん is read \"obasan\" and means \"aunt\". Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おおばあさん": {
+     "id": "おおばあさん dibaca \"oobaasan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおばあさん is read \"oobaasan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おばああさん": {
+     "id": "おばああさん dibaca \"obaaasan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おばああさん is read \"obaaasan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q009",
+   "type": "listening",
+   "prompt": "おばあさん",
+   "audioText": "おばあさん",
+   "options": [
+    "おばさん",
+    "おおばあさん",
+    "おばあさん",
+    "おばああさん"
+   ],
+   "answer": "おばあさん",
+   "explanation_id": "\"obaasan\" (nenek) ditulis おばあさん.",
+   "explanation_en": "\"obaasan\" (grandmother) is written おばあさん.",
+   "distractorNotes": {
+    "おばさん": {
+     "id": "おばさん dibaca \"obasan\" dan artinya \"bibi, tante\". Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おばさん is read \"obasan\" and means \"aunt\". Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おおばあさん": {
+     "id": "おおばあさん dibaca \"oobaasan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおばあさん is read \"oobaasan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おばああさん": {
+     "id": "おばああさん dibaca \"obaaasan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おばああさん is read \"obaaasan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q010",
+   "type": "kana_to_romaji",
+   "prompt": "おばさん",
+   "audioText": "おばさん",
+   "promptTranslation": {
+    "id": "bibi, tante",
+    "en": "aunt"
+   },
+   "options": [
+    "obaasan",
+    "obassan",
+    "obasan",
+    "oobasan"
+   ],
+   "answer": "obasan",
+   "explanation_id": "おばさん dibaca \"obasan\" dan artinya \"bibi, tante\".",
+   "explanation_en": "おばさん is read \"obasan\" and means \"aunt\".",
+   "distractorNotes": {
+    "oobasan": {
+     "id": "おおばさん dibaca \"oobasan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおばさん is read \"oobasan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "obaasan": {
+     "id": "おばあさん dibaca \"obaasan\" dan artinya \"nenek\". Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おばあさん is read \"obaasan\" and means \"grandmother\". Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "obassan": {
+     "id": "おばっさん dibaca \"obassan\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "おばっさん is read \"obassan\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q011",
+   "type": "romaji_to_kana",
+   "prompt": "obasan",
+   "promptTranslation": {
+    "id": "bibi, tante",
+    "en": "aunt"
+   },
+   "options": [
+    "おばさん",
+    "おばあさん",
+    "おおばさん",
+    "おばっさん"
+   ],
+   "answer": "おばさん",
+   "explanation_id": "\"obasan\" (bibi, tante) ditulis おばさん.",
+   "explanation_en": "\"obasan\" (aunt) is written おばさん.",
+   "distractorNotes": {
+    "おおばさん": {
+     "id": "おおばさん dibaca \"oobasan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおばさん is read \"oobasan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おばあさん": {
+     "id": "おばあさん dibaca \"obaasan\" dan artinya \"nenek\". Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おばあさん is read \"obaasan\" and means \"grandmother\". Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おばっさん": {
+     "id": "おばっさん dibaca \"obassan\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "おばっさん is read \"obassan\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q012",
+   "type": "listening",
+   "prompt": "おばさん",
+   "audioText": "おばさん",
+   "options": [
+    "おおばさん",
+    "おばっさん",
+    "おばあさん",
+    "おばさん"
+   ],
+   "answer": "おばさん",
+   "explanation_id": "\"obasan\" (bibi, tante) ditulis おばさん.",
+   "explanation_en": "\"obasan\" (aunt) is written おばさん.",
+   "distractorNotes": {
+    "おおばさん": {
+     "id": "おおばさん dibaca \"oobasan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおばさん is read \"oobasan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おばあさん": {
+     "id": "おばあさん dibaca \"obaasan\" dan artinya \"nenek\". Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おばあさん is read \"obaasan\" and means \"grandmother\". Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おばっさん": {
+     "id": "おばっさん dibaca \"obassan\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "おばっさん is read \"obassan\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q013",
+   "type": "kana_to_romaji",
+   "prompt": "おじいさん",
+   "audioText": "おじいさん",
+   "promptTranslation": {
+    "id": "kakek",
+    "en": "grandfather"
+   },
+   "options": [
+    "oojiisan",
+    "ojiiisan",
+    "ojiisan",
+    "ojisan"
+   ],
+   "answer": "ojiisan",
+   "explanation_id": "おじいさん dibaca \"ojiisan\" dan artinya \"kakek\".",
+   "explanation_en": "おじいさん is read \"ojiisan\" and means \"grandfather\".",
+   "distractorNotes": {
+    "ojisan": {
+     "id": "おじさん dibaca \"ojisan\" dan artinya \"paman, om\". Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おじさん is read \"ojisan\" and means \"uncle\". Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "oojiisan": {
+     "id": "おおじいさん dibaca \"oojiisan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおじいさん is read \"oojiisan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "ojiiisan": {
+     "id": "おじいいさん dibaca \"ojiiisan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おじいいさん is read \"ojiiisan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q014",
+   "type": "romaji_to_kana",
+   "prompt": "ojiisan",
+   "promptTranslation": {
+    "id": "kakek",
+    "en": "grandfather"
+   },
+   "options": [
+    "おじいさん",
+    "おじさん",
+    "おおじいさん",
+    "おじいいさん"
+   ],
+   "answer": "おじいさん",
+   "explanation_id": "\"ojiisan\" (kakek) ditulis おじいさん.",
+   "explanation_en": "\"ojiisan\" (grandfather) is written おじいさん.",
+   "distractorNotes": {
+    "おじさん": {
+     "id": "おじさん dibaca \"ojisan\" dan artinya \"paman, om\". Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おじさん is read \"ojisan\" and means \"uncle\". Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おおじいさん": {
+     "id": "おおじいさん dibaca \"oojiisan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおじいさん is read \"oojiisan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おじいいさん": {
+     "id": "おじいいさん dibaca \"ojiiisan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おじいいさん is read \"ojiiisan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q015",
+   "type": "listening",
+   "prompt": "おじいさん",
+   "audioText": "おじいさん",
+   "options": [
+    "おじいさん",
+    "おおじいさん",
+    "おじさん",
+    "おじいいさん"
+   ],
+   "answer": "おじいさん",
+   "explanation_id": "\"ojiisan\" (kakek) ditulis おじいさん.",
+   "explanation_en": "\"ojiisan\" (grandfather) is written おじいさん.",
+   "distractorNotes": {
+    "おじさん": {
+     "id": "おじさん dibaca \"ojisan\" dan artinya \"paman, om\". Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おじさん is read \"ojisan\" and means \"uncle\". Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おおじいさん": {
+     "id": "おおじいさん dibaca \"oojiisan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおじいさん is read \"oojiisan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おじいいさん": {
+     "id": "おじいいさん dibaca \"ojiiisan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おじいいさん is read \"ojiiisan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q016",
+   "type": "kana_to_romaji",
+   "prompt": "おじさん",
+   "audioText": "おじさん",
+   "promptTranslation": {
+    "id": "paman, om",
+    "en": "uncle"
+   },
+   "options": [
+    "ojissan",
+    "ojisan",
+    "ojiisan",
+    "oojisan"
+   ],
+   "answer": "ojisan",
+   "explanation_id": "おじさん dibaca \"ojisan\" dan artinya \"paman, om\".",
+   "explanation_en": "おじさん is read \"ojisan\" and means \"uncle\".",
+   "distractorNotes": {
+    "oojisan": {
+     "id": "おおじさん dibaca \"oojisan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおじさん is read \"oojisan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "ojiisan": {
+     "id": "おじいさん dibaca \"ojiisan\" dan artinya \"kakek\". Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おじいさん is read \"ojiisan\" and means \"grandfather\". Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "ojissan": {
+     "id": "おじっさん dibaca \"ojissan\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "おじっさん is read \"ojissan\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q017",
+   "type": "romaji_to_kana",
+   "prompt": "ojisan",
+   "promptTranslation": {
+    "id": "paman, om",
+    "en": "uncle"
+   },
+   "options": [
+    "おおじさん",
+    "おじっさん",
+    "おじさん",
+    "おじいさん"
+   ],
+   "answer": "おじさん",
+   "explanation_id": "\"ojisan\" (paman, om) ditulis おじさん.",
+   "explanation_en": "\"ojisan\" (uncle) is written おじさん.",
+   "distractorNotes": {
+    "おおじさん": {
+     "id": "おおじさん dibaca \"oojisan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおじさん is read \"oojisan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おじいさん": {
+     "id": "おじいさん dibaca \"ojiisan\" dan artinya \"kakek\". Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おじいさん is read \"ojiisan\" and means \"grandfather\". Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おじっさん": {
+     "id": "おじっさん dibaca \"ojissan\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "おじっさん is read \"ojissan\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q018",
+   "type": "listening",
+   "prompt": "おじさん",
+   "audioText": "おじさん",
+   "options": [
+    "おおじさん",
+    "おじっさん",
+    "おじいさん",
+    "おじさん"
+   ],
+   "answer": "おじさん",
+   "explanation_id": "\"ojisan\" (paman, om) ditulis おじさん.",
+   "explanation_en": "\"ojisan\" (uncle) is written おじさん.",
+   "distractorNotes": {
+    "おおじさん": {
+     "id": "おおじさん dibaca \"oojisan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおじさん is read \"oojisan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おじいさん": {
+     "id": "おじいさん dibaca \"ojiisan\" dan artinya \"kakek\". Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おじいさん is read \"ojiisan\" and means \"grandfather\". Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おじっさん": {
+     "id": "おじっさん dibaca \"ojissan\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "おじっさん is read \"ojissan\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q019",
+   "type": "kana_to_romaji",
+   "prompt": "おかあさん",
+   "audioText": "おかあさん",
+   "promptTranslation": {
+    "id": "ibu",
+    "en": "mother"
+   },
+   "options": [
+    "okkaasan",
+    "okasan",
+    "okaasan",
+    "ookaasan"
+   ],
+   "answer": "okaasan",
+   "explanation_id": "おかあさん dibaca \"okaasan\" dan artinya \"ibu\".",
+   "explanation_en": "おかあさん is read \"okaasan\" and means \"mother\".",
+   "distractorNotes": {
+    "okasan": {
+     "id": "おかさん dibaca \"okasan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おかさん is read \"okasan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "ookaasan": {
+     "id": "おおかあさん dibaca \"ookaasan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおかあさん is read \"ookaasan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "okkaasan": {
+     "id": "おっかあさん dibaca \"okkaasan\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "おっかあさん is read \"okkaasan\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q020",
+   "type": "romaji_to_kana",
+   "prompt": "okaasan",
+   "promptTranslation": {
+    "id": "ibu",
+    "en": "mother"
+   },
+   "options": [
+    "おおかあさん",
+    "おかあさん",
+    "おっかあさん",
+    "おかさん"
+   ],
+   "answer": "おかあさん",
+   "explanation_id": "\"okaasan\" (ibu) ditulis おかあさん.",
+   "explanation_en": "\"okaasan\" (mother) is written おかあさん.",
+   "distractorNotes": {
+    "おかさん": {
+     "id": "おかさん dibaca \"okasan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おかさん is read \"okasan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おおかあさん": {
+     "id": "おおかあさん dibaca \"ookaasan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおかあさん is read \"ookaasan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おっかあさん": {
+     "id": "おっかあさん dibaca \"okkaasan\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "おっかあさん is read \"okkaasan\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q021",
+   "type": "listening",
+   "prompt": "おかあさん",
+   "audioText": "おかあさん",
+   "options": [
+    "おかあさん",
+    "おかさん",
+    "おっかあさん",
+    "おおかあさん"
+   ],
+   "answer": "おかあさん",
+   "explanation_id": "\"okaasan\" (ibu) ditulis おかあさん.",
+   "explanation_en": "\"okaasan\" (mother) is written おかあさん.",
+   "distractorNotes": {
+    "おかさん": {
+     "id": "おかさん dibaca \"okasan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おかさん is read \"okasan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おおかあさん": {
+     "id": "おおかあさん dibaca \"ookaasan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおかあさん is read \"ookaasan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おっかあさん": {
+     "id": "おっかあさん dibaca \"okkaasan\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "おっかあさん is read \"okkaasan\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q022",
+   "type": "kana_to_romaji",
+   "prompt": "おとうさん",
+   "audioText": "おとうさん",
+   "promptTranslation": {
+    "id": "ayah",
+    "en": "father"
+   },
+   "options": [
+    "otousan",
+    "ottousan",
+    "otosan",
+    "ootousan"
+   ],
+   "answer": "otousan",
+   "explanation_id": "おとうさん dibaca \"otousan\" dan artinya \"ayah\".",
+   "explanation_en": "おとうさん is read \"otousan\" and means \"father\".",
+   "distractorNotes": {
+    "otosan": {
+     "id": "おとさん dibaca \"otosan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おとさん is read \"otosan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "ootousan": {
+     "id": "おおとうさん dibaca \"ootousan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおとうさん is read \"ootousan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "ottousan": {
+     "id": "おっとうさん dibaca \"ottousan\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "おっとうさん is read \"ottousan\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q023",
+   "type": "romaji_to_kana",
+   "prompt": "otousan",
+   "promptTranslation": {
+    "id": "ayah",
+    "en": "father"
+   },
+   "options": [
+    "おとうさん",
+    "おっとうさん",
+    "おとさん",
+    "おおとうさん"
+   ],
+   "answer": "おとうさん",
+   "explanation_id": "\"otousan\" (ayah) ditulis おとうさん.",
+   "explanation_en": "\"otousan\" (father) is written おとうさん.",
+   "distractorNotes": {
+    "おとさん": {
+     "id": "おとさん dibaca \"otosan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おとさん is read \"otosan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おおとうさん": {
+     "id": "おおとうさん dibaca \"ootousan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおとうさん is read \"ootousan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おっとうさん": {
+     "id": "おっとうさん dibaca \"ottousan\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "おっとうさん is read \"ottousan\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q024",
+   "type": "listening",
+   "prompt": "おとうさん",
+   "audioText": "おとうさん",
+   "options": [
+    "おっとうさん",
+    "おおとうさん",
+    "おとさん",
+    "おとうさん"
+   ],
+   "answer": "おとうさん",
+   "explanation_id": "\"otousan\" (ayah) ditulis おとうさん.",
+   "explanation_en": "\"otousan\" (father) is written おとうさん.",
+   "distractorNotes": {
+    "おとさん": {
+     "id": "おとさん dibaca \"otosan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おとさん is read \"otosan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おおとうさん": {
+     "id": "おおとうさん dibaca \"ootousan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおとうさん is read \"ootousan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おっとうさん": {
+     "id": "おっとうさん dibaca \"ottousan\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "おっとうさん is read \"ottousan\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q025",
+   "type": "kana_to_romaji",
+   "prompt": "おねえさん",
+   "audioText": "おねえさん",
+   "promptTranslation": {
+    "id": "kakak perempuan",
+    "en": "older sister"
+   },
+   "options": [
+    "onesan",
+    "ooneesan",
+    "oneeesan",
+    "oneesan"
+   ],
+   "answer": "oneesan",
+   "explanation_id": "おねえさん dibaca \"oneesan\" dan artinya \"kakak perempuan\".",
+   "explanation_en": "おねえさん is read \"oneesan\" and means \"older sister\".",
+   "distractorNotes": {
+    "onesan": {
+     "id": "おねさん dibaca \"onesan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おねさん is read \"onesan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "ooneesan": {
+     "id": "おおねえさん dibaca \"ooneesan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおねえさん is read \"ooneesan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "oneeesan": {
+     "id": "おねええさん dibaca \"oneeesan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おねええさん is read \"oneeesan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q026",
+   "type": "romaji_to_kana",
+   "prompt": "oneesan",
+   "promptTranslation": {
+    "id": "kakak perempuan",
+    "en": "older sister"
+   },
+   "options": [
+    "おねえさん",
+    "おねさん",
+    "おおねえさん",
+    "おねええさん"
+   ],
+   "answer": "おねえさん",
+   "explanation_id": "\"oneesan\" (kakak perempuan) ditulis おねえさん.",
+   "explanation_en": "\"oneesan\" (older sister) is written おねえさん.",
+   "distractorNotes": {
+    "おねさん": {
+     "id": "おねさん dibaca \"onesan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おねさん is read \"onesan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おおねえさん": {
+     "id": "おおねえさん dibaca \"ooneesan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおねえさん is read \"ooneesan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おねええさん": {
+     "id": "おねええさん dibaca \"oneeesan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おねええさん is read \"oneeesan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q027",
+   "type": "listening",
+   "prompt": "おねえさん",
+   "audioText": "おねえさん",
+   "options": [
+    "おねええさん",
+    "おおねえさん",
+    "おねさん",
+    "おねえさん"
+   ],
+   "answer": "おねえさん",
+   "explanation_id": "\"oneesan\" (kakak perempuan) ditulis おねえさん.",
+   "explanation_en": "\"oneesan\" (older sister) is written おねえさん.",
+   "distractorNotes": {
+    "おねさん": {
+     "id": "おねさん dibaca \"onesan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おねさん is read \"onesan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おおねえさん": {
+     "id": "おおねえさん dibaca \"ooneesan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おおねえさん is read \"ooneesan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "おねええさん": {
+     "id": "おねええさん dibaca \"oneeesan\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "おねええさん is read \"oneeesan\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q028",
+   "type": "kana_to_romaji",
+   "prompt": "がっこう",
+   "audioText": "がっこう",
+   "promptTranslation": {
+    "id": "sekolah",
+    "en": "school"
+   },
+   "options": [
+    "gaakkou",
+    "gakkou",
+    "gakou",
+    "gakko"
+   ],
+   "answer": "gakkou",
+   "explanation_id": "がっこう dibaca \"gakkou\" dan artinya \"sekolah\".",
+   "explanation_en": "がっこう is read \"gakkou\" and means \"school\".",
+   "distractorNotes": {
+    "gakou": {
+     "id": "がこう dibaca \"gakou\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "がこう is read \"gakou\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    },
+    "gakko": {
+     "id": "がっこ dibaca \"gakko\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "がっこ is read \"gakko\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "gaakkou": {
+     "id": "があっこう dibaca \"gaakkou\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "があっこう is read \"gaakkou\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q029",
+   "type": "romaji_to_kana",
+   "prompt": "gakkou",
+   "promptTranslation": {
+    "id": "sekolah",
+    "en": "school"
+   },
+   "options": [
+    "がっこ",
+    "がっこう",
+    "がこう",
+    "があっこう"
+   ],
+   "answer": "がっこう",
+   "explanation_id": "\"gakkou\" (sekolah) ditulis がっこう.",
+   "explanation_en": "\"gakkou\" (school) is written がっこう.",
+   "distractorNotes": {
+    "がこう": {
+     "id": "がこう dibaca \"gakou\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "がこう is read \"gakou\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    },
+    "がっこ": {
+     "id": "がっこ dibaca \"gakko\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "がっこ is read \"gakko\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "があっこう": {
+     "id": "があっこう dibaca \"gaakkou\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "があっこう is read \"gaakkou\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q030",
+   "type": "listening",
+   "prompt": "がっこう",
+   "audioText": "がっこう",
+   "options": [
+    "があっこう",
+    "がっこ",
+    "がこう",
+    "がっこう"
+   ],
+   "answer": "がっこう",
+   "explanation_id": "\"gakkou\" (sekolah) ditulis がっこう.",
+   "explanation_en": "\"gakkou\" (school) is written がっこう.",
+   "distractorNotes": {
+    "がこう": {
+     "id": "がこう dibaca \"gakou\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "がこう is read \"gakou\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    },
+    "がっこ": {
+     "id": "がっこ dibaca \"gakko\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "がっこ is read \"gakko\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "があっこう": {
+     "id": "があっこう dibaca \"gaakkou\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "があっこう is read \"gaakkou\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q031",
+   "type": "kana_to_romaji",
+   "prompt": "ざっし",
+   "audioText": "ざっし",
+   "promptTranslation": {
+    "id": "majalah",
+    "en": "magazine"
+   },
+   "options": [
+    "zaasshi",
+    "zasshi",
+    "zashi",
+    "zasshii"
+   ],
+   "answer": "zasshi",
+   "explanation_id": "ざっし dibaca \"zasshi\" dan artinya \"majalah\".",
+   "explanation_en": "ざっし is read \"zasshi\" and means \"magazine\".",
+   "distractorNotes": {
+    "zashi": {
+     "id": "ざし dibaca \"zashi\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ざし is read \"zashi\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    },
+    "zaasshi": {
+     "id": "ざあっし dibaca \"zaasshi\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ざあっし is read \"zaasshi\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "zasshii": {
+     "id": "ざっしい dibaca \"zasshii\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ざっしい is read \"zasshii\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q032",
+   "type": "romaji_to_kana",
+   "prompt": "zasshi",
+   "promptTranslation": {
+    "id": "majalah",
+    "en": "magazine"
+   },
+   "options": [
+    "ざあっし",
+    "ざっしい",
+    "ざし",
+    "ざっし"
+   ],
+   "answer": "ざっし",
+   "explanation_id": "\"zasshi\" (majalah) ditulis ざっし.",
+   "explanation_en": "\"zasshi\" (magazine) is written ざっし.",
+   "distractorNotes": {
+    "ざし": {
+     "id": "ざし dibaca \"zashi\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ざし is read \"zashi\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    },
+    "ざあっし": {
+     "id": "ざあっし dibaca \"zaasshi\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ざあっし is read \"zaasshi\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "ざっしい": {
+     "id": "ざっしい dibaca \"zasshii\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ざっしい is read \"zasshii\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q033",
+   "type": "listening",
+   "prompt": "ざっし",
+   "audioText": "ざっし",
+   "options": [
+    "ざっしい",
+    "ざっし",
+    "ざし",
+    "ざあっし"
+   ],
+   "answer": "ざっし",
+   "explanation_id": "\"zasshi\" (majalah) ditulis ざっし.",
+   "explanation_en": "\"zasshi\" (magazine) is written ざっし.",
+   "distractorNotes": {
+    "ざし": {
+     "id": "ざし dibaca \"zashi\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ざし is read \"zashi\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    },
+    "ざあっし": {
+     "id": "ざあっし dibaca \"zaasshi\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ざあっし is read \"zaasshi\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "ざっしい": {
+     "id": "ざっしい dibaca \"zasshii\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ざっしい is read \"zasshii\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q034",
+   "type": "kana_to_romaji",
+   "prompt": "きっぷ",
+   "audioText": "きっぷ",
+   "promptTranslation": {
+    "id": "tiket",
+    "en": "ticket"
+   },
+   "options": [
+    "kiippu",
+    "kippuu",
+    "kippu",
+    "kipu"
+   ],
+   "answer": "kippu",
+   "explanation_id": "きっぷ dibaca \"kippu\" dan artinya \"tiket\".",
+   "explanation_en": "きっぷ is read \"kippu\" and means \"ticket\".",
+   "distractorNotes": {
+    "kipu": {
+     "id": "きぷ dibaca \"kipu\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "きぷ is read \"kipu\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    },
+    "kiippu": {
+     "id": "きいっぷ dibaca \"kiippu\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "きいっぷ is read \"kiippu\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "kippuu": {
+     "id": "きっぷう dibaca \"kippuu\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "きっぷう is read \"kippuu\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q035",
+   "type": "romaji_to_kana",
+   "prompt": "kippu",
+   "promptTranslation": {
+    "id": "tiket",
+    "en": "ticket"
+   },
+   "options": [
+    "きっぷ",
+    "きぷ",
+    "きいっぷ",
+    "きっぷう"
+   ],
+   "answer": "きっぷ",
+   "explanation_id": "\"kippu\" (tiket) ditulis きっぷ.",
+   "explanation_en": "\"kippu\" (ticket) is written きっぷ.",
+   "distractorNotes": {
+    "きぷ": {
+     "id": "きぷ dibaca \"kipu\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "きぷ is read \"kipu\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    },
+    "きいっぷ": {
+     "id": "きいっぷ dibaca \"kiippu\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "きいっぷ is read \"kiippu\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "きっぷう": {
+     "id": "きっぷう dibaca \"kippuu\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "きっぷう is read \"kippuu\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q036",
+   "type": "listening",
+   "prompt": "きっぷ",
+   "audioText": "きっぷ",
+   "options": [
+    "きっぷ",
+    "きぷ",
+    "きっぷう",
+    "きいっぷ"
+   ],
+   "answer": "きっぷ",
+   "explanation_id": "\"kippu\" (tiket) ditulis きっぷ.",
+   "explanation_en": "\"kippu\" (ticket) is written きっぷ.",
+   "distractorNotes": {
+    "きぷ": {
+     "id": "きぷ dibaca \"kipu\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "きぷ is read \"kipu\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    },
+    "きいっぷ": {
+     "id": "きいっぷ dibaca \"kiippu\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "きいっぷ is read \"kiippu\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "きっぷう": {
+     "id": "きっぷう dibaca \"kippuu\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "きっぷう is read \"kippuu\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q037",
+   "type": "kana_to_romaji",
+   "prompt": "せんせい",
+   "audioText": "せんせい",
+   "promptTranslation": {
+    "id": "guru",
+    "en": "teacher"
+   },
+   "options": [
+    "sense",
+    "sensei",
+    "seensei",
+    "senssei"
+   ],
+   "answer": "sensei",
+   "explanation_id": "せんせい dibaca \"sensei\" dan artinya \"guru\".",
+   "explanation_en": "せんせい is read \"sensei\" and means \"teacher\".",
+   "distractorNotes": {
+    "sense": {
+     "id": "せんせ dibaca \"sense\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "せんせ is read \"sense\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "seensei": {
+     "id": "せえんせい dibaca \"seensei\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "せえんせい is read \"seensei\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "senssei": {
+     "id": "せんっせい dibaca \"senssei\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "せんっせい is read \"senssei\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q038",
+   "type": "romaji_to_kana",
+   "prompt": "sensei",
+   "promptTranslation": {
+    "id": "guru",
+    "en": "teacher"
+   },
+   "options": [
+    "せんせい",
+    "せんっせい",
+    "せんせ",
+    "せえんせい"
+   ],
+   "answer": "せんせい",
+   "explanation_id": "\"sensei\" (guru) ditulis せんせい.",
+   "explanation_en": "\"sensei\" (teacher) is written せんせい.",
+   "distractorNotes": {
+    "せんせ": {
+     "id": "せんせ dibaca \"sense\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "せんせ is read \"sense\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "せえんせい": {
+     "id": "せえんせい dibaca \"seensei\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "せえんせい is read \"seensei\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "せんっせい": {
+     "id": "せんっせい dibaca \"senssei\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "せんっせい is read \"senssei\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q039",
+   "type": "listening",
+   "prompt": "せんせい",
+   "audioText": "せんせい",
+   "options": [
+    "せんせ",
+    "せんせい",
+    "せえんせい",
+    "せんっせい"
+   ],
+   "answer": "せんせい",
+   "explanation_id": "\"sensei\" (guru) ditulis せんせい.",
+   "explanation_en": "\"sensei\" (teacher) is written せんせい.",
+   "distractorNotes": {
+    "せんせ": {
+     "id": "せんせ dibaca \"sense\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "せんせ is read \"sense\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "せえんせい": {
+     "id": "せえんせい dibaca \"seensei\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "せえんせい is read \"seensei\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "せんっせい": {
+     "id": "せんっせい dibaca \"senssei\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "せんっせい is read \"senssei\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q040",
+   "type": "kana_to_romaji",
+   "prompt": "とけい",
+   "audioText": "とけい",
+   "promptTranslation": {
+    "id": "jam",
+    "en": "clock, watch"
+   },
+   "options": [
+    "tookei",
+    "toke",
+    "tokkei",
+    "tokei"
+   ],
+   "answer": "tokei",
+   "explanation_id": "とけい dibaca \"tokei\" dan artinya \"jam\".",
+   "explanation_en": "とけい is read \"tokei\" and means \"clock, watch\".",
+   "distractorNotes": {
+    "toke": {
+     "id": "とけ dibaca \"toke\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "とけ is read \"toke\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "tookei": {
+     "id": "とおけい dibaca \"tookei\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "とおけい is read \"tookei\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "tokkei": {
+     "id": "とっけい dibaca \"tokkei\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "とっけい is read \"tokkei\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q041",
+   "type": "romaji_to_kana",
+   "prompt": "tokei",
+   "promptTranslation": {
+    "id": "jam",
+    "en": "clock, watch"
+   },
+   "options": [
+    "とけい",
+    "とけ",
+    "とおけい",
+    "とっけい"
+   ],
+   "answer": "とけい",
+   "explanation_id": "\"tokei\" (jam) ditulis とけい.",
+   "explanation_en": "\"tokei\" (clock, watch) is written とけい.",
+   "distractorNotes": {
+    "とけ": {
+     "id": "とけ dibaca \"toke\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "とけ is read \"toke\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "とおけい": {
+     "id": "とおけい dibaca \"tookei\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "とおけい is read \"tookei\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "とっけい": {
+     "id": "とっけい dibaca \"tokkei\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "とっけい is read \"tokkei\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q042",
+   "type": "listening",
+   "prompt": "とけい",
+   "audioText": "とけい",
+   "options": [
+    "とけい",
+    "とけ",
+    "とおけい",
+    "とっけい"
+   ],
+   "answer": "とけい",
+   "explanation_id": "\"tokei\" (jam) ditulis とけい.",
+   "explanation_en": "\"tokei\" (clock, watch) is written とけい.",
+   "distractorNotes": {
+    "とけ": {
+     "id": "とけ dibaca \"toke\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "とけ is read \"toke\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "とおけい": {
+     "id": "とおけい dibaca \"tookei\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "とおけい is read \"tookei\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "とっけい": {
+     "id": "とっけい dibaca \"tokkei\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "とっけい is read \"tokkei\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q043",
+   "type": "kana_to_romaji",
+   "prompt": "えいが",
+   "audioText": "えいが",
+   "promptTranslation": {
+    "id": "film",
+    "en": "movie"
+   },
+   "options": [
+    "eiiga",
+    "eeiga",
+    "ega",
+    "eiga"
+   ],
+   "answer": "eiga",
+   "explanation_id": "えいが dibaca \"eiga\" dan artinya \"film\".",
+   "explanation_en": "えいが is read \"eiga\" and means \"movie\".",
+   "distractorNotes": {
+    "ega": {
+     "id": "えが dibaca \"ega\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "えが is read \"ega\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "eeiga": {
+     "id": "ええいが dibaca \"eeiga\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ええいが is read \"eeiga\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "eiiga": {
+     "id": "えいいが dibaca \"eiiga\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "えいいが is read \"eiiga\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q044",
+   "type": "romaji_to_kana",
+   "prompt": "eiga",
+   "promptTranslation": {
+    "id": "film",
+    "en": "movie"
+   },
+   "options": [
+    "えいが",
+    "えが",
+    "えいいが",
+    "ええいが"
+   ],
+   "answer": "えいが",
+   "explanation_id": "\"eiga\" (film) ditulis えいが.",
+   "explanation_en": "\"eiga\" (movie) is written えいが.",
+   "distractorNotes": {
+    "えが": {
+     "id": "えが dibaca \"ega\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "えが is read \"ega\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "ええいが": {
+     "id": "ええいが dibaca \"eeiga\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ええいが is read \"eeiga\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "えいいが": {
+     "id": "えいいが dibaca \"eiiga\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "えいいが is read \"eiiga\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q045",
+   "type": "listening",
+   "prompt": "えいが",
+   "audioText": "えいが",
+   "options": [
+    "えが",
+    "えいいが",
+    "ええいが",
+    "えいが"
+   ],
+   "answer": "えいが",
+   "explanation_id": "\"eiga\" (film) ditulis えいが.",
+   "explanation_en": "\"eiga\" (movie) is written えいが.",
+   "distractorNotes": {
+    "えが": {
+     "id": "えが dibaca \"ega\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "えが is read \"ega\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "ええいが": {
+     "id": "ええいが dibaca \"eeiga\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ええいが is read \"eeiga\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "えいいが": {
+     "id": "えいいが dibaca \"eiiga\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "えいいが is read \"eiiga\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q046",
+   "type": "kana_to_romaji",
+   "prompt": "こうこう",
+   "audioText": "こうこう",
+   "promptTranslation": {
+    "id": "SMA",
+    "en": "high school"
+   },
+   "options": [
+    "kooukou",
+    "kokou",
+    "kouko",
+    "koukou"
+   ],
+   "answer": "koukou",
+   "explanation_id": "こうこう dibaca \"koukou\" dan artinya \"SMA\".",
+   "explanation_en": "こうこう is read \"koukou\" and means \"high school\".",
+   "distractorNotes": {
+    "kokou": {
+     "id": "ここう dibaca \"kokou\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ここう is read \"kokou\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "kouko": {
+     "id": "こうこ dibaca \"kouko\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "こうこ is read \"kouko\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "kooukou": {
+     "id": "こおうこう dibaca \"kooukou\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "こおうこう is read \"kooukou\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q047",
+   "type": "romaji_to_kana",
+   "prompt": "koukou",
+   "promptTranslation": {
+    "id": "SMA",
+    "en": "high school"
+   },
+   "options": [
+    "ここう",
+    "こうこう",
+    "こうこ",
+    "こおうこう"
+   ],
+   "answer": "こうこう",
+   "explanation_id": "\"koukou\" (SMA) ditulis こうこう.",
+   "explanation_en": "\"koukou\" (high school) is written こうこう.",
+   "distractorNotes": {
+    "ここう": {
+     "id": "ここう dibaca \"kokou\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ここう is read \"kokou\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "こうこ": {
+     "id": "こうこ dibaca \"kouko\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "こうこ is read \"kouko\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "こおうこう": {
+     "id": "こおうこう dibaca \"kooukou\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "こおうこう is read \"kooukou\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q048",
+   "type": "listening",
+   "prompt": "こうこう",
+   "audioText": "こうこう",
+   "options": [
+    "ここう",
+    "こうこ",
+    "こうこう",
+    "こおうこう"
+   ],
+   "answer": "こうこう",
+   "explanation_id": "\"koukou\" (SMA) ditulis こうこう.",
+   "explanation_en": "\"koukou\" (high school) is written こうこう.",
+   "distractorNotes": {
+    "ここう": {
+     "id": "ここう dibaca \"kokou\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ここう is read \"kokou\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "こうこ": {
+     "id": "こうこ dibaca \"kouko\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "こうこ is read \"kouko\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "こおうこう": {
+     "id": "こおうこう dibaca \"kooukou\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "こおうこう is read \"kooukou\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q049",
+   "type": "kana_to_romaji",
+   "prompt": "ちょっと",
+   "audioText": "ちょっと",
+   "promptTranslation": {
+    "id": "sebentar, sedikit",
+    "en": "a little"
+   },
+   "options": [
+    "chotto",
+    "chottoo",
+    "choto",
+    "chootto"
+   ],
+   "answer": "chotto",
+   "explanation_id": "ちょっと dibaca \"chotto\" dan artinya \"sebentar, sedikit\".",
+   "explanation_en": "ちょっと is read \"chotto\" and means \"a little\".",
+   "distractorNotes": {
+    "choto": {
+     "id": "ちょと dibaca \"choto\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ちょと is read \"choto\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    },
+    "chootto": {
+     "id": "ちょおっと dibaca \"chootto\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ちょおっと is read \"chootto\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "chottoo": {
+     "id": "ちょっとお dibaca \"chottoo\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ちょっとお is read \"chottoo\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q050",
+   "type": "romaji_to_kana",
+   "prompt": "chotto",
+   "promptTranslation": {
+    "id": "sebentar, sedikit",
+    "en": "a little"
+   },
+   "options": [
+    "ちょっと",
+    "ちょおっと",
+    "ちょっとお",
+    "ちょと"
+   ],
+   "answer": "ちょっと",
+   "explanation_id": "\"chotto\" (sebentar, sedikit) ditulis ちょっと.",
+   "explanation_en": "\"chotto\" (a little) is written ちょっと.",
+   "distractorNotes": {
+    "ちょと": {
+     "id": "ちょと dibaca \"choto\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ちょと is read \"choto\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    },
+    "ちょおっと": {
+     "id": "ちょおっと dibaca \"chootto\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ちょおっと is read \"chootto\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "ちょっとお": {
+     "id": "ちょっとお dibaca \"chottoo\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ちょっとお is read \"chottoo\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q051",
+   "type": "listening",
+   "prompt": "ちょっと",
+   "audioText": "ちょっと",
+   "options": [
+    "ちょおっと",
+    "ちょと",
+    "ちょっと",
+    "ちょっとお"
+   ],
+   "answer": "ちょっと",
+   "explanation_id": "\"chotto\" (sebentar, sedikit) ditulis ちょっと.",
+   "explanation_en": "\"chotto\" (a little) is written ちょっと.",
+   "distractorNotes": {
+    "ちょと": {
+     "id": "ちょと dibaca \"choto\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ちょと is read \"choto\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    },
+    "ちょおっと": {
+     "id": "ちょおっと dibaca \"chootto\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ちょおっと is read \"chootto\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "ちょっとお": {
+     "id": "ちょっとお dibaca \"chottoo\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ちょっとお is read \"chottoo\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q052",
+   "type": "kana_to_romaji",
+   "prompt": "いっしょ",
+   "audioText": "いっしょ",
+   "promptTranslation": {
+    "id": "bersama",
+    "en": "together"
+   },
+   "options": [
+    "issho",
+    "isshoo",
+    "iissho",
+    "isho"
+   ],
+   "answer": "issho",
+   "explanation_id": "いっしょ dibaca \"issho\" dan artinya \"bersama\".",
+   "explanation_en": "いっしょ is read \"issho\" and means \"together\".",
+   "distractorNotes": {
+    "isho": {
+     "id": "いしょ dibaca \"isho\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "いしょ is read \"isho\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    },
+    "iissho": {
+     "id": "いいっしょ dibaca \"iissho\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "いいっしょ is read \"iissho\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "isshoo": {
+     "id": "いっしょお dibaca \"isshoo\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "いっしょお is read \"isshoo\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q053",
+   "type": "romaji_to_kana",
+   "prompt": "issho",
+   "promptTranslation": {
+    "id": "bersama",
+    "en": "together"
+   },
+   "options": [
+    "いっしょお",
+    "いしょ",
+    "いっしょ",
+    "いいっしょ"
+   ],
+   "answer": "いっしょ",
+   "explanation_id": "\"issho\" (bersama) ditulis いっしょ.",
+   "explanation_en": "\"issho\" (together) is written いっしょ.",
+   "distractorNotes": {
+    "いしょ": {
+     "id": "いしょ dibaca \"isho\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "いしょ is read \"isho\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    },
+    "いいっしょ": {
+     "id": "いいっしょ dibaca \"iissho\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "いいっしょ is read \"iissho\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "いっしょお": {
+     "id": "いっしょお dibaca \"isshoo\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "いっしょお is read \"isshoo\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  },
+  {
+   "id": "h11-q054",
+   "type": "listening",
+   "prompt": "いっしょ",
+   "audioText": "いっしょ",
+   "options": [
+    "いっしょ",
+    "いっしょお",
+    "いしょ",
+    "いいっしょ"
+   ],
+   "answer": "いっしょ",
+   "explanation_id": "\"issho\" (bersama) ditulis いっしょ.",
+   "explanation_en": "\"issho\" (together) is written いっしょ.",
+   "distractorNotes": {
+    "いしょ": {
+     "id": "いしょ dibaca \"isho\" (bukan kata yang dimaksud). Perhatikan っ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "いしょ is read \"isho\" (not the word asked for). Watch the small っ: it doubles the next consonant with a short pause."
+    },
+    "いいっしょ": {
+     "id": "いいっしょ dibaca \"iissho\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "いいっしょ is read \"iissho\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "いっしょお": {
+     "id": "いっしょお dibaca \"isshoo\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "いっしょお is read \"isshoo\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    }
+   },
+   "example": {
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "h11"
+  }
+ ]
+}

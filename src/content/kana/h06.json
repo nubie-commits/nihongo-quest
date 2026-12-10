@@ -1,0 +1,5983 @@
+{
+ "id": "h06",
+ "level": "kana",
+ "title": {
+  "id": "Ulangan hiragana dasar",
+  "en": "Basic hiragana review"
+ },
+ "intro": {
+  "id": "Campuran semua 46 hiragana dasar. Butuh 80% untuk lulus.",
+  "en": "A mix of all 46 basic hiragana. You need 80% to pass."
+ },
+ "drawCount": 12,
+ "questions": [
+  {
+   "id": "h06-q001",
+   "type": "romaji_to_kana",
+   "prompt": "a",
+   "options": [
+    "ら",
+    "さ",
+    "え",
+    "あ"
+   ],
+   "answer": "あ",
+   "explanation_id": "\"a\" ditulis あ dalam hiragana.",
+   "explanation_en": "\"a\" is written あ in hiragana.",
+   "distractorNotes": {
+    "え": {
+     "id": "え dibaca \"e\".",
+     "en": "え is read \"e\"."
+    },
+    "さ": {
+     "id": "さ dibaca \"sa\".",
+     "en": "さ is read \"sa\"."
+    },
+    "ら": {
+     "id": "ら dibaca \"ra\".",
+     "en": "ら is read \"ra\"."
+    }
+   },
+   "example": {
+    "jp": "あさ",
+    "romaji": "asa",
+    "id": "pagi",
+    "en": "morning"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:a",
+    "char:あ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q002",
+   "type": "kana_typed",
+   "prompt": "あ",
+   "audioText": "あ",
+   "answer": [
+    "a"
+   ],
+   "explanation_id": "あ dibaca \"a\".",
+   "explanation_en": "あ is read \"a\".",
+   "example": {
+    "jp": "あさ",
+    "romaji": "asa",
+    "id": "pagi",
+    "en": "morning"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:a",
+    "char:あ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q003",
+   "type": "romaji_to_kana",
+   "prompt": "i",
+   "options": [
+    "き",
+    "こ",
+    "う",
+    "い"
+   ],
+   "answer": "い",
+   "explanation_id": "\"i\" ditulis い dalam hiragana.",
+   "explanation_en": "\"i\" is written い in hiragana.",
+   "distractorNotes": {
+    "こ": {
+     "id": "こ dibaca \"ko\". こ (ko) terdiri dari dua garis mendatar; い (i) dua garis tegak.",
+     "en": "こ is read \"ko\". こ (ko) is two horizontal strokes; い (i) is two vertical strokes."
+    },
+    "う": {
+     "id": "う dibaca \"u\".",
+     "en": "う is read \"u\"."
+    },
+    "き": {
+     "id": "き dibaca \"ki\".",
+     "en": "き is read \"ki\"."
+    }
+   },
+   "example": {
+    "jp": "いぬ",
+    "romaji": "inu",
+    "id": "anjing",
+    "en": "dog"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:a",
+    "char:い"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q004",
+   "type": "kana_typed",
+   "prompt": "い",
+   "audioText": "い",
+   "answer": [
+    "i"
+   ],
+   "explanation_id": "い dibaca \"i\".",
+   "explanation_en": "い is read \"i\".",
+   "example": {
+    "jp": "いぬ",
+    "romaji": "inu",
+    "id": "anjing",
+    "en": "dog"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:a",
+    "char:い"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q005",
+   "type": "romaji_to_kana",
+   "prompt": "u",
+   "options": [
+    "う",
+    "ゆ",
+    "る",
+    "ふ"
+   ],
+   "answer": "う",
+   "explanation_id": "\"u\" ditulis う dalam hiragana.",
+   "explanation_en": "\"u\" is written う in hiragana.",
+   "distractorNotes": {
+    "ふ": {
+     "id": "ふ dibaca \"fu\".",
+     "en": "ふ is read \"fu\"."
+    },
+    "る": {
+     "id": "る dibaca \"ru\".",
+     "en": "る is read \"ru\"."
+    },
+    "ゆ": {
+     "id": "ゆ dibaca \"yu\".",
+     "en": "ゆ is read \"yu\"."
+    }
+   },
+   "example": {
+    "jp": "うみ",
+    "romaji": "umi",
+    "id": "laut",
+    "en": "sea"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:a",
+    "char:う"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q006",
+   "type": "kana_to_romaji",
+   "prompt": "う",
+   "audioText": "う",
+   "options": [
+    "ku",
+    "mu",
+    "u",
+    "a"
+   ],
+   "answer": "u",
+   "explanation_id": "う dibaca \"u\".",
+   "explanation_en": "う is read \"u\".",
+   "distractorNotes": {
+    "a": {
+     "id": "\"a\" adalah bacaan あ.",
+     "en": "\"a\" is the reading of あ."
+    },
+    "mu": {
+     "id": "\"mu\" adalah bacaan む.",
+     "en": "\"mu\" is the reading of む."
+    },
+    "ku": {
+     "id": "\"ku\" adalah bacaan く.",
+     "en": "\"ku\" is the reading of く."
+    }
+   },
+   "example": {
+    "jp": "うみ",
+    "romaji": "umi",
+    "id": "laut",
+    "en": "sea"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:a",
+    "char:う"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q007",
+   "type": "kana_typed",
+   "prompt": "え",
+   "audioText": "え",
+   "answer": [
+    "e"
+   ],
+   "explanation_id": "え dibaca \"e\".",
+   "explanation_en": "え is read \"e\".",
+   "example": {
+    "jp": "えき",
+    "romaji": "eki",
+    "id": "stasiun",
+    "en": "station"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:a",
+    "char:え"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q008",
+   "type": "listening",
+   "prompt": "え",
+   "audioText": "え",
+   "options": [
+    "け",
+    "め",
+    "あ",
+    "え"
+   ],
+   "answer": "え",
+   "explanation_id": "Yang diucapkan adalah え (e).",
+   "explanation_en": "The sound was え (e).",
+   "distractorNotes": {
+    "け": {
+     "id": "け dibaca \"ke\".",
+     "en": "け is read \"ke\"."
+    },
+    "め": {
+     "id": "め dibaca \"me\".",
+     "en": "め is read \"me\"."
+    },
+    "あ": {
+     "id": "あ dibaca \"a\".",
+     "en": "あ is read \"a\"."
+    }
+   },
+   "example": {
+    "jp": "えき",
+    "romaji": "eki",
+    "id": "stasiun",
+    "en": "station"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:a",
+    "char:え"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q009",
+   "type": "kana_to_romaji",
+   "prompt": "お",
+   "audioText": "お",
+   "options": [
+    "o",
+    "yo",
+    "ro",
+    "no"
+   ],
+   "answer": "o",
+   "explanation_id": "お dibaca \"o\".",
+   "explanation_en": "お is read \"o\".",
+   "distractorNotes": {
+    "yo": {
+     "id": "\"yo\" adalah bacaan よ.",
+     "en": "\"yo\" is the reading of よ."
+    },
+    "no": {
+     "id": "\"no\" adalah bacaan の.",
+     "en": "\"no\" is the reading of の."
+    },
+    "ro": {
+     "id": "\"ro\" adalah bacaan ろ.",
+     "en": "\"ro\" is the reading of ろ."
+    }
+   },
+   "example": {
+    "jp": "おかね",
+    "romaji": "okane",
+    "id": "uang",
+    "en": "money"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:a",
+    "char:お"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q010",
+   "type": "romaji_to_kana",
+   "prompt": "o",
+   "options": [
+    "お",
+    "ろ",
+    "の",
+    "も"
+   ],
+   "answer": "お",
+   "explanation_id": "\"o\" ditulis お dalam hiragana.",
+   "explanation_en": "\"o\" is written お in hiragana.",
+   "distractorNotes": {
+    "ろ": {
+     "id": "ろ dibaca \"ro\".",
+     "en": "ろ is read \"ro\"."
+    },
+    "の": {
+     "id": "の dibaca \"no\".",
+     "en": "の is read \"no\"."
+    },
+    "も": {
+     "id": "も dibaca \"mo\".",
+     "en": "も is read \"mo\"."
+    }
+   },
+   "example": {
+    "jp": "おかね",
+    "romaji": "okane",
+    "id": "uang",
+    "en": "money"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:a",
+    "char:お"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q011",
+   "type": "kana_to_romaji",
+   "prompt": "か",
+   "audioText": "か",
+   "options": [
+    "ka",
+    "sa",
+    "ma",
+    "ya"
+   ],
+   "answer": "ka",
+   "explanation_id": "か dibaca \"ka\".",
+   "explanation_en": "か is read \"ka\".",
+   "distractorNotes": {
+    "ya": {
+     "id": "\"ya\" adalah bacaan や.",
+     "en": "\"ya\" is the reading of や."
+    },
+    "ma": {
+     "id": "\"ma\" adalah bacaan ま.",
+     "en": "\"ma\" is the reading of ま."
+    },
+    "sa": {
+     "id": "\"sa\" adalah bacaan さ.",
+     "en": "\"sa\" is the reading of さ."
+    }
+   },
+   "example": {
+    "jp": "かさ",
+    "romaji": "kasa",
+    "id": "payung",
+    "en": "umbrella"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:k",
+    "char:か"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q012",
+   "type": "kana_typed",
+   "prompt": "か",
+   "audioText": "か",
+   "answer": [
+    "ka"
+   ],
+   "explanation_id": "か dibaca \"ka\".",
+   "explanation_en": "か is read \"ka\".",
+   "example": {
+    "jp": "かさ",
+    "romaji": "kasa",
+    "id": "payung",
+    "en": "umbrella"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:k",
+    "char:か"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q013",
+   "type": "kana_to_romaji",
+   "prompt": "き",
+   "audioText": "き",
+   "options": [
+    "ko",
+    "ki",
+    "ku",
+    "ka"
+   ],
+   "answer": "ki",
+   "explanation_id": "き dibaca \"ki\".",
+   "explanation_en": "き is read \"ki\".",
+   "distractorNotes": {
+    "ko": {
+     "id": "\"ko\" adalah bacaan こ.",
+     "en": "\"ko\" is the reading of こ."
+    },
+    "ku": {
+     "id": "\"ku\" adalah bacaan く.",
+     "en": "\"ku\" is the reading of く."
+    },
+    "ka": {
+     "id": "\"ka\" adalah bacaan か.",
+     "en": "\"ka\" is the reading of か."
+    }
+   },
+   "example": {
+    "jp": "きた",
+    "romaji": "kita",
+    "id": "utara",
+    "en": "north"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:k",
+    "char:き"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q014",
+   "type": "romaji_to_kana",
+   "prompt": "ki",
+   "options": [
+    "こ",
+    "き",
+    "い",
+    "ひ"
+   ],
+   "answer": "き",
+   "explanation_id": "\"ki\" ditulis き dalam hiragana.",
+   "explanation_en": "\"ki\" is written き in hiragana.",
+   "distractorNotes": {
+    "い": {
+     "id": "い dibaca \"i\".",
+     "en": "い is read \"i\"."
+    },
+    "こ": {
+     "id": "こ dibaca \"ko\".",
+     "en": "こ is read \"ko\"."
+    },
+    "ひ": {
+     "id": "ひ dibaca \"hi\".",
+     "en": "ひ is read \"hi\"."
+    }
+   },
+   "example": {
+    "jp": "きた",
+    "romaji": "kita",
+    "id": "utara",
+    "en": "north"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:k",
+    "char:き"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q015",
+   "type": "romaji_to_kana",
+   "prompt": "ku",
+   "options": [
+    "ぬ",
+    "こ",
+    "く",
+    "す"
+   ],
+   "answer": "く",
+   "explanation_id": "\"ku\" ditulis く dalam hiragana.",
+   "explanation_en": "\"ku\" is written く in hiragana.",
+   "distractorNotes": {
+    "こ": {
+     "id": "こ dibaca \"ko\".",
+     "en": "こ is read \"ko\"."
+    },
+    "す": {
+     "id": "す dibaca \"su\".",
+     "en": "す is read \"su\"."
+    },
+    "ぬ": {
+     "id": "ぬ dibaca \"nu\".",
+     "en": "ぬ is read \"nu\"."
+    }
+   },
+   "example": {
+    "jp": "くるま",
+    "romaji": "kuruma",
+    "id": "mobil",
+    "en": "car"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:k",
+    "char:く"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q016",
+   "type": "listening",
+   "prompt": "く",
+   "audioText": "く",
+   "options": [
+    "き",
+    "ぬ",
+    "く",
+    "ゆ"
+   ],
+   "answer": "く",
+   "explanation_id": "Yang diucapkan adalah く (ku).",
+   "explanation_en": "The sound was く (ku).",
+   "distractorNotes": {
+    "ゆ": {
+     "id": "ゆ dibaca \"yu\".",
+     "en": "ゆ is read \"yu\"."
+    },
+    "ぬ": {
+     "id": "ぬ dibaca \"nu\".",
+     "en": "ぬ is read \"nu\"."
+    },
+    "き": {
+     "id": "き dibaca \"ki\".",
+     "en": "き is read \"ki\"."
+    }
+   },
+   "example": {
+    "jp": "くるま",
+    "romaji": "kuruma",
+    "id": "mobil",
+    "en": "car"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:k",
+    "char:く"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q017",
+   "type": "listening",
+   "prompt": "け",
+   "audioText": "け",
+   "options": [
+    "け",
+    "ね",
+    "く",
+    "き"
+   ],
+   "answer": "け",
+   "explanation_id": "Yang diucapkan adalah け (ke).",
+   "explanation_en": "The sound was け (ke).",
+   "distractorNotes": {
+    "き": {
+     "id": "き dibaca \"ki\".",
+     "en": "き is read \"ki\"."
+    },
+    "く": {
+     "id": "く dibaca \"ku\".",
+     "en": "く is read \"ku\"."
+    },
+    "ね": {
+     "id": "ね dibaca \"ne\".",
+     "en": "ね is read \"ne\"."
+    }
+   },
+   "example": {
+    "jp": "けさ",
+    "romaji": "kesa",
+    "id": "tadi pagi",
+    "en": "this morning"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:k",
+    "char:け"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q018",
+   "type": "kana_typed",
+   "prompt": "け",
+   "audioText": "け",
+   "answer": [
+    "ke"
+   ],
+   "explanation_id": "け dibaca \"ke\".",
+   "explanation_en": "け is read \"ke\".",
+   "example": {
+    "jp": "けさ",
+    "romaji": "kesa",
+    "id": "tadi pagi",
+    "en": "this morning"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:k",
+    "char:け"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q019",
+   "type": "romaji_to_kana",
+   "prompt": "ko",
+   "options": [
+    "こ",
+    "よ",
+    "そ",
+    "い"
+   ],
+   "answer": "こ",
+   "explanation_id": "\"ko\" ditulis こ dalam hiragana.",
+   "explanation_en": "\"ko\" is written こ in hiragana.",
+   "distractorNotes": {
+    "よ": {
+     "id": "よ dibaca \"yo\".",
+     "en": "よ is read \"yo\"."
+    },
+    "そ": {
+     "id": "そ dibaca \"so\".",
+     "en": "そ is read \"so\"."
+    },
+    "い": {
+     "id": "い dibaca \"i\". こ (ko) terdiri dari dua garis mendatar; い (i) dua garis tegak.",
+     "en": "い is read \"i\". こ (ko) is two horizontal strokes; い (i) is two vertical strokes."
+    }
+   },
+   "example": {
+    "jp": "こども",
+    "romaji": "kodomo",
+    "id": "anak",
+    "en": "child"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:k",
+    "char:こ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q020",
+   "type": "listening",
+   "prompt": "こ",
+   "audioText": "こ",
+   "options": [
+    "ほ",
+    "の",
+    "き",
+    "こ"
+   ],
+   "answer": "こ",
+   "explanation_id": "Yang diucapkan adalah こ (ko).",
+   "explanation_en": "The sound was こ (ko).",
+   "distractorNotes": {
+    "ほ": {
+     "id": "ほ dibaca \"ho\".",
+     "en": "ほ is read \"ho\"."
+    },
+    "の": {
+     "id": "の dibaca \"no\".",
+     "en": "の is read \"no\"."
+    },
+    "き": {
+     "id": "き dibaca \"ki\".",
+     "en": "き is read \"ki\"."
+    }
+   },
+   "example": {
+    "jp": "こども",
+    "romaji": "kodomo",
+    "id": "anak",
+    "en": "child"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:k",
+    "char:こ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q021",
+   "type": "kana_to_romaji",
+   "prompt": "さ",
+   "audioText": "さ",
+   "options": [
+    "wa",
+    "sa",
+    "ki",
+    "su"
+   ],
+   "answer": "sa",
+   "explanation_id": "さ dibaca \"sa\".",
+   "explanation_en": "さ is read \"sa\".",
+   "distractorNotes": {
+    "wa": {
+     "id": "\"wa\" adalah bacaan わ.",
+     "en": "\"wa\" is the reading of わ."
+    },
+    "ki": {
+     "id": "\"ki\" adalah bacaan き. き (ki) punya dua garis mendatar; さ (sa) hanya satu.",
+     "en": "\"ki\" is the reading of き. き (ki) has two horizontal lines; さ (sa) has one."
+    },
+    "su": {
+     "id": "\"su\" adalah bacaan す.",
+     "en": "\"su\" is the reading of す."
+    }
+   },
+   "example": {
+    "jp": "さかな",
+    "romaji": "sakana",
+    "id": "ikan",
+    "en": "fish"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:さ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q022",
+   "type": "listening",
+   "prompt": "さ",
+   "audioText": "さ",
+   "options": [
+    "ら",
+    "か",
+    "ち",
+    "さ"
+   ],
+   "answer": "さ",
+   "explanation_id": "Yang diucapkan adalah さ (sa).",
+   "explanation_en": "The sound was さ (sa).",
+   "distractorNotes": {
+    "ら": {
+     "id": "ら dibaca \"ra\".",
+     "en": "ら is read \"ra\"."
+    },
+    "か": {
+     "id": "か dibaca \"ka\".",
+     "en": "か is read \"ka\"."
+    },
+    "ち": {
+     "id": "ち dibaca \"chi\". さ (sa) dan ち (chi) seperti bayangan cermin: perhatikan arah lengkung bawahnya.",
+     "en": "ち is read \"chi\". さ (sa) and ち (chi) are near mirror images: check which way the lower curve faces."
+    }
+   },
+   "example": {
+    "jp": "さかな",
+    "romaji": "sakana",
+    "id": "ikan",
+    "en": "fish"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:さ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q023",
+   "type": "romaji_to_kana",
+   "prompt": "shi",
+   "options": [
+    "し",
+    "ち",
+    "ひ",
+    "す"
+   ],
+   "answer": "し",
+   "explanation_id": "\"shi\" ditulis し dalam hiragana. Dalam romaji Hepburn ditulis \"shi\", bunyinya mirip \"syi\". Sistem lain menulis \"si\".",
+   "explanation_en": "\"shi\" is written し in hiragana. Hepburn romaji writes \"shi\" (some systems write \"si\").",
+   "distractorNotes": {
+    "ち": {
+     "id": "ち dibaca \"chi\".",
+     "en": "ち is read \"chi\"."
+    },
+    "す": {
+     "id": "す dibaca \"su\".",
+     "en": "す is read \"su\"."
+    },
+    "ひ": {
+     "id": "ひ dibaca \"hi\".",
+     "en": "ひ is read \"hi\"."
+    }
+   },
+   "example": {
+    "jp": "しお",
+    "romaji": "shio",
+    "id": "garam",
+    "en": "salt"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:し"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q024",
+   "type": "listening",
+   "prompt": "し",
+   "audioText": "し",
+   "options": [
+    "り",
+    "ひ",
+    "し",
+    "そ"
+   ],
+   "answer": "し",
+   "explanation_id": "Yang diucapkan adalah し (shi). Dalam romaji Hepburn ditulis \"shi\", bunyinya mirip \"syi\". Sistem lain menulis \"si\".",
+   "explanation_en": "The sound was し (shi). Hepburn romaji writes \"shi\" (some systems write \"si\").",
+   "distractorNotes": {
+    "ひ": {
+     "id": "ひ dibaca \"hi\".",
+     "en": "ひ is read \"hi\"."
+    },
+    "そ": {
+     "id": "そ dibaca \"so\".",
+     "en": "そ is read \"so\"."
+    },
+    "り": {
+     "id": "り dibaca \"ri\".",
+     "en": "り is read \"ri\"."
+    }
+   },
+   "example": {
+    "jp": "しお",
+    "romaji": "shio",
+    "id": "garam",
+    "en": "salt"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:し"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q025",
+   "type": "kana_typed",
+   "prompt": "す",
+   "audioText": "す",
+   "answer": [
+    "su"
+   ],
+   "explanation_id": "す dibaca \"su\".",
+   "explanation_en": "す is read \"su\".",
+   "example": {
+    "jp": "すし",
+    "romaji": "sushi",
+    "id": "sushi",
+    "en": "sushi"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:す"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q026",
+   "type": "listening",
+   "prompt": "す",
+   "audioText": "す",
+   "options": [
+    "そ",
+    "す",
+    "く",
+    "つ"
+   ],
+   "answer": "す",
+   "explanation_id": "Yang diucapkan adalah す (su).",
+   "explanation_en": "The sound was す (su).",
+   "distractorNotes": {
+    "く": {
+     "id": "く dibaca \"ku\".",
+     "en": "く is read \"ku\"."
+    },
+    "そ": {
+     "id": "そ dibaca \"so\".",
+     "en": "そ is read \"so\"."
+    },
+    "つ": {
+     "id": "つ dibaca \"tsu\".",
+     "en": "つ is read \"tsu\"."
+    }
+   },
+   "example": {
+    "jp": "すし",
+    "romaji": "sushi",
+    "id": "sushi",
+    "en": "sushi"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:す"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q027",
+   "type": "listening",
+   "prompt": "せ",
+   "audioText": "せ",
+   "options": [
+    "せ",
+    "そ",
+    "さ",
+    "け"
+   ],
+   "answer": "せ",
+   "explanation_id": "Yang diucapkan adalah せ (se).",
+   "explanation_en": "The sound was せ (se).",
+   "distractorNotes": {
+    "そ": {
+     "id": "そ dibaca \"so\".",
+     "en": "そ is read \"so\"."
+    },
+    "さ": {
+     "id": "さ dibaca \"sa\".",
+     "en": "さ is read \"sa\"."
+    },
+    "け": {
+     "id": "け dibaca \"ke\".",
+     "en": "け is read \"ke\"."
+    }
+   },
+   "example": {
+    "jp": "せかい",
+    "romaji": "sekai",
+    "id": "dunia",
+    "en": "world"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:せ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q028",
+   "type": "kana_typed",
+   "prompt": "せ",
+   "audioText": "せ",
+   "answer": [
+    "se"
+   ],
+   "explanation_id": "せ dibaca \"se\".",
+   "explanation_en": "せ is read \"se\".",
+   "example": {
+    "jp": "せかい",
+    "romaji": "sekai",
+    "id": "dunia",
+    "en": "world"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:せ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q029",
+   "type": "kana_to_romaji",
+   "prompt": "そ",
+   "audioText": "そ",
+   "options": [
+    "se",
+    "mo",
+    "no",
+    "so"
+   ],
+   "answer": "so",
+   "explanation_id": "そ dibaca \"so\".",
+   "explanation_en": "そ is read \"so\".",
+   "distractorNotes": {
+    "se": {
+     "id": "\"se\" adalah bacaan せ.",
+     "en": "\"se\" is the reading of せ."
+    },
+    "mo": {
+     "id": "\"mo\" adalah bacaan も.",
+     "en": "\"mo\" is the reading of も."
+    },
+    "no": {
+     "id": "\"no\" adalah bacaan の.",
+     "en": "\"no\" is the reading of の."
+    }
+   },
+   "example": {
+    "jp": "そら",
+    "romaji": "sora",
+    "id": "langit",
+    "en": "sky"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:そ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q030",
+   "type": "romaji_to_kana",
+   "prompt": "so",
+   "options": [
+    "と",
+    "こ",
+    "そ",
+    "さ"
+   ],
+   "answer": "そ",
+   "explanation_id": "\"so\" ditulis そ dalam hiragana.",
+   "explanation_en": "\"so\" is written そ in hiragana.",
+   "distractorNotes": {
+    "さ": {
+     "id": "さ dibaca \"sa\".",
+     "en": "さ is read \"sa\"."
+    },
+    "と": {
+     "id": "と dibaca \"to\".",
+     "en": "と is read \"to\"."
+    },
+    "こ": {
+     "id": "こ dibaca \"ko\".",
+     "en": "こ is read \"ko\"."
+    }
+   },
+   "example": {
+    "jp": "そら",
+    "romaji": "sora",
+    "id": "langit",
+    "en": "sky"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:そ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q031",
+   "type": "kana_typed",
+   "prompt": "た",
+   "audioText": "た",
+   "answer": [
+    "ta"
+   ],
+   "explanation_id": "た dibaca \"ta\".",
+   "explanation_en": "た is read \"ta\".",
+   "example": {
+    "jp": "たまご",
+    "romaji": "tamago",
+    "id": "telur",
+    "en": "egg"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:た"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q032",
+   "type": "romaji_to_kana",
+   "prompt": "ta",
+   "options": [
+    "さ",
+    "や",
+    "な",
+    "た"
+   ],
+   "answer": "た",
+   "explanation_id": "\"ta\" ditulis た dalam hiragana.",
+   "explanation_en": "\"ta\" is written た in hiragana.",
+   "distractorNotes": {
+    "な": {
+     "id": "な dibaca \"na\". た (ta) diakhiri bentuk こ; な (na) diakhiri lingkaran.",
+     "en": "な is read \"na\". た (ta) ends with a こ shape; な (na) ends with a loop."
+    },
+    "さ": {
+     "id": "さ dibaca \"sa\".",
+     "en": "さ is read \"sa\"."
+    },
+    "や": {
+     "id": "や dibaca \"ya\".",
+     "en": "や is read \"ya\"."
+    }
+   },
+   "example": {
+    "jp": "たまご",
+    "romaji": "tamago",
+    "id": "telur",
+    "en": "egg"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:た"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q033",
+   "type": "kana_typed",
+   "prompt": "ち",
+   "audioText": "ち",
+   "answer": [
+    "chi",
+    "ti"
+   ],
+   "explanation_id": "ち dibaca \"chi\". Ejaan lain yang juga diterima: ti. Ditulis \"chi\", bunyinya seperti \"ci\" dalam bahasa Indonesia.",
+   "explanation_en": "ち is read \"chi\". Also accepted: ti. Written \"chi\", pronounced like \"chee\".",
+   "example": {
+    "jp": "ちず",
+    "romaji": "chizu",
+    "id": "peta",
+    "en": "map"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:ち"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q034",
+   "type": "listening",
+   "prompt": "ち",
+   "audioText": "ち",
+   "options": [
+    "し",
+    "ち",
+    "さ",
+    "き"
+   ],
+   "answer": "ち",
+   "explanation_id": "Yang diucapkan adalah ち (chi). Ditulis \"chi\", bunyinya seperti \"ci\" dalam bahasa Indonesia.",
+   "explanation_en": "The sound was ち (chi). Written \"chi\", pronounced like \"chee\".",
+   "distractorNotes": {
+    "し": {
+     "id": "し dibaca \"shi\".",
+     "en": "し is read \"shi\"."
+    },
+    "き": {
+     "id": "き dibaca \"ki\".",
+     "en": "き is read \"ki\"."
+    },
+    "さ": {
+     "id": "さ dibaca \"sa\". さ (sa) dan ち (chi) seperti bayangan cermin: perhatikan arah lengkung bawahnya.",
+     "en": "さ is read \"sa\". さ (sa) and ち (chi) are near mirror images: check which way the lower curve faces."
+    }
+   },
+   "example": {
+    "jp": "ちず",
+    "romaji": "chizu",
+    "id": "peta",
+    "en": "map"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:ち"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q035",
+   "type": "romaji_to_kana",
+   "prompt": "tsu",
+   "options": [
+    "ふ",
+    "し",
+    "つ",
+    "さ"
+   ],
+   "answer": "つ",
+   "explanation_id": "\"tsu\" ditulis つ dalam hiragana. Ditulis \"tsu\": bunyi \"ts\" seperti di akhir kata bahasa Inggris \"cats\".",
+   "explanation_en": "\"tsu\" is written つ in hiragana. Written \"tsu\": the \"ts\" sound at the end of \"cats\".",
+   "distractorNotes": {
+    "ふ": {
+     "id": "ふ dibaca \"fu\".",
+     "en": "ふ is read \"fu\"."
+    },
+    "さ": {
+     "id": "さ dibaca \"sa\".",
+     "en": "さ is read \"sa\"."
+    },
+    "し": {
+     "id": "し dibaca \"shi\". し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "し is read \"shi\". し (shi) goes down like a J; つ (tsu) curves horizontally."
+    }
+   },
+   "example": {
+    "jp": "つくえ",
+    "romaji": "tsukue",
+    "id": "meja",
+    "en": "desk"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:つ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q036",
+   "type": "kana_to_romaji",
+   "prompt": "つ",
+   "audioText": "つ",
+   "options": [
+    "sa",
+    "tsu",
+    "shi",
+    "ta"
+   ],
+   "answer": "tsu",
+   "explanation_id": "つ dibaca \"tsu\". Ditulis \"tsu\": bunyi \"ts\" seperti di akhir kata bahasa Inggris \"cats\".",
+   "explanation_en": "つ is read \"tsu\". Written \"tsu\": the \"ts\" sound at the end of \"cats\".",
+   "distractorNotes": {
+    "shi": {
+     "id": "\"shi\" adalah bacaan し. し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "\"shi\" is the reading of し. し (shi) goes down like a J; つ (tsu) curves horizontally."
+    },
+    "ta": {
+     "id": "\"ta\" adalah bacaan た.",
+     "en": "\"ta\" is the reading of た."
+    },
+    "sa": {
+     "id": "\"sa\" adalah bacaan さ.",
+     "en": "\"sa\" is the reading of さ."
+    }
+   },
+   "example": {
+    "jp": "つくえ",
+    "romaji": "tsukue",
+    "id": "meja",
+    "en": "desk"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:つ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q037",
+   "type": "kana_typed",
+   "prompt": "て",
+   "audioText": "て",
+   "answer": [
+    "te"
+   ],
+   "explanation_id": "て dibaca \"te\".",
+   "explanation_en": "て is read \"te\".",
+   "example": {
+    "jp": "て",
+    "romaji": "te",
+    "id": "tangan",
+    "en": "hand"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:て"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q038",
+   "type": "romaji_to_kana",
+   "prompt": "te",
+   "options": [
+    "て",
+    "ね",
+    "れ",
+    "と"
+   ],
+   "answer": "て",
+   "explanation_id": "\"te\" ditulis て dalam hiragana.",
+   "explanation_en": "\"te\" is written て in hiragana.",
+   "distractorNotes": {
+    "れ": {
+     "id": "れ dibaca \"re\".",
+     "en": "れ is read \"re\"."
+    },
+    "と": {
+     "id": "と dibaca \"to\".",
+     "en": "と is read \"to\"."
+    },
+    "ね": {
+     "id": "ね dibaca \"ne\".",
+     "en": "ね is read \"ne\"."
+    }
+   },
+   "example": {
+    "jp": "て",
+    "romaji": "te",
+    "id": "tangan",
+    "en": "hand"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:て"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q039",
+   "type": "kana_to_romaji",
+   "prompt": "と",
+   "audioText": "と",
+   "options": [
+    "to",
+    "ta",
+    "mo",
+    "so"
+   ],
+   "answer": "to",
+   "explanation_id": "と dibaca \"to\".",
+   "explanation_en": "と is read \"to\".",
+   "distractorNotes": {
+    "so": {
+     "id": "\"so\" adalah bacaan そ.",
+     "en": "\"so\" is the reading of そ."
+    },
+    "ta": {
+     "id": "\"ta\" adalah bacaan た.",
+     "en": "\"ta\" is the reading of た."
+    },
+    "mo": {
+     "id": "\"mo\" adalah bacaan も.",
+     "en": "\"mo\" is the reading of も."
+    }
+   },
+   "example": {
+    "jp": "とり",
+    "romaji": "tori",
+    "id": "burung",
+    "en": "bird"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:と"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q040",
+   "type": "romaji_to_kana",
+   "prompt": "to",
+   "options": [
+    "と",
+    "の",
+    "て",
+    "お"
+   ],
+   "answer": "と",
+   "explanation_id": "\"to\" ditulis と dalam hiragana.",
+   "explanation_en": "\"to\" is written と in hiragana.",
+   "distractorNotes": {
+    "の": {
+     "id": "の dibaca \"no\".",
+     "en": "の is read \"no\"."
+    },
+    "て": {
+     "id": "て dibaca \"te\".",
+     "en": "て is read \"te\"."
+    },
+    "お": {
+     "id": "お dibaca \"o\".",
+     "en": "お is read \"o\"."
+    }
+   },
+   "example": {
+    "jp": "とり",
+    "romaji": "tori",
+    "id": "burung",
+    "en": "bird"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:と"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q041",
+   "type": "kana_to_romaji",
+   "prompt": "な",
+   "audioText": "な",
+   "options": [
+    "ma",
+    "ta",
+    "na",
+    "ka"
+   ],
+   "answer": "na",
+   "explanation_id": "な dibaca \"na\".",
+   "explanation_en": "な is read \"na\".",
+   "distractorNotes": {
+    "ta": {
+     "id": "\"ta\" adalah bacaan た. た (ta) diakhiri bentuk こ; な (na) diakhiri lingkaran.",
+     "en": "\"ta\" is the reading of た. た (ta) ends with a こ shape; な (na) ends with a loop."
+    },
+    "ma": {
+     "id": "\"ma\" adalah bacaan ま.",
+     "en": "\"ma\" is the reading of ま."
+    },
+    "ka": {
+     "id": "\"ka\" adalah bacaan か.",
+     "en": "\"ka\" is the reading of か."
+    }
+   },
+   "example": {
+    "jp": "なつ",
+    "romaji": "natsu",
+    "id": "musim panas",
+    "en": "summer"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:n",
+    "char:な"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q042",
+   "type": "romaji_to_kana",
+   "prompt": "na",
+   "options": [
+    "あ",
+    "ね",
+    "た",
+    "な"
+   ],
+   "answer": "な",
+   "explanation_id": "\"na\" ditulis な dalam hiragana.",
+   "explanation_en": "\"na\" is written な in hiragana.",
+   "distractorNotes": {
+    "あ": {
+     "id": "あ dibaca \"a\".",
+     "en": "あ is read \"a\"."
+    },
+    "た": {
+     "id": "た dibaca \"ta\". た (ta) diakhiri bentuk こ; な (na) diakhiri lingkaran.",
+     "en": "た is read \"ta\". た (ta) ends with a こ shape; な (na) ends with a loop."
+    },
+    "ね": {
+     "id": "ね dibaca \"ne\".",
+     "en": "ね is read \"ne\"."
+    }
+   },
+   "example": {
+    "jp": "なつ",
+    "romaji": "natsu",
+    "id": "musim panas",
+    "en": "summer"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:n",
+    "char:な"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q043",
+   "type": "kana_typed",
+   "prompt": "に",
+   "audioText": "に",
+   "answer": [
+    "ni"
+   ],
+   "explanation_id": "に dibaca \"ni\".",
+   "explanation_en": "に is read \"ni\".",
+   "example": {
+    "jp": "にく",
+    "romaji": "niku",
+    "id": "daging",
+    "en": "meat"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:n",
+    "char:に"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q044",
+   "type": "romaji_to_kana",
+   "prompt": "ni",
+   "options": [
+    "き",
+    "ぬ",
+    "ひ",
+    "に"
+   ],
+   "answer": "に",
+   "explanation_id": "\"ni\" ditulis に dalam hiragana.",
+   "explanation_en": "\"ni\" is written に in hiragana.",
+   "distractorNotes": {
+    "ひ": {
+     "id": "ひ dibaca \"hi\".",
+     "en": "ひ is read \"hi\"."
+    },
+    "ぬ": {
+     "id": "ぬ dibaca \"nu\".",
+     "en": "ぬ is read \"nu\"."
+    },
+    "き": {
+     "id": "き dibaca \"ki\".",
+     "en": "き is read \"ki\"."
+    }
+   },
+   "example": {
+    "jp": "にく",
+    "romaji": "niku",
+    "id": "daging",
+    "en": "meat"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:n",
+    "char:に"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q045",
+   "type": "romaji_to_kana",
+   "prompt": "nu",
+   "options": [
+    "の",
+    "ぬ",
+    "め",
+    "む"
+   ],
+   "answer": "ぬ",
+   "explanation_id": "\"nu\" ditulis ぬ dalam hiragana.",
+   "explanation_en": "\"nu\" is written ぬ in hiragana.",
+   "distractorNotes": {
+    "め": {
+     "id": "め dibaca \"me\". ぬ (nu) diakhiri lingkaran kecil; め (me) tidak.",
+     "en": "め is read \"me\". ぬ (nu) ends with a small loop; め (me) does not."
+    },
+    "む": {
+     "id": "む dibaca \"mu\".",
+     "en": "む is read \"mu\"."
+    },
+    "の": {
+     "id": "の dibaca \"no\".",
+     "en": "の is read \"no\"."
+    }
+   },
+   "example": {
+    "jp": "いぬ",
+    "romaji": "inu",
+    "id": "anjing",
+    "en": "dog"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:n",
+    "char:ぬ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q046",
+   "type": "listening",
+   "prompt": "ぬ",
+   "audioText": "ぬ",
+   "options": [
+    "ゆ",
+    "る",
+    "ふ",
+    "ぬ"
+   ],
+   "answer": "ぬ",
+   "explanation_id": "Yang diucapkan adalah ぬ (nu).",
+   "explanation_en": "The sound was ぬ (nu).",
+   "distractorNotes": {
+    "ゆ": {
+     "id": "ゆ dibaca \"yu\".",
+     "en": "ゆ is read \"yu\"."
+    },
+    "ふ": {
+     "id": "ふ dibaca \"fu\".",
+     "en": "ふ is read \"fu\"."
+    },
+    "る": {
+     "id": "る dibaca \"ru\".",
+     "en": "る is read \"ru\"."
+    }
+   },
+   "example": {
+    "jp": "いぬ",
+    "romaji": "inu",
+    "id": "anjing",
+    "en": "dog"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:n",
+    "char:ぬ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q047",
+   "type": "romaji_to_kana",
+   "prompt": "ne",
+   "options": [
+    "の",
+    "え",
+    "れ",
+    "ね"
+   ],
+   "answer": "ね",
+   "explanation_id": "\"ne\" ditulis ね dalam hiragana.",
+   "explanation_en": "\"ne\" is written ね in hiragana.",
+   "distractorNotes": {
+    "れ": {
+     "id": "れ dibaca \"re\". Ujungnya berbeda: ね (ne) diakhiri lingkaran, れ (re) diakhiri tendangan ke kanan, わ (wa) diakhiri lengkung membulat.",
+     "en": "れ is read \"re\". Look at the ending: ね (ne) ends in a loop, れ (re) kicks out to the right, わ (wa) ends in a rounded curve."
+    },
+    "え": {
+     "id": "え dibaca \"e\".",
+     "en": "え is read \"e\"."
+    },
+    "の": {
+     "id": "の dibaca \"no\".",
+     "en": "の is read \"no\"."
+    }
+   },
+   "example": {
+    "jp": "ねこ",
+    "romaji": "neko",
+    "id": "kucing",
+    "en": "cat"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:n",
+    "char:ね"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q048",
+   "type": "listening",
+   "prompt": "ね",
+   "audioText": "ね",
+   "options": [
+    "わ",
+    "け",
+    "ね",
+    "て"
+   ],
+   "answer": "ね",
+   "explanation_id": "Yang diucapkan adalah ね (ne).",
+   "explanation_en": "The sound was ね (ne).",
+   "distractorNotes": {
+    "け": {
+     "id": "け dibaca \"ke\".",
+     "en": "け is read \"ke\"."
+    },
+    "わ": {
+     "id": "わ dibaca \"wa\". Ujungnya berbeda: ね (ne) diakhiri lingkaran, れ (re) diakhiri tendangan ke kanan, わ (wa) diakhiri lengkung membulat.",
+     "en": "わ is read \"wa\". Look at the ending: ね (ne) ends in a loop, れ (re) kicks out to the right, わ (wa) ends in a rounded curve."
+    },
+    "て": {
+     "id": "て dibaca \"te\".",
+     "en": "て is read \"te\"."
+    }
+   },
+   "example": {
+    "jp": "ねこ",
+    "romaji": "neko",
+    "id": "kucing",
+    "en": "cat"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:n",
+    "char:ね"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q049",
+   "type": "kana_to_romaji",
+   "prompt": "の",
+   "audioText": "の",
+   "options": [
+    "ro",
+    "n",
+    "ho",
+    "no"
+   ],
+   "answer": "no",
+   "explanation_id": "の dibaca \"no\".",
+   "explanation_en": "の is read \"no\".",
+   "distractorNotes": {
+    "n": {
+     "id": "\"n\" adalah bacaan ん.",
+     "en": "\"n\" is the reading of ん."
+    },
+    "ho": {
+     "id": "\"ho\" adalah bacaan ほ.",
+     "en": "\"ho\" is the reading of ほ."
+    },
+    "ro": {
+     "id": "\"ro\" adalah bacaan ろ.",
+     "en": "\"ro\" is the reading of ろ."
+    }
+   },
+   "example": {
+    "jp": "のみもの",
+    "romaji": "nomimono",
+    "id": "minuman",
+    "en": "drink"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:n",
+    "char:の"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q050",
+   "type": "romaji_to_kana",
+   "prompt": "no",
+   "options": [
+    "お",
+    "ぬ",
+    "の",
+    "な"
+   ],
+   "answer": "の",
+   "explanation_id": "\"no\" ditulis の dalam hiragana.",
+   "explanation_en": "\"no\" is written の in hiragana.",
+   "distractorNotes": {
+    "お": {
+     "id": "お dibaca \"o\".",
+     "en": "お is read \"o\"."
+    },
+    "な": {
+     "id": "な dibaca \"na\".",
+     "en": "な is read \"na\"."
+    },
+    "ぬ": {
+     "id": "ぬ dibaca \"nu\".",
+     "en": "ぬ is read \"nu\"."
+    }
+   },
+   "example": {
+    "jp": "のみもの",
+    "romaji": "nomimono",
+    "id": "minuman",
+    "en": "drink"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:n",
+    "char:の"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q051",
+   "type": "kana_typed",
+   "prompt": "は",
+   "audioText": "は",
+   "answer": [
+    "ha"
+   ],
+   "explanation_id": "は dibaca \"ha\". Biasanya dibaca \"ha\", tetapi sebagai partikel topik dibaca \"wa\".",
+   "explanation_en": "は is read \"ha\". Normally \"ha\", but read \"wa\" when used as the topic particle.",
+   "example": {
+    "jp": "はな",
+    "romaji": "hana",
+    "id": "bunga",
+    "en": "flower"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:h",
+    "char:は"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q052",
+   "type": "kana_to_romaji",
+   "prompt": "は",
+   "audioText": "は",
+   "options": [
+    "ha",
+    "ke",
+    "ya",
+    "ta"
+   ],
+   "answer": "ha",
+   "explanation_id": "は dibaca \"ha\". Biasanya dibaca \"ha\", tetapi sebagai partikel topik dibaca \"wa\".",
+   "explanation_en": "は is read \"ha\". Normally \"ha\", but read \"wa\" when used as the topic particle.",
+   "distractorNotes": {
+    "ta": {
+     "id": "\"ta\" adalah bacaan た.",
+     "en": "\"ta\" is the reading of た."
+    },
+    "ke": {
+     "id": "\"ke\" adalah bacaan け. は (ha) diakhiri lingkaran di bawah; け (ke) tidak.",
+     "en": "\"ke\" is the reading of け. は (ha) ends with a loop at the bottom; け (ke) does not."
+    },
+    "ya": {
+     "id": "\"ya\" adalah bacaan や.",
+     "en": "\"ya\" is the reading of や."
+    }
+   },
+   "example": {
+    "jp": "はな",
+    "romaji": "hana",
+    "id": "bunga",
+    "en": "flower"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:h",
+    "char:は"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q053",
+   "type": "romaji_to_kana",
+   "prompt": "hi",
+   "options": [
+    "に",
+    "り",
+    "ひ",
+    "へ"
+   ],
+   "answer": "ひ",
+   "explanation_id": "\"hi\" ditulis ひ dalam hiragana.",
+   "explanation_en": "\"hi\" is written ひ in hiragana.",
+   "distractorNotes": {
+    "へ": {
+     "id": "へ dibaca \"he\".",
+     "en": "へ is read \"he\"."
+    },
+    "に": {
+     "id": "に dibaca \"ni\".",
+     "en": "に is read \"ni\"."
+    },
+    "り": {
+     "id": "り dibaca \"ri\".",
+     "en": "り is read \"ri\"."
+    }
+   },
+   "example": {
+    "jp": "ひと",
+    "romaji": "hito",
+    "id": "orang",
+    "en": "person"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:h",
+    "char:ひ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q054",
+   "type": "kana_to_romaji",
+   "prompt": "ひ",
+   "audioText": "ひ",
+   "options": [
+    "ki",
+    "chi",
+    "he",
+    "hi"
+   ],
+   "answer": "hi",
+   "explanation_id": "ひ dibaca \"hi\".",
+   "explanation_en": "ひ is read \"hi\".",
+   "distractorNotes": {
+    "chi": {
+     "id": "\"chi\" adalah bacaan ち.",
+     "en": "\"chi\" is the reading of ち."
+    },
+    "he": {
+     "id": "\"he\" adalah bacaan へ.",
+     "en": "\"he\" is the reading of へ."
+    },
+    "ki": {
+     "id": "\"ki\" adalah bacaan き.",
+     "en": "\"ki\" is the reading of き."
+    }
+   },
+   "example": {
+    "jp": "ひと",
+    "romaji": "hito",
+    "id": "orang",
+    "en": "person"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:h",
+    "char:ひ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q055",
+   "type": "listening",
+   "prompt": "ふ",
+   "audioText": "ふ",
+   "options": [
+    "ふ",
+    "ゆ",
+    "く",
+    "ぬ"
+   ],
+   "answer": "ふ",
+   "explanation_id": "Yang diucapkan adalah ふ (fu). Ditulis \"fu\": bibir tidak bersentuhan, bunyinya di antara \"f\" dan \"h\".",
+   "explanation_en": "The sound was ふ (fu). Written \"fu\": the lips do not touch, a sound between \"f\" and \"h\".",
+   "distractorNotes": {
+    "く": {
+     "id": "く dibaca \"ku\".",
+     "en": "く is read \"ku\"."
+    },
+    "ぬ": {
+     "id": "ぬ dibaca \"nu\".",
+     "en": "ぬ is read \"nu\"."
+    },
+    "ゆ": {
+     "id": "ゆ dibaca \"yu\".",
+     "en": "ゆ is read \"yu\"."
+    }
+   },
+   "example": {
+    "jp": "ふね",
+    "romaji": "fune",
+    "id": "kapal",
+    "en": "ship"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:h",
+    "char:ふ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q056",
+   "type": "kana_typed",
+   "prompt": "ふ",
+   "audioText": "ふ",
+   "answer": [
+    "fu",
+    "hu"
+   ],
+   "explanation_id": "ふ dibaca \"fu\". Ejaan lain yang juga diterima: hu. Ditulis \"fu\": bibir tidak bersentuhan, bunyinya di antara \"f\" dan \"h\".",
+   "explanation_en": "ふ is read \"fu\". Also accepted: hu. Written \"fu\": the lips do not touch, a sound between \"f\" and \"h\".",
+   "example": {
+    "jp": "ふね",
+    "romaji": "fune",
+    "id": "kapal",
+    "en": "ship"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:h",
+    "char:ふ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q057",
+   "type": "kana_to_romaji",
+   "prompt": "へ",
+   "audioText": "へ",
+   "options": [
+    "re",
+    "ke",
+    "e",
+    "he"
+   ],
+   "answer": "he",
+   "explanation_id": "へ dibaca \"he\". Biasanya dibaca \"he\", tetapi sebagai partikel arah dibaca \"e\".",
+   "explanation_en": "へ is read \"he\". Normally \"he\", but read \"e\" when used as the direction particle.",
+   "distractorNotes": {
+    "re": {
+     "id": "\"re\" adalah bacaan れ.",
+     "en": "\"re\" is the reading of れ."
+    },
+    "ke": {
+     "id": "\"ke\" adalah bacaan け.",
+     "en": "\"ke\" is the reading of け."
+    },
+    "e": {
+     "id": "\"e\" adalah bacaan え.",
+     "en": "\"e\" is the reading of え."
+    }
+   },
+   "example": {
+    "jp": "へや",
+    "romaji": "heya",
+    "id": "kamar",
+    "en": "room"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:h",
+    "char:へ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q058",
+   "type": "listening",
+   "prompt": "へ",
+   "audioText": "へ",
+   "options": [
+    "れ",
+    "ひ",
+    "へ",
+    "て"
+   ],
+   "answer": "へ",
+   "explanation_id": "Yang diucapkan adalah へ (he). Biasanya dibaca \"he\", tetapi sebagai partikel arah dibaca \"e\".",
+   "explanation_en": "The sound was へ (he). Normally \"he\", but read \"e\" when used as the direction particle.",
+   "distractorNotes": {
+    "て": {
+     "id": "て dibaca \"te\".",
+     "en": "て is read \"te\"."
+    },
+    "れ": {
+     "id": "れ dibaca \"re\".",
+     "en": "れ is read \"re\"."
+    },
+    "ひ": {
+     "id": "ひ dibaca \"hi\".",
+     "en": "ひ is read \"hi\"."
+    }
+   },
+   "example": {
+    "jp": "へや",
+    "romaji": "heya",
+    "id": "kamar",
+    "en": "room"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:h",
+    "char:へ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q059",
+   "type": "romaji_to_kana",
+   "prompt": "ho",
+   "options": [
+    "ひ",
+    "よ",
+    "ほ",
+    "そ"
+   ],
+   "answer": "ほ",
+   "explanation_id": "\"ho\" ditulis ほ dalam hiragana.",
+   "explanation_en": "\"ho\" is written ほ in hiragana.",
+   "distractorNotes": {
+    "よ": {
+     "id": "よ dibaca \"yo\".",
+     "en": "よ is read \"yo\"."
+    },
+    "そ": {
+     "id": "そ dibaca \"so\".",
+     "en": "そ is read \"so\"."
+    },
+    "ひ": {
+     "id": "ひ dibaca \"hi\".",
+     "en": "ひ is read \"hi\"."
+    }
+   },
+   "example": {
+    "jp": "ほし",
+    "romaji": "hoshi",
+    "id": "bintang",
+    "en": "star"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:h",
+    "char:ほ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q060",
+   "type": "kana_to_romaji",
+   "prompt": "ほ",
+   "audioText": "ほ",
+   "options": [
+    "ha",
+    "hi",
+    "ho",
+    "o"
+   ],
+   "answer": "ho",
+   "explanation_id": "ほ dibaca \"ho\".",
+   "explanation_en": "ほ is read \"ho\".",
+   "distractorNotes": {
+    "o": {
+     "id": "\"o\" adalah bacaan お.",
+     "en": "\"o\" is the reading of お."
+    },
+    "hi": {
+     "id": "\"hi\" adalah bacaan ひ.",
+     "en": "\"hi\" is the reading of ひ."
+    },
+    "ha": {
+     "id": "\"ha\" adalah bacaan は. ほ (ho) punya dua garis mendatar di kanan; は (ha) hanya satu.",
+     "en": "\"ha\" is the reading of は. ほ (ho) has two horizontal lines on the right; は (ha) has one."
+    }
+   },
+   "example": {
+    "jp": "ほし",
+    "romaji": "hoshi",
+    "id": "bintang",
+    "en": "star"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:h",
+    "char:ほ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q061",
+   "type": "kana_to_romaji",
+   "prompt": "ま",
+   "audioText": "ま",
+   "options": [
+    "a",
+    "wa",
+    "ma",
+    "mu"
+   ],
+   "answer": "ma",
+   "explanation_id": "ま dibaca \"ma\".",
+   "explanation_en": "ま is read \"ma\".",
+   "distractorNotes": {
+    "mu": {
+     "id": "\"mu\" adalah bacaan む.",
+     "en": "\"mu\" is the reading of む."
+    },
+    "wa": {
+     "id": "\"wa\" adalah bacaan わ.",
+     "en": "\"wa\" is the reading of わ."
+    },
+    "a": {
+     "id": "\"a\" adalah bacaan あ.",
+     "en": "\"a\" is the reading of あ."
+    }
+   },
+   "example": {
+    "jp": "まど",
+    "romaji": "mado",
+    "id": "jendela",
+    "en": "window"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:m",
+    "char:ま"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q062",
+   "type": "listening",
+   "prompt": "ま",
+   "audioText": "ま",
+   "options": [
+    "も",
+    "わ",
+    "む",
+    "ま"
+   ],
+   "answer": "ま",
+   "explanation_id": "Yang diucapkan adalah ま (ma).",
+   "explanation_en": "The sound was ま (ma).",
+   "distractorNotes": {
+    "む": {
+     "id": "む dibaca \"mu\".",
+     "en": "む is read \"mu\"."
+    },
+    "わ": {
+     "id": "わ dibaca \"wa\".",
+     "en": "わ is read \"wa\"."
+    },
+    "も": {
+     "id": "も dibaca \"mo\". Garis tegak ま (ma) menembus ke atas dan diakhiri lingkaran; garis tegak も (mo) tidak menembus ke atas dan diakhiri lengkung terbuka.",
+     "en": "も is read \"mo\". The vertical line of ま (ma) sticks out at the top and ends in a loop; in も (mo) it does not stick out and ends in an open hook."
+    }
+   },
+   "example": {
+    "jp": "まど",
+    "romaji": "mado",
+    "id": "jendela",
+    "en": "window"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:m",
+    "char:ま"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q063",
+   "type": "kana_typed",
+   "prompt": "み",
+   "audioText": "み",
+   "answer": [
+    "mi"
+   ],
+   "explanation_id": "み dibaca \"mi\".",
+   "explanation_en": "み is read \"mi\".",
+   "example": {
+    "jp": "みみ",
+    "romaji": "mimi",
+    "id": "telinga",
+    "en": "ear"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:m",
+    "char:み"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q064",
+   "type": "kana_to_romaji",
+   "prompt": "み",
+   "audioText": "み",
+   "options": [
+    "i",
+    "hi",
+    "me",
+    "mi"
+   ],
+   "answer": "mi",
+   "explanation_id": "み dibaca \"mi\".",
+   "explanation_en": "み is read \"mi\".",
+   "distractorNotes": {
+    "hi": {
+     "id": "\"hi\" adalah bacaan ひ.",
+     "en": "\"hi\" is the reading of ひ."
+    },
+    "i": {
+     "id": "\"i\" adalah bacaan い.",
+     "en": "\"i\" is the reading of い."
+    },
+    "me": {
+     "id": "\"me\" adalah bacaan め.",
+     "en": "\"me\" is the reading of め."
+    }
+   },
+   "example": {
+    "jp": "みみ",
+    "romaji": "mimi",
+    "id": "telinga",
+    "en": "ear"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:m",
+    "char:み"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q065",
+   "type": "kana_to_romaji",
+   "prompt": "む",
+   "audioText": "む",
+   "options": [
+    "mu",
+    "u",
+    "nu",
+    "ku"
+   ],
+   "answer": "mu",
+   "explanation_id": "む dibaca \"mu\".",
+   "explanation_en": "む is read \"mu\".",
+   "distractorNotes": {
+    "ku": {
+     "id": "\"ku\" adalah bacaan く.",
+     "en": "\"ku\" is the reading of く."
+    },
+    "nu": {
+     "id": "\"nu\" adalah bacaan ぬ.",
+     "en": "\"nu\" is the reading of ぬ."
+    },
+    "u": {
+     "id": "\"u\" adalah bacaan う.",
+     "en": "\"u\" is the reading of う."
+    }
+   },
+   "example": {
+    "jp": "むし",
+    "romaji": "mushi",
+    "id": "serangga",
+    "en": "insect"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:m",
+    "char:む"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q066",
+   "type": "kana_typed",
+   "prompt": "む",
+   "audioText": "む",
+   "answer": [
+    "mu"
+   ],
+   "explanation_id": "む dibaca \"mu\".",
+   "explanation_en": "む is read \"mu\".",
+   "example": {
+    "jp": "むし",
+    "romaji": "mushi",
+    "id": "serangga",
+    "en": "insect"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:m",
+    "char:む"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q067",
+   "type": "kana_typed",
+   "prompt": "め",
+   "audioText": "め",
+   "answer": [
+    "me"
+   ],
+   "explanation_id": "め dibaca \"me\".",
+   "explanation_en": "め is read \"me\".",
+   "example": {
+    "jp": "め",
+    "romaji": "me",
+    "id": "mata",
+    "en": "eye"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:m",
+    "char:め"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q068",
+   "type": "kana_to_romaji",
+   "prompt": "め",
+   "audioText": "め",
+   "options": [
+    "e",
+    "me",
+    "ne",
+    "re"
+   ],
+   "answer": "me",
+   "explanation_id": "め dibaca \"me\".",
+   "explanation_en": "め is read \"me\".",
+   "distractorNotes": {
+    "e": {
+     "id": "\"e\" adalah bacaan え.",
+     "en": "\"e\" is the reading of え."
+    },
+    "ne": {
+     "id": "\"ne\" adalah bacaan ね.",
+     "en": "\"ne\" is the reading of ね."
+    },
+    "re": {
+     "id": "\"re\" adalah bacaan れ.",
+     "en": "\"re\" is the reading of れ."
+    }
+   },
+   "example": {
+    "jp": "め",
+    "romaji": "me",
+    "id": "mata",
+    "en": "eye"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:m",
+    "char:め"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q069",
+   "type": "kana_to_romaji",
+   "prompt": "も",
+   "audioText": "も",
+   "options": [
+    "to",
+    "me",
+    "mi",
+    "mo"
+   ],
+   "answer": "mo",
+   "explanation_id": "も dibaca \"mo\".",
+   "explanation_en": "も is read \"mo\".",
+   "distractorNotes": {
+    "me": {
+     "id": "\"me\" adalah bacaan め.",
+     "en": "\"me\" is the reading of め."
+    },
+    "to": {
+     "id": "\"to\" adalah bacaan と.",
+     "en": "\"to\" is the reading of と."
+    },
+    "mi": {
+     "id": "\"mi\" adalah bacaan み.",
+     "en": "\"mi\" is the reading of み."
+    }
+   },
+   "example": {
+    "jp": "もり",
+    "romaji": "mori",
+    "id": "hutan",
+    "en": "forest"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:m",
+    "char:も"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q070",
+   "type": "romaji_to_kana",
+   "prompt": "mo",
+   "options": [
+    "む",
+    "ほ",
+    "も",
+    "と"
+   ],
+   "answer": "も",
+   "explanation_id": "\"mo\" ditulis も dalam hiragana.",
+   "explanation_en": "\"mo\" is written も in hiragana.",
+   "distractorNotes": {
+    "ほ": {
+     "id": "ほ dibaca \"ho\".",
+     "en": "ほ is read \"ho\"."
+    },
+    "む": {
+     "id": "む dibaca \"mu\".",
+     "en": "む is read \"mu\"."
+    },
+    "と": {
+     "id": "と dibaca \"to\".",
+     "en": "と is read \"to\"."
+    }
+   },
+   "example": {
+    "jp": "もり",
+    "romaji": "mori",
+    "id": "hutan",
+    "en": "forest"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:m",
+    "char:も"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q071",
+   "type": "kana_to_romaji",
+   "prompt": "や",
+   "audioText": "や",
+   "options": [
+    "ta",
+    "ya",
+    "ra",
+    "a"
+   ],
+   "answer": "ya",
+   "explanation_id": "や dibaca \"ya\".",
+   "explanation_en": "や is read \"ya\".",
+   "distractorNotes": {
+    "a": {
+     "id": "\"a\" adalah bacaan あ.",
+     "en": "\"a\" is the reading of あ."
+    },
+    "ta": {
+     "id": "\"ta\" adalah bacaan た.",
+     "en": "\"ta\" is the reading of た."
+    },
+    "ra": {
+     "id": "\"ra\" adalah bacaan ら.",
+     "en": "\"ra\" is the reading of ら."
+    }
+   },
+   "example": {
+    "jp": "やま",
+    "romaji": "yama",
+    "id": "gunung",
+    "en": "mountain"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:y",
+    "char:や"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q072",
+   "type": "kana_typed",
+   "prompt": "や",
+   "audioText": "や",
+   "answer": [
+    "ya"
+   ],
+   "explanation_id": "や dibaca \"ya\".",
+   "explanation_en": "や is read \"ya\".",
+   "example": {
+    "jp": "やま",
+    "romaji": "yama",
+    "id": "gunung",
+    "en": "mountain"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:y",
+    "char:や"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q073",
+   "type": "kana_typed",
+   "prompt": "ゆ",
+   "audioText": "ゆ",
+   "answer": [
+    "yu"
+   ],
+   "explanation_id": "ゆ dibaca \"yu\".",
+   "explanation_en": "ゆ is read \"yu\".",
+   "example": {
+    "jp": "ゆき",
+    "romaji": "yuki",
+    "id": "salju",
+    "en": "snow"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:y",
+    "char:ゆ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q074",
+   "type": "romaji_to_kana",
+   "prompt": "yu",
+   "options": [
+    "ぬ",
+    "く",
+    "ゆ",
+    "や"
+   ],
+   "answer": "ゆ",
+   "explanation_id": "\"yu\" ditulis ゆ dalam hiragana.",
+   "explanation_en": "\"yu\" is written ゆ in hiragana.",
+   "distractorNotes": {
+    "ぬ": {
+     "id": "ぬ dibaca \"nu\".",
+     "en": "ぬ is read \"nu\"."
+    },
+    "く": {
+     "id": "く dibaca \"ku\".",
+     "en": "く is read \"ku\"."
+    },
+    "や": {
+     "id": "や dibaca \"ya\".",
+     "en": "や is read \"ya\"."
+    }
+   },
+   "example": {
+    "jp": "ゆき",
+    "romaji": "yuki",
+    "id": "salju",
+    "en": "snow"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:y",
+    "char:ゆ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q075",
+   "type": "kana_to_romaji",
+   "prompt": "よ",
+   "audioText": "よ",
+   "options": [
+    "ro",
+    "yo",
+    "so",
+    "ya"
+   ],
+   "answer": "yo",
+   "explanation_id": "よ dibaca \"yo\".",
+   "explanation_en": "よ is read \"yo\".",
+   "distractorNotes": {
+    "so": {
+     "id": "\"so\" adalah bacaan そ.",
+     "en": "\"so\" is the reading of そ."
+    },
+    "ro": {
+     "id": "\"ro\" adalah bacaan ろ.",
+     "en": "\"ro\" is the reading of ろ."
+    },
+    "ya": {
+     "id": "\"ya\" adalah bacaan や.",
+     "en": "\"ya\" is the reading of や."
+    }
+   },
+   "example": {
+    "jp": "よる",
+    "romaji": "yoru",
+    "id": "malam",
+    "en": "night"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:y",
+    "char:よ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q076",
+   "type": "romaji_to_kana",
+   "prompt": "yo",
+   "options": [
+    "の",
+    "こ",
+    "よ",
+    "そ"
+   ],
+   "answer": "よ",
+   "explanation_id": "\"yo\" ditulis よ dalam hiragana.",
+   "explanation_en": "\"yo\" is written よ in hiragana.",
+   "distractorNotes": {
+    "の": {
+     "id": "の dibaca \"no\".",
+     "en": "の is read \"no\"."
+    },
+    "こ": {
+     "id": "こ dibaca \"ko\".",
+     "en": "こ is read \"ko\"."
+    },
+    "そ": {
+     "id": "そ dibaca \"so\".",
+     "en": "そ is read \"so\"."
+    }
+   },
+   "example": {
+    "jp": "よる",
+    "romaji": "yoru",
+    "id": "malam",
+    "en": "night"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:y",
+    "char:よ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q077",
+   "type": "kana_typed",
+   "prompt": "ら",
+   "audioText": "ら",
+   "answer": [
+    "ra"
+   ],
+   "explanation_id": "ら dibaca \"ra\". Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "ら is read \"ra\". The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "example": {
+    "jp": "らいねん",
+    "romaji": "rainen",
+    "id": "tahun depan",
+    "en": "next year"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:r",
+    "char:ら"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q078",
+   "type": "kana_to_romaji",
+   "prompt": "ら",
+   "audioText": "ら",
+   "options": [
+    "sa",
+    "a",
+    "ra",
+    "ru"
+   ],
+   "answer": "ra",
+   "explanation_id": "ら dibaca \"ra\". Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "ら is read \"ra\". The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "distractorNotes": {
+    "sa": {
+     "id": "\"sa\" adalah bacaan さ.",
+     "en": "\"sa\" is the reading of さ."
+    },
+    "ru": {
+     "id": "\"ru\" adalah bacaan る.",
+     "en": "\"ru\" is the reading of る."
+    },
+    "a": {
+     "id": "\"a\" adalah bacaan あ.",
+     "en": "\"a\" is the reading of あ."
+    }
+   },
+   "example": {
+    "jp": "らいねん",
+    "romaji": "rainen",
+    "id": "tahun depan",
+    "en": "next year"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:r",
+    "char:ら"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q079",
+   "type": "romaji_to_kana",
+   "prompt": "ri",
+   "options": [
+    "り",
+    "き",
+    "に",
+    "い"
+   ],
+   "answer": "り",
+   "explanation_id": "\"ri\" ditulis り dalam hiragana. Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "\"ri\" is written り in hiragana. The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "distractorNotes": {
+    "き": {
+     "id": "き dibaca \"ki\".",
+     "en": "き is read \"ki\"."
+    },
+    "い": {
+     "id": "い dibaca \"i\". Pada り (ri) garis kanan jauh lebih panjang; pada い (i) kedua garis hampir sama pendek.",
+     "en": "い is read \"i\". In り (ri) the right stroke is much longer; in い (i) both strokes are short."
+    },
+    "に": {
+     "id": "に dibaca \"ni\".",
+     "en": "に is read \"ni\"."
+    }
+   },
+   "example": {
+    "jp": "りんご",
+    "romaji": "ringo",
+    "id": "apel",
+    "en": "apple"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:r",
+    "char:り"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q080",
+   "type": "kana_typed",
+   "prompt": "り",
+   "audioText": "り",
+   "answer": [
+    "ri"
+   ],
+   "explanation_id": "り dibaca \"ri\". Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "り is read \"ri\". The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "example": {
+    "jp": "りんご",
+    "romaji": "ringo",
+    "id": "apel",
+    "en": "apple"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:r",
+    "char:り"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q081",
+   "type": "listening",
+   "prompt": "る",
+   "audioText": "る",
+   "options": [
+    "る",
+    "れ",
+    "ろ",
+    "む"
+   ],
+   "answer": "る",
+   "explanation_id": "Yang diucapkan adalah る (ru). Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "The sound was る (ru). The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "distractorNotes": {
+    "ろ": {
+     "id": "ろ dibaca \"ro\". る (ru) punya lingkaran di bawah; ろ (ro) tidak.",
+     "en": "ろ is read \"ro\". る (ru) has a loop at the bottom; ろ (ro) does not."
+    },
+    "れ": {
+     "id": "れ dibaca \"re\".",
+     "en": "れ is read \"re\"."
+    },
+    "む": {
+     "id": "む dibaca \"mu\".",
+     "en": "む is read \"mu\"."
+    }
+   },
+   "example": {
+    "jp": "はる",
+    "romaji": "haru",
+    "id": "musim semi",
+    "en": "spring"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:r",
+    "char:る"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q082",
+   "type": "kana_typed",
+   "prompt": "る",
+   "audioText": "る",
+   "answer": [
+    "ru"
+   ],
+   "explanation_id": "る dibaca \"ru\". Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "る is read \"ru\". The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "example": {
+    "jp": "はる",
+    "romaji": "haru",
+    "id": "musim semi",
+    "en": "spring"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:r",
+    "char:る"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q083",
+   "type": "kana_to_romaji",
+   "prompt": "れ",
+   "audioText": "れ",
+   "options": [
+    "ri",
+    "ne",
+    "re",
+    "he"
+   ],
+   "answer": "re",
+   "explanation_id": "れ dibaca \"re\". Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "れ is read \"re\". The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "distractorNotes": {
+    "he": {
+     "id": "\"he\" adalah bacaan へ.",
+     "en": "\"he\" is the reading of へ."
+    },
+    "ri": {
+     "id": "\"ri\" adalah bacaan り.",
+     "en": "\"ri\" is the reading of り."
+    },
+    "ne": {
+     "id": "\"ne\" adalah bacaan ね. Ujungnya berbeda: ね (ne) diakhiri lingkaran, れ (re) diakhiri tendangan ke kanan, わ (wa) diakhiri lengkung membulat.",
+     "en": "\"ne\" is the reading of ね. Look at the ending: ね (ne) ends in a loop, れ (re) kicks out to the right, わ (wa) ends in a rounded curve."
+    }
+   },
+   "example": {
+    "jp": "れきし",
+    "romaji": "rekishi",
+    "id": "sejarah",
+    "en": "history"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:r",
+    "char:れ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q084",
+   "type": "romaji_to_kana",
+   "prompt": "re",
+   "options": [
+    "り",
+    "れ",
+    "ね",
+    "て"
+   ],
+   "answer": "れ",
+   "explanation_id": "\"re\" ditulis れ dalam hiragana. Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "\"re\" is written れ in hiragana. The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "distractorNotes": {
+    "り": {
+     "id": "り dibaca \"ri\".",
+     "en": "り is read \"ri\"."
+    },
+    "て": {
+     "id": "て dibaca \"te\".",
+     "en": "て is read \"te\"."
+    },
+    "ね": {
+     "id": "ね dibaca \"ne\". Ujungnya berbeda: ね (ne) diakhiri lingkaran, れ (re) diakhiri tendangan ke kanan, わ (wa) diakhiri lengkung membulat.",
+     "en": "ね is read \"ne\". Look at the ending: ね (ne) ends in a loop, れ (re) kicks out to the right, わ (wa) ends in a rounded curve."
+    }
+   },
+   "example": {
+    "jp": "れきし",
+    "romaji": "rekishi",
+    "id": "sejarah",
+    "en": "history"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:r",
+    "char:れ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q085",
+   "type": "listening",
+   "prompt": "ろ",
+   "audioText": "ろ",
+   "options": [
+    "ろ",
+    "こ",
+    "る",
+    "も"
+   ],
+   "answer": "ろ",
+   "explanation_id": "Yang diucapkan adalah ろ (ro). Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "The sound was ろ (ro). The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "distractorNotes": {
+    "こ": {
+     "id": "こ dibaca \"ko\".",
+     "en": "こ is read \"ko\"."
+    },
+    "も": {
+     "id": "も dibaca \"mo\".",
+     "en": "も is read \"mo\"."
+    },
+    "る": {
+     "id": "る dibaca \"ru\". る (ru) punya lingkaran di bawah; ろ (ro) tidak.",
+     "en": "る is read \"ru\". る (ru) has a loop at the bottom; ろ (ro) does not."
+    }
+   },
+   "example": {
+    "jp": "いろ",
+    "romaji": "iro",
+    "id": "warna",
+    "en": "colour"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:r",
+    "char:ろ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q086",
+   "type": "kana_to_romaji",
+   "prompt": "ろ",
+   "audioText": "ろ",
+   "options": [
+    "ro",
+    "ru",
+    "yo",
+    "so"
+   ],
+   "answer": "ro",
+   "explanation_id": "ろ dibaca \"ro\". Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "ろ is read \"ro\". The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "distractorNotes": {
+    "yo": {
+     "id": "\"yo\" adalah bacaan よ.",
+     "en": "\"yo\" is the reading of よ."
+    },
+    "so": {
+     "id": "\"so\" adalah bacaan そ.",
+     "en": "\"so\" is the reading of そ."
+    },
+    "ru": {
+     "id": "\"ru\" adalah bacaan る. る (ru) punya lingkaran di bawah; ろ (ro) tidak.",
+     "en": "\"ru\" is the reading of る. る (ru) has a loop at the bottom; ろ (ro) does not."
+    }
+   },
+   "example": {
+    "jp": "いろ",
+    "romaji": "iro",
+    "id": "warna",
+    "en": "colour"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:r",
+    "char:ろ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q087",
+   "type": "kana_to_romaji",
+   "prompt": "わ",
+   "audioText": "わ",
+   "options": [
+    "wa",
+    "sa",
+    "ma",
+    "ya"
+   ],
+   "answer": "wa",
+   "explanation_id": "わ dibaca \"wa\".",
+   "explanation_en": "わ is read \"wa\".",
+   "distractorNotes": {
+    "sa": {
+     "id": "\"sa\" adalah bacaan さ.",
+     "en": "\"sa\" is the reading of さ."
+    },
+    "ma": {
+     "id": "\"ma\" adalah bacaan ま.",
+     "en": "\"ma\" is the reading of ま."
+    },
+    "ya": {
+     "id": "\"ya\" adalah bacaan や.",
+     "en": "\"ya\" is the reading of や."
+    }
+   },
+   "example": {
+    "jp": "わたし",
+    "romaji": "watashi",
+    "id": "saya",
+    "en": "I"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:w",
+    "char:わ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q088",
+   "type": "listening",
+   "prompt": "わ",
+   "audioText": "わ",
+   "options": [
+    "な",
+    "ね",
+    "あ",
+    "わ"
+   ],
+   "answer": "わ",
+   "explanation_id": "Yang diucapkan adalah わ (wa).",
+   "explanation_en": "The sound was わ (wa).",
+   "distractorNotes": {
+    "な": {
+     "id": "な dibaca \"na\".",
+     "en": "な is read \"na\"."
+    },
+    "ね": {
+     "id": "ね dibaca \"ne\". Ujungnya berbeda: ね (ne) diakhiri lingkaran, れ (re) diakhiri tendangan ke kanan, わ (wa) diakhiri lengkung membulat.",
+     "en": "ね is read \"ne\". Look at the ending: ね (ne) ends in a loop, れ (re) kicks out to the right, わ (wa) ends in a rounded curve."
+    },
+    "あ": {
+     "id": "あ dibaca \"a\".",
+     "en": "あ is read \"a\"."
+    }
+   },
+   "example": {
+    "jp": "わたし",
+    "romaji": "watashi",
+    "id": "saya",
+    "en": "I"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:w",
+    "char:わ"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q089",
+   "type": "kana_typed",
+   "prompt": "を",
+   "audioText": "を",
+   "answer": [
+    "wo",
+    "o"
+   ],
+   "explanation_id": "を dibaca \"wo\". Ejaan lain yang juga diterima: o. Ditulis \"wo\" di tabel kana, tetapi diucapkan \"o\". Hanya dipakai sebagai partikel objek.",
+   "explanation_en": "を is read \"wo\". Also accepted: o. Written \"wo\" in kana charts but pronounced \"o\". Used only as the object particle.",
+   "example": {
+    "jp": "ほんをよむ",
+    "romaji": "hon o yomu",
+    "id": "membaca buku",
+    "en": "to read a book"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:w",
+    "char:を"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q090",
+   "type": "romaji_to_kana",
+   "prompt": "n",
+   "options": [
+    "う",
+    "な",
+    "ね",
+    "ん"
+   ],
+   "answer": "ん",
+   "explanation_id": "\"n\" ditulis ん dalam hiragana. Satu-satunya huruf tanpa vokal. Muncul di akhir suku kata, seperti di ほん (hon, buku).",
+   "explanation_en": "\"n\" is written ん in hiragana. The only kana without a vowel. It closes a syllable, as in ほん (hon, book).",
+   "distractorNotes": {
+    "ね": {
+     "id": "ね dibaca \"ne\".",
+     "en": "ね is read \"ne\"."
+    },
+    "う": {
+     "id": "う dibaca \"u\".",
+     "en": "う is read \"u\"."
+    },
+    "な": {
+     "id": "な dibaca \"na\".",
+     "en": "な is read \"na\"."
+    }
+   },
+   "example": {
+    "jp": "ほん",
+    "romaji": "hon",
+    "id": "buku",
+    "en": "book"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:w",
+    "char:ん"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q091",
+   "type": "listening",
+   "prompt": "ん",
+   "audioText": "ん",
+   "options": [
+    "ぬ",
+    "え",
+    "に",
+    "ん"
+   ],
+   "answer": "ん",
+   "explanation_id": "Yang diucapkan adalah ん (n). Satu-satunya huruf tanpa vokal. Muncul di akhir suku kata, seperti di ほん (hon, buku).",
+   "explanation_en": "The sound was ん (n). The only kana without a vowel. It closes a syllable, as in ほん (hon, book).",
+   "distractorNotes": {
+    "え": {
+     "id": "え dibaca \"e\".",
+     "en": "え is read \"e\"."
+    },
+    "に": {
+     "id": "に dibaca \"ni\".",
+     "en": "に is read \"ni\"."
+    },
+    "ぬ": {
+     "id": "ぬ dibaca \"nu\".",
+     "en": "ぬ is read \"nu\"."
+    }
+   },
+   "example": {
+    "jp": "ほん",
+    "romaji": "hon",
+    "id": "buku",
+    "en": "book"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:w",
+    "char:ん"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q092",
+   "type": "kana_to_romaji",
+   "prompt": "あい",
+   "audioText": "あい",
+   "promptTranslation": {
+    "id": "cinta",
+    "en": "love"
+   },
+   "options": [
+    "oi",
+    "ai",
+    "tai",
+    "ari"
+   ],
+   "answer": "ai",
+   "explanation_id": "あい dibaca \"ai\" dan artinya \"cinta\".",
+   "explanation_en": "あい is read \"ai\" and means \"love\".",
+   "distractorNotes": {
+    "ari": {
+     "id": "あり dibaca \"ari\" (bukan kata yang dimaksud). Pada り (ri) garis kanan jauh lebih panjang; pada い (i) kedua garis hampir sama pendek.",
+     "en": "あり is read \"ari\" (not the word asked for). In り (ri) the right stroke is much longer; in い (i) both strokes are short."
+    },
+    "oi": {
+     "id": "おい dibaca \"oi\" (bukan kata yang dimaksud). あ (a) punya garis tegak melengkung yang menembus garis mendatar; お (o) punya coretan kecil di kanan atas.",
+     "en": "おい is read \"oi\" (not the word asked for). あ (a) has a curved vertical stroke crossing the horizontal one; お (o) has a small extra dash at the top right."
+    },
+    "tai": {
+     "id": "たい dibaca \"tai\" (bukan kata yang dimaksud).",
+     "en": "たい is read \"tai\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "いえ",
+    "romaji": "ie",
+    "id": "rumah",
+    "en": "house"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q093",
+   "type": "kana_to_romaji",
+   "prompt": "いえ",
+   "audioText": "いえ",
+   "promptTranslation": {
+    "id": "rumah",
+    "en": "house"
+   },
+   "options": [
+    "koe",
+    "ie",
+    "ire",
+    "io"
+   ],
+   "answer": "ie",
+   "explanation_id": "いえ dibaca \"ie\" dan artinya \"rumah\".",
+   "explanation_en": "いえ is read \"ie\" and means \"house\".",
+   "distractorNotes": {
+    "io": {
+     "id": "いお dibaca \"io\" (bukan kata yang dimaksud).",
+     "en": "いお is read \"io\" (not the word asked for)."
+    },
+    "koe": {
+     "id": "こえ dibaca \"koe\" (bukan kata yang dimaksud). こ (ko) terdiri dari dua garis mendatar; い (i) dua garis tegak.",
+     "en": "こえ is read \"koe\" (not the word asked for). こ (ko) is two horizontal strokes; い (i) is two vertical strokes."
+    },
+    "ire": {
+     "id": "いれ dibaca \"ire\" (bukan kata yang dimaksud).",
+     "en": "いれ is read \"ire\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q094",
+   "type": "kana_to_romaji",
+   "prompt": "うえ",
+   "audioText": "うえ",
+   "promptTranslation": {
+    "id": "atas",
+    "en": "above"
+   },
+   "options": [
+    "sue",
+    "ue",
+    "ute",
+    "ua"
+   ],
+   "answer": "ue",
+   "explanation_id": "うえ dibaca \"ue\" dan artinya \"atas\".",
+   "explanation_en": "うえ is read \"ue\" and means \"above\".",
+   "distractorNotes": {
+    "ua": {
+     "id": "うあ dibaca \"ua\" (bukan kata yang dimaksud).",
+     "en": "うあ is read \"ua\" (not the word asked for)."
+    },
+    "sue": {
+     "id": "すえ dibaca \"sue\" (bukan kata yang dimaksud).",
+     "en": "すえ is read \"sue\" (not the word asked for)."
+    },
+    "ute": {
+     "id": "うて dibaca \"ute\" (bukan kata yang dimaksud).",
+     "en": "うて is read \"ute\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q095",
+   "type": "kana_to_romaji",
+   "prompt": "あか",
+   "audioText": "あか",
+   "promptTranslation": {
+    "id": "merah",
+    "en": "red"
+   },
+   "options": [
+    "aa",
+    "aka",
+    "maka",
+    "oka"
+   ],
+   "answer": "aka",
+   "explanation_id": "あか dibaca \"aka\" dan artinya \"merah\".",
+   "explanation_en": "あか is read \"aka\" and means \"red\".",
+   "distractorNotes": {
+    "maka": {
+     "id": "まか dibaca \"maka\" (bukan kata yang dimaksud).",
+     "en": "まか is read \"maka\" (not the word asked for)."
+    },
+    "aa": {
+     "id": "ああ dibaca \"aa\" (bukan kata yang dimaksud).",
+     "en": "ああ is read \"aa\" (not the word asked for)."
+    },
+    "oka": {
+     "id": "おか dibaca \"oka\" (bukan kata yang dimaksud). あ (a) punya garis tegak melengkung yang menembus garis mendatar; お (o) punya coretan kecil di kanan atas.",
+     "en": "おか is read \"oka\" (not the word asked for). あ (a) has a curved vertical stroke crossing the horizontal one; お (o) has a small extra dash at the top right."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q096",
+   "type": "kana_to_romaji",
+   "prompt": "かお",
+   "audioText": "かお",
+   "promptTranslation": {
+    "id": "wajah",
+    "en": "face"
+   },
+   "options": [
+    "kaa",
+    "nao",
+    "kao",
+    "sao"
+   ],
+   "answer": "kao",
+   "explanation_id": "かお dibaca \"kao\" dan artinya \"wajah\".",
+   "explanation_en": "かお is read \"kao\" and means \"face\".",
+   "distractorNotes": {
+    "sao": {
+     "id": "さお dibaca \"sao\" (bukan kata yang dimaksud).",
+     "en": "さお is read \"sao\" (not the word asked for)."
+    },
+    "nao": {
+     "id": "なお dibaca \"nao\" (bukan kata yang dimaksud).",
+     "en": "なお is read \"nao\" (not the word asked for)."
+    },
+    "kaa": {
+     "id": "かあ dibaca \"kaa\" (bukan kata yang dimaksud). あ (a) punya garis tegak melengkung yang menembus garis mendatar; お (o) punya coretan kecil di kanan atas.",
+     "en": "かあ is read \"kaa\" (not the word asked for). あ (a) has a curved vertical stroke crossing the horizontal one; お (o) has a small extra dash at the top right."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q097",
+   "type": "kana_to_romaji",
+   "prompt": "えき",
+   "audioText": "えき",
+   "promptTranslation": {
+    "id": "stasiun",
+    "en": "station"
+   },
+   "options": [
+    "eki",
+    "eri",
+    "ei",
+    "esa"
+   ],
+   "answer": "eki",
+   "explanation_id": "えき dibaca \"eki\" dan artinya \"stasiun\".",
+   "explanation_en": "えき is read \"eki\" and means \"station\".",
+   "distractorNotes": {
+    "eri": {
+     "id": "えり dibaca \"eri\" (bukan kata yang dimaksud).",
+     "en": "えり is read \"eri\" (not the word asked for)."
+    },
+    "esa": {
+     "id": "えさ dibaca \"esa\" (bukan kata yang dimaksud). き (ki) punya dua garis mendatar; さ (sa) hanya satu.",
+     "en": "えさ is read \"esa\" (not the word asked for). き (ki) has two horizontal lines; さ (sa) has one."
+    },
+    "ei": {
+     "id": "えい dibaca \"ei\" (bukan kata yang dimaksud).",
+     "en": "えい is read \"ei\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q098",
+   "type": "kana_to_romaji",
+   "prompt": "いけ",
+   "audioText": "いけ",
+   "promptTranslation": {
+    "id": "kolam",
+    "en": "pond"
+   },
+   "options": [
+    "ike",
+    "rike",
+    "iha",
+    "iki"
+   ],
+   "answer": "ike",
+   "explanation_id": "いけ dibaca \"ike\" dan artinya \"kolam\".",
+   "explanation_en": "いけ is read \"ike\" and means \"pond\".",
+   "distractorNotes": {
+    "iki": {
+     "id": "いき dibaca \"iki\" (bukan kata yang dimaksud).",
+     "en": "いき is read \"iki\" (not the word asked for)."
+    },
+    "iha": {
+     "id": "いは dibaca \"iha\" (bukan kata yang dimaksud). は (ha) diakhiri lingkaran di bawah; け (ke) tidak.",
+     "en": "いは is read \"iha\" (not the word asked for). は (ha) ends with a loop at the bottom; け (ke) does not."
+    },
+    "rike": {
+     "id": "りけ dibaca \"rike\" (bukan kata yang dimaksud). Pada り (ri) garis kanan jauh lebih panjang; pada い (i) kedua garis hampir sama pendek.",
+     "en": "りけ is read \"rike\" (not the word asked for). In り (ri) the right stroke is much longer; in い (i) both strokes are short."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q099",
+   "type": "kana_to_romaji",
+   "prompt": "あき",
+   "audioText": "あき",
+   "promptTranslation": {
+    "id": "musim gugur",
+    "en": "autumn"
+   },
+   "options": [
+    "oki",
+    "aku",
+    "aki",
+    "asa"
+   ],
+   "answer": "aki",
+   "explanation_id": "あき dibaca \"aki\" dan artinya \"musim gugur\".",
+   "explanation_en": "あき is read \"aki\" and means \"autumn\".",
+   "distractorNotes": {
+    "oki": {
+     "id": "おき dibaca \"oki\" (bukan kata yang dimaksud). あ (a) punya garis tegak melengkung yang menembus garis mendatar; お (o) punya coretan kecil di kanan atas.",
+     "en": "おき is read \"oki\" (not the word asked for). あ (a) has a curved vertical stroke crossing the horizontal one; お (o) has a small extra dash at the top right."
+    },
+    "aku": {
+     "id": "あく dibaca \"aku\" (bukan kata yang dimaksud).",
+     "en": "あく is read \"aku\" (not the word asked for)."
+    },
+    "asa": {
+     "id": "あさ dibaca \"asa\" dan artinya \"pagi\". き (ki) punya dua garis mendatar; さ (sa) hanya satu.",
+     "en": "あさ is read \"asa\" and means \"morning\". き (ki) has two horizontal lines; さ (sa) has one."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q100",
+   "type": "kana_to_romaji",
+   "prompt": "ここ",
+   "audioText": "ここ",
+   "promptTranslation": {
+    "id": "sini",
+    "en": "here"
+   },
+   "options": [
+    "komo",
+    "koko",
+    "koi",
+    "iko"
+   ],
+   "answer": "koko",
+   "explanation_id": "ここ dibaca \"koko\" dan artinya \"sini\".",
+   "explanation_en": "ここ is read \"koko\" and means \"here\".",
+   "distractorNotes": {
+    "komo": {
+     "id": "こも dibaca \"komo\" (bukan kata yang dimaksud).",
+     "en": "こも is read \"komo\" (not the word asked for)."
+    },
+    "koi": {
+     "id": "こい dibaca \"koi\" (bukan kata yang dimaksud). こ (ko) terdiri dari dua garis mendatar; い (i) dua garis tegak.",
+     "en": "こい is read \"koi\" (not the word asked for). こ (ko) is two horizontal strokes; い (i) is two vertical strokes."
+    },
+    "iko": {
+     "id": "いこ dibaca \"iko\" (bukan kata yang dimaksud). こ (ko) terdiri dari dua garis mendatar; い (i) dua garis tegak.",
+     "en": "いこ is read \"iko\" (not the word asked for). こ (ko) is two horizontal strokes; い (i) is two vertical strokes."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q101",
+   "type": "kana_to_romaji",
+   "prompt": "いく",
+   "audioText": "いく",
+   "promptTranslation": {
+    "id": "pergi",
+    "en": "to go"
+   },
+   "options": [
+    "eku",
+    "iku",
+    "inu",
+    "ihe"
+   ],
+   "answer": "iku",
+   "explanation_id": "いく dibaca \"iku\" dan artinya \"pergi\".",
+   "explanation_en": "いく is read \"iku\" and means \"to go\".",
+   "distractorNotes": {
+    "inu": {
+     "id": "いぬ dibaca \"inu\" dan artinya \"anjing\".",
+     "en": "いぬ is read \"inu\" and means \"dog\"."
+    },
+    "eku": {
+     "id": "えく dibaca \"eku\" (bukan kata yang dimaksud).",
+     "en": "えく is read \"eku\" (not the word asked for)."
+    },
+    "ihe": {
+     "id": "いへ dibaca \"ihe\" (bukan kata yang dimaksud). く (ku) terbuka ke kanan seperti tanda <; へ (he) seperti puncak gunung.",
+     "en": "いへ is read \"ihe\" (not the word asked for). く (ku) opens to the right like <; へ (he) looks like a mountain top."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q102",
+   "type": "kana_to_romaji",
+   "prompt": "さけ",
+   "audioText": "さけ",
+   "promptTranslation": {
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "options": [
+    "saka",
+    "kake",
+    "sake",
+    "chike"
+   ],
+   "answer": "sake",
+   "explanation_id": "さけ dibaca \"sake\" dan artinya \"sake, minuman beralkohol\".",
+   "explanation_en": "さけ is read \"sake\" and means \"sake, alcohol\".",
+   "distractorNotes": {
+    "chike": {
+     "id": "ちけ dibaca \"chike\" (bukan kata yang dimaksud). さ (sa) dan ち (chi) seperti bayangan cermin: perhatikan arah lengkung bawahnya.",
+     "en": "ちけ is read \"chike\" (not the word asked for). さ (sa) and ち (chi) are near mirror images: check which way the lower curve faces."
+    },
+    "saka": {
+     "id": "さか dibaca \"saka\" (bukan kata yang dimaksud).",
+     "en": "さか is read \"saka\" (not the word asked for)."
+    },
+    "kake": {
+     "id": "かけ dibaca \"kake\" (bukan kata yang dimaksud).",
+     "en": "かけ is read \"kake\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q103",
+   "type": "kana_to_romaji",
+   "prompt": "すし",
+   "audioText": "すし",
+   "promptTranslation": {
+    "id": "sushi",
+    "en": "sushi"
+   },
+   "options": [
+    "seshi",
+    "sutsu",
+    "sushi",
+    "sumi"
+   ],
+   "answer": "sushi",
+   "explanation_id": "すし dibaca \"sushi\" dan artinya \"sushi\".",
+   "explanation_en": "すし is read \"sushi\" and means \"sushi\".",
+   "distractorNotes": {
+    "sutsu": {
+     "id": "すつ dibaca \"sutsu\" (bukan kata yang dimaksud). し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "すつ is read \"sutsu\" (not the word asked for). し (shi) goes down like a J; つ (tsu) curves horizontally."
+    },
+    "seshi": {
+     "id": "せし dibaca \"seshi\" (bukan kata yang dimaksud).",
+     "en": "せし is read \"seshi\" (not the word asked for)."
+    },
+    "sumi": {
+     "id": "すみ dibaca \"sumi\" (bukan kata yang dimaksud).",
+     "en": "すみ is read \"sumi\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q104",
+   "type": "kana_to_romaji",
+   "prompt": "あさ",
+   "audioText": "あさ",
+   "promptTranslation": {
+    "id": "pagi",
+    "en": "morning"
+   },
+   "options": [
+    "esa",
+    "achi",
+    "aki",
+    "asa"
+   ],
+   "answer": "asa",
+   "explanation_id": "あさ dibaca \"asa\" dan artinya \"pagi\".",
+   "explanation_en": "あさ is read \"asa\" and means \"morning\".",
+   "distractorNotes": {
+    "esa": {
+     "id": "えさ dibaca \"esa\" (bukan kata yang dimaksud).",
+     "en": "えさ is read \"esa\" (not the word asked for)."
+    },
+    "achi": {
+     "id": "あち dibaca \"achi\" (bukan kata yang dimaksud). さ (sa) dan ち (chi) seperti bayangan cermin: perhatikan arah lengkung bawahnya.",
+     "en": "あち is read \"achi\" (not the word asked for). さ (sa) and ち (chi) are near mirror images: check which way the lower curve faces."
+    },
+    "aki": {
+     "id": "あき dibaca \"aki\" dan artinya \"musim gugur\". き (ki) punya dua garis mendatar; さ (sa) hanya satu.",
+     "en": "あき is read \"aki\" and means \"autumn\". き (ki) has two horizontal lines; さ (sa) has one."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q105",
+   "type": "kana_to_romaji",
+   "prompt": "かさ",
+   "audioText": "かさ",
+   "promptTranslation": {
+    "id": "payung",
+    "en": "umbrella"
+   },
+   "options": [
+    "kisa",
+    "kasa",
+    "nasa",
+    "kasu"
+   ],
+   "answer": "kasa",
+   "explanation_id": "かさ dibaca \"kasa\" dan artinya \"payung\".",
+   "explanation_en": "かさ is read \"kasa\" and means \"umbrella\".",
+   "distractorNotes": {
+    "kisa": {
+     "id": "きさ dibaca \"kisa\" (bukan kata yang dimaksud).",
+     "en": "きさ is read \"kisa\" (not the word asked for)."
+    },
+    "kasu": {
+     "id": "かす dibaca \"kasu\" (bukan kata yang dimaksud).",
+     "en": "かす is read \"kasu\" (not the word asked for)."
+    },
+    "nasa": {
+     "id": "なさ dibaca \"nasa\" (bukan kata yang dimaksud).",
+     "en": "なさ is read \"nasa\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q106",
+   "type": "kana_to_romaji",
+   "prompt": "いす",
+   "audioText": "いす",
+   "promptTranslation": {
+    "id": "kursi",
+    "en": "chair"
+   },
+   "options": [
+    "risu",
+    "kosu",
+    "ise",
+    "isu"
+   ],
+   "answer": "isu",
+   "explanation_id": "いす dibaca \"isu\" dan artinya \"kursi\".",
+   "explanation_en": "いす is read \"isu\" and means \"chair\".",
+   "distractorNotes": {
+    "ise": {
+     "id": "いせ dibaca \"ise\" (bukan kata yang dimaksud).",
+     "en": "いせ is read \"ise\" (not the word asked for)."
+    },
+    "risu": {
+     "id": "りす dibaca \"risu\" (bukan kata yang dimaksud). Pada り (ri) garis kanan jauh lebih panjang; pada い (i) kedua garis hampir sama pendek.",
+     "en": "りす is read \"risu\" (not the word asked for). In り (ri) the right stroke is much longer; in い (i) both strokes are short."
+    },
+    "kosu": {
+     "id": "こす dibaca \"kosu\" (bukan kata yang dimaksud). こ (ko) terdiri dari dua garis mendatar; い (i) dua garis tegak.",
+     "en": "こす is read \"kosu\" (not the word asked for). こ (ko) is two horizontal strokes; い (i) is two vertical strokes."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q107",
+   "type": "kana_to_romaji",
+   "prompt": "あし",
+   "audioText": "あし",
+   "promptTranslation": {
+    "id": "kaki",
+    "en": "leg, foot"
+   },
+   "options": [
+    "ashi",
+    "ishi",
+    "asu",
+    "washi"
+   ],
+   "answer": "ashi",
+   "explanation_id": "あし dibaca \"ashi\" dan artinya \"kaki\".",
+   "explanation_en": "あし is read \"ashi\" and means \"leg, foot\".",
+   "distractorNotes": {
+    "asu": {
+     "id": "あす dibaca \"asu\" (bukan kata yang dimaksud).",
+     "en": "あす is read \"asu\" (not the word asked for)."
+    },
+    "ishi": {
+     "id": "いし dibaca \"ishi\" (bukan kata yang dimaksud).",
+     "en": "いし is read \"ishi\" (not the word asked for)."
+    },
+    "washi": {
+     "id": "わし dibaca \"washi\" (bukan kata yang dimaksud).",
+     "en": "わし is read \"washi\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q108",
+   "type": "kana_to_romaji",
+   "prompt": "たこ",
+   "audioText": "たこ",
+   "promptTranslation": {
+    "id": "gurita",
+    "en": "octopus"
+   },
+   "options": [
+    "taku",
+    "tai",
+    "tako",
+    "kako"
+   ],
+   "answer": "tako",
+   "explanation_id": "たこ dibaca \"tako\" dan artinya \"gurita\".",
+   "explanation_en": "たこ is read \"tako\" and means \"octopus\".",
+   "distractorNotes": {
+    "kako": {
+     "id": "かこ dibaca \"kako\" (bukan kata yang dimaksud).",
+     "en": "かこ is read \"kako\" (not the word asked for)."
+    },
+    "taku": {
+     "id": "たく dibaca \"taku\" (bukan kata yang dimaksud).",
+     "en": "たく is read \"taku\" (not the word asked for)."
+    },
+    "tai": {
+     "id": "たい dibaca \"tai\" (bukan kata yang dimaksud). こ (ko) terdiri dari dua garis mendatar; い (i) dua garis tegak.",
+     "en": "たい is read \"tai\" (not the word asked for). こ (ko) is two horizontal strokes; い (i) is two vertical strokes."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q109",
+   "type": "kana_to_romaji",
+   "prompt": "くつ",
+   "audioText": "くつ",
+   "promptTranslation": {
+    "id": "sepatu",
+    "en": "shoes"
+   },
+   "options": [
+    "kutsu",
+    "hetsu",
+    "kushi",
+    "kuso"
+   ],
+   "answer": "kutsu",
+   "explanation_id": "くつ dibaca \"kutsu\" dan artinya \"sepatu\".",
+   "explanation_en": "くつ is read \"kutsu\" and means \"shoes\".",
+   "distractorNotes": {
+    "hetsu": {
+     "id": "へつ dibaca \"hetsu\" (bukan kata yang dimaksud). く (ku) terbuka ke kanan seperti tanda <; へ (he) seperti puncak gunung.",
+     "en": "へつ is read \"hetsu\" (not the word asked for). く (ku) opens to the right like <; へ (he) looks like a mountain top."
+    },
+    "kushi": {
+     "id": "くし dibaca \"kushi\" (bukan kata yang dimaksud). し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "くし is read \"kushi\" (not the word asked for). し (shi) goes down like a J; つ (tsu) curves horizontally."
+    },
+    "kuso": {
+     "id": "くそ dibaca \"kuso\" (bukan kata yang dimaksud).",
+     "en": "くそ is read \"kuso\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q110",
+   "type": "kana_to_romaji",
+   "prompt": "そと",
+   "audioText": "そと",
+   "promptTranslation": {
+    "id": "luar",
+    "en": "outside"
+   },
+   "options": [
+    "yoto",
+    "hoto",
+    "soto",
+    "soso"
+   ],
+   "answer": "soto",
+   "explanation_id": "そと dibaca \"soto\" dan artinya \"luar\".",
+   "explanation_en": "そと is read \"soto\" and means \"outside\".",
+   "distractorNotes": {
+    "hoto": {
+     "id": "ほと dibaca \"hoto\" (bukan kata yang dimaksud).",
+     "en": "ほと is read \"hoto\" (not the word asked for)."
+    },
+    "yoto": {
+     "id": "よと dibaca \"yoto\" (bukan kata yang dimaksud).",
+     "en": "よと is read \"yoto\" (not the word asked for)."
+    },
+    "soso": {
+     "id": "そそ dibaca \"soso\" (bukan kata yang dimaksud).",
+     "en": "そそ is read \"soso\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q111",
+   "type": "kana_to_romaji",
+   "prompt": "した",
+   "audioText": "した",
+   "promptTranslation": {
+    "id": "bawah",
+    "en": "below"
+   },
+   "options": [
+    "shita",
+    "shia",
+    "tsuta",
+    "shina"
+   ],
+   "answer": "shita",
+   "explanation_id": "した dibaca \"shita\" dan artinya \"bawah\".",
+   "explanation_en": "した is read \"shita\" and means \"below\".",
+   "distractorNotes": {
+    "shia": {
+     "id": "しあ dibaca \"shia\" (bukan kata yang dimaksud).",
+     "en": "しあ is read \"shia\" (not the word asked for)."
+    },
+    "shina": {
+     "id": "しな dibaca \"shina\" (bukan kata yang dimaksud). た (ta) diakhiri bentuk こ; な (na) diakhiri lingkaran.",
+     "en": "しな is read \"shina\" (not the word asked for). た (ta) ends with a こ shape; な (na) ends with a loop."
+    },
+    "tsuta": {
+     "id": "つた dibaca \"tsuta\" (bukan kata yang dimaksud). し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "つた is read \"tsuta\" (not the word asked for). し (shi) goes down like a J; つ (tsu) curves horizontally."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q112",
+   "type": "kana_to_romaji",
+   "prompt": "つくえ",
+   "audioText": "つくえ",
+   "promptTranslation": {
+    "id": "meja",
+    "en": "desk"
+   },
+   "options": [
+    "tsukun",
+    "tsukue",
+    "shikue",
+    "tsukune"
+   ],
+   "answer": "tsukue",
+   "explanation_id": "つくえ dibaca \"tsukue\" dan artinya \"meja\".",
+   "explanation_en": "つくえ is read \"tsukue\" and means \"desk\".",
+   "distractorNotes": {
+    "shikue": {
+     "id": "しくえ dibaca \"shikue\" (bukan kata yang dimaksud). し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "しくえ is read \"shikue\" (not the word asked for). し (shi) goes down like a J; つ (tsu) curves horizontally."
+    },
+    "tsukun": {
+     "id": "つくん dibaca \"tsukun\" (bukan kata yang dimaksud).",
+     "en": "つくん is read \"tsukun\" (not the word asked for)."
+    },
+    "tsukune": {
+     "id": "つくね dibaca \"tsukune\" (bukan kata yang dimaksud).",
+     "en": "つくね is read \"tsukune\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q113",
+   "type": "kana_to_romaji",
+   "prompt": "あつい",
+   "audioText": "あつい",
+   "promptTranslation": {
+    "id": "panas",
+    "en": "hot"
+   },
+   "options": [
+    "atsuri",
+    "atsua",
+    "atsui",
+    "otsui"
+   ],
+   "answer": "atsui",
+   "explanation_id": "あつい dibaca \"atsui\" dan artinya \"panas\".",
+   "explanation_en": "あつい is read \"atsui\" and means \"hot\".",
+   "distractorNotes": {
+    "otsui": {
+     "id": "おつい dibaca \"otsui\" (bukan kata yang dimaksud). あ (a) punya garis tegak melengkung yang menembus garis mendatar; お (o) punya coretan kecil di kanan atas.",
+     "en": "おつい is read \"otsui\" (not the word asked for). あ (a) has a curved vertical stroke crossing the horizontal one; お (o) has a small extra dash at the top right."
+    },
+    "atsuri": {
+     "id": "あつり dibaca \"atsuri\" (bukan kata yang dimaksud). Pada り (ri) garis kanan jauh lebih panjang; pada い (i) kedua garis hampir sama pendek.",
+     "en": "あつり is read \"atsuri\" (not the word asked for). In り (ri) the right stroke is much longer; in い (i) both strokes are short."
+    },
+    "atsua": {
+     "id": "あつあ dibaca \"atsua\" (bukan kata yang dimaksud).",
+     "en": "あつあ is read \"atsua\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q114",
+   "type": "kana_to_romaji",
+   "prompt": "いぬ",
+   "audioText": "いぬ",
+   "promptTranslation": {
+    "id": "anjing",
+    "en": "dog"
+   },
+   "options": [
+    "konu",
+    "ime",
+    "inu",
+    "anu"
+   ],
+   "answer": "inu",
+   "explanation_id": "いぬ dibaca \"inu\" dan artinya \"anjing\".",
+   "explanation_en": "いぬ is read \"inu\" and means \"dog\".",
+   "distractorNotes": {
+    "ime": {
+     "id": "いめ dibaca \"ime\" (bukan kata yang dimaksud). ぬ (nu) diakhiri lingkaran kecil; め (me) tidak.",
+     "en": "いめ is read \"ime\" (not the word asked for). ぬ (nu) ends with a small loop; め (me) does not."
+    },
+    "konu": {
+     "id": "こぬ dibaca \"konu\" (bukan kata yang dimaksud). こ (ko) terdiri dari dua garis mendatar; い (i) dua garis tegak.",
+     "en": "こぬ is read \"konu\" (not the word asked for). こ (ko) is two horizontal strokes; い (i) is two vertical strokes."
+    },
+    "anu": {
+     "id": "あぬ dibaca \"anu\" (bukan kata yang dimaksud).",
+     "en": "あぬ is read \"anu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q115",
+   "type": "kana_to_romaji",
+   "prompt": "ねこ",
+   "audioText": "ねこ",
+   "promptTranslation": {
+    "id": "kucing",
+    "en": "cat"
+   },
+   "options": [
+    "neka",
+    "neko",
+    "reko",
+    "nemo"
+   ],
+   "answer": "neko",
+   "explanation_id": "ねこ dibaca \"neko\" dan artinya \"kucing\".",
+   "explanation_en": "ねこ is read \"neko\" and means \"cat\".",
+   "distractorNotes": {
+    "reko": {
+     "id": "れこ dibaca \"reko\" (bukan kata yang dimaksud). Ujungnya berbeda: ね (ne) diakhiri lingkaran, れ (re) diakhiri tendangan ke kanan, わ (wa) diakhiri lengkung membulat.",
+     "en": "れこ is read \"reko\" (not the word asked for). Look at the ending: ね (ne) ends in a loop, れ (re) kicks out to the right, わ (wa) ends in a rounded curve."
+    },
+    "nemo": {
+     "id": "ねも dibaca \"nemo\" (bukan kata yang dimaksud).",
+     "en": "ねも is read \"nemo\" (not the word asked for)."
+    },
+    "neka": {
+     "id": "ねか dibaca \"neka\" (bukan kata yang dimaksud).",
+     "en": "ねか is read \"neka\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q116",
+   "type": "kana_to_romaji",
+   "prompt": "はな",
+   "audioText": "はな",
+   "promptTranslation": {
+    "id": "bunga",
+    "en": "flower"
+   },
+   "options": [
+    "kena",
+    "hana",
+    "kana",
+    "hata"
+   ],
+   "answer": "hana",
+   "explanation_id": "はな dibaca \"hana\" dan artinya \"bunga\".",
+   "explanation_en": "はな is read \"hana\" and means \"flower\".",
+   "distractorNotes": {
+    "kana": {
+     "id": "かな dibaca \"kana\" (bukan kata yang dimaksud).",
+     "en": "かな is read \"kana\" (not the word asked for)."
+    },
+    "kena": {
+     "id": "けな dibaca \"kena\" (bukan kata yang dimaksud). は (ha) diakhiri lingkaran di bawah; け (ke) tidak.",
+     "en": "けな is read \"kena\" (not the word asked for). は (ha) ends with a loop at the bottom; け (ke) does not."
+    },
+    "hata": {
+     "id": "はた dibaca \"hata\" (bukan kata yang dimaksud). た (ta) diakhiri bentuk こ; な (na) diakhiri lingkaran.",
+     "en": "はた is read \"hata\" (not the word asked for). た (ta) ends with a こ shape; な (na) ends with a loop."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q117",
+   "type": "kana_to_romaji",
+   "prompt": "ひと",
+   "audioText": "ひと",
+   "promptTranslation": {
+    "id": "orang",
+    "en": "person"
+   },
+   "options": [
+    "hito",
+    "hiro",
+    "nito",
+    "hino"
+   ],
+   "answer": "hito",
+   "explanation_id": "ひと dibaca \"hito\" dan artinya \"orang\".",
+   "explanation_en": "ひと is read \"hito\" and means \"person\".",
+   "distractorNotes": {
+    "nito": {
+     "id": "にと dibaca \"nito\" (bukan kata yang dimaksud).",
+     "en": "にと is read \"nito\" (not the word asked for)."
+    },
+    "hiro": {
+     "id": "ひろ dibaca \"hiro\" (bukan kata yang dimaksud).",
+     "en": "ひろ is read \"hiro\" (not the word asked for)."
+    },
+    "hino": {
+     "id": "ひの dibaca \"hino\" (bukan kata yang dimaksud).",
+     "en": "ひの is read \"hino\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q118",
+   "type": "kana_to_romaji",
+   "prompt": "ふね",
+   "audioText": "ふね",
+   "promptTranslation": {
+    "id": "kapal",
+    "en": "ship"
+   },
+   "options": [
+    "fure",
+    "fuwa",
+    "kune",
+    "fune"
+   ],
+   "answer": "fune",
+   "explanation_id": "ふね dibaca \"fune\" dan artinya \"kapal\".",
+   "explanation_en": "ふね is read \"fune\" and means \"ship\".",
+   "distractorNotes": {
+    "kune": {
+     "id": "くね dibaca \"kune\" (bukan kata yang dimaksud).",
+     "en": "くね is read \"kune\" (not the word asked for)."
+    },
+    "fure": {
+     "id": "ふれ dibaca \"fure\" (bukan kata yang dimaksud). Ujungnya berbeda: ね (ne) diakhiri lingkaran, れ (re) diakhiri tendangan ke kanan, わ (wa) diakhiri lengkung membulat.",
+     "en": "ふれ is read \"fure\" (not the word asked for). Look at the ending: ね (ne) ends in a loop, れ (re) kicks out to the right, わ (wa) ends in a rounded curve."
+    },
+    "fuwa": {
+     "id": "ふわ dibaca \"fuwa\" (bukan kata yang dimaksud). Ujungnya berbeda: ね (ne) diakhiri lingkaran, れ (re) diakhiri tendangan ke kanan, わ (wa) diakhiri lengkung membulat.",
+     "en": "ふわ is read \"fuwa\" (not the word asked for). Look at the ending: ね (ne) ends in a loop, れ (re) kicks out to the right, わ (wa) ends in a rounded curve."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q119",
+   "type": "kana_to_romaji",
+   "prompt": "ほし",
+   "audioText": "ほし",
+   "promptTranslation": {
+    "id": "bintang",
+    "en": "star"
+   },
+   "options": [
+    "hotsu",
+    "hoshi",
+    "hashi",
+    "soshi"
+   ],
+   "answer": "hoshi",
+   "explanation_id": "ほし dibaca \"hoshi\" dan artinya \"bintang\".",
+   "explanation_en": "ほし is read \"hoshi\" and means \"star\".",
+   "distractorNotes": {
+    "hashi": {
+     "id": "はし dibaca \"hashi\" (bukan kata yang dimaksud). ほ (ho) punya dua garis mendatar di kanan; は (ha) hanya satu.",
+     "en": "はし is read \"hashi\" (not the word asked for). ほ (ho) has two horizontal lines on the right; は (ha) has one."
+    },
+    "hotsu": {
+     "id": "ほつ dibaca \"hotsu\" (bukan kata yang dimaksud). し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "ほつ is read \"hotsu\" (not the word asked for). し (shi) goes down like a J; つ (tsu) curves horizontally."
+    },
+    "soshi": {
+     "id": "そし dibaca \"soshi\" (bukan kata yang dimaksud).",
+     "en": "そし is read \"soshi\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q120",
+   "type": "kana_to_romaji",
+   "prompt": "なつ",
+   "audioText": "なつ",
+   "promptTranslation": {
+    "id": "musim panas",
+    "en": "summer"
+   },
+   "options": [
+    "nashi",
+    "natsu",
+    "tatsu",
+    "nayu"
+   ],
+   "answer": "natsu",
+   "explanation_id": "なつ dibaca \"natsu\" dan artinya \"musim panas\".",
+   "explanation_en": "なつ is read \"natsu\" and means \"summer\".",
+   "distractorNotes": {
+    "tatsu": {
+     "id": "たつ dibaca \"tatsu\" (bukan kata yang dimaksud). た (ta) diakhiri bentuk こ; な (na) diakhiri lingkaran.",
+     "en": "たつ is read \"tatsu\" (not the word asked for). た (ta) ends with a こ shape; な (na) ends with a loop."
+    },
+    "nayu": {
+     "id": "なゆ dibaca \"nayu\" (bukan kata yang dimaksud).",
+     "en": "なゆ is read \"nayu\" (not the word asked for)."
+    },
+    "nashi": {
+     "id": "なし dibaca \"nashi\" (bukan kata yang dimaksud). し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "なし is read \"nashi\" (not the word asked for). し (shi) goes down like a J; つ (tsu) curves horizontally."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q121",
+   "type": "kana_to_romaji",
+   "prompt": "にく",
+   "audioText": "にく",
+   "promptTranslation": {
+    "id": "daging",
+    "en": "meat"
+   },
+   "options": [
+    "niku",
+    "niko",
+    "nihe",
+    "noku"
+   ],
+   "answer": "niku",
+   "explanation_id": "にく dibaca \"niku\" dan artinya \"daging\".",
+   "explanation_en": "にく is read \"niku\" and means \"meat\".",
+   "distractorNotes": {
+    "niko": {
+     "id": "にこ dibaca \"niko\" (bukan kata yang dimaksud).",
+     "en": "にこ is read \"niko\" (not the word asked for)."
+    },
+    "noku": {
+     "id": "のく dibaca \"noku\" (bukan kata yang dimaksud).",
+     "en": "のく is read \"noku\" (not the word asked for)."
+    },
+    "nihe": {
+     "id": "にへ dibaca \"nihe\" (bukan kata yang dimaksud). く (ku) terbuka ke kanan seperti tanda <; へ (he) seperti puncak gunung.",
+     "en": "にへ is read \"nihe\" (not the word asked for). く (ku) opens to the right like <; へ (he) looks like a mountain top."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q122",
+   "type": "kana_to_romaji",
+   "prompt": "おかね",
+   "audioText": "おかね",
+   "promptTranslation": {
+    "id": "uang",
+    "en": "money"
+   },
+   "options": [
+    "tokane",
+    "nkane",
+    "okane",
+    "okine"
+   ],
+   "answer": "okane",
+   "explanation_id": "おかね dibaca \"okane\" dan artinya \"uang\".",
+   "explanation_en": "おかね is read \"okane\" and means \"money\".",
+   "distractorNotes": {
+    "okine": {
+     "id": "おきね dibaca \"okine\" (bukan kata yang dimaksud).",
+     "en": "おきね is read \"okine\" (not the word asked for)."
+    },
+    "tokane": {
+     "id": "とかね dibaca \"tokane\" (bukan kata yang dimaksud).",
+     "en": "とかね is read \"tokane\" (not the word asked for)."
+    },
+    "nkane": {
+     "id": "んかね dibaca \"nkane\" (bukan kata yang dimaksud).",
+     "en": "んかね is read \"nkane\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q123",
+   "type": "kana_to_romaji",
+   "prompt": "ふたつ",
+   "audioText": "ふたつ",
+   "promptTranslation": {
+    "id": "dua (buah)",
+    "en": "two (things)"
+   },
+   "options": [
+    "futashi",
+    "futasu",
+    "mutatsu",
+    "futatsu"
+   ],
+   "answer": "futatsu",
+   "explanation_id": "ふたつ dibaca \"futatsu\" dan artinya \"dua (buah)\".",
+   "explanation_en": "ふたつ is read \"futatsu\" and means \"two (things)\".",
+   "distractorNotes": {
+    "futashi": {
+     "id": "ふたし dibaca \"futashi\" (bukan kata yang dimaksud). し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "ふたし is read \"futashi\" (not the word asked for). し (shi) goes down like a J; つ (tsu) curves horizontally."
+    },
+    "mutatsu": {
+     "id": "むたつ dibaca \"mutatsu\" (bukan kata yang dimaksud).",
+     "en": "むたつ is read \"mutatsu\" (not the word asked for)."
+    },
+    "futasu": {
+     "id": "ふたす dibaca \"futasu\" (bukan kata yang dimaksud).",
+     "en": "ふたす is read \"futasu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q124",
+   "type": "kana_to_romaji",
+   "prompt": "なに",
+   "audioText": "なに",
+   "promptTranslation": {
+    "id": "apa",
+    "en": "what"
+   },
+   "options": [
+    "nane",
+    "nani",
+    "nanu",
+    "tani"
+   ],
+   "answer": "nani",
+   "explanation_id": "なに dibaca \"nani\" dan artinya \"apa\".",
+   "explanation_en": "なに is read \"nani\" and means \"what\".",
+   "distractorNotes": {
+    "tani": {
+     "id": "たに dibaca \"tani\" (bukan kata yang dimaksud). た (ta) diakhiri bentuk こ; な (na) diakhiri lingkaran.",
+     "en": "たに is read \"tani\" (not the word asked for). た (ta) ends with a こ shape; な (na) ends with a loop."
+    },
+    "nanu": {
+     "id": "なぬ dibaca \"nanu\" (bukan kata yang dimaksud).",
+     "en": "なぬ is read \"nanu\" (not the word asked for)."
+    },
+    "nane": {
+     "id": "なね dibaca \"nane\" (bukan kata yang dimaksud).",
+     "en": "なね is read \"nane\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q125",
+   "type": "kana_to_romaji",
+   "prompt": "やま",
+   "audioText": "やま",
+   "promptTranslation": {
+    "id": "gunung",
+    "en": "mountain"
+   },
+   "options": [
+    "wama",
+    "kama",
+    "yama",
+    "yasa"
+   ],
+   "answer": "yama",
+   "explanation_id": "やま dibaca \"yama\" dan artinya \"gunung\".",
+   "explanation_en": "やま is read \"yama\" and means \"mountain\".",
+   "distractorNotes": {
+    "kama": {
+     "id": "かま dibaca \"kama\" (bukan kata yang dimaksud).",
+     "en": "かま is read \"kama\" (not the word asked for)."
+    },
+    "wama": {
+     "id": "わま dibaca \"wama\" (bukan kata yang dimaksud).",
+     "en": "わま is read \"wama\" (not the word asked for)."
+    },
+    "yasa": {
+     "id": "やさ dibaca \"yasa\" (bukan kata yang dimaksud).",
+     "en": "やさ is read \"yasa\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q126",
+   "type": "kana_to_romaji",
+   "prompt": "みみ",
+   "audioText": "みみ",
+   "promptTranslation": {
+    "id": "telinga",
+    "en": "ear"
+   },
+   "options": [
+    "miri",
+    "imi",
+    "mini",
+    "mimi"
+   ],
+   "answer": "mimi",
+   "explanation_id": "みみ dibaca \"mimi\" dan artinya \"telinga\".",
+   "explanation_en": "みみ is read \"mimi\" and means \"ear\".",
+   "distractorNotes": {
+    "imi": {
+     "id": "いみ dibaca \"imi\" (bukan kata yang dimaksud).",
+     "en": "いみ is read \"imi\" (not the word asked for)."
+    },
+    "mini": {
+     "id": "みに dibaca \"mini\" (bukan kata yang dimaksud).",
+     "en": "みに is read \"mini\" (not the word asked for)."
+    },
+    "miri": {
+     "id": "みり dibaca \"miri\" (bukan kata yang dimaksud).",
+     "en": "みり is read \"miri\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q127",
+   "type": "kana_to_romaji",
+   "prompt": "むし",
+   "audioText": "むし",
+   "promptTranslation": {
+    "id": "serangga",
+    "en": "insect"
+   },
+   "options": [
+    "rushi",
+    "sushi",
+    "mushi",
+    "mutsu"
+   ],
+   "answer": "mushi",
+   "explanation_id": "むし dibaca \"mushi\" dan artinya \"serangga\".",
+   "explanation_en": "むし is read \"mushi\" and means \"insect\".",
+   "distractorNotes": {
+    "sushi": {
+     "id": "すし dibaca \"sushi\" dan artinya \"sushi\".",
+     "en": "すし is read \"sushi\" and means \"sushi\"."
+    },
+    "rushi": {
+     "id": "るし dibaca \"rushi\" (bukan kata yang dimaksud).",
+     "en": "るし is read \"rushi\" (not the word asked for)."
+    },
+    "mutsu": {
+     "id": "むつ dibaca \"mutsu\" (bukan kata yang dimaksud). し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "むつ is read \"mutsu\" (not the word asked for). し (shi) goes down like a J; つ (tsu) curves horizontally."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q128",
+   "type": "kana_to_romaji",
+   "prompt": "もも",
+   "audioText": "もも",
+   "promptTranslation": {
+    "id": "buah persik",
+    "en": "peach"
+   },
+   "options": [
+    "komo",
+    "moma",
+    "mamo",
+    "momo"
+   ],
+   "answer": "momo",
+   "explanation_id": "もも dibaca \"momo\" dan artinya \"buah persik\".",
+   "explanation_en": "もも is read \"momo\" and means \"peach\".",
+   "distractorNotes": {
+    "moma": {
+     "id": "もま dibaca \"moma\" (bukan kata yang dimaksud). Garis tegak ま (ma) menembus ke atas dan diakhiri lingkaran; garis tegak も (mo) tidak menembus ke atas dan diakhiri lengkung terbuka.",
+     "en": "もま is read \"moma\" (not the word asked for). The vertical line of ま (ma) sticks out at the top and ends in a loop; in も (mo) it does not stick out and ends in an open hook."
+    },
+    "mamo": {
+     "id": "まも dibaca \"mamo\" (bukan kata yang dimaksud). Garis tegak ま (ma) menembus ke atas dan diakhiri lingkaran; garis tegak も (mo) tidak menembus ke atas dan diakhiri lengkung terbuka.",
+     "en": "まも is read \"mamo\" (not the word asked for). The vertical line of ま (ma) sticks out at the top and ends in a loop; in も (mo) it does not stick out and ends in an open hook."
+    },
+    "komo": {
+     "id": "こも dibaca \"komo\" (bukan kata yang dimaksud).",
+     "en": "こも is read \"komo\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q129",
+   "type": "kana_to_romaji",
+   "prompt": "ゆき",
+   "audioText": "ゆき",
+   "promptTranslation": {
+    "id": "salju",
+    "en": "snow"
+   },
+   "options": [
+    "yuki",
+    "fuki",
+    "muki",
+    "yusa"
+   ],
+   "answer": "yuki",
+   "explanation_id": "ゆき dibaca \"yuki\" dan artinya \"salju\".",
+   "explanation_en": "ゆき is read \"yuki\" and means \"snow\".",
+   "distractorNotes": {
+    "fuki": {
+     "id": "ふき dibaca \"fuki\" (bukan kata yang dimaksud).",
+     "en": "ふき is read \"fuki\" (not the word asked for)."
+    },
+    "muki": {
+     "id": "むき dibaca \"muki\" (bukan kata yang dimaksud).",
+     "en": "むき is read \"muki\" (not the word asked for)."
+    },
+    "yusa": {
+     "id": "ゆさ dibaca \"yusa\" (bukan kata yang dimaksud). き (ki) punya dua garis mendatar; さ (sa) hanya satu.",
+     "en": "ゆさ is read \"yusa\" (not the word asked for). き (ki) has two horizontal lines; さ (sa) has one."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q130",
+   "type": "kana_to_romaji",
+   "prompt": "へや",
+   "audioText": "へや",
+   "promptTranslation": {
+    "id": "kamar",
+    "en": "room"
+   },
+   "options": [
+    "hewa",
+    "heya",
+    "teya",
+    "hoya"
+   ],
+   "answer": "heya",
+   "explanation_id": "へや dibaca \"heya\" dan artinya \"kamar\".",
+   "explanation_en": "へや is read \"heya\" and means \"room\".",
+   "distractorNotes": {
+    "teya": {
+     "id": "てや dibaca \"teya\" (bukan kata yang dimaksud).",
+     "en": "てや is read \"teya\" (not the word asked for)."
+    },
+    "hewa": {
+     "id": "へわ dibaca \"hewa\" (bukan kata yang dimaksud).",
+     "en": "へわ is read \"hewa\" (not the word asked for)."
+    },
+    "hoya": {
+     "id": "ほや dibaca \"hoya\" (bukan kata yang dimaksud).",
+     "en": "ほや is read \"hoya\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q131",
+   "type": "kana_to_romaji",
+   "prompt": "やすみ",
+   "audioText": "やすみ",
+   "promptTranslation": {
+    "id": "libur, istirahat",
+    "en": "day off, break"
+   },
+   "options": [
+    "yayumi",
+    "yasuma",
+    "yasumi",
+    "yasuki"
+   ],
+   "answer": "yasumi",
+   "explanation_id": "やすみ dibaca \"yasumi\" dan artinya \"libur, istirahat\".",
+   "explanation_en": "やすみ is read \"yasumi\" and means \"day off, break\".",
+   "distractorNotes": {
+    "yasuma": {
+     "id": "やすま dibaca \"yasuma\" (bukan kata yang dimaksud).",
+     "en": "やすま is read \"yasuma\" (not the word asked for)."
+    },
+    "yayumi": {
+     "id": "やゆみ dibaca \"yayumi\" (bukan kata yang dimaksud).",
+     "en": "やゆみ is read \"yayumi\" (not the word asked for)."
+    },
+    "yasuki": {
+     "id": "やすき dibaca \"yasuki\" (bukan kata yang dimaksud).",
+     "en": "やすき is read \"yasuki\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q132",
+   "type": "kana_to_romaji",
+   "prompt": "さむい",
+   "audioText": "さむい",
+   "promptTranslation": {
+    "id": "dingin (cuaca)",
+    "en": "cold (weather)"
+   },
+   "options": [
+    "semui",
+    "kimui",
+    "samuri",
+    "samui"
+   ],
+   "answer": "samui",
+   "explanation_id": "さむい dibaca \"samui\" dan artinya \"dingin (cuaca)\".",
+   "explanation_en": "さむい is read \"samui\" and means \"cold (weather)\".",
+   "distractorNotes": {
+    "samuri": {
+     "id": "さむり dibaca \"samuri\" (bukan kata yang dimaksud). Pada り (ri) garis kanan jauh lebih panjang; pada い (i) kedua garis hampir sama pendek.",
+     "en": "さむり is read \"samuri\" (not the word asked for). In り (ri) the right stroke is much longer; in い (i) both strokes are short."
+    },
+    "semui": {
+     "id": "せむい dibaca \"semui\" (bukan kata yang dimaksud).",
+     "en": "せむい is read \"semui\" (not the word asked for)."
+    },
+    "kimui": {
+     "id": "きむい dibaca \"kimui\" (bukan kata yang dimaksud). き (ki) punya dua garis mendatar; さ (sa) hanya satu.",
+     "en": "きむい is read \"kimui\" (not the word asked for). き (ki) has two horizontal lines; さ (sa) has one."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q133",
+   "type": "kana_to_romaji",
+   "prompt": "ゆめ",
+   "audioText": "ゆめ",
+   "promptTranslation": {
+    "id": "mimpi",
+    "en": "dream"
+   },
+   "options": [
+    "yumo",
+    "yume",
+    "yunu",
+    "mume"
+   ],
+   "answer": "yume",
+   "explanation_id": "ゆめ dibaca \"yume\" dan artinya \"mimpi\".",
+   "explanation_en": "ゆめ is read \"yume\" and means \"dream\".",
+   "distractorNotes": {
+    "yunu": {
+     "id": "ゆぬ dibaca \"yunu\" (bukan kata yang dimaksud). ぬ (nu) diakhiri lingkaran kecil; め (me) tidak.",
+     "en": "ゆぬ is read \"yunu\" (not the word asked for). ぬ (nu) ends with a small loop; め (me) does not."
+    },
+    "yumo": {
+     "id": "ゆも dibaca \"yumo\" (bukan kata yang dimaksud).",
+     "en": "ゆも is read \"yumo\" (not the word asked for)."
+    },
+    "mume": {
+     "id": "むめ dibaca \"mume\" (bukan kata yang dimaksud).",
+     "en": "むめ is read \"mume\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q134",
+   "type": "kana_to_romaji",
+   "prompt": "みせ",
+   "audioText": "みせ",
+   "promptTranslation": {
+    "id": "toko",
+    "en": "shop"
+   },
+   "options": [
+    "mise",
+    "muse",
+    "mose",
+    "mine"
+   ],
+   "answer": "mise",
+   "explanation_id": "みせ dibaca \"mise\" dan artinya \"toko\".",
+   "explanation_en": "みせ is read \"mise\" and means \"shop\".",
+   "distractorNotes": {
+    "muse": {
+     "id": "むせ dibaca \"muse\" (bukan kata yang dimaksud).",
+     "en": "むせ is read \"muse\" (not the word asked for)."
+    },
+    "mose": {
+     "id": "もせ dibaca \"mose\" (bukan kata yang dimaksud).",
+     "en": "もせ is read \"mose\" (not the word asked for)."
+    },
+    "mine": {
+     "id": "みね dibaca \"mine\" (bukan kata yang dimaksud).",
+     "en": "みね is read \"mine\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q135",
+   "type": "kana_to_romaji",
+   "prompt": "なまえ",
+   "audioText": "なまえ",
+   "promptTranslation": {
+    "id": "nama",
+    "en": "name"
+   },
+   "options": [
+    "tamae",
+    "namaa",
+    "namae",
+    "namane"
+   ],
+   "answer": "namae",
+   "explanation_id": "なまえ dibaca \"namae\" dan artinya \"nama\".",
+   "explanation_en": "なまえ is read \"namae\" and means \"name\".",
+   "distractorNotes": {
+    "tamae": {
+     "id": "たまえ dibaca \"tamae\" (bukan kata yang dimaksud). た (ta) diakhiri bentuk こ; な (na) diakhiri lingkaran.",
+     "en": "たまえ is read \"tamae\" (not the word asked for). た (ta) ends with a こ shape; な (na) ends with a loop."
+    },
+    "namaa": {
+     "id": "なまあ dibaca \"namaa\" (bukan kata yang dimaksud).",
+     "en": "なまあ is read \"namaa\" (not the word asked for)."
+    },
+    "namane": {
+     "id": "なまね dibaca \"namane\" (bukan kata yang dimaksud).",
+     "en": "なまね is read \"namane\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q136",
+   "type": "kana_to_romaji",
+   "prompt": "さくら",
+   "audioText": "さくら",
+   "promptTranslation": {
+    "id": "bunga sakura",
+    "en": "cherry blossom"
+   },
+   "options": [
+    "sakure",
+    "chikura",
+    "sakura",
+    "kikura"
+   ],
+   "answer": "sakura",
+   "explanation_id": "さくら dibaca \"sakura\" dan artinya \"bunga sakura\".",
+   "explanation_en": "さくら is read \"sakura\" and means \"cherry blossom\".",
+   "distractorNotes": {
+    "kikura": {
+     "id": "きくら dibaca \"kikura\" (bukan kata yang dimaksud). き (ki) punya dua garis mendatar; さ (sa) hanya satu.",
+     "en": "きくら is read \"kikura\" (not the word asked for). き (ki) has two horizontal lines; さ (sa) has one."
+    },
+    "sakure": {
+     "id": "さくれ dibaca \"sakure\" (bukan kata yang dimaksud).",
+     "en": "さくれ is read \"sakure\" (not the word asked for)."
+    },
+    "chikura": {
+     "id": "ちくら dibaca \"chikura\" (bukan kata yang dimaksud). さ (sa) dan ち (chi) seperti bayangan cermin: perhatikan arah lengkung bawahnya.",
+     "en": "ちくら is read \"chikura\" (not the word asked for). さ (sa) and ち (chi) are near mirror images: check which way the lower curve faces."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q137",
+   "type": "kana_to_romaji",
+   "prompt": "ほん",
+   "audioText": "ほん",
+   "promptTranslation": {
+    "id": "buku",
+    "en": "book"
+   },
+   "options": [
+    "han",
+    "hoi",
+    "hon",
+    "hen"
+   ],
+   "answer": "hon",
+   "explanation_id": "ほん dibaca \"hon\" dan artinya \"buku\".",
+   "explanation_en": "ほん is read \"hon\" and means \"book\".",
+   "distractorNotes": {
+    "hen": {
+     "id": "へん dibaca \"hen\" (bukan kata yang dimaksud).",
+     "en": "へん is read \"hen\" (not the word asked for)."
+    },
+    "han": {
+     "id": "はん dibaca \"han\" (bukan kata yang dimaksud). ほ (ho) punya dua garis mendatar di kanan; は (ha) hanya satu.",
+     "en": "はん is read \"han\" (not the word asked for). ほ (ho) has two horizontal lines on the right; は (ha) has one."
+    },
+    "hoi": {
+     "id": "ほい dibaca \"hoi\" (bukan kata yang dimaksud).",
+     "en": "ほい is read \"hoi\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q138",
+   "type": "kana_to_romaji",
+   "prompt": "わたし",
+   "audioText": "わたし",
+   "promptTranslation": {
+    "id": "saya",
+    "en": "I, me"
+   },
+   "options": [
+    "watashi",
+    "retashi",
+    "watoshi",
+    "watasu"
+   ],
+   "answer": "watashi",
+   "explanation_id": "わたし dibaca \"watashi\" dan artinya \"saya\".",
+   "explanation_en": "わたし is read \"watashi\" and means \"I, me\".",
+   "distractorNotes": {
+    "retashi": {
+     "id": "れたし dibaca \"retashi\" (bukan kata yang dimaksud). Ujungnya berbeda: ね (ne) diakhiri lingkaran, れ (re) diakhiri tendangan ke kanan, わ (wa) diakhiri lengkung membulat.",
+     "en": "れたし is read \"retashi\" (not the word asked for). Look at the ending: ね (ne) ends in a loop, れ (re) kicks out to the right, わ (wa) ends in a rounded curve."
+    },
+    "watoshi": {
+     "id": "わとし dibaca \"watoshi\" (bukan kata yang dimaksud).",
+     "en": "わとし is read \"watoshi\" (not the word asked for)."
+    },
+    "watasu": {
+     "id": "わたす dibaca \"watasu\" (bukan kata yang dimaksud).",
+     "en": "わたす is read \"watasu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q139",
+   "type": "kana_to_romaji",
+   "prompt": "くるま",
+   "audioText": "くるま",
+   "promptTranslation": {
+    "id": "mobil",
+    "en": "car"
+   },
+   "options": [
+    "kurumo",
+    "koruma",
+    "kuruma",
+    "kuroma"
+   ],
+   "answer": "kuruma",
+   "explanation_id": "くるま dibaca \"kuruma\" dan artinya \"mobil\".",
+   "explanation_en": "くるま is read \"kuruma\" and means \"car\".",
+   "distractorNotes": {
+    "koruma": {
+     "id": "こるま dibaca \"koruma\" (bukan kata yang dimaksud).",
+     "en": "こるま is read \"koruma\" (not the word asked for)."
+    },
+    "kuroma": {
+     "id": "くろま dibaca \"kuroma\" (bukan kata yang dimaksud). る (ru) punya lingkaran di bawah; ろ (ro) tidak.",
+     "en": "くろま is read \"kuroma\" (not the word asked for). る (ru) has a loop at the bottom; ろ (ro) does not."
+    },
+    "kurumo": {
+     "id": "くるも dibaca \"kurumo\" (bukan kata yang dimaksud). Garis tegak ま (ma) menembus ke atas dan diakhiri lingkaran; garis tegak も (mo) tidak menembus ke atas dan diakhiri lengkung terbuka.",
+     "en": "くるも is read \"kurumo\" (not the word asked for). The vertical line of ま (ma) sticks out at the top and ends in a loop; in も (mo) it does not stick out and ends in an open hook."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q140",
+   "type": "kana_to_romaji",
+   "prompt": "みかん",
+   "audioText": "みかん",
+   "promptTranslation": {
+    "id": "jeruk mandarin",
+    "en": "mandarin orange"
+   },
+   "options": [
+    "miman",
+    "mikan",
+    "mihan",
+    "mukan"
+   ],
+   "answer": "mikan",
+   "explanation_id": "みかん dibaca \"mikan\" dan artinya \"jeruk mandarin\".",
+   "explanation_en": "みかん is read \"mikan\" and means \"mandarin orange\".",
+   "distractorNotes": {
+    "miman": {
+     "id": "みまん dibaca \"miman\" (bukan kata yang dimaksud).",
+     "en": "みまん is read \"miman\" (not the word asked for)."
+    },
+    "mihan": {
+     "id": "みはん dibaca \"mihan\" (bukan kata yang dimaksud).",
+     "en": "みはん is read \"mihan\" (not the word asked for)."
+    },
+    "mukan": {
+     "id": "むかん dibaca \"mukan\" (bukan kata yang dimaksud).",
+     "en": "むかん is read \"mukan\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q141",
+   "type": "kana_to_romaji",
+   "prompt": "よる",
+   "audioText": "よる",
+   "promptTranslation": {
+    "id": "malam",
+    "en": "night"
+   },
+   "options": [
+    "yoru",
+    "yonu",
+    "noru",
+    "moru"
+   ],
+   "answer": "yoru",
+   "explanation_id": "よる dibaca \"yoru\" dan artinya \"malam\".",
+   "explanation_en": "よる is read \"yoru\" and means \"night\".",
+   "distractorNotes": {
+    "noru": {
+     "id": "のる dibaca \"noru\" (bukan kata yang dimaksud).",
+     "en": "のる is read \"noru\" (not the word asked for)."
+    },
+    "yonu": {
+     "id": "よぬ dibaca \"yonu\" (bukan kata yang dimaksud).",
+     "en": "よぬ is read \"yonu\" (not the word asked for)."
+    },
+    "moru": {
+     "id": "もる dibaca \"moru\" (bukan kata yang dimaksud).",
+     "en": "もる is read \"moru\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q142",
+   "type": "kana_to_romaji",
+   "prompt": "はる",
+   "audioText": "はる",
+   "promptTranslation": {
+    "id": "musim semi",
+    "en": "spring"
+   },
+   "options": [
+    "hafu",
+    "haru",
+    "heru",
+    "haro"
+   ],
+   "answer": "haru",
+   "explanation_id": "はる dibaca \"haru\" dan artinya \"musim semi\".",
+   "explanation_en": "はる is read \"haru\" and means \"spring\".",
+   "distractorNotes": {
+    "haro": {
+     "id": "はろ dibaca \"haro\" (bukan kata yang dimaksud). る (ru) punya lingkaran di bawah; ろ (ro) tidak.",
+     "en": "はろ is read \"haro\" (not the word asked for). る (ru) has a loop at the bottom; ろ (ro) does not."
+    },
+    "heru": {
+     "id": "へる dibaca \"heru\" (bukan kata yang dimaksud).",
+     "en": "へる is read \"heru\" (not the word asked for)."
+    },
+    "hafu": {
+     "id": "はふ dibaca \"hafu\" (bukan kata yang dimaksud).",
+     "en": "はふ is read \"hafu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q143",
+   "type": "kana_to_romaji",
+   "prompt": "かわ",
+   "audioText": "かわ",
+   "promptTranslation": {
+    "id": "sungai",
+    "en": "river"
+   },
+   "options": [
+    "kawa",
+    "kane",
+    "kaha",
+    "kare"
+   ],
+   "answer": "kawa",
+   "explanation_id": "かわ dibaca \"kawa\" dan artinya \"sungai\".",
+   "explanation_en": "かわ is read \"kawa\" and means \"river\".",
+   "distractorNotes": {
+    "kaha": {
+     "id": "かは dibaca \"kaha\" (bukan kata yang dimaksud).",
+     "en": "かは is read \"kaha\" (not the word asked for)."
+    },
+    "kare": {
+     "id": "かれ dibaca \"kare\" (bukan kata yang dimaksud). Ujungnya berbeda: ね (ne) diakhiri lingkaran, れ (re) diakhiri tendangan ke kanan, わ (wa) diakhiri lengkung membulat.",
+     "en": "かれ is read \"kare\" (not the word asked for). Look at the ending: ね (ne) ends in a loop, れ (re) kicks out to the right, わ (wa) ends in a rounded curve."
+    },
+    "kane": {
+     "id": "かね dibaca \"kane\" (bukan kata yang dimaksud). Ujungnya berbeda: ね (ne) diakhiri lingkaran, れ (re) diakhiri tendangan ke kanan, わ (wa) diakhiri lengkung membulat.",
+     "en": "かね is read \"kane\" (not the word asked for). Look at the ending: ね (ne) ends in a loop, れ (re) kicks out to the right, わ (wa) ends in a rounded curve."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q144",
+   "type": "kana_to_romaji",
+   "prompt": "しろ",
+   "audioText": "しろ",
+   "promptTranslation": {
+    "id": "putih",
+    "en": "white"
+   },
+   "options": [
+    "chiro",
+    "hiro",
+    "tsuro",
+    "shiro"
+   ],
+   "answer": "shiro",
+   "explanation_id": "しろ dibaca \"shiro\" dan artinya \"putih\".",
+   "explanation_en": "しろ is read \"shiro\" and means \"white\".",
+   "distractorNotes": {
+    "tsuro": {
+     "id": "つろ dibaca \"tsuro\" (bukan kata yang dimaksud). し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "つろ is read \"tsuro\" (not the word asked for). し (shi) goes down like a J; つ (tsu) curves horizontally."
+    },
+    "chiro": {
+     "id": "ちろ dibaca \"chiro\" (bukan kata yang dimaksud).",
+     "en": "ちろ is read \"chiro\" (not the word asked for)."
+    },
+    "hiro": {
+     "id": "ひろ dibaca \"hiro\" (bukan kata yang dimaksud).",
+     "en": "ひろ is read \"hiro\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q145",
+   "type": "kana_to_romaji",
+   "prompt": "くろ",
+   "audioText": "くろ",
+   "promptTranslation": {
+    "id": "hitam",
+    "en": "black"
+   },
+   "options": [
+    "kuru",
+    "kuro",
+    "nuro",
+    "kuyo"
+   ],
+   "answer": "kuro",
+   "explanation_id": "くろ dibaca \"kuro\" dan artinya \"hitam\".",
+   "explanation_en": "くろ is read \"kuro\" and means \"black\".",
+   "distractorNotes": {
+    "kuru": {
+     "id": "くる dibaca \"kuru\" (bukan kata yang dimaksud). る (ru) punya lingkaran di bawah; ろ (ro) tidak.",
+     "en": "くる is read \"kuru\" (not the word asked for). る (ru) has a loop at the bottom; ろ (ro) does not."
+    },
+    "kuyo": {
+     "id": "くよ dibaca \"kuyo\" (bukan kata yang dimaksud).",
+     "en": "くよ is read \"kuyo\" (not the word asked for)."
+    },
+    "nuro": {
+     "id": "ぬろ dibaca \"nuro\" (bukan kata yang dimaksud).",
+     "en": "ぬろ is read \"nuro\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q146",
+   "type": "kana_to_romaji",
+   "prompt": "ふるい",
+   "audioText": "ふるい",
+   "promptTranslation": {
+    "id": "lama, tua (benda)",
+    "en": "old (things)"
+   },
+   "options": [
+    "furoi",
+    "furui",
+    "furii",
+    "murui"
+   ],
+   "answer": "furui",
+   "explanation_id": "ふるい dibaca \"furui\" dan artinya \"lama, tua (benda)\".",
+   "explanation_en": "ふるい is read \"furui\" and means \"old (things)\".",
+   "distractorNotes": {
+    "furii": {
+     "id": "ふりい dibaca \"furii\" (bukan kata yang dimaksud).",
+     "en": "ふりい is read \"furii\" (not the word asked for)."
+    },
+    "furoi": {
+     "id": "ふろい dibaca \"furoi\" (bukan kata yang dimaksud). る (ru) punya lingkaran di bawah; ろ (ro) tidak.",
+     "en": "ふろい is read \"furoi\" (not the word asked for). る (ru) has a loop at the bottom; ろ (ro) does not."
+    },
+    "murui": {
+     "id": "むるい dibaca \"murui\" (bukan kata yang dimaksud).",
+     "en": "むるい is read \"murui\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q147",
+   "type": "kana_to_romaji",
+   "prompt": "にわ",
+   "audioText": "にわ",
+   "promptTranslation": {
+    "id": "taman, halaman",
+    "en": "garden"
+   },
+   "options": [
+    "nawa",
+    "niwa",
+    "nina",
+    "nine"
+   ],
+   "answer": "niwa",
+   "explanation_id": "にわ dibaca \"niwa\" dan artinya \"taman, halaman\".",
+   "explanation_en": "にわ is read \"niwa\" and means \"garden\".",
+   "distractorNotes": {
+    "nine": {
+     "id": "にね dibaca \"nine\" (bukan kata yang dimaksud). Ujungnya berbeda: ね (ne) diakhiri lingkaran, れ (re) diakhiri tendangan ke kanan, わ (wa) diakhiri lengkung membulat.",
+     "en": "にね is read \"nine\" (not the word asked for). Look at the ending: ね (ne) ends in a loop, れ (re) kicks out to the right, わ (wa) ends in a rounded curve."
+    },
+    "nawa": {
+     "id": "なわ dibaca \"nawa\" (bukan kata yang dimaksud).",
+     "en": "なわ is read \"nawa\" (not the word asked for)."
+    },
+    "nina": {
+     "id": "にな dibaca \"nina\" (bukan kata yang dimaksud).",
+     "en": "にな is read \"nina\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  },
+  {
+   "id": "h06-q148",
+   "type": "kana_to_romaji",
+   "prompt": "てんき",
+   "audioText": "てんき",
+   "promptTranslation": {
+    "id": "cuaca",
+    "en": "weather"
+   },
+   "options": [
+    "tenoki",
+    "nenki",
+    "tenni",
+    "tenki"
+   ],
+   "answer": "tenki",
+   "explanation_id": "てんき dibaca \"tenki\" dan artinya \"cuaca\".",
+   "explanation_en": "てんき is read \"tenki\" and means \"weather\".",
+   "distractorNotes": {
+    "nenki": {
+     "id": "ねんき dibaca \"nenki\" (bukan kata yang dimaksud).",
+     "en": "ねんき is read \"nenki\" (not the word asked for)."
+    },
+    "tenoki": {
+     "id": "てのき dibaca \"tenoki\" (bukan kata yang dimaksud).",
+     "en": "てのき is read \"tenoki\" (not the word asked for)."
+    },
+    "tenni": {
+     "id": "てんに dibaca \"tenni\" (bukan kata yang dimaksud).",
+     "en": "てんに is read \"tenni\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h06"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Belajar bahasa Jepang dari nol sampai JLPT N4 lewat soal dan penjelasan." />
+    <meta name="theme-color" content="#E11D48" />
+    <link rel="icon" href="/nihongo-quest/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/nihongo-quest/icons/apple-touch-icon.png" />
+    <title>Nihongo Quest</title>
+    <script>
+      // Apply theme before first paint to avoid a flash.
+      try {
+        var t = localStorage.getItem('nq-theme')
+        if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark')
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

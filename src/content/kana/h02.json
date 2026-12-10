@@ -1,0 +1,2576 @@
+{
+ "id": "h02",
+ "level": "kana",
+ "title": {
+  "id": "Hiragana: さ & た",
+  "en": "Hiragana: さ & た"
+ },
+ "intro": {
+  "id": "Baris さ dan た. Perhatikan bacaan khusus し (shi), ち (chi), dan つ (tsu).",
+  "en": "The さ and た rows. Note the special readings し (shi), ち (chi) and つ (tsu)."
+ },
+ "drawCount": 12,
+ "questions": [
+  {
+   "id": "h02-q001",
+   "type": "kana_to_romaji",
+   "prompt": "さ",
+   "audioText": "さ",
+   "options": [
+    "a",
+    "se",
+    "ki",
+    "sa"
+   ],
+   "answer": "sa",
+   "explanation_id": "さ dibaca \"sa\".",
+   "explanation_en": "さ is read \"sa\".",
+   "distractorNotes": {
+    "ki": {
+     "id": "\"ki\" adalah bacaan き. き (ki) punya dua garis mendatar; さ (sa) hanya satu.",
+     "en": "\"ki\" is the reading of き. き (ki) has two horizontal lines; さ (sa) has one."
+    },
+    "se": {
+     "id": "\"se\" adalah bacaan せ.",
+     "en": "\"se\" is the reading of せ."
+    },
+    "a": {
+     "id": "\"a\" adalah bacaan あ.",
+     "en": "\"a\" is the reading of あ."
+    }
+   },
+   "example": {
+    "jp": "さかな",
+    "romaji": "sakana",
+    "id": "ikan",
+    "en": "fish"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:さ"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q002",
+   "type": "romaji_to_kana",
+   "prompt": "sa",
+   "options": [
+    "す",
+    "き",
+    "た",
+    "さ"
+   ],
+   "answer": "さ",
+   "explanation_id": "\"sa\" ditulis さ dalam hiragana.",
+   "explanation_en": "\"sa\" is written さ in hiragana.",
+   "distractorNotes": {
+    "た": {
+     "id": "た dibaca \"ta\".",
+     "en": "た is read \"ta\"."
+    },
+    "き": {
+     "id": "き dibaca \"ki\". き (ki) punya dua garis mendatar; さ (sa) hanya satu.",
+     "en": "き is read \"ki\". き (ki) has two horizontal lines; さ (sa) has one."
+    },
+    "す": {
+     "id": "す dibaca \"su\".",
+     "en": "す is read \"su\"."
+    }
+   },
+   "example": {
+    "jp": "さかな",
+    "romaji": "sakana",
+    "id": "ikan",
+    "en": "fish"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:さ"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q003",
+   "type": "kana_typed",
+   "prompt": "さ",
+   "audioText": "さ",
+   "answer": [
+    "sa"
+   ],
+   "explanation_id": "さ dibaca \"sa\".",
+   "explanation_en": "さ is read \"sa\".",
+   "example": {
+    "jp": "さかな",
+    "romaji": "sakana",
+    "id": "ikan",
+    "en": "fish"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:さ"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q004",
+   "type": "listening",
+   "prompt": "さ",
+   "audioText": "さ",
+   "options": [
+    "さ",
+    "せ",
+    "か",
+    "き"
+   ],
+   "answer": "さ",
+   "explanation_id": "Yang diucapkan adalah さ (sa).",
+   "explanation_en": "The sound was さ (sa).",
+   "distractorNotes": {
+    "か": {
+     "id": "か dibaca \"ka\".",
+     "en": "か is read \"ka\"."
+    },
+    "き": {
+     "id": "き dibaca \"ki\". き (ki) punya dua garis mendatar; さ (sa) hanya satu.",
+     "en": "き is read \"ki\". き (ki) has two horizontal lines; さ (sa) has one."
+    },
+    "せ": {
+     "id": "せ dibaca \"se\".",
+     "en": "せ is read \"se\"."
+    }
+   },
+   "example": {
+    "jp": "さかな",
+    "romaji": "sakana",
+    "id": "ikan",
+    "en": "fish"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:さ"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q005",
+   "type": "kana_to_romaji",
+   "prompt": "し",
+   "audioText": "し",
+   "options": [
+    "chi",
+    "shi",
+    "ki",
+    "sa"
+   ],
+   "answer": "shi",
+   "explanation_id": "し dibaca \"shi\". Dalam romaji Hepburn ditulis \"shi\", bunyinya mirip \"syi\". Sistem lain menulis \"si\".",
+   "explanation_en": "し is read \"shi\". Hepburn romaji writes \"shi\" (some systems write \"si\").",
+   "distractorNotes": {
+    "ki": {
+     "id": "\"ki\" adalah bacaan き.",
+     "en": "\"ki\" is the reading of き."
+    },
+    "chi": {
+     "id": "\"chi\" adalah bacaan ち.",
+     "en": "\"chi\" is the reading of ち."
+    },
+    "sa": {
+     "id": "\"sa\" adalah bacaan さ.",
+     "en": "\"sa\" is the reading of さ."
+    }
+   },
+   "example": {
+    "jp": "しお",
+    "romaji": "shio",
+    "id": "garam",
+    "en": "salt"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:し"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q006",
+   "type": "romaji_to_kana",
+   "prompt": "shi",
+   "options": [
+    "い",
+    "し",
+    "ち",
+    "す"
+   ],
+   "answer": "し",
+   "explanation_id": "\"shi\" ditulis し dalam hiragana. Dalam romaji Hepburn ditulis \"shi\", bunyinya mirip \"syi\". Sistem lain menulis \"si\".",
+   "explanation_en": "\"shi\" is written し in hiragana. Hepburn romaji writes \"shi\" (some systems write \"si\").",
+   "distractorNotes": {
+    "い": {
+     "id": "い dibaca \"i\".",
+     "en": "い is read \"i\"."
+    },
+    "す": {
+     "id": "す dibaca \"su\".",
+     "en": "す is read \"su\"."
+    },
+    "ち": {
+     "id": "ち dibaca \"chi\".",
+     "en": "ち is read \"chi\"."
+    }
+   },
+   "example": {
+    "jp": "しお",
+    "romaji": "shio",
+    "id": "garam",
+    "en": "salt"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:し"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q007",
+   "type": "kana_typed",
+   "prompt": "し",
+   "audioText": "し",
+   "answer": [
+    "shi",
+    "si"
+   ],
+   "explanation_id": "し dibaca \"shi\". Ejaan lain yang juga diterima: si. Dalam romaji Hepburn ditulis \"shi\", bunyinya mirip \"syi\". Sistem lain menulis \"si\".",
+   "explanation_en": "し is read \"shi\". Also accepted: si. Hepburn romaji writes \"shi\" (some systems write \"si\").",
+   "example": {
+    "jp": "しお",
+    "romaji": "shio",
+    "id": "garam",
+    "en": "salt"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:し"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q008",
+   "type": "listening",
+   "prompt": "し",
+   "audioText": "し",
+   "options": [
+    "き",
+    "ち",
+    "つ",
+    "し"
+   ],
+   "answer": "し",
+   "explanation_id": "Yang diucapkan adalah し (shi). Dalam romaji Hepburn ditulis \"shi\", bunyinya mirip \"syi\". Sistem lain menulis \"si\".",
+   "explanation_en": "The sound was し (shi). Hepburn romaji writes \"shi\" (some systems write \"si\").",
+   "distractorNotes": {
+    "き": {
+     "id": "き dibaca \"ki\".",
+     "en": "き is read \"ki\"."
+    },
+    "ち": {
+     "id": "ち dibaca \"chi\".",
+     "en": "ち is read \"chi\"."
+    },
+    "つ": {
+     "id": "つ dibaca \"tsu\". し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "つ is read \"tsu\". し (shi) goes down like a J; つ (tsu) curves horizontally."
+    }
+   },
+   "example": {
+    "jp": "しお",
+    "romaji": "shio",
+    "id": "garam",
+    "en": "salt"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:し"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q009",
+   "type": "kana_to_romaji",
+   "prompt": "す",
+   "audioText": "す",
+   "options": [
+    "se",
+    "ku",
+    "u",
+    "su"
+   ],
+   "answer": "su",
+   "explanation_id": "す dibaca \"su\".",
+   "explanation_en": "す is read \"su\".",
+   "distractorNotes": {
+    "ku": {
+     "id": "\"ku\" adalah bacaan く.",
+     "en": "\"ku\" is the reading of く."
+    },
+    "u": {
+     "id": "\"u\" adalah bacaan う.",
+     "en": "\"u\" is the reading of う."
+    },
+    "se": {
+     "id": "\"se\" adalah bacaan せ.",
+     "en": "\"se\" is the reading of せ."
+    }
+   },
+   "example": {
+    "jp": "すし",
+    "romaji": "sushi",
+    "id": "sushi",
+    "en": "sushi"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:す"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q010",
+   "type": "romaji_to_kana",
+   "prompt": "su",
+   "options": [
+    "く",
+    "す",
+    "さ",
+    "つ"
+   ],
+   "answer": "す",
+   "explanation_id": "\"su\" ditulis す dalam hiragana.",
+   "explanation_en": "\"su\" is written す in hiragana.",
+   "distractorNotes": {
+    "く": {
+     "id": "く dibaca \"ku\".",
+     "en": "く is read \"ku\"."
+    },
+    "つ": {
+     "id": "つ dibaca \"tsu\".",
+     "en": "つ is read \"tsu\"."
+    },
+    "さ": {
+     "id": "さ dibaca \"sa\".",
+     "en": "さ is read \"sa\"."
+    }
+   },
+   "example": {
+    "jp": "すし",
+    "romaji": "sushi",
+    "id": "sushi",
+    "en": "sushi"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:す"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q011",
+   "type": "kana_typed",
+   "prompt": "す",
+   "audioText": "す",
+   "answer": [
+    "su"
+   ],
+   "explanation_id": "す dibaca \"su\".",
+   "explanation_en": "す is read \"su\".",
+   "example": {
+    "jp": "すし",
+    "romaji": "sushi",
+    "id": "sushi",
+    "en": "sushi"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:す"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q012",
+   "type": "listening",
+   "prompt": "す",
+   "audioText": "す",
+   "options": [
+    "す",
+    "そ",
+    "つ",
+    "う"
+   ],
+   "answer": "す",
+   "explanation_id": "Yang diucapkan adalah す (su).",
+   "explanation_en": "The sound was す (su).",
+   "distractorNotes": {
+    "う": {
+     "id": "う dibaca \"u\".",
+     "en": "う is read \"u\"."
+    },
+    "つ": {
+     "id": "つ dibaca \"tsu\".",
+     "en": "つ is read \"tsu\"."
+    },
+    "そ": {
+     "id": "そ dibaca \"so\".",
+     "en": "そ is read \"so\"."
+    }
+   },
+   "example": {
+    "jp": "すし",
+    "romaji": "sushi",
+    "id": "sushi",
+    "en": "sushi"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:す"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q013",
+   "type": "kana_to_romaji",
+   "prompt": "せ",
+   "audioText": "せ",
+   "options": [
+    "ke",
+    "sa",
+    "se",
+    "e"
+   ],
+   "answer": "se",
+   "explanation_id": "せ dibaca \"se\".",
+   "explanation_en": "せ is read \"se\".",
+   "distractorNotes": {
+    "ke": {
+     "id": "\"ke\" adalah bacaan け.",
+     "en": "\"ke\" is the reading of け."
+    },
+    "sa": {
+     "id": "\"sa\" adalah bacaan さ.",
+     "en": "\"sa\" is the reading of さ."
+    },
+    "e": {
+     "id": "\"e\" adalah bacaan え.",
+     "en": "\"e\" is the reading of え."
+    }
+   },
+   "example": {
+    "jp": "せかい",
+    "romaji": "sekai",
+    "id": "dunia",
+    "en": "world"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:せ"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q014",
+   "type": "romaji_to_kana",
+   "prompt": "se",
+   "options": [
+    "さ",
+    "す",
+    "せ",
+    "え"
+   ],
+   "answer": "せ",
+   "explanation_id": "\"se\" ditulis せ dalam hiragana.",
+   "explanation_en": "\"se\" is written せ in hiragana.",
+   "distractorNotes": {
+    "え": {
+     "id": "え dibaca \"e\".",
+     "en": "え is read \"e\"."
+    },
+    "す": {
+     "id": "す dibaca \"su\".",
+     "en": "す is read \"su\"."
+    },
+    "さ": {
+     "id": "さ dibaca \"sa\".",
+     "en": "さ is read \"sa\"."
+    }
+   },
+   "example": {
+    "jp": "せかい",
+    "romaji": "sekai",
+    "id": "dunia",
+    "en": "world"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:せ"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q015",
+   "type": "kana_typed",
+   "prompt": "せ",
+   "audioText": "せ",
+   "answer": [
+    "se"
+   ],
+   "explanation_id": "せ dibaca \"se\".",
+   "explanation_en": "せ is read \"se\".",
+   "example": {
+    "jp": "せかい",
+    "romaji": "sekai",
+    "id": "dunia",
+    "en": "world"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:せ"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q016",
+   "type": "listening",
+   "prompt": "せ",
+   "audioText": "せ",
+   "options": [
+    "け",
+    "え",
+    "せ",
+    "て"
+   ],
+   "answer": "せ",
+   "explanation_id": "Yang diucapkan adalah せ (se).",
+   "explanation_en": "The sound was せ (se).",
+   "distractorNotes": {
+    "け": {
+     "id": "け dibaca \"ke\".",
+     "en": "け is read \"ke\"."
+    },
+    "え": {
+     "id": "え dibaca \"e\".",
+     "en": "え is read \"e\"."
+    },
+    "て": {
+     "id": "て dibaca \"te\".",
+     "en": "て is read \"te\"."
+    }
+   },
+   "example": {
+    "jp": "せかい",
+    "romaji": "sekai",
+    "id": "dunia",
+    "en": "world"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:せ"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q017",
+   "type": "kana_to_romaji",
+   "prompt": "そ",
+   "audioText": "そ",
+   "options": [
+    "su",
+    "o",
+    "sa",
+    "so"
+   ],
+   "answer": "so",
+   "explanation_id": "そ dibaca \"so\".",
+   "explanation_en": "そ is read \"so\".",
+   "distractorNotes": {
+    "su": {
+     "id": "\"su\" adalah bacaan す.",
+     "en": "\"su\" is the reading of す."
+    },
+    "sa": {
+     "id": "\"sa\" adalah bacaan さ.",
+     "en": "\"sa\" is the reading of さ."
+    },
+    "o": {
+     "id": "\"o\" adalah bacaan お.",
+     "en": "\"o\" is the reading of お."
+    }
+   },
+   "example": {
+    "jp": "そら",
+    "romaji": "sora",
+    "id": "langit",
+    "en": "sky"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:そ"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q018",
+   "type": "romaji_to_kana",
+   "prompt": "so",
+   "options": [
+    "と",
+    "さ",
+    "す",
+    "そ"
+   ],
+   "answer": "そ",
+   "explanation_id": "\"so\" ditulis そ dalam hiragana.",
+   "explanation_en": "\"so\" is written そ in hiragana.",
+   "distractorNotes": {
+    "と": {
+     "id": "と dibaca \"to\".",
+     "en": "と is read \"to\"."
+    },
+    "さ": {
+     "id": "さ dibaca \"sa\".",
+     "en": "さ is read \"sa\"."
+    },
+    "す": {
+     "id": "す dibaca \"su\".",
+     "en": "す is read \"su\"."
+    }
+   },
+   "example": {
+    "jp": "そら",
+    "romaji": "sora",
+    "id": "langit",
+    "en": "sky"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:そ"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q019",
+   "type": "kana_typed",
+   "prompt": "そ",
+   "audioText": "そ",
+   "answer": [
+    "so"
+   ],
+   "explanation_id": "そ dibaca \"so\".",
+   "explanation_en": "そ is read \"so\".",
+   "example": {
+    "jp": "そら",
+    "romaji": "sora",
+    "id": "langit",
+    "en": "sky"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:そ"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q020",
+   "type": "listening",
+   "prompt": "そ",
+   "audioText": "そ",
+   "options": [
+    "す",
+    "と",
+    "そ",
+    "こ"
+   ],
+   "answer": "そ",
+   "explanation_id": "Yang diucapkan adalah そ (so).",
+   "explanation_en": "The sound was そ (so).",
+   "distractorNotes": {
+    "こ": {
+     "id": "こ dibaca \"ko\".",
+     "en": "こ is read \"ko\"."
+    },
+    "と": {
+     "id": "と dibaca \"to\".",
+     "en": "と is read \"to\"."
+    },
+    "す": {
+     "id": "す dibaca \"su\".",
+     "en": "す is read \"su\"."
+    }
+   },
+   "example": {
+    "jp": "そら",
+    "romaji": "sora",
+    "id": "langit",
+    "en": "sky"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:s",
+    "char:そ"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q021",
+   "type": "kana_to_romaji",
+   "prompt": "た",
+   "audioText": "た",
+   "options": [
+    "ta",
+    "te",
+    "to",
+    "a"
+   ],
+   "answer": "ta",
+   "explanation_id": "た dibaca \"ta\".",
+   "explanation_en": "た is read \"ta\".",
+   "distractorNotes": {
+    "te": {
+     "id": "\"te\" adalah bacaan て.",
+     "en": "\"te\" is the reading of て."
+    },
+    "a": {
+     "id": "\"a\" adalah bacaan あ.",
+     "en": "\"a\" is the reading of あ."
+    },
+    "to": {
+     "id": "\"to\" adalah bacaan と.",
+     "en": "\"to\" is the reading of と."
+    }
+   },
+   "example": {
+    "jp": "たまご",
+    "romaji": "tamago",
+    "id": "telur",
+    "en": "egg"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:た"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q022",
+   "type": "romaji_to_kana",
+   "prompt": "ta",
+   "options": [
+    "と",
+    "さ",
+    "た",
+    "あ"
+   ],
+   "answer": "た",
+   "explanation_id": "\"ta\" ditulis た dalam hiragana.",
+   "explanation_en": "\"ta\" is written た in hiragana.",
+   "distractorNotes": {
+    "さ": {
+     "id": "さ dibaca \"sa\".",
+     "en": "さ is read \"sa\"."
+    },
+    "あ": {
+     "id": "あ dibaca \"a\".",
+     "en": "あ is read \"a\"."
+    },
+    "と": {
+     "id": "と dibaca \"to\".",
+     "en": "と is read \"to\"."
+    }
+   },
+   "example": {
+    "jp": "たまご",
+    "romaji": "tamago",
+    "id": "telur",
+    "en": "egg"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:た"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q023",
+   "type": "kana_typed",
+   "prompt": "た",
+   "audioText": "た",
+   "answer": [
+    "ta"
+   ],
+   "explanation_id": "た dibaca \"ta\".",
+   "explanation_en": "た is read \"ta\".",
+   "example": {
+    "jp": "たまご",
+    "romaji": "tamago",
+    "id": "telur",
+    "en": "egg"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:た"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q024",
+   "type": "listening",
+   "prompt": "た",
+   "audioText": "た",
+   "options": [
+    "か",
+    "た",
+    "く",
+    "て"
+   ],
+   "answer": "た",
+   "explanation_id": "Yang diucapkan adalah た (ta).",
+   "explanation_en": "The sound was た (ta).",
+   "distractorNotes": {
+    "か": {
+     "id": "か dibaca \"ka\".",
+     "en": "か is read \"ka\"."
+    },
+    "く": {
+     "id": "く dibaca \"ku\".",
+     "en": "く is read \"ku\"."
+    },
+    "て": {
+     "id": "て dibaca \"te\".",
+     "en": "て is read \"te\"."
+    }
+   },
+   "example": {
+    "jp": "たまご",
+    "romaji": "tamago",
+    "id": "telur",
+    "en": "egg"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:た"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q025",
+   "type": "kana_to_romaji",
+   "prompt": "ち",
+   "audioText": "ち",
+   "options": [
+    "shi",
+    "chi",
+    "ki",
+    "sa"
+   ],
+   "answer": "chi",
+   "explanation_id": "ち dibaca \"chi\". Ditulis \"chi\", bunyinya seperti \"ci\" dalam bahasa Indonesia.",
+   "explanation_en": "ち is read \"chi\". Written \"chi\", pronounced like \"chee\".",
+   "distractorNotes": {
+    "sa": {
+     "id": "\"sa\" adalah bacaan さ. さ (sa) dan ち (chi) seperti bayangan cermin: perhatikan arah lengkung bawahnya.",
+     "en": "\"sa\" is the reading of さ. さ (sa) and ち (chi) are near mirror images: check which way the lower curve faces."
+    },
+    "ki": {
+     "id": "\"ki\" adalah bacaan き.",
+     "en": "\"ki\" is the reading of き."
+    },
+    "shi": {
+     "id": "\"shi\" adalah bacaan し.",
+     "en": "\"shi\" is the reading of し."
+    }
+   },
+   "example": {
+    "jp": "ちず",
+    "romaji": "chizu",
+    "id": "peta",
+    "en": "map"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:ち"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q026",
+   "type": "romaji_to_kana",
+   "prompt": "chi",
+   "options": [
+    "ち",
+    "し",
+    "き",
+    "い"
+   ],
+   "answer": "ち",
+   "explanation_id": "\"chi\" ditulis ち dalam hiragana. Ditulis \"chi\", bunyinya seperti \"ci\" dalam bahasa Indonesia.",
+   "explanation_en": "\"chi\" is written ち in hiragana. Written \"chi\", pronounced like \"chee\".",
+   "distractorNotes": {
+    "き": {
+     "id": "き dibaca \"ki\".",
+     "en": "き is read \"ki\"."
+    },
+    "し": {
+     "id": "し dibaca \"shi\".",
+     "en": "し is read \"shi\"."
+    },
+    "い": {
+     "id": "い dibaca \"i\".",
+     "en": "い is read \"i\"."
+    }
+   },
+   "example": {
+    "jp": "ちず",
+    "romaji": "chizu",
+    "id": "peta",
+    "en": "map"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:ち"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q027",
+   "type": "kana_typed",
+   "prompt": "ち",
+   "audioText": "ち",
+   "answer": [
+    "chi",
+    "ti"
+   ],
+   "explanation_id": "ち dibaca \"chi\". Ejaan lain yang juga diterima: ti. Ditulis \"chi\", bunyinya seperti \"ci\" dalam bahasa Indonesia.",
+   "explanation_en": "ち is read \"chi\". Also accepted: ti. Written \"chi\", pronounced like \"chee\".",
+   "example": {
+    "jp": "ちず",
+    "romaji": "chizu",
+    "id": "peta",
+    "en": "map"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:ち"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q028",
+   "type": "listening",
+   "prompt": "ち",
+   "audioText": "ち",
+   "options": [
+    "ち",
+    "つ",
+    "し",
+    "い"
+   ],
+   "answer": "ち",
+   "explanation_id": "Yang diucapkan adalah ち (chi). Ditulis \"chi\", bunyinya seperti \"ci\" dalam bahasa Indonesia.",
+   "explanation_en": "The sound was ち (chi). Written \"chi\", pronounced like \"chee\".",
+   "distractorNotes": {
+    "い": {
+     "id": "い dibaca \"i\".",
+     "en": "い is read \"i\"."
+    },
+    "つ": {
+     "id": "つ dibaca \"tsu\".",
+     "en": "つ is read \"tsu\"."
+    },
+    "し": {
+     "id": "し dibaca \"shi\".",
+     "en": "し is read \"shi\"."
+    }
+   },
+   "example": {
+    "jp": "ちず",
+    "romaji": "chizu",
+    "id": "peta",
+    "en": "map"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:ち"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q029",
+   "type": "kana_to_romaji",
+   "prompt": "つ",
+   "audioText": "つ",
+   "options": [
+    "ta",
+    "tsu",
+    "shi",
+    "sa"
+   ],
+   "answer": "tsu",
+   "explanation_id": "つ dibaca \"tsu\". Ditulis \"tsu\": bunyi \"ts\" seperti di akhir kata bahasa Inggris \"cats\".",
+   "explanation_en": "つ is read \"tsu\". Written \"tsu\": the \"ts\" sound at the end of \"cats\".",
+   "distractorNotes": {
+    "shi": {
+     "id": "\"shi\" adalah bacaan し. し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "\"shi\" is the reading of し. し (shi) goes down like a J; つ (tsu) curves horizontally."
+    },
+    "ta": {
+     "id": "\"ta\" adalah bacaan た.",
+     "en": "\"ta\" is the reading of た."
+    },
+    "sa": {
+     "id": "\"sa\" adalah bacaan さ.",
+     "en": "\"sa\" is the reading of さ."
+    }
+   },
+   "example": {
+    "jp": "つくえ",
+    "romaji": "tsukue",
+    "id": "meja",
+    "en": "desk"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:つ"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q030",
+   "type": "romaji_to_kana",
+   "prompt": "tsu",
+   "options": [
+    "す",
+    "う",
+    "と",
+    "つ"
+   ],
+   "answer": "つ",
+   "explanation_id": "\"tsu\" ditulis つ dalam hiragana. Ditulis \"tsu\": bunyi \"ts\" seperti di akhir kata bahasa Inggris \"cats\".",
+   "explanation_en": "\"tsu\" is written つ in hiragana. Written \"tsu\": the \"ts\" sound at the end of \"cats\".",
+   "distractorNotes": {
+    "う": {
+     "id": "う dibaca \"u\".",
+     "en": "う is read \"u\"."
+    },
+    "と": {
+     "id": "と dibaca \"to\".",
+     "en": "と is read \"to\"."
+    },
+    "す": {
+     "id": "す dibaca \"su\".",
+     "en": "す is read \"su\"."
+    }
+   },
+   "example": {
+    "jp": "つくえ",
+    "romaji": "tsukue",
+    "id": "meja",
+    "en": "desk"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:つ"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q031",
+   "type": "kana_typed",
+   "prompt": "つ",
+   "audioText": "つ",
+   "answer": [
+    "tsu",
+    "tu"
+   ],
+   "explanation_id": "つ dibaca \"tsu\". Ejaan lain yang juga diterima: tu. Ditulis \"tsu\": bunyi \"ts\" seperti di akhir kata bahasa Inggris \"cats\".",
+   "explanation_en": "つ is read \"tsu\". Also accepted: tu. Written \"tsu\": the \"ts\" sound at the end of \"cats\".",
+   "example": {
+    "jp": "つくえ",
+    "romaji": "tsukue",
+    "id": "meja",
+    "en": "desk"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:つ"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q032",
+   "type": "listening",
+   "prompt": "つ",
+   "audioText": "つ",
+   "options": [
+    "つ",
+    "す",
+    "た",
+    "し"
+   ],
+   "answer": "つ",
+   "explanation_id": "Yang diucapkan adalah つ (tsu). Ditulis \"tsu\": bunyi \"ts\" seperti di akhir kata bahasa Inggris \"cats\".",
+   "explanation_en": "The sound was つ (tsu). Written \"tsu\": the \"ts\" sound at the end of \"cats\".",
+   "distractorNotes": {
+    "し": {
+     "id": "し dibaca \"shi\". し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "し is read \"shi\". し (shi) goes down like a J; つ (tsu) curves horizontally."
+    },
+    "た": {
+     "id": "た dibaca \"ta\".",
+     "en": "た is read \"ta\"."
+    },
+    "す": {
+     "id": "す dibaca \"su\".",
+     "en": "す is read \"su\"."
+    }
+   },
+   "example": {
+    "jp": "つくえ",
+    "romaji": "tsukue",
+    "id": "meja",
+    "en": "desk"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:つ"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q033",
+   "type": "kana_to_romaji",
+   "prompt": "て",
+   "audioText": "て",
+   "options": [
+    "se",
+    "e",
+    "to",
+    "te"
+   ],
+   "answer": "te",
+   "explanation_id": "て dibaca \"te\".",
+   "explanation_en": "て is read \"te\".",
+   "distractorNotes": {
+    "to": {
+     "id": "\"to\" adalah bacaan と.",
+     "en": "\"to\" is the reading of と."
+    },
+    "e": {
+     "id": "\"e\" adalah bacaan え.",
+     "en": "\"e\" is the reading of え."
+    },
+    "se": {
+     "id": "\"se\" adalah bacaan せ.",
+     "en": "\"se\" is the reading of せ."
+    }
+   },
+   "example": {
+    "jp": "て",
+    "romaji": "te",
+    "id": "tangan",
+    "en": "hand"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:て"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q034",
+   "type": "romaji_to_kana",
+   "prompt": "te",
+   "options": [
+    "た",
+    "て",
+    "と",
+    "せ"
+   ],
+   "answer": "て",
+   "explanation_id": "\"te\" ditulis て dalam hiragana.",
+   "explanation_en": "\"te\" is written て in hiragana.",
+   "distractorNotes": {
+    "せ": {
+     "id": "せ dibaca \"se\".",
+     "en": "せ is read \"se\"."
+    },
+    "た": {
+     "id": "た dibaca \"ta\".",
+     "en": "た is read \"ta\"."
+    },
+    "と": {
+     "id": "と dibaca \"to\".",
+     "en": "と is read \"to\"."
+    }
+   },
+   "example": {
+    "jp": "て",
+    "romaji": "te",
+    "id": "tangan",
+    "en": "hand"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:て"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q035",
+   "type": "kana_typed",
+   "prompt": "て",
+   "audioText": "て",
+   "answer": [
+    "te"
+   ],
+   "explanation_id": "て dibaca \"te\".",
+   "explanation_en": "て is read \"te\".",
+   "example": {
+    "jp": "て",
+    "romaji": "te",
+    "id": "tangan",
+    "en": "hand"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:て"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q036",
+   "type": "listening",
+   "prompt": "て",
+   "audioText": "て",
+   "options": [
+    "て",
+    "た",
+    "と",
+    "え"
+   ],
+   "answer": "て",
+   "explanation_id": "Yang diucapkan adalah て (te).",
+   "explanation_en": "The sound was て (te).",
+   "distractorNotes": {
+    "た": {
+     "id": "た dibaca \"ta\".",
+     "en": "た is read \"ta\"."
+    },
+    "え": {
+     "id": "え dibaca \"e\".",
+     "en": "え is read \"e\"."
+    },
+    "と": {
+     "id": "と dibaca \"to\".",
+     "en": "と is read \"to\"."
+    }
+   },
+   "example": {
+    "jp": "て",
+    "romaji": "te",
+    "id": "tangan",
+    "en": "hand"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:て"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q037",
+   "type": "kana_to_romaji",
+   "prompt": "と",
+   "audioText": "と",
+   "options": [
+    "te",
+    "to",
+    "o",
+    "ko"
+   ],
+   "answer": "to",
+   "explanation_id": "と dibaca \"to\".",
+   "explanation_en": "と is read \"to\".",
+   "distractorNotes": {
+    "ko": {
+     "id": "\"ko\" adalah bacaan こ.",
+     "en": "\"ko\" is the reading of こ."
+    },
+    "te": {
+     "id": "\"te\" adalah bacaan て.",
+     "en": "\"te\" is the reading of て."
+    },
+    "o": {
+     "id": "\"o\" adalah bacaan お.",
+     "en": "\"o\" is the reading of お."
+    }
+   },
+   "example": {
+    "jp": "とり",
+    "romaji": "tori",
+    "id": "burung",
+    "en": "bird"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:と"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q038",
+   "type": "romaji_to_kana",
+   "prompt": "to",
+   "options": [
+    "た",
+    "と",
+    "て",
+    "お"
+   ],
+   "answer": "と",
+   "explanation_id": "\"to\" ditulis と dalam hiragana.",
+   "explanation_en": "\"to\" is written と in hiragana.",
+   "distractorNotes": {
+    "お": {
+     "id": "お dibaca \"o\".",
+     "en": "お is read \"o\"."
+    },
+    "て": {
+     "id": "て dibaca \"te\".",
+     "en": "て is read \"te\"."
+    },
+    "た": {
+     "id": "た dibaca \"ta\".",
+     "en": "た is read \"ta\"."
+    }
+   },
+   "example": {
+    "jp": "とり",
+    "romaji": "tori",
+    "id": "burung",
+    "en": "bird"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:と"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q039",
+   "type": "kana_typed",
+   "prompt": "と",
+   "audioText": "と",
+   "answer": [
+    "to"
+   ],
+   "explanation_id": "と dibaca \"to\".",
+   "explanation_en": "と is read \"to\".",
+   "example": {
+    "jp": "とり",
+    "romaji": "tori",
+    "id": "burung",
+    "en": "bird"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:と"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q040",
+   "type": "listening",
+   "prompt": "と",
+   "audioText": "と",
+   "options": [
+    "と",
+    "い",
+    "た",
+    "て"
+   ],
+   "answer": "と",
+   "explanation_id": "Yang diucapkan adalah と (to).",
+   "explanation_en": "The sound was と (to).",
+   "distractorNotes": {
+    "て": {
+     "id": "て dibaca \"te\".",
+     "en": "て is read \"te\"."
+    },
+    "た": {
+     "id": "た dibaca \"ta\".",
+     "en": "た is read \"ta\"."
+    },
+    "い": {
+     "id": "い dibaca \"i\".",
+     "en": "い is read \"i\"."
+    }
+   },
+   "example": {
+    "jp": "とり",
+    "romaji": "tori",
+    "id": "burung",
+    "en": "bird"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:t",
+    "char:と"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q041",
+   "type": "kana_to_romaji",
+   "prompt": "さけ",
+   "audioText": "さけ",
+   "promptTranslation": {
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "options": [
+    "saka",
+    "sako",
+    "sake",
+    "chike"
+   ],
+   "answer": "sake",
+   "explanation_id": "さけ dibaca \"sake\" dan artinya \"sake, minuman beralkohol\".",
+   "explanation_en": "さけ is read \"sake\" and means \"sake, alcohol\".",
+   "distractorNotes": {
+    "saka": {
+     "id": "さか dibaca \"saka\" (bukan kata yang dimaksud).",
+     "en": "さか is read \"saka\" (not the word asked for)."
+    },
+    "chike": {
+     "id": "ちけ dibaca \"chike\" (bukan kata yang dimaksud). さ (sa) dan ち (chi) seperti bayangan cermin: perhatikan arah lengkung bawahnya.",
+     "en": "ちけ is read \"chike\" (not the word asked for). さ (sa) and ち (chi) are near mirror images: check which way the lower curve faces."
+    },
+    "sako": {
+     "id": "さこ dibaca \"sako\" (bukan kata yang dimaksud).",
+     "en": "さこ is read \"sako\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "すし",
+    "romaji": "sushi",
+    "id": "sushi",
+    "en": "sushi"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q042",
+   "type": "romaji_to_kana",
+   "prompt": "sake",
+   "promptTranslation": {
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "options": [
+    "ちけ",
+    "さけ",
+    "さこ",
+    "さか"
+   ],
+   "answer": "さけ",
+   "explanation_id": "\"sake\" (sake, minuman beralkohol) ditulis さけ.",
+   "explanation_en": "\"sake\" (sake, alcohol) is written さけ.",
+   "distractorNotes": {
+    "さか": {
+     "id": "さか dibaca \"saka\" (bukan kata yang dimaksud).",
+     "en": "さか is read \"saka\" (not the word asked for)."
+    },
+    "ちけ": {
+     "id": "ちけ dibaca \"chike\" (bukan kata yang dimaksud). さ (sa) dan ち (chi) seperti bayangan cermin: perhatikan arah lengkung bawahnya.",
+     "en": "ちけ is read \"chike\" (not the word asked for). さ (sa) and ち (chi) are near mirror images: check which way the lower curve faces."
+    },
+    "さこ": {
+     "id": "さこ dibaca \"sako\" (bukan kata yang dimaksud).",
+     "en": "さこ is read \"sako\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "すし",
+    "romaji": "sushi",
+    "id": "sushi",
+    "en": "sushi"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q043",
+   "type": "kana_to_romaji",
+   "prompt": "すし",
+   "audioText": "すし",
+   "promptTranslation": {
+    "id": "sushi",
+    "en": "sushi"
+   },
+   "options": [
+    "sushi",
+    "sashi",
+    "sutsu",
+    "tsushi"
+   ],
+   "answer": "sushi",
+   "explanation_id": "すし dibaca \"sushi\" dan artinya \"sushi\".",
+   "explanation_en": "すし is read \"sushi\" and means \"sushi\".",
+   "distractorNotes": {
+    "sashi": {
+     "id": "さし dibaca \"sashi\" (bukan kata yang dimaksud).",
+     "en": "さし is read \"sashi\" (not the word asked for)."
+    },
+    "sutsu": {
+     "id": "すつ dibaca \"sutsu\" (bukan kata yang dimaksud). し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "すつ is read \"sutsu\" (not the word asked for). し (shi) goes down like a J; つ (tsu) curves horizontally."
+    },
+    "tsushi": {
+     "id": "つし dibaca \"tsushi\" (bukan kata yang dimaksud).",
+     "en": "つし is read \"tsushi\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q044",
+   "type": "romaji_to_kana",
+   "prompt": "sushi",
+   "promptTranslation": {
+    "id": "sushi",
+    "en": "sushi"
+   },
+   "options": [
+    "すし",
+    "さし",
+    "つし",
+    "すつ"
+   ],
+   "answer": "すし",
+   "explanation_id": "\"sushi\" (sushi) ditulis すし.",
+   "explanation_en": "\"sushi\" (sushi) is written すし.",
+   "distractorNotes": {
+    "さし": {
+     "id": "さし dibaca \"sashi\" (bukan kata yang dimaksud).",
+     "en": "さし is read \"sashi\" (not the word asked for)."
+    },
+    "すつ": {
+     "id": "すつ dibaca \"sutsu\" (bukan kata yang dimaksud). し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "すつ is read \"sutsu\" (not the word asked for). し (shi) goes down like a J; つ (tsu) curves horizontally."
+    },
+    "つし": {
+     "id": "つし dibaca \"tsushi\" (bukan kata yang dimaksud).",
+     "en": "つし is read \"tsushi\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q045",
+   "type": "kana_to_romaji",
+   "prompt": "あさ",
+   "audioText": "あさ",
+   "promptTranslation": {
+    "id": "pagi",
+    "en": "morning"
+   },
+   "options": [
+    "asa",
+    "sasa",
+    "achi",
+    "aki"
+   ],
+   "answer": "asa",
+   "explanation_id": "あさ dibaca \"asa\" dan artinya \"pagi\".",
+   "explanation_en": "あさ is read \"asa\" and means \"morning\".",
+   "distractorNotes": {
+    "achi": {
+     "id": "あち dibaca \"achi\" (bukan kata yang dimaksud). さ (sa) dan ち (chi) seperti bayangan cermin: perhatikan arah lengkung bawahnya.",
+     "en": "あち is read \"achi\" (not the word asked for). さ (sa) and ち (chi) are near mirror images: check which way the lower curve faces."
+    },
+    "aki": {
+     "id": "あき dibaca \"aki\" dan artinya \"musim gugur\". き (ki) punya dua garis mendatar; さ (sa) hanya satu.",
+     "en": "あき is read \"aki\" and means \"autumn\". き (ki) has two horizontal lines; さ (sa) has one."
+    },
+    "sasa": {
+     "id": "ささ dibaca \"sasa\" (bukan kata yang dimaksud).",
+     "en": "ささ is read \"sasa\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q046",
+   "type": "romaji_to_kana",
+   "prompt": "asa",
+   "promptTranslation": {
+    "id": "pagi",
+    "en": "morning"
+   },
+   "options": [
+    "あち",
+    "あき",
+    "あさ",
+    "ささ"
+   ],
+   "answer": "あさ",
+   "explanation_id": "\"asa\" (pagi) ditulis あさ.",
+   "explanation_en": "\"asa\" (morning) is written あさ.",
+   "distractorNotes": {
+    "あち": {
+     "id": "あち dibaca \"achi\" (bukan kata yang dimaksud). さ (sa) dan ち (chi) seperti bayangan cermin: perhatikan arah lengkung bawahnya.",
+     "en": "あち is read \"achi\" (not the word asked for). さ (sa) and ち (chi) are near mirror images: check which way the lower curve faces."
+    },
+    "あき": {
+     "id": "あき dibaca \"aki\" dan artinya \"musim gugur\". き (ki) punya dua garis mendatar; さ (sa) hanya satu.",
+     "en": "あき is read \"aki\" and means \"autumn\". き (ki) has two horizontal lines; さ (sa) has one."
+    },
+    "ささ": {
+     "id": "ささ dibaca \"sasa\" (bukan kata yang dimaksud).",
+     "en": "ささ is read \"sasa\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q047",
+   "type": "kana_to_romaji",
+   "prompt": "かさ",
+   "audioText": "かさ",
+   "promptTranslation": {
+    "id": "payung",
+    "en": "umbrella"
+   },
+   "options": [
+    "asa",
+    "kasa",
+    "kaki",
+    "kosa"
+   ],
+   "answer": "kasa",
+   "explanation_id": "かさ dibaca \"kasa\" dan artinya \"payung\".",
+   "explanation_en": "かさ is read \"kasa\" and means \"umbrella\".",
+   "distractorNotes": {
+    "kaki": {
+     "id": "かき dibaca \"kaki\" (bukan kata yang dimaksud). き (ki) punya dua garis mendatar; さ (sa) hanya satu.",
+     "en": "かき is read \"kaki\" (not the word asked for). き (ki) has two horizontal lines; さ (sa) has one."
+    },
+    "kosa": {
+     "id": "こさ dibaca \"kosa\" (bukan kata yang dimaksud).",
+     "en": "こさ is read \"kosa\" (not the word asked for)."
+    },
+    "asa": {
+     "id": "あさ dibaca \"asa\" dan artinya \"pagi\".",
+     "en": "あさ is read \"asa\" and means \"morning\"."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q048",
+   "type": "romaji_to_kana",
+   "prompt": "kasa",
+   "promptTranslation": {
+    "id": "payung",
+    "en": "umbrella"
+   },
+   "options": [
+    "あさ",
+    "かき",
+    "かさ",
+    "こさ"
+   ],
+   "answer": "かさ",
+   "explanation_id": "\"kasa\" (payung) ditulis かさ.",
+   "explanation_en": "\"kasa\" (umbrella) is written かさ.",
+   "distractorNotes": {
+    "かき": {
+     "id": "かき dibaca \"kaki\" (bukan kata yang dimaksud). き (ki) punya dua garis mendatar; さ (sa) hanya satu.",
+     "en": "かき is read \"kaki\" (not the word asked for). き (ki) has two horizontal lines; さ (sa) has one."
+    },
+    "こさ": {
+     "id": "こさ dibaca \"kosa\" (bukan kata yang dimaksud).",
+     "en": "こさ is read \"kosa\" (not the word asked for)."
+    },
+    "あさ": {
+     "id": "あさ dibaca \"asa\" dan artinya \"pagi\".",
+     "en": "あさ is read \"asa\" and means \"morning\"."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q049",
+   "type": "kana_to_romaji",
+   "prompt": "いす",
+   "audioText": "いす",
+   "promptTranslation": {
+    "id": "kursi",
+    "en": "chair"
+   },
+   "options": [
+    "itsu",
+    "kosu",
+    "isu",
+    "usu"
+   ],
+   "answer": "isu",
+   "explanation_id": "いす dibaca \"isu\" dan artinya \"kursi\".",
+   "explanation_en": "いす is read \"isu\" and means \"chair\".",
+   "distractorNotes": {
+    "itsu": {
+     "id": "いつ dibaca \"itsu\" (bukan kata yang dimaksud).",
+     "en": "いつ is read \"itsu\" (not the word asked for)."
+    },
+    "kosu": {
+     "id": "こす dibaca \"kosu\" (bukan kata yang dimaksud). こ (ko) terdiri dari dua garis mendatar; い (i) dua garis tegak.",
+     "en": "こす is read \"kosu\" (not the word asked for). こ (ko) is two horizontal strokes; い (i) is two vertical strokes."
+    },
+    "usu": {
+     "id": "うす dibaca \"usu\" (bukan kata yang dimaksud).",
+     "en": "うす is read \"usu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q050",
+   "type": "romaji_to_kana",
+   "prompt": "isu",
+   "promptTranslation": {
+    "id": "kursi",
+    "en": "chair"
+   },
+   "options": [
+    "うす",
+    "いつ",
+    "いす",
+    "こす"
+   ],
+   "answer": "いす",
+   "explanation_id": "\"isu\" (kursi) ditulis いす.",
+   "explanation_en": "\"isu\" (chair) is written いす.",
+   "distractorNotes": {
+    "いつ": {
+     "id": "いつ dibaca \"itsu\" (bukan kata yang dimaksud).",
+     "en": "いつ is read \"itsu\" (not the word asked for)."
+    },
+    "こす": {
+     "id": "こす dibaca \"kosu\" (bukan kata yang dimaksud). こ (ko) terdiri dari dua garis mendatar; い (i) dua garis tegak.",
+     "en": "こす is read \"kosu\" (not the word asked for). こ (ko) is two horizontal strokes; い (i) is two vertical strokes."
+    },
+    "うす": {
+     "id": "うす dibaca \"usu\" (bukan kata yang dimaksud).",
+     "en": "うす is read \"usu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q051",
+   "type": "kana_to_romaji",
+   "prompt": "あし",
+   "audioText": "あし",
+   "promptTranslation": {
+    "id": "kaki",
+    "en": "leg, foot"
+   },
+   "options": [
+    "eshi",
+    "oshi",
+    "ashi",
+    "achi"
+   ],
+   "answer": "ashi",
+   "explanation_id": "あし dibaca \"ashi\" dan artinya \"kaki\".",
+   "explanation_en": "あし is read \"ashi\" and means \"leg, foot\".",
+   "distractorNotes": {
+    "eshi": {
+     "id": "えし dibaca \"eshi\" (bukan kata yang dimaksud).",
+     "en": "えし is read \"eshi\" (not the word asked for)."
+    },
+    "achi": {
+     "id": "あち dibaca \"achi\" (bukan kata yang dimaksud).",
+     "en": "あち is read \"achi\" (not the word asked for)."
+    },
+    "oshi": {
+     "id": "おし dibaca \"oshi\" (bukan kata yang dimaksud). あ (a) punya garis tegak melengkung yang menembus garis mendatar; お (o) punya coretan kecil di kanan atas.",
+     "en": "おし is read \"oshi\" (not the word asked for). あ (a) has a curved vertical stroke crossing the horizontal one; お (o) has a small extra dash at the top right."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q052",
+   "type": "romaji_to_kana",
+   "prompt": "ashi",
+   "promptTranslation": {
+    "id": "kaki",
+    "en": "leg, foot"
+   },
+   "options": [
+    "おし",
+    "あし",
+    "あち",
+    "えし"
+   ],
+   "answer": "あし",
+   "explanation_id": "\"ashi\" (kaki) ditulis あし.",
+   "explanation_en": "\"ashi\" (leg, foot) is written あし.",
+   "distractorNotes": {
+    "えし": {
+     "id": "えし dibaca \"eshi\" (bukan kata yang dimaksud).",
+     "en": "えし is read \"eshi\" (not the word asked for)."
+    },
+    "あち": {
+     "id": "あち dibaca \"achi\" (bukan kata yang dimaksud).",
+     "en": "あち is read \"achi\" (not the word asked for)."
+    },
+    "おし": {
+     "id": "おし dibaca \"oshi\" (bukan kata yang dimaksud). あ (a) punya garis tegak melengkung yang menembus garis mendatar; お (o) punya coretan kecil di kanan atas.",
+     "en": "おし is read \"oshi\" (not the word asked for). あ (a) has a curved vertical stroke crossing the horizontal one; お (o) has a small extra dash at the top right."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q053",
+   "type": "kana_to_romaji",
+   "prompt": "たこ",
+   "audioText": "たこ",
+   "promptTranslation": {
+    "id": "gurita",
+    "en": "octopus"
+   },
+   "options": [
+    "tato",
+    "tako",
+    "sako",
+    "tai"
+   ],
+   "answer": "tako",
+   "explanation_id": "たこ dibaca \"tako\" dan artinya \"gurita\".",
+   "explanation_en": "たこ is read \"tako\" and means \"octopus\".",
+   "distractorNotes": {
+    "tai": {
+     "id": "たい dibaca \"tai\" (bukan kata yang dimaksud). こ (ko) terdiri dari dua garis mendatar; い (i) dua garis tegak.",
+     "en": "たい is read \"tai\" (not the word asked for). こ (ko) is two horizontal strokes; い (i) is two vertical strokes."
+    },
+    "tato": {
+     "id": "たと dibaca \"tato\" (bukan kata yang dimaksud).",
+     "en": "たと is read \"tato\" (not the word asked for)."
+    },
+    "sako": {
+     "id": "さこ dibaca \"sako\" (bukan kata yang dimaksud).",
+     "en": "さこ is read \"sako\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q054",
+   "type": "romaji_to_kana",
+   "prompt": "tako",
+   "promptTranslation": {
+    "id": "gurita",
+    "en": "octopus"
+   },
+   "options": [
+    "たと",
+    "さこ",
+    "たこ",
+    "たい"
+   ],
+   "answer": "たこ",
+   "explanation_id": "\"tako\" (gurita) ditulis たこ.",
+   "explanation_en": "\"tako\" (octopus) is written たこ.",
+   "distractorNotes": {
+    "たい": {
+     "id": "たい dibaca \"tai\" (bukan kata yang dimaksud). こ (ko) terdiri dari dua garis mendatar; い (i) dua garis tegak.",
+     "en": "たい is read \"tai\" (not the word asked for). こ (ko) is two horizontal strokes; い (i) is two vertical strokes."
+    },
+    "たと": {
+     "id": "たと dibaca \"tato\" (bukan kata yang dimaksud).",
+     "en": "たと is read \"tato\" (not the word asked for)."
+    },
+    "さこ": {
+     "id": "さこ dibaca \"sako\" (bukan kata yang dimaksud).",
+     "en": "さこ is read \"sako\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q055",
+   "type": "kana_to_romaji",
+   "prompt": "くつ",
+   "audioText": "くつ",
+   "promptTranslation": {
+    "id": "sepatu",
+    "en": "shoes"
+   },
+   "options": [
+    "kotsu",
+    "kutsu",
+    "kuta",
+    "kushi"
+   ],
+   "answer": "kutsu",
+   "explanation_id": "くつ dibaca \"kutsu\" dan artinya \"sepatu\".",
+   "explanation_en": "くつ is read \"kutsu\" and means \"shoes\".",
+   "distractorNotes": {
+    "kotsu": {
+     "id": "こつ dibaca \"kotsu\" (bukan kata yang dimaksud).",
+     "en": "こつ is read \"kotsu\" (not the word asked for)."
+    },
+    "kuta": {
+     "id": "くた dibaca \"kuta\" (bukan kata yang dimaksud).",
+     "en": "くた is read \"kuta\" (not the word asked for)."
+    },
+    "kushi": {
+     "id": "くし dibaca \"kushi\" (bukan kata yang dimaksud). し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "くし is read \"kushi\" (not the word asked for). し (shi) goes down like a J; つ (tsu) curves horizontally."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q056",
+   "type": "romaji_to_kana",
+   "prompt": "kutsu",
+   "promptTranslation": {
+    "id": "sepatu",
+    "en": "shoes"
+   },
+   "options": [
+    "くし",
+    "くた",
+    "くつ",
+    "こつ"
+   ],
+   "answer": "くつ",
+   "explanation_id": "\"kutsu\" (sepatu) ditulis くつ.",
+   "explanation_en": "\"kutsu\" (shoes) is written くつ.",
+   "distractorNotes": {
+    "こつ": {
+     "id": "こつ dibaca \"kotsu\" (bukan kata yang dimaksud).",
+     "en": "こつ is read \"kotsu\" (not the word asked for)."
+    },
+    "くた": {
+     "id": "くた dibaca \"kuta\" (bukan kata yang dimaksud).",
+     "en": "くた is read \"kuta\" (not the word asked for)."
+    },
+    "くし": {
+     "id": "くし dibaca \"kushi\" (bukan kata yang dimaksud). し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "くし is read \"kushi\" (not the word asked for). し (shi) goes down like a J; つ (tsu) curves horizontally."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q057",
+   "type": "kana_to_romaji",
+   "prompt": "そと",
+   "audioText": "そと",
+   "promptTranslation": {
+    "id": "luar",
+    "en": "outside"
+   },
+   "options": [
+    "soto",
+    "oto",
+    "sote",
+    "koto"
+   ],
+   "answer": "soto",
+   "explanation_id": "そと dibaca \"soto\" dan artinya \"luar\".",
+   "explanation_en": "そと is read \"soto\" and means \"outside\".",
+   "distractorNotes": {
+    "oto": {
+     "id": "おと dibaca \"oto\" (bukan kata yang dimaksud).",
+     "en": "おと is read \"oto\" (not the word asked for)."
+    },
+    "sote": {
+     "id": "そて dibaca \"sote\" (bukan kata yang dimaksud).",
+     "en": "そて is read \"sote\" (not the word asked for)."
+    },
+    "koto": {
+     "id": "こと dibaca \"koto\" (bukan kata yang dimaksud).",
+     "en": "こと is read \"koto\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q058",
+   "type": "romaji_to_kana",
+   "prompt": "soto",
+   "promptTranslation": {
+    "id": "luar",
+    "en": "outside"
+   },
+   "options": [
+    "こと",
+    "おと",
+    "そて",
+    "そと"
+   ],
+   "answer": "そと",
+   "explanation_id": "\"soto\" (luar) ditulis そと.",
+   "explanation_en": "\"soto\" (outside) is written そと.",
+   "distractorNotes": {
+    "おと": {
+     "id": "おと dibaca \"oto\" (bukan kata yang dimaksud).",
+     "en": "おと is read \"oto\" (not the word asked for)."
+    },
+    "そて": {
+     "id": "そて dibaca \"sote\" (bukan kata yang dimaksud).",
+     "en": "そて is read \"sote\" (not the word asked for)."
+    },
+    "こと": {
+     "id": "こと dibaca \"koto\" (bukan kata yang dimaksud).",
+     "en": "こと is read \"koto\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q059",
+   "type": "kana_to_romaji",
+   "prompt": "した",
+   "audioText": "した",
+   "promptTranslation": {
+    "id": "bawah",
+    "en": "below"
+   },
+   "options": [
+    "shika",
+    "chita",
+    "shito",
+    "shita"
+   ],
+   "answer": "shita",
+   "explanation_id": "した dibaca \"shita\" dan artinya \"bawah\".",
+   "explanation_en": "した is read \"shita\" and means \"below\".",
+   "distractorNotes": {
+    "chita": {
+     "id": "ちた dibaca \"chita\" (bukan kata yang dimaksud).",
+     "en": "ちた is read \"chita\" (not the word asked for)."
+    },
+    "shito": {
+     "id": "しと dibaca \"shito\" (bukan kata yang dimaksud).",
+     "en": "しと is read \"shito\" (not the word asked for)."
+    },
+    "shika": {
+     "id": "しか dibaca \"shika\" (bukan kata yang dimaksud).",
+     "en": "しか is read \"shika\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q060",
+   "type": "romaji_to_kana",
+   "prompt": "shita",
+   "promptTranslation": {
+    "id": "bawah",
+    "en": "below"
+   },
+   "options": [
+    "しと",
+    "しか",
+    "した",
+    "ちた"
+   ],
+   "answer": "した",
+   "explanation_id": "\"shita\" (bawah) ditulis した.",
+   "explanation_en": "\"shita\" (below) is written した.",
+   "distractorNotes": {
+    "ちた": {
+     "id": "ちた dibaca \"chita\" (bukan kata yang dimaksud).",
+     "en": "ちた is read \"chita\" (not the word asked for)."
+    },
+    "しと": {
+     "id": "しと dibaca \"shito\" (bukan kata yang dimaksud).",
+     "en": "しと is read \"shito\" (not the word asked for)."
+    },
+    "しか": {
+     "id": "しか dibaca \"shika\" (bukan kata yang dimaksud).",
+     "en": "しか is read \"shika\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q061",
+   "type": "kana_to_romaji",
+   "prompt": "つくえ",
+   "audioText": "つくえ",
+   "promptTranslation": {
+    "id": "meja",
+    "en": "desk"
+   },
+   "options": [
+    "tsukue",
+    "tsukute",
+    "shikue",
+    "sukue"
+   ],
+   "answer": "tsukue",
+   "explanation_id": "つくえ dibaca \"tsukue\" dan artinya \"meja\".",
+   "explanation_en": "つくえ is read \"tsukue\" and means \"desk\".",
+   "distractorNotes": {
+    "shikue": {
+     "id": "しくえ dibaca \"shikue\" (bukan kata yang dimaksud). し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "しくえ is read \"shikue\" (not the word asked for). し (shi) goes down like a J; つ (tsu) curves horizontally."
+    },
+    "tsukute": {
+     "id": "つくて dibaca \"tsukute\" (bukan kata yang dimaksud).",
+     "en": "つくて is read \"tsukute\" (not the word asked for)."
+    },
+    "sukue": {
+     "id": "すくえ dibaca \"sukue\" (bukan kata yang dimaksud).",
+     "en": "すくえ is read \"sukue\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q062",
+   "type": "romaji_to_kana",
+   "prompt": "tsukue",
+   "promptTranslation": {
+    "id": "meja",
+    "en": "desk"
+   },
+   "options": [
+    "つくえ",
+    "すくえ",
+    "しくえ",
+    "つくて"
+   ],
+   "answer": "つくえ",
+   "explanation_id": "\"tsukue\" (meja) ditulis つくえ.",
+   "explanation_en": "\"tsukue\" (desk) is written つくえ.",
+   "distractorNotes": {
+    "しくえ": {
+     "id": "しくえ dibaca \"shikue\" (bukan kata yang dimaksud). し (shi) turun ke bawah seperti huruf J; つ (tsu) melengkung mendatar.",
+     "en": "しくえ is read \"shikue\" (not the word asked for). し (shi) goes down like a J; つ (tsu) curves horizontally."
+    },
+    "つくて": {
+     "id": "つくて dibaca \"tsukute\" (bukan kata yang dimaksud).",
+     "en": "つくて is read \"tsukute\" (not the word asked for)."
+    },
+    "すくえ": {
+     "id": "すくえ dibaca \"sukue\" (bukan kata yang dimaksud).",
+     "en": "すくえ is read \"sukue\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q063",
+   "type": "kana_to_romaji",
+   "prompt": "あつい",
+   "audioText": "あつい",
+   "promptTranslation": {
+    "id": "panas",
+    "en": "hot"
+   },
+   "options": [
+    "otsui",
+    "atsui",
+    "asui",
+    "atsuki"
+   ],
+   "answer": "atsui",
+   "explanation_id": "あつい dibaca \"atsui\" dan artinya \"panas\".",
+   "explanation_en": "あつい is read \"atsui\" and means \"hot\".",
+   "distractorNotes": {
+    "atsuki": {
+     "id": "あつき dibaca \"atsuki\" (bukan kata yang dimaksud).",
+     "en": "あつき is read \"atsuki\" (not the word asked for)."
+    },
+    "otsui": {
+     "id": "おつい dibaca \"otsui\" (bukan kata yang dimaksud). あ (a) punya garis tegak melengkung yang menembus garis mendatar; お (o) punya coretan kecil di kanan atas.",
+     "en": "おつい is read \"otsui\" (not the word asked for). あ (a) has a curved vertical stroke crossing the horizontal one; お (o) has a small extra dash at the top right."
+    },
+    "asui": {
+     "id": "あすい dibaca \"asui\" (bukan kata yang dimaksud).",
+     "en": "あすい is read \"asui\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  },
+  {
+   "id": "h02-q064",
+   "type": "romaji_to_kana",
+   "prompt": "atsui",
+   "promptTranslation": {
+    "id": "panas",
+    "en": "hot"
+   },
+   "options": [
+    "おつい",
+    "あつい",
+    "あすい",
+    "あつき"
+   ],
+   "answer": "あつい",
+   "explanation_id": "\"atsui\" (panas) ditulis あつい.",
+   "explanation_en": "\"atsui\" (hot) is written あつい.",
+   "distractorNotes": {
+    "あつき": {
+     "id": "あつき dibaca \"atsuki\" (bukan kata yang dimaksud).",
+     "en": "あつき is read \"atsuki\" (not the word asked for)."
+    },
+    "おつい": {
+     "id": "おつい dibaca \"otsui\" (bukan kata yang dimaksud). あ (a) punya garis tegak melengkung yang menembus garis mendatar; お (o) punya coretan kecil di kanan atas.",
+     "en": "おつい is read \"otsui\" (not the word asked for). あ (a) has a curved vertical stroke crossing the horizontal one; お (o) has a small extra dash at the top right."
+    },
+    "あすい": {
+     "id": "あすい dibaca \"asui\" (bukan kata yang dimaksud).",
+     "en": "あすい is read \"asui\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "h02"
+  }
+ ]
+}

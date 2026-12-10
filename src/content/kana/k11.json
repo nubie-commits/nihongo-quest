@@ -1,0 +1,2409 @@
+{
+ "id": "k11",
+ "level": "kana",
+ "title": {
+  "id": "ッ kecil & tanda ー",
+  "en": "Small ッ & the ー mark"
+ },
+ "intro": {
+  "id": "Di katakana, vokal panjang ditulis dengan ー: コーヒー (koohii). ッ kecil menggandakan konsonan: ベッド (beddo).",
+  "en": "In katakana a long vowel is written with ー: コーヒー (koohii). A small ッ doubles the consonant: ベッド (beddo)."
+ },
+ "drawCount": 12,
+ "questions": [
+  {
+   "id": "k11-q001",
+   "type": "kana_to_romaji",
+   "prompt": "コーヒー",
+   "audioText": "コーヒー",
+   "promptTranslation": {
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "options": [
+    "koohi",
+    "koohii",
+    "kohii",
+    "yuuhii"
+   ],
+   "answer": "koohii",
+   "explanation_id": "コーヒー dibaca \"koohii\" dan artinya \"kopi\".",
+   "explanation_en": "コーヒー is read \"koohii\" and means \"coffee\".",
+   "distractorNotes": {
+    "kohii": {
+     "id": "コヒー dibaca \"kohii\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "コヒー is read \"kohii\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "koohi": {
+     "id": "コーヒ dibaca \"koohi\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "コーヒ is read \"koohi\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "yuuhii": {
+     "id": "ユーヒー dibaca \"yuuhii\" (bukan kata yang dimaksud). コ (ko) seperti kotak terbuka di kiri; garis bawah ユ (yu) memanjang melewati sisi tegaknya.",
+     "en": "ユーヒー is read \"yuuhii\" (not the word asked for). コ (ko) is a box open on the left; the bottom line of ユ (yu) extends past its vertical side."
+    }
+   },
+   "example": {
+    "jp": "ケーキ",
+    "romaji": "keeki",
+    "id": "kue",
+    "en": "cake"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q002",
+   "type": "romaji_to_kana",
+   "prompt": "koohii",
+   "promptTranslation": {
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "options": [
+    "ユーヒー",
+    "コヒー",
+    "コーヒ",
+    "コーヒー"
+   ],
+   "answer": "コーヒー",
+   "explanation_id": "\"koohii\" (kopi) ditulis コーヒー.",
+   "explanation_en": "\"koohii\" (coffee) is written コーヒー.",
+   "distractorNotes": {
+    "コヒー": {
+     "id": "コヒー dibaca \"kohii\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "コヒー is read \"kohii\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "コーヒ": {
+     "id": "コーヒ dibaca \"koohi\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "コーヒ is read \"koohi\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ユーヒー": {
+     "id": "ユーヒー dibaca \"yuuhii\" (bukan kata yang dimaksud). コ (ko) seperti kotak terbuka di kiri; garis bawah ユ (yu) memanjang melewati sisi tegaknya.",
+     "en": "ユーヒー is read \"yuuhii\" (not the word asked for). コ (ko) is a box open on the left; the bottom line of ユ (yu) extends past its vertical side."
+    }
+   },
+   "example": {
+    "jp": "ケーキ",
+    "romaji": "keeki",
+    "id": "kue",
+    "en": "cake"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q003",
+   "type": "listening",
+   "prompt": "コーヒー",
+   "audioText": "コーヒー",
+   "options": [
+    "コヒー",
+    "ユーヒー",
+    "コーヒ",
+    "コーヒー"
+   ],
+   "answer": "コーヒー",
+   "explanation_id": "\"koohii\" (kopi) ditulis コーヒー.",
+   "explanation_en": "\"koohii\" (coffee) is written コーヒー.",
+   "distractorNotes": {
+    "コヒー": {
+     "id": "コヒー dibaca \"kohii\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "コヒー is read \"kohii\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "コーヒ": {
+     "id": "コーヒ dibaca \"koohi\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "コーヒ is read \"koohi\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ユーヒー": {
+     "id": "ユーヒー dibaca \"yuuhii\" (bukan kata yang dimaksud). コ (ko) seperti kotak terbuka di kiri; garis bawah ユ (yu) memanjang melewati sisi tegaknya.",
+     "en": "ユーヒー is read \"yuuhii\" (not the word asked for). コ (ko) is a box open on the left; the bottom line of ユ (yu) extends past its vertical side."
+    }
+   },
+   "example": {
+    "jp": "ケーキ",
+    "romaji": "keeki",
+    "id": "kue",
+    "en": "cake"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q004",
+   "type": "kana_to_romaji",
+   "prompt": "ケーキ",
+   "audioText": "ケーキ",
+   "promptTranslation": {
+    "id": "kue",
+    "en": "cake"
+   },
+   "options": [
+    "keeki",
+    "keekii",
+    "keki",
+    "keekki"
+   ],
+   "answer": "keeki",
+   "explanation_id": "ケーキ dibaca \"keeki\" dan artinya \"kue\".",
+   "explanation_en": "ケーキ is read \"keeki\" and means \"cake\".",
+   "distractorNotes": {
+    "keki": {
+     "id": "ケキ dibaca \"keki\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ケキ is read \"keki\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "keekki": {
+     "id": "ケーッキ dibaca \"keekki\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ケーッキ is read \"keekki\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "keekii": {
+     "id": "ケーキー dibaca \"keekii\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ケーキー is read \"keekii\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q005",
+   "type": "romaji_to_kana",
+   "prompt": "keeki",
+   "promptTranslation": {
+    "id": "kue",
+    "en": "cake"
+   },
+   "options": [
+    "ケーキ",
+    "ケキ",
+    "ケーッキ",
+    "ケーキー"
+   ],
+   "answer": "ケーキ",
+   "explanation_id": "\"keeki\" (kue) ditulis ケーキ.",
+   "explanation_en": "\"keeki\" (cake) is written ケーキ.",
+   "distractorNotes": {
+    "ケキ": {
+     "id": "ケキ dibaca \"keki\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ケキ is read \"keki\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ケーッキ": {
+     "id": "ケーッキ dibaca \"keekki\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ケーッキ is read \"keekki\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "ケーキー": {
+     "id": "ケーキー dibaca \"keekii\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ケーキー is read \"keekii\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q006",
+   "type": "listening",
+   "prompt": "ケーキ",
+   "audioText": "ケーキ",
+   "options": [
+    "ケキ",
+    "ケーキー",
+    "ケーキ",
+    "ケーッキ"
+   ],
+   "answer": "ケーキ",
+   "explanation_id": "\"keeki\" (kue) ditulis ケーキ.",
+   "explanation_en": "\"keeki\" (cake) is written ケーキ.",
+   "distractorNotes": {
+    "ケキ": {
+     "id": "ケキ dibaca \"keki\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ケキ is read \"keki\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ケーッキ": {
+     "id": "ケーッキ dibaca \"keekki\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ケーッキ is read \"keekki\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "ケーキー": {
+     "id": "ケーキー dibaca \"keekii\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ケーキー is read \"keekii\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q007",
+   "type": "kana_to_romaji",
+   "prompt": "ノート",
+   "audioText": "ノート",
+   "promptTranslation": {
+    "id": "buku tulis",
+    "en": "notebook"
+   },
+   "options": [
+    "noto",
+    "nootto",
+    "nootoo",
+    "nooto"
+   ],
+   "answer": "nooto",
+   "explanation_id": "ノート dibaca \"nooto\" dan artinya \"buku tulis\".",
+   "explanation_en": "ノート is read \"nooto\" and means \"notebook\".",
+   "distractorNotes": {
+    "noto": {
+     "id": "ノト dibaca \"noto\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ノト is read \"noto\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "nootto": {
+     "id": "ノーット dibaca \"nootto\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ノーット is read \"nootto\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "nootoo": {
+     "id": "ノートー dibaca \"nootoo\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ノートー is read \"nootoo\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q008",
+   "type": "romaji_to_kana",
+   "prompt": "nooto",
+   "promptTranslation": {
+    "id": "buku tulis",
+    "en": "notebook"
+   },
+   "options": [
+    "ノートー",
+    "ノート",
+    "ノーット",
+    "ノト"
+   ],
+   "answer": "ノート",
+   "explanation_id": "\"nooto\" (buku tulis) ditulis ノート.",
+   "explanation_en": "\"nooto\" (notebook) is written ノート.",
+   "distractorNotes": {
+    "ノト": {
+     "id": "ノト dibaca \"noto\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ノト is read \"noto\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ノーット": {
+     "id": "ノーット dibaca \"nootto\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ノーット is read \"nootto\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "ノートー": {
+     "id": "ノートー dibaca \"nootoo\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ノートー is read \"nootoo\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q009",
+   "type": "listening",
+   "prompt": "ノート",
+   "audioText": "ノート",
+   "options": [
+    "ノートー",
+    "ノト",
+    "ノーット",
+    "ノート"
+   ],
+   "answer": "ノート",
+   "explanation_id": "\"nooto\" (buku tulis) ditulis ノート.",
+   "explanation_en": "\"nooto\" (notebook) is written ノート.",
+   "distractorNotes": {
+    "ノト": {
+     "id": "ノト dibaca \"noto\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ノト is read \"noto\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ノーット": {
+     "id": "ノーット dibaca \"nootto\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ノーット is read \"nootto\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "ノートー": {
+     "id": "ノートー dibaca \"nootoo\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ノートー is read \"nootoo\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q010",
+   "type": "kana_to_romaji",
+   "prompt": "スーパー",
+   "audioText": "スーパー",
+   "promptTranslation": {
+    "id": "supermarket",
+    "en": "supermarket"
+   },
+   "options": [
+    "supaa",
+    "suupa",
+    "suuppaa",
+    "suupaa"
+   ],
+   "answer": "suupaa",
+   "explanation_id": "スーパー dibaca \"suupaa\" dan artinya \"supermarket\".",
+   "explanation_en": "スーパー is read \"suupaa\" and means \"supermarket\".",
+   "distractorNotes": {
+    "supaa": {
+     "id": "スパー dibaca \"supaa\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "スパー is read \"supaa\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "suupa": {
+     "id": "スーパ dibaca \"suupa\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "スーパ is read \"suupa\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "suuppaa": {
+     "id": "スーッパー dibaca \"suuppaa\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "スーッパー is read \"suuppaa\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q011",
+   "type": "romaji_to_kana",
+   "prompt": "suupaa",
+   "promptTranslation": {
+    "id": "supermarket",
+    "en": "supermarket"
+   },
+   "options": [
+    "スーッパー",
+    "スパー",
+    "スーパ",
+    "スーパー"
+   ],
+   "answer": "スーパー",
+   "explanation_id": "\"suupaa\" (supermarket) ditulis スーパー.",
+   "explanation_en": "\"suupaa\" (supermarket) is written スーパー.",
+   "distractorNotes": {
+    "スパー": {
+     "id": "スパー dibaca \"supaa\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "スパー is read \"supaa\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "スーパ": {
+     "id": "スーパ dibaca \"suupa\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "スーパ is read \"suupa\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "スーッパー": {
+     "id": "スーッパー dibaca \"suuppaa\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "スーッパー is read \"suuppaa\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q012",
+   "type": "listening",
+   "prompt": "スーパー",
+   "audioText": "スーパー",
+   "options": [
+    "スーッパー",
+    "スパー",
+    "スーパー",
+    "スーパ"
+   ],
+   "answer": "スーパー",
+   "explanation_id": "\"suupaa\" (supermarket) ditulis スーパー.",
+   "explanation_en": "\"suupaa\" (supermarket) is written スーパー.",
+   "distractorNotes": {
+    "スパー": {
+     "id": "スパー dibaca \"supaa\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "スパー is read \"supaa\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "スーパ": {
+     "id": "スーパ dibaca \"suupa\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "スーパ is read \"suupa\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "スーッパー": {
+     "id": "スーッパー dibaca \"suuppaa\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "スーッパー is read \"suuppaa\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q013",
+   "type": "kana_to_romaji",
+   "prompt": "ベッド",
+   "audioText": "ベッド",
+   "promptTranslation": {
+    "id": "tempat tidur",
+    "en": "bed"
+   },
+   "options": [
+    "bedo",
+    "beddoo",
+    "beeddo",
+    "beddo"
+   ],
+   "answer": "beddo",
+   "explanation_id": "ベッド dibaca \"beddo\" dan artinya \"tempat tidur\".",
+   "explanation_en": "ベッド is read \"beddo\" and means \"bed\".",
+   "distractorNotes": {
+    "bedo": {
+     "id": "ベド dibaca \"bedo\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ベド is read \"bedo\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "beeddo": {
+     "id": "ベーッド dibaca \"beeddo\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ベーッド is read \"beeddo\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "beddoo": {
+     "id": "ベッドー dibaca \"beddoo\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ベッドー is read \"beddoo\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q014",
+   "type": "romaji_to_kana",
+   "prompt": "beddo",
+   "promptTranslation": {
+    "id": "tempat tidur",
+    "en": "bed"
+   },
+   "options": [
+    "ベッド",
+    "ベド",
+    "ベーッド",
+    "ベッドー"
+   ],
+   "answer": "ベッド",
+   "explanation_id": "\"beddo\" (tempat tidur) ditulis ベッド.",
+   "explanation_en": "\"beddo\" (bed) is written ベッド.",
+   "distractorNotes": {
+    "ベド": {
+     "id": "ベド dibaca \"bedo\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ベド is read \"bedo\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "ベーッド": {
+     "id": "ベーッド dibaca \"beeddo\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ベーッド is read \"beeddo\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ベッドー": {
+     "id": "ベッドー dibaca \"beddoo\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ベッドー is read \"beddoo\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q015",
+   "type": "listening",
+   "prompt": "ベッド",
+   "audioText": "ベッド",
+   "options": [
+    "ベーッド",
+    "ベド",
+    "ベッド",
+    "ベッドー"
+   ],
+   "answer": "ベッド",
+   "explanation_id": "\"beddo\" (tempat tidur) ditulis ベッド.",
+   "explanation_en": "\"beddo\" (bed) is written ベッド.",
+   "distractorNotes": {
+    "ベド": {
+     "id": "ベド dibaca \"bedo\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ベド is read \"bedo\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "ベーッド": {
+     "id": "ベーッド dibaca \"beeddo\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ベーッド is read \"beeddo\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ベッドー": {
+     "id": "ベッドー dibaca \"beddoo\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ベッドー is read \"beddoo\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q016",
+   "type": "kana_to_romaji",
+   "prompt": "カップ",
+   "audioText": "カップ",
+   "promptTranslation": {
+    "id": "cangkir",
+    "en": "cup"
+   },
+   "options": [
+    "kapu",
+    "kappuu",
+    "kaappu",
+    "kappu"
+   ],
+   "answer": "kappu",
+   "explanation_id": "カップ dibaca \"kappu\" dan artinya \"cangkir\".",
+   "explanation_en": "カップ is read \"kappu\" and means \"cup\".",
+   "distractorNotes": {
+    "kapu": {
+     "id": "カプ dibaca \"kapu\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "カプ is read \"kapu\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "kaappu": {
+     "id": "カーップ dibaca \"kaappu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "カーップ is read \"kaappu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "kappuu": {
+     "id": "カップー dibaca \"kappuu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "カップー is read \"kappuu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q017",
+   "type": "romaji_to_kana",
+   "prompt": "kappu",
+   "promptTranslation": {
+    "id": "cangkir",
+    "en": "cup"
+   },
+   "options": [
+    "カプ",
+    "カーップ",
+    "カップー",
+    "カップ"
+   ],
+   "answer": "カップ",
+   "explanation_id": "\"kappu\" (cangkir) ditulis カップ.",
+   "explanation_en": "\"kappu\" (cup) is written カップ.",
+   "distractorNotes": {
+    "カプ": {
+     "id": "カプ dibaca \"kapu\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "カプ is read \"kapu\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "カーップ": {
+     "id": "カーップ dibaca \"kaappu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "カーップ is read \"kaappu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "カップー": {
+     "id": "カップー dibaca \"kappuu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "カップー is read \"kappuu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q018",
+   "type": "listening",
+   "prompt": "カップ",
+   "audioText": "カップ",
+   "options": [
+    "カプ",
+    "カーップ",
+    "カップー",
+    "カップ"
+   ],
+   "answer": "カップ",
+   "explanation_id": "\"kappu\" (cangkir) ditulis カップ.",
+   "explanation_en": "\"kappu\" (cup) is written カップ.",
+   "distractorNotes": {
+    "カプ": {
+     "id": "カプ dibaca \"kapu\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "カプ is read \"kapu\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "カーップ": {
+     "id": "カーップ dibaca \"kaappu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "カーップ is read \"kaappu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "カップー": {
+     "id": "カップー dibaca \"kappuu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "カップー is read \"kappuu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q019",
+   "type": "kana_to_romaji",
+   "prompt": "サッカー",
+   "audioText": "サッカー",
+   "promptTranslation": {
+    "id": "sepak bola",
+    "en": "football"
+   },
+   "options": [
+    "sakkaa",
+    "saakkaa",
+    "sakka",
+    "sakaa"
+   ],
+   "answer": "sakkaa",
+   "explanation_id": "サッカー dibaca \"sakkaa\" dan artinya \"sepak bola\".",
+   "explanation_en": "サッカー is read \"sakkaa\" and means \"football\".",
+   "distractorNotes": {
+    "sakaa": {
+     "id": "サカー dibaca \"sakaa\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "サカー is read \"sakaa\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "sakka": {
+     "id": "サッカ dibaca \"sakka\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "サッカ is read \"sakka\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "saakkaa": {
+     "id": "サーッカー dibaca \"saakkaa\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "サーッカー is read \"saakkaa\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q020",
+   "type": "romaji_to_kana",
+   "prompt": "sakkaa",
+   "promptTranslation": {
+    "id": "sepak bola",
+    "en": "football"
+   },
+   "options": [
+    "サッカ",
+    "サーッカー",
+    "サカー",
+    "サッカー"
+   ],
+   "answer": "サッカー",
+   "explanation_id": "\"sakkaa\" (sepak bola) ditulis サッカー.",
+   "explanation_en": "\"sakkaa\" (football) is written サッカー.",
+   "distractorNotes": {
+    "サカー": {
+     "id": "サカー dibaca \"sakaa\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "サカー is read \"sakaa\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "サッカ": {
+     "id": "サッカ dibaca \"sakka\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "サッカ is read \"sakka\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "サーッカー": {
+     "id": "サーッカー dibaca \"saakkaa\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "サーッカー is read \"saakkaa\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q021",
+   "type": "listening",
+   "prompt": "サッカー",
+   "audioText": "サッカー",
+   "options": [
+    "サーッカー",
+    "サッカ",
+    "サカー",
+    "サッカー"
+   ],
+   "answer": "サッカー",
+   "explanation_id": "\"sakkaa\" (sepak bola) ditulis サッカー.",
+   "explanation_en": "\"sakkaa\" (football) is written サッカー.",
+   "distractorNotes": {
+    "サカー": {
+     "id": "サカー dibaca \"sakaa\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "サカー is read \"sakaa\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "サッカ": {
+     "id": "サッカ dibaca \"sakka\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "サッカ is read \"sakka\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "サーッカー": {
+     "id": "サーッカー dibaca \"saakkaa\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "サーッカー is read \"saakkaa\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q022",
+   "type": "kana_to_romaji",
+   "prompt": "ネット",
+   "audioText": "ネット",
+   "promptTranslation": {
+    "id": "internet",
+    "en": "the internet"
+   },
+   "options": [
+    "nettoo",
+    "neto",
+    "netto",
+    "neetto"
+   ],
+   "answer": "netto",
+   "explanation_id": "ネット dibaca \"netto\" dan artinya \"internet\".",
+   "explanation_en": "ネット is read \"netto\" and means \"the internet\".",
+   "distractorNotes": {
+    "neto": {
+     "id": "ネト dibaca \"neto\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ネト is read \"neto\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "neetto": {
+     "id": "ネーット dibaca \"neetto\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ネーット is read \"neetto\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "nettoo": {
+     "id": "ネットー dibaca \"nettoo\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ネットー is read \"nettoo\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q023",
+   "type": "romaji_to_kana",
+   "prompt": "netto",
+   "promptTranslation": {
+    "id": "internet",
+    "en": "the internet"
+   },
+   "options": [
+    "ネットー",
+    "ネト",
+    "ネーット",
+    "ネット"
+   ],
+   "answer": "ネット",
+   "explanation_id": "\"netto\" (internet) ditulis ネット.",
+   "explanation_en": "\"netto\" (the internet) is written ネット.",
+   "distractorNotes": {
+    "ネト": {
+     "id": "ネト dibaca \"neto\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ネト is read \"neto\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "ネーット": {
+     "id": "ネーット dibaca \"neetto\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ネーット is read \"neetto\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ネットー": {
+     "id": "ネットー dibaca \"nettoo\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ネットー is read \"nettoo\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q024",
+   "type": "listening",
+   "prompt": "ネット",
+   "audioText": "ネット",
+   "options": [
+    "ネット",
+    "ネト",
+    "ネーット",
+    "ネットー"
+   ],
+   "answer": "ネット",
+   "explanation_id": "\"netto\" (internet) ditulis ネット.",
+   "explanation_en": "\"netto\" (the internet) is written ネット.",
+   "distractorNotes": {
+    "ネト": {
+     "id": "ネト dibaca \"neto\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ネト is read \"neto\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "ネーット": {
+     "id": "ネーット dibaca \"neetto\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ネーット is read \"neetto\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ネットー": {
+     "id": "ネットー dibaca \"nettoo\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ネットー is read \"nettoo\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q025",
+   "type": "kana_to_romaji",
+   "prompt": "ラーメン",
+   "audioText": "ラーメン",
+   "promptTranslation": {
+    "id": "ramen",
+    "en": "ramen"
+   },
+   "options": [
+    "taamen",
+    "raamen",
+    "raameen",
+    "ramen"
+   ],
+   "answer": "raamen",
+   "explanation_id": "ラーメン dibaca \"raamen\" dan artinya \"ramen\".",
+   "explanation_en": "ラーメン is read \"raamen\" and means \"ramen\".",
+   "distractorNotes": {
+    "ramen": {
+     "id": "ラメン dibaca \"ramen\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ラメン is read \"ramen\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "raameen": {
+     "id": "ラーメーン dibaca \"raameen\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ラーメーン is read \"raameen\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "taamen": {
+     "id": "ターメン dibaca \"taamen\" (bukan kata yang dimaksud).",
+     "en": "ターメン is read \"taamen\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q026",
+   "type": "romaji_to_kana",
+   "prompt": "raamen",
+   "promptTranslation": {
+    "id": "ramen",
+    "en": "ramen"
+   },
+   "options": [
+    "ターメン",
+    "ラーメン",
+    "ラーメーン",
+    "ラメン"
+   ],
+   "answer": "ラーメン",
+   "explanation_id": "\"raamen\" (ramen) ditulis ラーメン.",
+   "explanation_en": "\"raamen\" (ramen) is written ラーメン.",
+   "distractorNotes": {
+    "ラメン": {
+     "id": "ラメン dibaca \"ramen\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ラメン is read \"ramen\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ラーメーン": {
+     "id": "ラーメーン dibaca \"raameen\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ラーメーン is read \"raameen\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ターメン": {
+     "id": "ターメン dibaca \"taamen\" (bukan kata yang dimaksud).",
+     "en": "ターメン is read \"taamen\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q027",
+   "type": "listening",
+   "prompt": "ラーメン",
+   "audioText": "ラーメン",
+   "options": [
+    "ラーメン",
+    "ラーメーン",
+    "ラメン",
+    "ターメン"
+   ],
+   "answer": "ラーメン",
+   "explanation_id": "\"raamen\" (ramen) ditulis ラーメン.",
+   "explanation_en": "\"raamen\" (ramen) is written ラーメン.",
+   "distractorNotes": {
+    "ラメン": {
+     "id": "ラメン dibaca \"ramen\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ラメン is read \"ramen\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ラーメーン": {
+     "id": "ラーメーン dibaca \"raameen\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ラーメーン is read \"raameen\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ターメン": {
+     "id": "ターメン dibaca \"taamen\" (bukan kata yang dimaksud).",
+     "en": "ターメン is read \"taamen\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q028",
+   "type": "kana_to_romaji",
+   "prompt": "タクシー",
+   "audioText": "タクシー",
+   "promptTranslation": {
+    "id": "taksi",
+    "en": "taxi"
+   },
+   "options": [
+    "takkushii",
+    "takushii",
+    "taakushii",
+    "takushi"
+   ],
+   "answer": "takushii",
+   "explanation_id": "タクシー dibaca \"takushii\" dan artinya \"taksi\".",
+   "explanation_en": "タクシー is read \"takushii\" and means \"taxi\".",
+   "distractorNotes": {
+    "takushi": {
+     "id": "タクシ dibaca \"takushi\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "タクシ is read \"takushi\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "taakushii": {
+     "id": "タークシー dibaca \"taakushii\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "タークシー is read \"taakushii\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "takkushii": {
+     "id": "タックシー dibaca \"takkushii\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "タックシー is read \"takkushii\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q029",
+   "type": "romaji_to_kana",
+   "prompt": "takushii",
+   "promptTranslation": {
+    "id": "taksi",
+    "en": "taxi"
+   },
+   "options": [
+    "タクシー",
+    "タクシ",
+    "タックシー",
+    "タークシー"
+   ],
+   "answer": "タクシー",
+   "explanation_id": "\"takushii\" (taksi) ditulis タクシー.",
+   "explanation_en": "\"takushii\" (taxi) is written タクシー.",
+   "distractorNotes": {
+    "タクシ": {
+     "id": "タクシ dibaca \"takushi\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "タクシ is read \"takushi\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "タークシー": {
+     "id": "タークシー dibaca \"taakushii\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "タークシー is read \"taakushii\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "タックシー": {
+     "id": "タックシー dibaca \"takkushii\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "タックシー is read \"takkushii\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q030",
+   "type": "listening",
+   "prompt": "タクシー",
+   "audioText": "タクシー",
+   "options": [
+    "タクシー",
+    "タックシー",
+    "タークシー",
+    "タクシ"
+   ],
+   "answer": "タクシー",
+   "explanation_id": "\"takushii\" (taksi) ditulis タクシー.",
+   "explanation_en": "\"takushii\" (taxi) is written タクシー.",
+   "distractorNotes": {
+    "タクシ": {
+     "id": "タクシ dibaca \"takushi\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "タクシ is read \"takushi\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "タークシー": {
+     "id": "タークシー dibaca \"taakushii\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "タークシー is read \"taakushii\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "タックシー": {
+     "id": "タックシー dibaca \"takkushii\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "タックシー is read \"takkushii\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q031",
+   "type": "kana_to_romaji",
+   "prompt": "チーズ",
+   "audioText": "チーズ",
+   "promptTranslation": {
+    "id": "keju",
+    "en": "cheese"
+   },
+   "options": [
+    "chizu",
+    "chiizu",
+    "chiizuu",
+    "teezu"
+   ],
+   "answer": "chiizu",
+   "explanation_id": "チーズ dibaca \"chiizu\" dan artinya \"keju\".",
+   "explanation_en": "チーズ is read \"chiizu\" and means \"cheese\".",
+   "distractorNotes": {
+    "chizu": {
+     "id": "チズ dibaca \"chizu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "チズ is read \"chizu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "chiizuu": {
+     "id": "チーズー dibaca \"chiizuu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "チーズー is read \"chiizuu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "teezu": {
+     "id": "テーズ dibaca \"teezu\" (bukan kata yang dimaksud). チ (chi): garis tegak menembus garis mendatar. テ (te): dua garis mendatar sejajar, garis bawahnya tidak tertembus.",
+     "en": "テーズ is read \"teezu\" (not the word asked for). チ (chi): the vertical stroke crosses the horizontal one. テ (te): two parallel horizontal lines, nothing crosses them."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q032",
+   "type": "romaji_to_kana",
+   "prompt": "chiizu",
+   "promptTranslation": {
+    "id": "keju",
+    "en": "cheese"
+   },
+   "options": [
+    "チズ",
+    "チーズ",
+    "テーズ",
+    "チーズー"
+   ],
+   "answer": "チーズ",
+   "explanation_id": "\"chiizu\" (keju) ditulis チーズ.",
+   "explanation_en": "\"chiizu\" (cheese) is written チーズ.",
+   "distractorNotes": {
+    "チズ": {
+     "id": "チズ dibaca \"chizu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "チズ is read \"chizu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "チーズー": {
+     "id": "チーズー dibaca \"chiizuu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "チーズー is read \"chiizuu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "テーズ": {
+     "id": "テーズ dibaca \"teezu\" (bukan kata yang dimaksud). チ (chi): garis tegak menembus garis mendatar. テ (te): dua garis mendatar sejajar, garis bawahnya tidak tertembus.",
+     "en": "テーズ is read \"teezu\" (not the word asked for). チ (chi): the vertical stroke crosses the horizontal one. テ (te): two parallel horizontal lines, nothing crosses them."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q033",
+   "type": "listening",
+   "prompt": "チーズ",
+   "audioText": "チーズ",
+   "options": [
+    "チーズ",
+    "テーズ",
+    "チズ",
+    "チーズー"
+   ],
+   "answer": "チーズ",
+   "explanation_id": "\"chiizu\" (keju) ditulis チーズ.",
+   "explanation_en": "\"chiizu\" (cheese) is written チーズ.",
+   "distractorNotes": {
+    "チズ": {
+     "id": "チズ dibaca \"chizu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "チズ is read \"chizu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "チーズー": {
+     "id": "チーズー dibaca \"chiizuu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "チーズー is read \"chiizuu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "テーズ": {
+     "id": "テーズ dibaca \"teezu\" (bukan kata yang dimaksud). チ (chi): garis tegak menembus garis mendatar. テ (te): dua garis mendatar sejajar, garis bawahnya tidak tertembus.",
+     "en": "テーズ is read \"teezu\" (not the word asked for). チ (chi): the vertical stroke crosses the horizontal one. テ (te): two parallel horizontal lines, nothing crosses them."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q034",
+   "type": "kana_to_romaji",
+   "prompt": "ゲーム",
+   "audioText": "ゲーム",
+   "promptTranslation": {
+    "id": "permainan, gim",
+    "en": "game"
+   },
+   "options": [
+    "gemu",
+    "peemu",
+    "geemu",
+    "geemuu"
+   ],
+   "answer": "geemu",
+   "explanation_id": "ゲーム dibaca \"geemu\" dan artinya \"permainan, gim\".",
+   "explanation_en": "ゲーム is read \"geemu\" and means \"game\".",
+   "distractorNotes": {
+    "gemu": {
+     "id": "ゲム dibaca \"gemu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ゲム is read \"gemu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "geemuu": {
+     "id": "ゲームー dibaca \"geemuu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ゲームー is read \"geemuu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "peemu": {
+     "id": "ペーム dibaca \"peemu\" (bukan kata yang dimaksud).",
+     "en": "ペーム is read \"peemu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q035",
+   "type": "romaji_to_kana",
+   "prompt": "geemu",
+   "promptTranslation": {
+    "id": "permainan, gim",
+    "en": "game"
+   },
+   "options": [
+    "ペーム",
+    "ゲーム",
+    "ゲム",
+    "ゲームー"
+   ],
+   "answer": "ゲーム",
+   "explanation_id": "\"geemu\" (permainan, gim) ditulis ゲーム.",
+   "explanation_en": "\"geemu\" (game) is written ゲーム.",
+   "distractorNotes": {
+    "ゲム": {
+     "id": "ゲム dibaca \"gemu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ゲム is read \"gemu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ゲームー": {
+     "id": "ゲームー dibaca \"geemuu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ゲームー is read \"geemuu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ペーム": {
+     "id": "ペーム dibaca \"peemu\" (bukan kata yang dimaksud).",
+     "en": "ペーム is read \"peemu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q036",
+   "type": "listening",
+   "prompt": "ゲーム",
+   "audioText": "ゲーム",
+   "options": [
+    "ゲム",
+    "ゲーム",
+    "ペーム",
+    "ゲームー"
+   ],
+   "answer": "ゲーム",
+   "explanation_id": "\"geemu\" (permainan, gim) ditulis ゲーム.",
+   "explanation_en": "\"geemu\" (game) is written ゲーム.",
+   "distractorNotes": {
+    "ゲム": {
+     "id": "ゲム dibaca \"gemu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ゲム is read \"gemu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ゲームー": {
+     "id": "ゲームー dibaca \"geemuu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ゲームー is read \"geemuu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ペーム": {
+     "id": "ペーム dibaca \"peemu\" (bukan kata yang dimaksud).",
+     "en": "ペーム is read \"peemu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q037",
+   "type": "kana_to_romaji",
+   "prompt": "ニュース",
+   "audioText": "ニュース",
+   "promptTranslation": {
+    "id": "berita",
+    "en": "news"
+   },
+   "options": [
+    "nyusu",
+    "nyuusu",
+    "nyuussu",
+    "nyuusuu"
+   ],
+   "answer": "nyuusu",
+   "explanation_id": "ニュース dibaca \"nyuusu\" dan artinya \"berita\".",
+   "explanation_en": "ニュース is read \"nyuusu\" and means \"news\".",
+   "distractorNotes": {
+    "nyusu": {
+     "id": "ニュス dibaca \"nyusu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ニュス is read \"nyusu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "nyuussu": {
+     "id": "ニューッス dibaca \"nyuussu\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ニューッス is read \"nyuussu\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "nyuusuu": {
+     "id": "ニュースー dibaca \"nyuusuu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ニュースー is read \"nyuusuu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q038",
+   "type": "romaji_to_kana",
+   "prompt": "nyuusu",
+   "promptTranslation": {
+    "id": "berita",
+    "en": "news"
+   },
+   "options": [
+    "ニューッス",
+    "ニュス",
+    "ニュース",
+    "ニュースー"
+   ],
+   "answer": "ニュース",
+   "explanation_id": "\"nyuusu\" (berita) ditulis ニュース.",
+   "explanation_en": "\"nyuusu\" (news) is written ニュース.",
+   "distractorNotes": {
+    "ニュス": {
+     "id": "ニュス dibaca \"nyusu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ニュス is read \"nyusu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ニューッス": {
+     "id": "ニューッス dibaca \"nyuussu\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ニューッス is read \"nyuussu\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "ニュースー": {
+     "id": "ニュースー dibaca \"nyuusuu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ニュースー is read \"nyuusuu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q039",
+   "type": "listening",
+   "prompt": "ニュース",
+   "audioText": "ニュース",
+   "options": [
+    "ニュースー",
+    "ニュス",
+    "ニュース",
+    "ニューッス"
+   ],
+   "answer": "ニュース",
+   "explanation_id": "\"nyuusu\" (berita) ditulis ニュース.",
+   "explanation_en": "\"nyuusu\" (news) is written ニュース.",
+   "distractorNotes": {
+    "ニュス": {
+     "id": "ニュス dibaca \"nyusu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ニュス is read \"nyusu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ニューッス": {
+     "id": "ニューッス dibaca \"nyuussu\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ニューッス is read \"nyuussu\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "ニュースー": {
+     "id": "ニュースー dibaca \"nyuusuu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ニュースー is read \"nyuusuu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q040",
+   "type": "kana_to_romaji",
+   "prompt": "ボール",
+   "audioText": "ボール",
+   "promptTranslation": {
+    "id": "bola",
+    "en": "ball"
+   },
+   "options": [
+    "booru",
+    "mooru",
+    "boru",
+    "booruu"
+   ],
+   "answer": "booru",
+   "explanation_id": "ボール dibaca \"booru\" dan artinya \"bola\".",
+   "explanation_en": "ボール is read \"booru\" and means \"ball\".",
+   "distractorNotes": {
+    "boru": {
+     "id": "ボル dibaca \"boru\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ボル is read \"boru\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "booruu": {
+     "id": "ボールー dibaca \"booruu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ボールー is read \"booruu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "mooru": {
+     "id": "モール dibaca \"mooru\" (bukan kata yang dimaksud).",
+     "en": "モール is read \"mooru\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q041",
+   "type": "romaji_to_kana",
+   "prompt": "booru",
+   "promptTranslation": {
+    "id": "bola",
+    "en": "ball"
+   },
+   "options": [
+    "ボールー",
+    "モール",
+    "ボル",
+    "ボール"
+   ],
+   "answer": "ボール",
+   "explanation_id": "\"booru\" (bola) ditulis ボール.",
+   "explanation_en": "\"booru\" (ball) is written ボール.",
+   "distractorNotes": {
+    "ボル": {
+     "id": "ボル dibaca \"boru\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ボル is read \"boru\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ボールー": {
+     "id": "ボールー dibaca \"booruu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ボールー is read \"booruu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "モール": {
+     "id": "モール dibaca \"mooru\" (bukan kata yang dimaksud).",
+     "en": "モール is read \"mooru\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q042",
+   "type": "listening",
+   "prompt": "ボール",
+   "audioText": "ボール",
+   "options": [
+    "ボール",
+    "ボールー",
+    "モール",
+    "ボル"
+   ],
+   "answer": "ボール",
+   "explanation_id": "\"booru\" (bola) ditulis ボール.",
+   "explanation_en": "\"booru\" (ball) is written ボール.",
+   "distractorNotes": {
+    "ボル": {
+     "id": "ボル dibaca \"boru\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ボル is read \"boru\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ボールー": {
+     "id": "ボールー dibaca \"booruu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ボールー is read \"booruu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "モール": {
+     "id": "モール dibaca \"mooru\" (bukan kata yang dimaksud).",
+     "en": "モール is read \"mooru\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q043",
+   "type": "kana_to_romaji",
+   "prompt": "ロボット",
+   "audioText": "ロボット",
+   "promptTranslation": {
+    "id": "robot",
+    "en": "robot"
+   },
+   "options": [
+    "roobotto",
+    "robootto",
+    "robotto",
+    "roboto"
+   ],
+   "answer": "robotto",
+   "explanation_id": "ロボット dibaca \"robotto\" dan artinya \"robot\".",
+   "explanation_en": "ロボット is read \"robotto\" and means \"robot\".",
+   "distractorNotes": {
+    "roboto": {
+     "id": "ロボト dibaca \"roboto\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ロボト is read \"roboto\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "roobotto": {
+     "id": "ローボット dibaca \"roobotto\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ローボット is read \"roobotto\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "robootto": {
+     "id": "ロボーット dibaca \"robootto\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ロボーット is read \"robootto\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q044",
+   "type": "romaji_to_kana",
+   "prompt": "robotto",
+   "promptTranslation": {
+    "id": "robot",
+    "en": "robot"
+   },
+   "options": [
+    "ロボーット",
+    "ロボト",
+    "ローボット",
+    "ロボット"
+   ],
+   "answer": "ロボット",
+   "explanation_id": "\"robotto\" (robot) ditulis ロボット.",
+   "explanation_en": "\"robotto\" (robot) is written ロボット.",
+   "distractorNotes": {
+    "ロボト": {
+     "id": "ロボト dibaca \"roboto\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ロボト is read \"roboto\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "ローボット": {
+     "id": "ローボット dibaca \"roobotto\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ローボット is read \"roobotto\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ロボーット": {
+     "id": "ロボーット dibaca \"robootto\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ロボーット is read \"robootto\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q045",
+   "type": "listening",
+   "prompt": "ロボット",
+   "audioText": "ロボット",
+   "options": [
+    "ロボーット",
+    "ロボト",
+    "ローボット",
+    "ロボット"
+   ],
+   "answer": "ロボット",
+   "explanation_id": "\"robotto\" (robot) ditulis ロボット.",
+   "explanation_en": "\"robotto\" (robot) is written ロボット.",
+   "distractorNotes": {
+    "ロボト": {
+     "id": "ロボト dibaca \"roboto\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "ロボト is read \"roboto\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "ローボット": {
+     "id": "ローボット dibaca \"roobotto\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ローボット is read \"roobotto\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ロボーット": {
+     "id": "ロボーット dibaca \"robootto\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ロボーット is read \"robootto\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q046",
+   "type": "kana_to_romaji",
+   "prompt": "ビール",
+   "audioText": "ビール",
+   "promptTranslation": {
+    "id": "bir",
+    "en": "beer"
+   },
+   "options": [
+    "biru",
+    "piiru",
+    "biiruu",
+    "biiru"
+   ],
+   "answer": "biiru",
+   "explanation_id": "ビール dibaca \"biiru\" dan artinya \"bir\".",
+   "explanation_en": "ビール is read \"biiru\" and means \"beer\".",
+   "distractorNotes": {
+    "biru": {
+     "id": "ビル dibaca \"biru\" dan artinya \"gedung\". Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ビル is read \"biru\" and means \"building\". The ー mark lengthens the vowel before it to two beats."
+    },
+    "biiruu": {
+     "id": "ビールー dibaca \"biiruu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ビールー is read \"biiruu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "piiru": {
+     "id": "ピール dibaca \"piiru\" (bukan kata yang dimaksud). Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ピール is read \"piiru\" (not the word asked for). The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q047",
+   "type": "romaji_to_kana",
+   "prompt": "biiru",
+   "promptTranslation": {
+    "id": "bir",
+    "en": "beer"
+   },
+   "options": [
+    "ビールー",
+    "ビル",
+    "ピール",
+    "ビール"
+   ],
+   "answer": "ビール",
+   "explanation_id": "\"biiru\" (bir) ditulis ビール.",
+   "explanation_en": "\"biiru\" (beer) is written ビール.",
+   "distractorNotes": {
+    "ビル": {
+     "id": "ビル dibaca \"biru\" dan artinya \"gedung\". Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ビル is read \"biru\" and means \"building\". The ー mark lengthens the vowel before it to two beats."
+    },
+    "ビールー": {
+     "id": "ビールー dibaca \"biiruu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ビールー is read \"biiruu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ピール": {
+     "id": "ピール dibaca \"piiru\" (bukan kata yang dimaksud). Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ピール is read \"piiru\" (not the word asked for). The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q048",
+   "type": "listening",
+   "prompt": "ビール",
+   "audioText": "ビール",
+   "options": [
+    "ビール",
+    "ビールー",
+    "ビル",
+    "ピール"
+   ],
+   "answer": "ビール",
+   "explanation_id": "\"biiru\" (bir) ditulis ビール.",
+   "explanation_en": "\"biiru\" (beer) is written ビール.",
+   "distractorNotes": {
+    "ビル": {
+     "id": "ビル dibaca \"biru\" dan artinya \"gedung\". Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ビル is read \"biru\" and means \"building\". The ー mark lengthens the vowel before it to two beats."
+    },
+    "ビールー": {
+     "id": "ビールー dibaca \"biiruu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ビールー is read \"biiruu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ピール": {
+     "id": "ピール dibaca \"piiru\" (bukan kata yang dimaksud). Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ピール is read \"piiru\" (not the word asked for). The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q049",
+   "type": "kana_to_romaji",
+   "prompt": "ビル",
+   "audioText": "ビル",
+   "promptTranslation": {
+    "id": "gedung",
+    "en": "building"
+   },
+   "options": [
+    "biru",
+    "piru",
+    "biruu",
+    "biiru"
+   ],
+   "answer": "biru",
+   "explanation_id": "ビル dibaca \"biru\" dan artinya \"gedung\".",
+   "explanation_en": "ビル is read \"biru\" and means \"building\".",
+   "distractorNotes": {
+    "biiru": {
+     "id": "ビール dibaca \"biiru\" dan artinya \"bir\". Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ビール is read \"biiru\" and means \"beer\". The ー mark lengthens the vowel before it to two beats."
+    },
+    "biruu": {
+     "id": "ビルー dibaca \"biruu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ビルー is read \"biruu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "piru": {
+     "id": "ピル dibaca \"piru\" (bukan kata yang dimaksud). Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ピル is read \"piru\" (not the word asked for). The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q050",
+   "type": "romaji_to_kana",
+   "prompt": "biru",
+   "promptTranslation": {
+    "id": "gedung",
+    "en": "building"
+   },
+   "options": [
+    "ビール",
+    "ビルー",
+    "ビル",
+    "ピル"
+   ],
+   "answer": "ビル",
+   "explanation_id": "\"biru\" (gedung) ditulis ビル.",
+   "explanation_en": "\"biru\" (building) is written ビル.",
+   "distractorNotes": {
+    "ビール": {
+     "id": "ビール dibaca \"biiru\" dan artinya \"bir\". Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ビール is read \"biiru\" and means \"beer\". The ー mark lengthens the vowel before it to two beats."
+    },
+    "ビルー": {
+     "id": "ビルー dibaca \"biruu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ビルー is read \"biruu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ピル": {
+     "id": "ピル dibaca \"piru\" (bukan kata yang dimaksud). Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ピル is read \"piru\" (not the word asked for). The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q051",
+   "type": "listening",
+   "prompt": "ビル",
+   "audioText": "ビル",
+   "options": [
+    "ピル",
+    "ビル",
+    "ビール",
+    "ビルー"
+   ],
+   "answer": "ビル",
+   "explanation_id": "\"biru\" (gedung) ditulis ビル.",
+   "explanation_en": "\"biru\" (building) is written ビル.",
+   "distractorNotes": {
+    "ビール": {
+     "id": "ビール dibaca \"biiru\" dan artinya \"bir\". Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ビール is read \"biiru\" and means \"beer\". The ー mark lengthens the vowel before it to two beats."
+    },
+    "ビルー": {
+     "id": "ビルー dibaca \"biruu\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ビルー is read \"biruu\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ピル": {
+     "id": "ピル dibaca \"piru\" (bukan kata yang dimaksud). Lingkaran kecil ゜ (handakuten) mengubah bunyi h menjadi p; dua garis ゛ (dakuten) mengubahnya menjadi b.",
+     "en": "ピル is read \"piru\" (not the word asked for). The small circle ゜ (handakuten) turns h into p; the two ticks ゛ (dakuten) turn it into b."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q052",
+   "type": "kana_to_romaji",
+   "prompt": "コンピューター",
+   "audioText": "コンピューター",
+   "promptTranslation": {
+    "id": "komputer",
+    "en": "computer"
+   },
+   "options": [
+    "konpyuutaa",
+    "konpyutaa",
+    "konpyuuta",
+    "koonpyuutaa"
+   ],
+   "answer": "konpyuutaa",
+   "explanation_id": "コンピューター dibaca \"konpyuutaa\" dan artinya \"komputer\".",
+   "explanation_en": "コンピューター is read \"konpyuutaa\" and means \"computer\".",
+   "distractorNotes": {
+    "konpyutaa": {
+     "id": "コンピュター dibaca \"konpyutaa\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "コンピュター is read \"konpyutaa\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "konpyuuta": {
+     "id": "コンピュータ dibaca \"konpyuuta\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "コンピュータ is read \"konpyuuta\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "koonpyuutaa": {
+     "id": "コーンピューター dibaca \"koonpyuutaa\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "コーンピューター is read \"koonpyuutaa\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q053",
+   "type": "romaji_to_kana",
+   "prompt": "konpyuutaa",
+   "promptTranslation": {
+    "id": "komputer",
+    "en": "computer"
+   },
+   "options": [
+    "コンピューター",
+    "コンピュター",
+    "コーンピューター",
+    "コンピュータ"
+   ],
+   "answer": "コンピューター",
+   "explanation_id": "\"konpyuutaa\" (komputer) ditulis コンピューター.",
+   "explanation_en": "\"konpyuutaa\" (computer) is written コンピューター.",
+   "distractorNotes": {
+    "コンピュター": {
+     "id": "コンピュター dibaca \"konpyutaa\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "コンピュター is read \"konpyutaa\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "コンピュータ": {
+     "id": "コンピュータ dibaca \"konpyuuta\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "コンピュータ is read \"konpyuuta\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "コーンピューター": {
+     "id": "コーンピューター dibaca \"koonpyuutaa\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "コーンピューター is read \"koonpyuutaa\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  },
+  {
+   "id": "k11-q054",
+   "type": "listening",
+   "prompt": "コンピューター",
+   "audioText": "コンピューター",
+   "options": [
+    "コーンピューター",
+    "コンピュター",
+    "コンピューター",
+    "コンピュータ"
+   ],
+   "answer": "コンピューター",
+   "explanation_id": "\"konpyuutaa\" (komputer) ditulis コンピューター.",
+   "explanation_en": "\"konpyuutaa\" (computer) is written コンピューター.",
+   "distractorNotes": {
+    "コンピュター": {
+     "id": "コンピュター dibaca \"konpyutaa\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "コンピュター is read \"konpyutaa\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "コンピュータ": {
+     "id": "コンピュータ dibaca \"konpyuuta\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "コンピュータ is read \"konpyuuta\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "コーンピューター": {
+     "id": "コーンピューター dibaca \"koonpyuutaa\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "コーンピューター is read \"koonpyuutaa\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:sokuon_long"
+   ],
+   "level": "kana",
+   "stage": "k11"
+  }
+ ]
+}

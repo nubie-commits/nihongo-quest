@@ -1,0 +1,83 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Design tokens: switch between light and dark through CSS variables. */
+:root {
+  --nq-bg: #fff8f0;
+  --nq-surface: #ffffff;
+  --nq-surface-2: #f6ede4;
+  --nq-line: #e7dcd0;
+  --nq-ink: #1f1b2e;
+  --nq-muted: #625b70;
+  --nq-brand: #e11d48;
+  --nq-brand-strong: #be123c;
+  --nq-brand-soft: #ffe4e8;
+  --nq-ok: #15803d;
+  --nq-ok-soft: #dcfce7;
+  --nq-bad: #b91c1c;
+  --nq-bad-soft: #fee2e2;
+  --nq-gold: #d97706;
+  color-scheme: light;
+}
+.dark {
+  --nq-bg: #15131c;
+  --nq-surface: #211e2b;
+  --nq-surface-2: #2b2738;
+  --nq-line: #3a3549;
+  --nq-ink: #f4f1f8;
+  --nq-muted: #b0a9bf;
+  --nq-brand: #e11d48;
+  --nq-brand-strong: #fb7185;
+  --nq-brand-soft: #4c1d2b;
+  --nq-ok: #4ade80;
+  --nq-ok-soft: #12351f;
+  --nq-bad: #f87171;
+  --nq-bad-soft: #3f1515;
+  --nq-gold: #fbbf24;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--nq-bg);
+  --color-surface: var(--nq-surface);
+  --color-surface-2: var(--nq-surface-2);
+  --color-line: var(--nq-line);
+  --color-ink: var(--nq-ink);
+  --color-muted: var(--nq-muted);
+  --color-brand: var(--nq-brand);
+  --color-brand-strong: var(--nq-brand-strong);
+  --color-brand-soft: var(--nq-brand-soft);
+  --color-ok: var(--nq-ok);
+  --color-ok-soft: var(--nq-ok-soft);
+  --color-bad: var(--nq-bad);
+  --color-bad-soft: var(--nq-bad-soft);
+  --color-gold: var(--nq-gold);
+  --font-sans: 'Noto Sans JP', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+@theme {
+  --animate-pop: pop 260ms cubic-bezier(0.2, 0.9, 0.3, 1.3);
+  --animate-shake: shake 320ms ease-in-out;
+  --animate-sheet: sheet 240ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --animate-rise: rise 700ms ease-out forwards;
+  @keyframes pop { 0% { transform: scale(0.85); opacity: 0 } 100% { transform: scale(1); opacity: 1 } }
+  @keyframes shake { 0%, 100% { transform: translateX(0) } 25% { transform: translateX(-6px) } 75% { transform: translateX(6px) } }
+  @keyframes sheet { from { transform: translateY(100%) } to { transform: translateY(0) } }
+  @keyframes rise { 0% { transform: translateY(0); opacity: 1 } 100% { transform: translateY(-28px); opacity: 0 } }
+}
+
+html, body, #root { min-height: 100%; }
+body {
+  background: var(--nq-bg);
+  color: var(--nq-ink);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+:focus-visible { outline: 3px solid var(--nq-brand); outline-offset: 2px; border-radius: 12px; }
+ruby rt { font-size: 0.5em; color: var(--nq-muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; transition-duration: 1ms !important; }
+}

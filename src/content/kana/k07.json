@@ -1,0 +1,3787 @@
+{
+ "id": "k07",
+ "level": "kana",
+ "title": {
+  "id": "Dakuten: ガ ザ ダ バ",
+  "en": "Dakuten: ガ ザ ダ バ"
+ },
+ "intro": {
+  "id": "Dakuten bekerja sama seperti di hiragana.",
+  "en": "Dakuten works just like in hiragana."
+ },
+ "drawCount": 12,
+ "questions": [
+  {
+   "id": "k07-q001",
+   "type": "kana_to_romaji",
+   "prompt": "ガ",
+   "audioText": "ガ",
+   "options": [
+    "ya",
+    "ga",
+    "da",
+    "ka"
+   ],
+   "answer": "ga",
+   "explanation_id": "ガ dibaca \"ga\".",
+   "explanation_en": "ガ is read \"ga\".",
+   "distractorNotes": {
+    "ya": {
+     "id": "\"ya\" adalah bacaan ヤ.",
+     "en": "\"ya\" is the reading of ヤ."
+    },
+    "ka": {
+     "id": "\"ka\" adalah bacaan カ. Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "\"ka\" is the reading of カ. The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "da": {
+     "id": "\"da\" adalah bacaan ダ.",
+     "en": "\"da\" is the reading of ダ."
+    }
+   },
+   "example": {
+    "jp": "ガム",
+    "romaji": "gamu",
+    "id": "permen karet",
+    "en": "chewing gum"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ガ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q002",
+   "type": "romaji_to_kana",
+   "prompt": "ga",
+   "options": [
+    "ガ",
+    "カ",
+    "ゲ",
+    "ア"
+   ],
+   "answer": "ガ",
+   "explanation_id": "\"ga\" ditulis ガ dalam katakana.",
+   "explanation_en": "\"ga\" is written ガ in katakana.",
+   "distractorNotes": {
+    "ア": {
+     "id": "ア dibaca \"a\".",
+     "en": "ア is read \"a\"."
+    },
+    "ゲ": {
+     "id": "ゲ dibaca \"ge\".",
+     "en": "ゲ is read \"ge\"."
+    },
+    "カ": {
+     "id": "カ dibaca \"ka\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "カ is read \"ka\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "ガム",
+    "romaji": "gamu",
+    "id": "permen karet",
+    "en": "chewing gum"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ガ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q003",
+   "type": "kana_typed",
+   "prompt": "ガ",
+   "audioText": "ガ",
+   "answer": [
+    "ga"
+   ],
+   "explanation_id": "ガ dibaca \"ga\".",
+   "explanation_en": "ガ is read \"ga\".",
+   "example": {
+    "jp": "ガム",
+    "romaji": "gamu",
+    "id": "permen karet",
+    "en": "chewing gum"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ガ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q004",
+   "type": "listening",
+   "prompt": "ガ",
+   "audioText": "ガ",
+   "options": [
+    "ア",
+    "カ",
+    "ガ",
+    "バ"
+   ],
+   "answer": "ガ",
+   "explanation_id": "Yang diucapkan adalah ガ (ga).",
+   "explanation_en": "The sound was ガ (ga).",
+   "distractorNotes": {
+    "ア": {
+     "id": "ア dibaca \"a\".",
+     "en": "ア is read \"a\"."
+    },
+    "バ": {
+     "id": "バ dibaca \"ba\".",
+     "en": "バ is read \"ba\"."
+    },
+    "カ": {
+     "id": "カ dibaca \"ka\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "カ is read \"ka\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "ガム",
+    "romaji": "gamu",
+    "id": "permen karet",
+    "en": "chewing gum"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ガ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q005",
+   "type": "kana_to_romaji",
+   "prompt": "ギ",
+   "audioText": "ギ",
+   "options": [
+    "gu",
+    "bi",
+    "gi",
+    "mi"
+   ],
+   "answer": "gi",
+   "explanation_id": "ギ dibaca \"gi\".",
+   "explanation_en": "ギ is read \"gi\".",
+   "distractorNotes": {
+    "gu": {
+     "id": "\"gu\" adalah bacaan グ.",
+     "en": "\"gu\" is the reading of グ."
+    },
+    "bi": {
+     "id": "\"bi\" adalah bacaan ビ.",
+     "en": "\"bi\" is the reading of ビ."
+    },
+    "mi": {
+     "id": "\"mi\" adalah bacaan ミ.",
+     "en": "\"mi\" is the reading of ミ."
+    }
+   },
+   "example": {
+    "jp": "ギター",
+    "romaji": "gitaa",
+    "id": "gitar",
+    "en": "guitar"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ギ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q006",
+   "type": "romaji_to_kana",
+   "prompt": "gi",
+   "options": [
+    "リ",
+    "ギ",
+    "キ",
+    "ガ"
+   ],
+   "answer": "ギ",
+   "explanation_id": "\"gi\" ditulis ギ dalam katakana.",
+   "explanation_en": "\"gi\" is written ギ in katakana.",
+   "distractorNotes": {
+    "キ": {
+     "id": "キ dibaca \"ki\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "キ is read \"ki\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ガ": {
+     "id": "ガ dibaca \"ga\".",
+     "en": "ガ is read \"ga\"."
+    },
+    "リ": {
+     "id": "リ dibaca \"ri\".",
+     "en": "リ is read \"ri\"."
+    }
+   },
+   "example": {
+    "jp": "ギター",
+    "romaji": "gitaa",
+    "id": "gitar",
+    "en": "guitar"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ギ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q007",
+   "type": "kana_typed",
+   "prompt": "ギ",
+   "audioText": "ギ",
+   "answer": [
+    "gi"
+   ],
+   "explanation_id": "ギ dibaca \"gi\".",
+   "explanation_en": "ギ is read \"gi\".",
+   "example": {
+    "jp": "ギター",
+    "romaji": "gitaa",
+    "id": "gitar",
+    "en": "guitar"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ギ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q008",
+   "type": "listening",
+   "prompt": "ギ",
+   "audioText": "ギ",
+   "options": [
+    "ゴ",
+    "ギ",
+    "ゲ",
+    "キ"
+   ],
+   "answer": "ギ",
+   "explanation_id": "Yang diucapkan adalah ギ (gi).",
+   "explanation_en": "The sound was ギ (gi).",
+   "distractorNotes": {
+    "キ": {
+     "id": "キ dibaca \"ki\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "キ is read \"ki\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ゴ": {
+     "id": "ゴ dibaca \"go\".",
+     "en": "ゴ is read \"go\"."
+    },
+    "ゲ": {
+     "id": "ゲ dibaca \"ge\".",
+     "en": "ゲ is read \"ge\"."
+    }
+   },
+   "example": {
+    "jp": "ギター",
+    "romaji": "gitaa",
+    "id": "gitar",
+    "en": "guitar"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ギ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q009",
+   "type": "kana_to_romaji",
+   "prompt": "グ",
+   "audioText": "グ",
+   "options": [
+    "nu",
+    "ru",
+    "ku",
+    "gu"
+   ],
+   "answer": "gu",
+   "explanation_id": "グ dibaca \"gu\".",
+   "explanation_en": "グ is read \"gu\".",
+   "distractorNotes": {
+    "nu": {
+     "id": "\"nu\" adalah bacaan ヌ.",
+     "en": "\"nu\" is the reading of ヌ."
+    },
+    "ku": {
+     "id": "\"ku\" adalah bacaan ク. Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "\"ku\" is the reading of ク. The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ru": {
+     "id": "\"ru\" adalah bacaan ル.",
+     "en": "\"ru\" is the reading of ル."
+    }
+   },
+   "example": {
+    "jp": "グラス",
+    "romaji": "gurasu",
+    "id": "gelas",
+    "en": "glass"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:グ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q010",
+   "type": "romaji_to_kana",
+   "prompt": "gu",
+   "options": [
+    "フ",
+    "グ",
+    "ク",
+    "ス"
+   ],
+   "answer": "グ",
+   "explanation_id": "\"gu\" ditulis グ dalam katakana.",
+   "explanation_en": "\"gu\" is written グ in katakana.",
+   "distractorNotes": {
+    "ス": {
+     "id": "ス dibaca \"su\".",
+     "en": "ス is read \"su\"."
+    },
+    "ク": {
+     "id": "ク dibaca \"ku\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ク is read \"ku\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "フ": {
+     "id": "フ dibaca \"fu\".",
+     "en": "フ is read \"fu\"."
+    }
+   },
+   "example": {
+    "jp": "グラス",
+    "romaji": "gurasu",
+    "id": "gelas",
+    "en": "glass"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:グ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q011",
+   "type": "kana_typed",
+   "prompt": "グ",
+   "audioText": "グ",
+   "answer": [
+    "gu"
+   ],
+   "explanation_id": "グ dibaca \"gu\".",
+   "explanation_en": "グ is read \"gu\".",
+   "example": {
+    "jp": "グラス",
+    "romaji": "gurasu",
+    "id": "gelas",
+    "en": "glass"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:グ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q012",
+   "type": "listening",
+   "prompt": "グ",
+   "audioText": "グ",
+   "options": [
+    "ウ",
+    "ゲ",
+    "グ",
+    "ム"
+   ],
+   "answer": "グ",
+   "explanation_id": "Yang diucapkan adalah グ (gu).",
+   "explanation_en": "The sound was グ (gu).",
+   "distractorNotes": {
+    "ゲ": {
+     "id": "ゲ dibaca \"ge\".",
+     "en": "ゲ is read \"ge\"."
+    },
+    "ウ": {
+     "id": "ウ dibaca \"u\".",
+     "en": "ウ is read \"u\"."
+    },
+    "ム": {
+     "id": "ム dibaca \"mu\".",
+     "en": "ム is read \"mu\"."
+    }
+   },
+   "example": {
+    "jp": "グラス",
+    "romaji": "gurasu",
+    "id": "gelas",
+    "en": "glass"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:グ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q013",
+   "type": "kana_to_romaji",
+   "prompt": "ゲ",
+   "audioText": "ゲ",
+   "options": [
+    "ge",
+    "re",
+    "e",
+    "ke"
+   ],
+   "answer": "ge",
+   "explanation_id": "ゲ dibaca \"ge\".",
+   "explanation_en": "ゲ is read \"ge\".",
+   "distractorNotes": {
+    "re": {
+     "id": "\"re\" adalah bacaan レ.",
+     "en": "\"re\" is the reading of レ."
+    },
+    "ke": {
+     "id": "\"ke\" adalah bacaan ケ. Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "\"ke\" is the reading of ケ. The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "e": {
+     "id": "\"e\" adalah bacaan エ.",
+     "en": "\"e\" is the reading of エ."
+    }
+   },
+   "example": {
+    "jp": "ゲーム",
+    "romaji": "geemu",
+    "id": "permainan, gim",
+    "en": "game"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ゲ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q014",
+   "type": "romaji_to_kana",
+   "prompt": "ge",
+   "options": [
+    "ベ",
+    "ゲ",
+    "ヘ",
+    "ケ"
+   ],
+   "answer": "ゲ",
+   "explanation_id": "\"ge\" ditulis ゲ dalam katakana.",
+   "explanation_en": "\"ge\" is written ゲ in katakana.",
+   "distractorNotes": {
+    "ケ": {
+     "id": "ケ dibaca \"ke\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ケ is read \"ke\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ヘ": {
+     "id": "ヘ dibaca \"he\".",
+     "en": "ヘ is read \"he\"."
+    },
+    "ベ": {
+     "id": "ベ dibaca \"be\".",
+     "en": "ベ is read \"be\"."
+    }
+   },
+   "example": {
+    "jp": "ゲーム",
+    "romaji": "geemu",
+    "id": "permainan, gim",
+    "en": "game"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ゲ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q015",
+   "type": "kana_typed",
+   "prompt": "ゲ",
+   "audioText": "ゲ",
+   "answer": [
+    "ge"
+   ],
+   "explanation_id": "ゲ dibaca \"ge\".",
+   "explanation_en": "ゲ is read \"ge\".",
+   "example": {
+    "jp": "ゲーム",
+    "romaji": "geemu",
+    "id": "permainan, gim",
+    "en": "game"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ゲ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q016",
+   "type": "listening",
+   "prompt": "ゲ",
+   "audioText": "ゲ",
+   "options": [
+    "グ",
+    "エ",
+    "ゴ",
+    "ゲ"
+   ],
+   "answer": "ゲ",
+   "explanation_id": "Yang diucapkan adalah ゲ (ge).",
+   "explanation_en": "The sound was ゲ (ge).",
+   "distractorNotes": {
+    "グ": {
+     "id": "グ dibaca \"gu\".",
+     "en": "グ is read \"gu\"."
+    },
+    "ゴ": {
+     "id": "ゴ dibaca \"go\".",
+     "en": "ゴ is read \"go\"."
+    },
+    "エ": {
+     "id": "エ dibaca \"e\".",
+     "en": "エ is read \"e\"."
+    }
+   },
+   "example": {
+    "jp": "ゲーム",
+    "romaji": "geemu",
+    "id": "permainan, gim",
+    "en": "game"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ゲ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q017",
+   "type": "kana_to_romaji",
+   "prompt": "ゴ",
+   "audioText": "ゴ",
+   "options": [
+    "ko",
+    "ro",
+    "gi",
+    "go"
+   ],
+   "answer": "go",
+   "explanation_id": "ゴ dibaca \"go\".",
+   "explanation_en": "ゴ is read \"go\".",
+   "distractorNotes": {
+    "gi": {
+     "id": "\"gi\" adalah bacaan ギ.",
+     "en": "\"gi\" is the reading of ギ."
+    },
+    "ro": {
+     "id": "\"ro\" adalah bacaan ロ.",
+     "en": "\"ro\" is the reading of ロ."
+    },
+    "ko": {
+     "id": "\"ko\" adalah bacaan コ. Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "\"ko\" is the reading of コ. The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "ゴルフ",
+    "romaji": "gorufu",
+    "id": "golf",
+    "en": "golf"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ゴ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q018",
+   "type": "romaji_to_kana",
+   "prompt": "go",
+   "options": [
+    "コ",
+    "ゴ",
+    "ト",
+    "ホ"
+   ],
+   "answer": "ゴ",
+   "explanation_id": "\"go\" ditulis ゴ dalam katakana.",
+   "explanation_en": "\"go\" is written ゴ in katakana.",
+   "distractorNotes": {
+    "コ": {
+     "id": "コ dibaca \"ko\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "コ is read \"ko\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ホ": {
+     "id": "ホ dibaca \"ho\".",
+     "en": "ホ is read \"ho\"."
+    },
+    "ト": {
+     "id": "ト dibaca \"to\".",
+     "en": "ト is read \"to\"."
+    }
+   },
+   "example": {
+    "jp": "ゴルフ",
+    "romaji": "gorufu",
+    "id": "golf",
+    "en": "golf"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ゴ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q019",
+   "type": "kana_typed",
+   "prompt": "ゴ",
+   "audioText": "ゴ",
+   "answer": [
+    "go"
+   ],
+   "explanation_id": "ゴ dibaca \"go\".",
+   "explanation_en": "ゴ is read \"go\".",
+   "example": {
+    "jp": "ゴルフ",
+    "romaji": "gorufu",
+    "id": "golf",
+    "en": "golf"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ゴ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q020",
+   "type": "listening",
+   "prompt": "ゴ",
+   "audioText": "ゴ",
+   "options": [
+    "ゴ",
+    "ロ",
+    "コ",
+    "ヨ"
+   ],
+   "answer": "ゴ",
+   "explanation_id": "Yang diucapkan adalah ゴ (go).",
+   "explanation_en": "The sound was ゴ (go).",
+   "distractorNotes": {
+    "ロ": {
+     "id": "ロ dibaca \"ro\".",
+     "en": "ロ is read \"ro\"."
+    },
+    "ヨ": {
+     "id": "ヨ dibaca \"yo\".",
+     "en": "ヨ is read \"yo\"."
+    },
+    "コ": {
+     "id": "コ dibaca \"ko\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "コ is read \"ko\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "ゴルフ",
+    "romaji": "gorufu",
+    "id": "golf",
+    "en": "golf"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:g",
+    "char:ゴ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q021",
+   "type": "kana_to_romaji",
+   "prompt": "ザ",
+   "audioText": "ザ",
+   "options": [
+    "sa",
+    "ya",
+    "za",
+    "ba"
+   ],
+   "answer": "za",
+   "explanation_id": "ザ dibaca \"za\".",
+   "explanation_en": "ザ is read \"za\".",
+   "distractorNotes": {
+    "sa": {
+     "id": "\"sa\" adalah bacaan サ. Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "\"sa\" is the reading of サ. The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ba": {
+     "id": "\"ba\" adalah bacaan バ.",
+     "en": "\"ba\" is the reading of バ."
+    },
+    "ya": {
+     "id": "\"ya\" adalah bacaan ヤ.",
+     "en": "\"ya\" is the reading of ヤ."
+    }
+   },
+   "example": {
+    "jp": "デザイン",
+    "romaji": "dezain",
+    "id": "desain",
+    "en": "design"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ザ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q022",
+   "type": "romaji_to_kana",
+   "prompt": "za",
+   "options": [
+    "マ",
+    "タ",
+    "ザ",
+    "サ"
+   ],
+   "answer": "ザ",
+   "explanation_id": "\"za\" ditulis ザ dalam katakana.",
+   "explanation_en": "\"za\" is written ザ in katakana.",
+   "distractorNotes": {
+    "タ": {
+     "id": "タ dibaca \"ta\".",
+     "en": "タ is read \"ta\"."
+    },
+    "サ": {
+     "id": "サ dibaca \"sa\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "サ is read \"sa\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "マ": {
+     "id": "マ dibaca \"ma\".",
+     "en": "マ is read \"ma\"."
+    }
+   },
+   "example": {
+    "jp": "デザイン",
+    "romaji": "dezain",
+    "id": "desain",
+    "en": "design"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ザ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q023",
+   "type": "kana_typed",
+   "prompt": "ザ",
+   "audioText": "ザ",
+   "answer": [
+    "za"
+   ],
+   "explanation_id": "ザ dibaca \"za\".",
+   "explanation_en": "ザ is read \"za\".",
+   "example": {
+    "jp": "デザイン",
+    "romaji": "dezain",
+    "id": "desain",
+    "en": "design"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ザ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q024",
+   "type": "listening",
+   "prompt": "ザ",
+   "audioText": "ザ",
+   "options": [
+    "ア",
+    "タ",
+    "ザ",
+    "サ"
+   ],
+   "answer": "ザ",
+   "explanation_id": "Yang diucapkan adalah ザ (za).",
+   "explanation_en": "The sound was ザ (za).",
+   "distractorNotes": {
+    "ア": {
+     "id": "ア dibaca \"a\".",
+     "en": "ア is read \"a\"."
+    },
+    "タ": {
+     "id": "タ dibaca \"ta\".",
+     "en": "タ is read \"ta\"."
+    },
+    "サ": {
+     "id": "サ dibaca \"sa\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "サ is read \"sa\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "デザイン",
+    "romaji": "dezain",
+    "id": "desain",
+    "en": "design"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ザ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q025",
+   "type": "kana_to_romaji",
+   "prompt": "ジ",
+   "audioText": "ジ",
+   "options": [
+    "ki",
+    "ri",
+    "ni",
+    "ji"
+   ],
+   "answer": "ji",
+   "explanation_id": "ジ dibaca \"ji\". Dibaca \"ji\" seperti dalam kata \"jika\".",
+   "explanation_en": "ジ is read \"ji\". Read \"ji\" as in \"jeep\".",
+   "distractorNotes": {
+    "ri": {
+     "id": "\"ri\" adalah bacaan リ.",
+     "en": "\"ri\" is the reading of リ."
+    },
+    "ki": {
+     "id": "\"ki\" adalah bacaan キ.",
+     "en": "\"ki\" is the reading of キ."
+    },
+    "ni": {
+     "id": "\"ni\" adalah bacaan ニ.",
+     "en": "\"ni\" is the reading of ニ."
+    }
+   },
+   "example": {
+    "jp": "ジュース",
+    "romaji": "juusu",
+    "id": "jus",
+    "en": "juice"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ジ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q026",
+   "type": "romaji_to_kana",
+   "prompt": "ji",
+   "options": [
+    "ジ",
+    "ヒ",
+    "ギ",
+    "リ"
+   ],
+   "answer": "ジ",
+   "explanation_id": "\"ji\" ditulis ジ dalam katakana. Dibaca \"ji\" seperti dalam kata \"jika\".",
+   "explanation_en": "\"ji\" is written ジ in katakana. Read \"ji\" as in \"jeep\".",
+   "distractorNotes": {
+    "リ": {
+     "id": "リ dibaca \"ri\".",
+     "en": "リ is read \"ri\"."
+    },
+    "ヒ": {
+     "id": "ヒ dibaca \"hi\".",
+     "en": "ヒ is read \"hi\"."
+    },
+    "ギ": {
+     "id": "ギ dibaca \"gi\".",
+     "en": "ギ is read \"gi\"."
+    }
+   },
+   "example": {
+    "jp": "ジュース",
+    "romaji": "juusu",
+    "id": "jus",
+    "en": "juice"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ジ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q027",
+   "type": "kana_typed",
+   "prompt": "ジ",
+   "audioText": "ジ",
+   "answer": [
+    "ji",
+    "zi"
+   ],
+   "explanation_id": "ジ dibaca \"ji\". Ejaan lain yang juga diterima: zi. Dibaca \"ji\" seperti dalam kata \"jika\".",
+   "explanation_en": "ジ is read \"ji\". Also accepted: zi. Read \"ji\" as in \"jeep\".",
+   "example": {
+    "jp": "ジュース",
+    "romaji": "juusu",
+    "id": "jus",
+    "en": "juice"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ジ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q028",
+   "type": "listening",
+   "prompt": "ジ",
+   "audioText": "ジ",
+   "options": [
+    "リ",
+    "ヒ",
+    "ジ",
+    "ニ"
+   ],
+   "answer": "ジ",
+   "explanation_id": "Yang diucapkan adalah ジ (ji). Dibaca \"ji\" seperti dalam kata \"jika\".",
+   "explanation_en": "The sound was ジ (ji). Read \"ji\" as in \"jeep\".",
+   "distractorNotes": {
+    "リ": {
+     "id": "リ dibaca \"ri\".",
+     "en": "リ is read \"ri\"."
+    },
+    "ニ": {
+     "id": "ニ dibaca \"ni\".",
+     "en": "ニ is read \"ni\"."
+    },
+    "ヒ": {
+     "id": "ヒ dibaca \"hi\".",
+     "en": "ヒ is read \"hi\"."
+    }
+   },
+   "example": {
+    "jp": "ジュース",
+    "romaji": "juusu",
+    "id": "jus",
+    "en": "juice"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ジ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q029",
+   "type": "kana_to_romaji",
+   "prompt": "ズ",
+   "audioText": "ズ",
+   "options": [
+    "mu",
+    "zu",
+    "bu",
+    "ku"
+   ],
+   "answer": "zu",
+   "explanation_id": "ズ dibaca \"zu\".",
+   "explanation_en": "ズ is read \"zu\".",
+   "distractorNotes": {
+    "ku": {
+     "id": "\"ku\" adalah bacaan ク.",
+     "en": "\"ku\" is the reading of ク."
+    },
+    "bu": {
+     "id": "\"bu\" adalah bacaan ブ.",
+     "en": "\"bu\" is the reading of ブ."
+    },
+    "mu": {
+     "id": "\"mu\" adalah bacaan ム.",
+     "en": "\"mu\" is the reading of ム."
+    }
+   },
+   "example": {
+    "jp": "チーズ",
+    "romaji": "chiizu",
+    "id": "keju",
+    "en": "cheese"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ズ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q030",
+   "type": "romaji_to_kana",
+   "prompt": "zu",
+   "options": [
+    "ゼ",
+    "ス",
+    "ウ",
+    "ズ"
+   ],
+   "answer": "ズ",
+   "explanation_id": "\"zu\" ditulis ズ dalam katakana.",
+   "explanation_en": "\"zu\" is written ズ in katakana.",
+   "distractorNotes": {
+    "ス": {
+     "id": "ス dibaca \"su\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ス is read \"su\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ウ": {
+     "id": "ウ dibaca \"u\".",
+     "en": "ウ is read \"u\"."
+    },
+    "ゼ": {
+     "id": "ゼ dibaca \"ze\".",
+     "en": "ゼ is read \"ze\"."
+    }
+   },
+   "example": {
+    "jp": "チーズ",
+    "romaji": "chiizu",
+    "id": "keju",
+    "en": "cheese"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ズ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q031",
+   "type": "kana_typed",
+   "prompt": "ズ",
+   "audioText": "ズ",
+   "answer": [
+    "zu"
+   ],
+   "explanation_id": "ズ dibaca \"zu\".",
+   "explanation_en": "ズ is read \"zu\".",
+   "example": {
+    "jp": "チーズ",
+    "romaji": "chiizu",
+    "id": "keju",
+    "en": "cheese"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ズ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q032",
+   "type": "listening",
+   "prompt": "ズ",
+   "audioText": "ズ",
+   "options": [
+    "ス",
+    "ズ",
+    "ク",
+    "ブ"
+   ],
+   "answer": "ズ",
+   "explanation_id": "Yang diucapkan adalah ズ (zu).",
+   "explanation_en": "The sound was ズ (zu).",
+   "distractorNotes": {
+    "ブ": {
+     "id": "ブ dibaca \"bu\".",
+     "en": "ブ is read \"bu\"."
+    },
+    "ク": {
+     "id": "ク dibaca \"ku\".",
+     "en": "ク is read \"ku\"."
+    },
+    "ス": {
+     "id": "ス dibaca \"su\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ス is read \"su\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "チーズ",
+    "romaji": "chiizu",
+    "id": "keju",
+    "en": "cheese"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ズ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q033",
+   "type": "kana_to_romaji",
+   "prompt": "ゼ",
+   "audioText": "ゼ",
+   "options": [
+    "be",
+    "de",
+    "se",
+    "ze"
+   ],
+   "answer": "ze",
+   "explanation_id": "ゼ dibaca \"ze\".",
+   "explanation_en": "ゼ is read \"ze\".",
+   "distractorNotes": {
+    "be": {
+     "id": "\"be\" adalah bacaan ベ.",
+     "en": "\"be\" is the reading of ベ."
+    },
+    "se": {
+     "id": "\"se\" adalah bacaan セ. Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "\"se\" is the reading of セ. The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "de": {
+     "id": "\"de\" adalah bacaan デ.",
+     "en": "\"de\" is the reading of デ."
+    }
+   },
+   "example": {
+    "jp": "ゼロ",
+    "romaji": "zero",
+    "id": "nol",
+    "en": "zero"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ゼ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q034",
+   "type": "romaji_to_kana",
+   "prompt": "ze",
+   "options": [
+    "デ",
+    "ゼ",
+    "セ",
+    "レ"
+   ],
+   "answer": "ゼ",
+   "explanation_id": "\"ze\" ditulis ゼ dalam katakana.",
+   "explanation_en": "\"ze\" is written ゼ in katakana.",
+   "distractorNotes": {
+    "レ": {
+     "id": "レ dibaca \"re\".",
+     "en": "レ is read \"re\"."
+    },
+    "デ": {
+     "id": "デ dibaca \"de\".",
+     "en": "デ is read \"de\"."
+    },
+    "セ": {
+     "id": "セ dibaca \"se\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "セ is read \"se\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "ゼロ",
+    "romaji": "zero",
+    "id": "nol",
+    "en": "zero"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ゼ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q035",
+   "type": "kana_typed",
+   "prompt": "ゼ",
+   "audioText": "ゼ",
+   "answer": [
+    "ze"
+   ],
+   "explanation_id": "ゼ dibaca \"ze\".",
+   "explanation_en": "ゼ is read \"ze\".",
+   "example": {
+    "jp": "ゼロ",
+    "romaji": "zero",
+    "id": "nol",
+    "en": "zero"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ゼ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q036",
+   "type": "listening",
+   "prompt": "ゼ",
+   "audioText": "ゼ",
+   "options": [
+    "ゼ",
+    "テ",
+    "ケ",
+    "セ"
+   ],
+   "answer": "ゼ",
+   "explanation_id": "Yang diucapkan adalah ゼ (ze).",
+   "explanation_en": "The sound was ゼ (ze).",
+   "distractorNotes": {
+    "セ": {
+     "id": "セ dibaca \"se\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "セ is read \"se\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ケ": {
+     "id": "ケ dibaca \"ke\".",
+     "en": "ケ is read \"ke\"."
+    },
+    "テ": {
+     "id": "テ dibaca \"te\".",
+     "en": "テ is read \"te\"."
+    }
+   },
+   "example": {
+    "jp": "ゼロ",
+    "romaji": "zero",
+    "id": "nol",
+    "en": "zero"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ゼ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q037",
+   "type": "kana_to_romaji",
+   "prompt": "ゾ",
+   "audioText": "ゾ",
+   "options": [
+    "o",
+    "zo",
+    "ro",
+    "ho"
+   ],
+   "answer": "zo",
+   "explanation_id": "ゾ dibaca \"zo\".",
+   "explanation_en": "ゾ is read \"zo\".",
+   "distractorNotes": {
+    "ro": {
+     "id": "\"ro\" adalah bacaan ロ.",
+     "en": "\"ro\" is the reading of ロ."
+    },
+    "ho": {
+     "id": "\"ho\" adalah bacaan ホ.",
+     "en": "\"ho\" is the reading of ホ."
+    },
+    "o": {
+     "id": "\"o\" adalah bacaan オ.",
+     "en": "\"o\" is the reading of オ."
+    }
+   },
+   "example": {
+    "jp": "ゾーン",
+    "romaji": "zoon",
+    "id": "zona",
+    "en": "zone"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ゾ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q038",
+   "type": "romaji_to_kana",
+   "prompt": "zo",
+   "options": [
+    "ゾ",
+    "ト",
+    "ズ",
+    "ホ"
+   ],
+   "answer": "ゾ",
+   "explanation_id": "\"zo\" ditulis ゾ dalam katakana.",
+   "explanation_en": "\"zo\" is written ゾ in katakana.",
+   "distractorNotes": {
+    "ズ": {
+     "id": "ズ dibaca \"zu\".",
+     "en": "ズ is read \"zu\"."
+    },
+    "ト": {
+     "id": "ト dibaca \"to\".",
+     "en": "ト is read \"to\"."
+    },
+    "ホ": {
+     "id": "ホ dibaca \"ho\".",
+     "en": "ホ is read \"ho\"."
+    }
+   },
+   "example": {
+    "jp": "ゾーン",
+    "romaji": "zoon",
+    "id": "zona",
+    "en": "zone"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ゾ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q039",
+   "type": "kana_typed",
+   "prompt": "ゾ",
+   "audioText": "ゾ",
+   "answer": [
+    "zo"
+   ],
+   "explanation_id": "ゾ dibaca \"zo\".",
+   "explanation_en": "ゾ is read \"zo\".",
+   "example": {
+    "jp": "ゾーン",
+    "romaji": "zoon",
+    "id": "zona",
+    "en": "zone"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ゾ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q040",
+   "type": "listening",
+   "prompt": "ゾ",
+   "audioText": "ゾ",
+   "options": [
+    "ド",
+    "ゴ",
+    "ゾ",
+    "ズ"
+   ],
+   "answer": "ゾ",
+   "explanation_id": "Yang diucapkan adalah ゾ (zo).",
+   "explanation_en": "The sound was ゾ (zo).",
+   "distractorNotes": {
+    "ド": {
+     "id": "ド dibaca \"do\".",
+     "en": "ド is read \"do\"."
+    },
+    "ゴ": {
+     "id": "ゴ dibaca \"go\".",
+     "en": "ゴ is read \"go\"."
+    },
+    "ズ": {
+     "id": "ズ dibaca \"zu\".",
+     "en": "ズ is read \"zu\"."
+    }
+   },
+   "example": {
+    "jp": "ゾーン",
+    "romaji": "zoon",
+    "id": "zona",
+    "en": "zone"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:z",
+    "char:ゾ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q041",
+   "type": "kana_to_romaji",
+   "prompt": "ダ",
+   "audioText": "ダ",
+   "options": [
+    "ya",
+    "da",
+    "na",
+    "za"
+   ],
+   "answer": "da",
+   "explanation_id": "ダ dibaca \"da\".",
+   "explanation_en": "ダ is read \"da\".",
+   "distractorNotes": {
+    "ya": {
+     "id": "\"ya\" adalah bacaan ヤ.",
+     "en": "\"ya\" is the reading of ヤ."
+    },
+    "na": {
+     "id": "\"na\" adalah bacaan ナ.",
+     "en": "\"na\" is the reading of ナ."
+    },
+    "za": {
+     "id": "\"za\" adalah bacaan ザ.",
+     "en": "\"za\" is the reading of ザ."
+    }
+   },
+   "example": {
+    "jp": "ダンス",
+    "romaji": "dansu",
+    "id": "tarian",
+    "en": "dance"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:ダ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q042",
+   "type": "romaji_to_kana",
+   "prompt": "da",
+   "options": [
+    "ダ",
+    "タ",
+    "ド",
+    "バ"
+   ],
+   "answer": "ダ",
+   "explanation_id": "\"da\" ditulis ダ dalam katakana.",
+   "explanation_en": "\"da\" is written ダ in katakana.",
+   "distractorNotes": {
+    "タ": {
+     "id": "タ dibaca \"ta\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "タ is read \"ta\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "バ": {
+     "id": "バ dibaca \"ba\".",
+     "en": "バ is read \"ba\"."
+    },
+    "ド": {
+     "id": "ド dibaca \"do\".",
+     "en": "ド is read \"do\"."
+    }
+   },
+   "example": {
+    "jp": "ダンス",
+    "romaji": "dansu",
+    "id": "tarian",
+    "en": "dance"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:ダ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q043",
+   "type": "kana_typed",
+   "prompt": "ダ",
+   "audioText": "ダ",
+   "answer": [
+    "da"
+   ],
+   "explanation_id": "ダ dibaca \"da\".",
+   "explanation_en": "ダ is read \"da\".",
+   "example": {
+    "jp": "ダンス",
+    "romaji": "dansu",
+    "id": "tarian",
+    "en": "dance"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:ダ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q044",
+   "type": "listening",
+   "prompt": "ダ",
+   "audioText": "ダ",
+   "options": [
+    "ザ",
+    "ナ",
+    "ダ",
+    "タ"
+   ],
+   "answer": "ダ",
+   "explanation_id": "Yang diucapkan adalah ダ (da).",
+   "explanation_en": "The sound was ダ (da).",
+   "distractorNotes": {
+    "ナ": {
+     "id": "ナ dibaca \"na\".",
+     "en": "ナ is read \"na\"."
+    },
+    "タ": {
+     "id": "タ dibaca \"ta\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "タ is read \"ta\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ザ": {
+     "id": "ザ dibaca \"za\".",
+     "en": "ザ is read \"za\"."
+    }
+   },
+   "example": {
+    "jp": "ダンス",
+    "romaji": "dansu",
+    "id": "tarian",
+    "en": "dance"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:ダ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q045",
+   "type": "kana_to_romaji",
+   "prompt": "ヂ",
+   "audioText": "ヂ",
+   "options": [
+    "ji",
+    "mi",
+    "hi",
+    "ri"
+   ],
+   "answer": "ji",
+   "explanation_id": "ヂ dibaca \"ji\". Dibaca \"ji\", sama seperti じ. Jarang dipakai; contohnya はなぢ (mimisan).",
+   "explanation_en": "ヂ is read \"ji\". Read \"ji\", same as じ. Rare; e.g. はなぢ (nosebleed).",
+   "distractorNotes": {
+    "ri": {
+     "id": "\"ri\" adalah bacaan リ.",
+     "en": "\"ri\" is the reading of リ."
+    },
+    "mi": {
+     "id": "\"mi\" adalah bacaan ミ.",
+     "en": "\"mi\" is the reading of ミ."
+    },
+    "hi": {
+     "id": "\"hi\" adalah bacaan ヒ.",
+     "en": "\"hi\" is the reading of ヒ."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:ヂ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q046",
+   "type": "kana_typed",
+   "prompt": "ヂ",
+   "audioText": "ヂ",
+   "answer": [
+    "ji",
+    "di"
+   ],
+   "explanation_id": "ヂ dibaca \"ji\". Ejaan lain yang juga diterima: di. Dibaca \"ji\", sama seperti じ. Jarang dipakai; contohnya はなぢ (mimisan).",
+   "explanation_en": "ヂ is read \"ji\". Also accepted: di. Read \"ji\", same as じ. Rare; e.g. はなぢ (nosebleed).",
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:ヂ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q047",
+   "type": "kana_to_romaji",
+   "prompt": "ヅ",
+   "audioText": "ヅ",
+   "options": [
+    "zu",
+    "ze",
+    "gu",
+    "ru"
+   ],
+   "answer": "zu",
+   "explanation_id": "ヅ dibaca \"zu\". Dibaca \"zu\", sama seperti ず. Jarang dipakai; contohnya つづく (berlanjut).",
+   "explanation_en": "ヅ is read \"zu\". Read \"zu\", same as ず. Rare; e.g. つづく (to continue).",
+   "distractorNotes": {
+    "ru": {
+     "id": "\"ru\" adalah bacaan ル.",
+     "en": "\"ru\" is the reading of ル."
+    },
+    "ze": {
+     "id": "\"ze\" adalah bacaan ゼ.",
+     "en": "\"ze\" is the reading of ゼ."
+    },
+    "gu": {
+     "id": "\"gu\" adalah bacaan グ.",
+     "en": "\"gu\" is the reading of グ."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:ヅ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q048",
+   "type": "kana_typed",
+   "prompt": "ヅ",
+   "audioText": "ヅ",
+   "answer": [
+    "zu",
+    "du"
+   ],
+   "explanation_id": "ヅ dibaca \"zu\". Ejaan lain yang juga diterima: du. Dibaca \"zu\", sama seperti ず. Jarang dipakai; contohnya つづく (berlanjut).",
+   "explanation_en": "ヅ is read \"zu\". Also accepted: du. Read \"zu\", same as ず. Rare; e.g. つづく (to continue).",
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:ヅ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q049",
+   "type": "kana_to_romaji",
+   "prompt": "デ",
+   "audioText": "デ",
+   "options": [
+    "de",
+    "he",
+    "te",
+    "se"
+   ],
+   "answer": "de",
+   "explanation_id": "デ dibaca \"de\".",
+   "explanation_en": "デ is read \"de\".",
+   "distractorNotes": {
+    "he": {
+     "id": "\"he\" adalah bacaan ヘ.",
+     "en": "\"he\" is the reading of ヘ."
+    },
+    "te": {
+     "id": "\"te\" adalah bacaan テ. Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "\"te\" is the reading of テ. The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "se": {
+     "id": "\"se\" adalah bacaan セ.",
+     "en": "\"se\" is the reading of セ."
+    }
+   },
+   "example": {
+    "jp": "デパート",
+    "romaji": "depaato",
+    "id": "toserba (department store)",
+    "en": "department store"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:デ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q050",
+   "type": "romaji_to_kana",
+   "prompt": "de",
+   "options": [
+    "エ",
+    "デ",
+    "セ",
+    "テ"
+   ],
+   "answer": "デ",
+   "explanation_id": "\"de\" ditulis デ dalam katakana.",
+   "explanation_en": "\"de\" is written デ in katakana.",
+   "distractorNotes": {
+    "エ": {
+     "id": "エ dibaca \"e\".",
+     "en": "エ is read \"e\"."
+    },
+    "セ": {
+     "id": "セ dibaca \"se\".",
+     "en": "セ is read \"se\"."
+    },
+    "テ": {
+     "id": "テ dibaca \"te\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "テ is read \"te\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "デパート",
+    "romaji": "depaato",
+    "id": "toserba (department store)",
+    "en": "department store"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:デ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q051",
+   "type": "kana_typed",
+   "prompt": "デ",
+   "audioText": "デ",
+   "answer": [
+    "de"
+   ],
+   "explanation_id": "デ dibaca \"de\".",
+   "explanation_en": "デ is read \"de\".",
+   "example": {
+    "jp": "デパート",
+    "romaji": "depaato",
+    "id": "toserba (department store)",
+    "en": "department store"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:デ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q052",
+   "type": "listening",
+   "prompt": "デ",
+   "audioText": "デ",
+   "options": [
+    "デ",
+    "メ",
+    "テ",
+    "ベ"
+   ],
+   "answer": "デ",
+   "explanation_id": "Yang diucapkan adalah デ (de).",
+   "explanation_en": "The sound was デ (de).",
+   "distractorNotes": {
+    "ベ": {
+     "id": "ベ dibaca \"be\".",
+     "en": "ベ is read \"be\"."
+    },
+    "メ": {
+     "id": "メ dibaca \"me\".",
+     "en": "メ is read \"me\"."
+    },
+    "テ": {
+     "id": "テ dibaca \"te\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "テ is read \"te\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "デパート",
+    "romaji": "depaato",
+    "id": "toserba (department store)",
+    "en": "department store"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:デ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q053",
+   "type": "kana_to_romaji",
+   "prompt": "ド",
+   "audioText": "ド",
+   "options": [
+    "do",
+    "no",
+    "yo",
+    "ko"
+   ],
+   "answer": "do",
+   "explanation_id": "ド dibaca \"do\".",
+   "explanation_en": "ド is read \"do\".",
+   "distractorNotes": {
+    "ko": {
+     "id": "\"ko\" adalah bacaan コ.",
+     "en": "\"ko\" is the reading of コ."
+    },
+    "no": {
+     "id": "\"no\" adalah bacaan ノ.",
+     "en": "\"no\" is the reading of ノ."
+    },
+    "yo": {
+     "id": "\"yo\" adalah bacaan ヨ.",
+     "en": "\"yo\" is the reading of ヨ."
+    }
+   },
+   "example": {
+    "jp": "ドア",
+    "romaji": "doa",
+    "id": "pintu",
+    "en": "door"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:ド"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q054",
+   "type": "romaji_to_kana",
+   "prompt": "do",
+   "options": [
+    "ボ",
+    "デ",
+    "ド",
+    "ロ"
+   ],
+   "answer": "ド",
+   "explanation_id": "\"do\" ditulis ド dalam katakana.",
+   "explanation_en": "\"do\" is written ド in katakana.",
+   "distractorNotes": {
+    "ロ": {
+     "id": "ロ dibaca \"ro\".",
+     "en": "ロ is read \"ro\"."
+    },
+    "ボ": {
+     "id": "ボ dibaca \"bo\".",
+     "en": "ボ is read \"bo\"."
+    },
+    "デ": {
+     "id": "デ dibaca \"de\".",
+     "en": "デ is read \"de\"."
+    }
+   },
+   "example": {
+    "jp": "ドア",
+    "romaji": "doa",
+    "id": "pintu",
+    "en": "door"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:ド"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q055",
+   "type": "kana_typed",
+   "prompt": "ド",
+   "audioText": "ド",
+   "answer": [
+    "do"
+   ],
+   "explanation_id": "ド dibaca \"do\".",
+   "explanation_en": "ド is read \"do\".",
+   "example": {
+    "jp": "ドア",
+    "romaji": "doa",
+    "id": "pintu",
+    "en": "door"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:ド"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q056",
+   "type": "listening",
+   "prompt": "ド",
+   "audioText": "ド",
+   "options": [
+    "オ",
+    "ホ",
+    "モ",
+    "ド"
+   ],
+   "answer": "ド",
+   "explanation_id": "Yang diucapkan adalah ド (do).",
+   "explanation_en": "The sound was ド (do).",
+   "distractorNotes": {
+    "オ": {
+     "id": "オ dibaca \"o\".",
+     "en": "オ is read \"o\"."
+    },
+    "ホ": {
+     "id": "ホ dibaca \"ho\".",
+     "en": "ホ is read \"ho\"."
+    },
+    "モ": {
+     "id": "モ dibaca \"mo\".",
+     "en": "モ is read \"mo\"."
+    }
+   },
+   "example": {
+    "jp": "ドア",
+    "romaji": "doa",
+    "id": "pintu",
+    "en": "door"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:d",
+    "char:ド"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q057",
+   "type": "kana_to_romaji",
+   "prompt": "バ",
+   "audioText": "バ",
+   "options": [
+    "ba",
+    "ka",
+    "ha",
+    "ya"
+   ],
+   "answer": "ba",
+   "explanation_id": "バ dibaca \"ba\".",
+   "explanation_en": "バ is read \"ba\".",
+   "distractorNotes": {
+    "ya": {
+     "id": "\"ya\" adalah bacaan ヤ.",
+     "en": "\"ya\" is the reading of ヤ."
+    },
+    "ha": {
+     "id": "\"ha\" adalah bacaan ハ. Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "\"ha\" is the reading of ハ. The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ka": {
+     "id": "\"ka\" adalah bacaan カ.",
+     "en": "\"ka\" is the reading of カ."
+    }
+   },
+   "example": {
+    "jp": "バス",
+    "romaji": "basu",
+    "id": "bus",
+    "en": "bus"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:バ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q058",
+   "type": "romaji_to_kana",
+   "prompt": "ba",
+   "options": [
+    "ラ",
+    "ハ",
+    "ボ",
+    "バ"
+   ],
+   "answer": "バ",
+   "explanation_id": "\"ba\" ditulis バ dalam katakana.",
+   "explanation_en": "\"ba\" is written バ in katakana.",
+   "distractorNotes": {
+    "ボ": {
+     "id": "ボ dibaca \"bo\".",
+     "en": "ボ is read \"bo\"."
+    },
+    "ハ": {
+     "id": "ハ dibaca \"ha\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ハ is read \"ha\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ラ": {
+     "id": "ラ dibaca \"ra\".",
+     "en": "ラ is read \"ra\"."
+    }
+   },
+   "example": {
+    "jp": "バス",
+    "romaji": "basu",
+    "id": "bus",
+    "en": "bus"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:バ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q059",
+   "type": "kana_typed",
+   "prompt": "バ",
+   "audioText": "バ",
+   "answer": [
+    "ba"
+   ],
+   "explanation_id": "バ dibaca \"ba\".",
+   "explanation_en": "バ is read \"ba\".",
+   "example": {
+    "jp": "バス",
+    "romaji": "basu",
+    "id": "bus",
+    "en": "bus"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:バ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q060",
+   "type": "listening",
+   "prompt": "バ",
+   "audioText": "バ",
+   "options": [
+    "マ",
+    "バ",
+    "タ",
+    "サ"
+   ],
+   "answer": "バ",
+   "explanation_id": "Yang diucapkan adalah バ (ba).",
+   "explanation_en": "The sound was バ (ba).",
+   "distractorNotes": {
+    "マ": {
+     "id": "マ dibaca \"ma\".",
+     "en": "マ is read \"ma\"."
+    },
+    "タ": {
+     "id": "タ dibaca \"ta\".",
+     "en": "タ is read \"ta\"."
+    },
+    "サ": {
+     "id": "サ dibaca \"sa\".",
+     "en": "サ is read \"sa\"."
+    }
+   },
+   "example": {
+    "jp": "バス",
+    "romaji": "basu",
+    "id": "bus",
+    "en": "bus"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:バ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q061",
+   "type": "kana_to_romaji",
+   "prompt": "ビ",
+   "audioText": "ビ",
+   "options": [
+    "ri",
+    "bi",
+    "hi",
+    "i"
+   ],
+   "answer": "bi",
+   "explanation_id": "ビ dibaca \"bi\".",
+   "explanation_en": "ビ is read \"bi\".",
+   "distractorNotes": {
+    "hi": {
+     "id": "\"hi\" adalah bacaan ヒ. Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "\"hi\" is the reading of ヒ. The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ri": {
+     "id": "\"ri\" adalah bacaan リ.",
+     "en": "\"ri\" is the reading of リ."
+    },
+    "i": {
+     "id": "\"i\" adalah bacaan イ.",
+     "en": "\"i\" is the reading of イ."
+    }
+   },
+   "example": {
+    "jp": "ビル",
+    "romaji": "biru",
+    "id": "gedung",
+    "en": "building"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ビ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q062",
+   "type": "romaji_to_kana",
+   "prompt": "bi",
+   "options": [
+    "ギ",
+    "ビ",
+    "ミ",
+    "ヒ"
+   ],
+   "answer": "ビ",
+   "explanation_id": "\"bi\" ditulis ビ dalam katakana.",
+   "explanation_en": "\"bi\" is written ビ in katakana.",
+   "distractorNotes": {
+    "ミ": {
+     "id": "ミ dibaca \"mi\".",
+     "en": "ミ is read \"mi\"."
+    },
+    "ヒ": {
+     "id": "ヒ dibaca \"hi\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ヒ is read \"hi\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ギ": {
+     "id": "ギ dibaca \"gi\".",
+     "en": "ギ is read \"gi\"."
+    }
+   },
+   "example": {
+    "jp": "ビル",
+    "romaji": "biru",
+    "id": "gedung",
+    "en": "building"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ビ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q063",
+   "type": "kana_typed",
+   "prompt": "ビ",
+   "audioText": "ビ",
+   "answer": [
+    "bi"
+   ],
+   "explanation_id": "ビ dibaca \"bi\".",
+   "explanation_en": "ビ is read \"bi\".",
+   "example": {
+    "jp": "ビル",
+    "romaji": "biru",
+    "id": "gedung",
+    "en": "building"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ビ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q064",
+   "type": "listening",
+   "prompt": "ビ",
+   "audioText": "ビ",
+   "options": [
+    "キ",
+    "ニ",
+    "ヒ",
+    "ビ"
+   ],
+   "answer": "ビ",
+   "explanation_id": "Yang diucapkan adalah ビ (bi).",
+   "explanation_en": "The sound was ビ (bi).",
+   "distractorNotes": {
+    "キ": {
+     "id": "キ dibaca \"ki\".",
+     "en": "キ is read \"ki\"."
+    },
+    "ヒ": {
+     "id": "ヒ dibaca \"hi\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ヒ is read \"hi\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ニ": {
+     "id": "ニ dibaca \"ni\".",
+     "en": "ニ is read \"ni\"."
+    }
+   },
+   "example": {
+    "jp": "ビル",
+    "romaji": "biru",
+    "id": "gedung",
+    "en": "building"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ビ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q065",
+   "type": "kana_to_romaji",
+   "prompt": "ブ",
+   "audioText": "ブ",
+   "options": [
+    "su",
+    "bo",
+    "bu",
+    "yu"
+   ],
+   "answer": "bu",
+   "explanation_id": "ブ dibaca \"bu\".",
+   "explanation_en": "ブ is read \"bu\".",
+   "distractorNotes": {
+    "bo": {
+     "id": "\"bo\" adalah bacaan ボ.",
+     "en": "\"bo\" is the reading of ボ."
+    },
+    "su": {
+     "id": "\"su\" adalah bacaan ス.",
+     "en": "\"su\" is the reading of ス."
+    },
+    "yu": {
+     "id": "\"yu\" adalah bacaan ユ.",
+     "en": "\"yu\" is the reading of ユ."
+    }
+   },
+   "example": {
+    "jp": "ブラシ",
+    "romaji": "burashi",
+    "id": "sikat",
+    "en": "brush"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ブ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q066",
+   "type": "romaji_to_kana",
+   "prompt": "bu",
+   "options": [
+    "ユ",
+    "ム",
+    "フ",
+    "ブ"
+   ],
+   "answer": "ブ",
+   "explanation_id": "\"bu\" ditulis ブ dalam katakana.",
+   "explanation_en": "\"bu\" is written ブ in katakana.",
+   "distractorNotes": {
+    "ム": {
+     "id": "ム dibaca \"mu\".",
+     "en": "ム is read \"mu\"."
+    },
+    "ユ": {
+     "id": "ユ dibaca \"yu\".",
+     "en": "ユ is read \"yu\"."
+    },
+    "フ": {
+     "id": "フ dibaca \"fu\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "フ is read \"fu\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "ブラシ",
+    "romaji": "burashi",
+    "id": "sikat",
+    "en": "brush"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ブ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q067",
+   "type": "kana_typed",
+   "prompt": "ブ",
+   "audioText": "ブ",
+   "answer": [
+    "bu"
+   ],
+   "explanation_id": "ブ dibaca \"bu\".",
+   "explanation_en": "ブ is read \"bu\".",
+   "example": {
+    "jp": "ブラシ",
+    "romaji": "burashi",
+    "id": "sikat",
+    "en": "brush"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ブ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q068",
+   "type": "listening",
+   "prompt": "ブ",
+   "audioText": "ブ",
+   "options": [
+    "ス",
+    "フ",
+    "ズ",
+    "ブ"
+   ],
+   "answer": "ブ",
+   "explanation_id": "Yang diucapkan adalah ブ (bu).",
+   "explanation_en": "The sound was ブ (bu).",
+   "distractorNotes": {
+    "ズ": {
+     "id": "ズ dibaca \"zu\".",
+     "en": "ズ is read \"zu\"."
+    },
+    "ス": {
+     "id": "ス dibaca \"su\".",
+     "en": "ス is read \"su\"."
+    },
+    "フ": {
+     "id": "フ dibaca \"fu\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "フ is read \"fu\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "ブラシ",
+    "romaji": "burashi",
+    "id": "sikat",
+    "en": "brush"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ブ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q069",
+   "type": "kana_to_romaji",
+   "prompt": "ベ",
+   "audioText": "ベ",
+   "options": [
+    "he",
+    "be",
+    "ne",
+    "ze"
+   ],
+   "answer": "be",
+   "explanation_id": "ベ dibaca \"be\".",
+   "explanation_en": "ベ is read \"be\".",
+   "distractorNotes": {
+    "ne": {
+     "id": "\"ne\" adalah bacaan ネ.",
+     "en": "\"ne\" is the reading of ネ."
+    },
+    "he": {
+     "id": "\"he\" adalah bacaan ヘ. Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "\"he\" is the reading of ヘ. The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ze": {
+     "id": "\"ze\" adalah bacaan ゼ.",
+     "en": "\"ze\" is the reading of ゼ."
+    }
+   },
+   "example": {
+    "jp": "ベッド",
+    "romaji": "beddo",
+    "id": "tempat tidur",
+    "en": "bed"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ベ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q070",
+   "type": "romaji_to_kana",
+   "prompt": "be",
+   "options": [
+    "ビ",
+    "ゲ",
+    "ベ",
+    "ケ"
+   ],
+   "answer": "ベ",
+   "explanation_id": "\"be\" ditulis ベ dalam katakana.",
+   "explanation_en": "\"be\" is written ベ in katakana.",
+   "distractorNotes": {
+    "ゲ": {
+     "id": "ゲ dibaca \"ge\".",
+     "en": "ゲ is read \"ge\"."
+    },
+    "ビ": {
+     "id": "ビ dibaca \"bi\".",
+     "en": "ビ is read \"bi\"."
+    },
+    "ケ": {
+     "id": "ケ dibaca \"ke\".",
+     "en": "ケ is read \"ke\"."
+    }
+   },
+   "example": {
+    "jp": "ベッド",
+    "romaji": "beddo",
+    "id": "tempat tidur",
+    "en": "bed"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ベ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q071",
+   "type": "kana_typed",
+   "prompt": "ベ",
+   "audioText": "ベ",
+   "answer": [
+    "be"
+   ],
+   "explanation_id": "ベ dibaca \"be\".",
+   "explanation_en": "ベ is read \"be\".",
+   "example": {
+    "jp": "ベッド",
+    "romaji": "beddo",
+    "id": "tempat tidur",
+    "en": "bed"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ベ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q072",
+   "type": "listening",
+   "prompt": "ベ",
+   "audioText": "ベ",
+   "options": [
+    "ヘ",
+    "ベ",
+    "ケ",
+    "レ"
+   ],
+   "answer": "ベ",
+   "explanation_id": "Yang diucapkan adalah ベ (be).",
+   "explanation_en": "The sound was ベ (be).",
+   "distractorNotes": {
+    "ヘ": {
+     "id": "ヘ dibaca \"he\". Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ヘ is read \"he\". The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "レ": {
+     "id": "レ dibaca \"re\".",
+     "en": "レ is read \"re\"."
+    },
+    "ケ": {
+     "id": "ケ dibaca \"ke\".",
+     "en": "ケ is read \"ke\"."
+    }
+   },
+   "example": {
+    "jp": "ベッド",
+    "romaji": "beddo",
+    "id": "tempat tidur",
+    "en": "bed"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ベ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q073",
+   "type": "kana_to_romaji",
+   "prompt": "ボ",
+   "audioText": "ボ",
+   "options": [
+    "bo",
+    "go",
+    "ho",
+    "ba"
+   ],
+   "answer": "bo",
+   "explanation_id": "ボ dibaca \"bo\".",
+   "explanation_en": "ボ is read \"bo\".",
+   "distractorNotes": {
+    "ba": {
+     "id": "\"ba\" adalah bacaan バ.",
+     "en": "\"ba\" is the reading of バ."
+    },
+    "go": {
+     "id": "\"go\" adalah bacaan ゴ.",
+     "en": "\"go\" is the reading of ゴ."
+    },
+    "ho": {
+     "id": "\"ho\" adalah bacaan ホ. Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "\"ho\" is the reading of ホ. The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "ボール",
+    "romaji": "booru",
+    "id": "bola",
+    "en": "ball"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ボ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q074",
+   "type": "romaji_to_kana",
+   "prompt": "bo",
+   "options": [
+    "ヨ",
+    "ボ",
+    "ト",
+    "ブ"
+   ],
+   "answer": "ボ",
+   "explanation_id": "\"bo\" ditulis ボ dalam katakana.",
+   "explanation_en": "\"bo\" is written ボ in katakana.",
+   "distractorNotes": {
+    "ヨ": {
+     "id": "ヨ dibaca \"yo\".",
+     "en": "ヨ is read \"yo\"."
+    },
+    "ト": {
+     "id": "ト dibaca \"to\".",
+     "en": "ト is read \"to\"."
+    },
+    "ブ": {
+     "id": "ブ dibaca \"bu\".",
+     "en": "ブ is read \"bu\"."
+    }
+   },
+   "example": {
+    "jp": "ボール",
+    "romaji": "booru",
+    "id": "bola",
+    "en": "ball"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ボ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q075",
+   "type": "kana_typed",
+   "prompt": "ボ",
+   "audioText": "ボ",
+   "answer": [
+    "bo"
+   ],
+   "explanation_id": "ボ dibaca \"bo\".",
+   "explanation_en": "ボ is read \"bo\".",
+   "example": {
+    "jp": "ボール",
+    "romaji": "booru",
+    "id": "bola",
+    "en": "ball"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ボ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q076",
+   "type": "listening",
+   "prompt": "ボ",
+   "audioText": "ボ",
+   "options": [
+    "コ",
+    "ゾ",
+    "ボ",
+    "ブ"
+   ],
+   "answer": "ボ",
+   "explanation_id": "Yang diucapkan adalah ボ (bo).",
+   "explanation_en": "The sound was ボ (bo).",
+   "distractorNotes": {
+    "ブ": {
+     "id": "ブ dibaca \"bu\".",
+     "en": "ブ is read \"bu\"."
+    },
+    "コ": {
+     "id": "コ dibaca \"ko\".",
+     "en": "コ is read \"ko\"."
+    },
+    "ゾ": {
+     "id": "ゾ dibaca \"zo\".",
+     "en": "ゾ is read \"zo\"."
+    }
+   },
+   "example": {
+    "jp": "ボール",
+    "romaji": "booru",
+    "id": "bola",
+    "en": "ball"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:b",
+    "char:ボ"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q077",
+   "type": "kana_to_romaji",
+   "prompt": "テレビ",
+   "audioText": "テレビ",
+   "promptTranslation": {
+    "id": "televisi",
+    "en": "TV"
+   },
+   "options": [
+    "terei",
+    "derebi",
+    "terebi",
+    "torebi"
+   ],
+   "answer": "terebi",
+   "explanation_id": "テレビ dibaca \"terebi\" dan artinya \"televisi\".",
+   "explanation_en": "テレビ is read \"terebi\" and means \"TV\".",
+   "distractorNotes": {
+    "torebi": {
+     "id": "トレビ dibaca \"torebi\" (bukan kata yang dimaksud).",
+     "en": "トレビ is read \"torebi\" (not the word asked for)."
+    },
+    "terei": {
+     "id": "テレイ dibaca \"terei\" (bukan kata yang dimaksud).",
+     "en": "テレイ is read \"terei\" (not the word asked for)."
+    },
+    "derebi": {
+     "id": "デレビ dibaca \"derebi\" (bukan kata yang dimaksud). Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "デレビ is read \"derebi\" (not the word asked for). The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "ラジオ",
+    "romaji": "rajio",
+    "id": "radio",
+    "en": "radio"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q078",
+   "type": "romaji_to_kana",
+   "prompt": "terebi",
+   "promptTranslation": {
+    "id": "televisi",
+    "en": "TV"
+   },
+   "options": [
+    "テレビ",
+    "トレビ",
+    "テレイ",
+    "デレビ"
+   ],
+   "answer": "テレビ",
+   "explanation_id": "\"terebi\" (televisi) ditulis テレビ.",
+   "explanation_en": "\"terebi\" (TV) is written テレビ.",
+   "distractorNotes": {
+    "トレビ": {
+     "id": "トレビ dibaca \"torebi\" (bukan kata yang dimaksud).",
+     "en": "トレビ is read \"torebi\" (not the word asked for)."
+    },
+    "テレイ": {
+     "id": "テレイ dibaca \"terei\" (bukan kata yang dimaksud).",
+     "en": "テレイ is read \"terei\" (not the word asked for)."
+    },
+    "デレビ": {
+     "id": "デレビ dibaca \"derebi\" (bukan kata yang dimaksud). Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "デレビ is read \"derebi\" (not the word asked for). The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "ラジオ",
+    "romaji": "rajio",
+    "id": "radio",
+    "en": "radio"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q079",
+   "type": "kana_to_romaji",
+   "prompt": "ラジオ",
+   "audioText": "ラジオ",
+   "promptTranslation": {
+    "id": "radio",
+    "en": "radio"
+   },
+   "options": [
+    "rajito",
+    "rijio",
+    "rashio",
+    "rajio"
+   ],
+   "answer": "rajio",
+   "explanation_id": "ラジオ dibaca \"rajio\" dan artinya \"radio\".",
+   "explanation_en": "ラジオ is read \"rajio\" and means \"radio\".",
+   "distractorNotes": {
+    "rijio": {
+     "id": "リジオ dibaca \"rijio\" (bukan kata yang dimaksud).",
+     "en": "リジオ is read \"rijio\" (not the word asked for)."
+    },
+    "rashio": {
+     "id": "ラシオ dibaca \"rashio\" (bukan kata yang dimaksud). Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ラシオ is read \"rashio\" (not the word asked for). The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "rajito": {
+     "id": "ラジト dibaca \"rajito\" (bukan kata yang dimaksud).",
+     "en": "ラジト is read \"rajito\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q080",
+   "type": "romaji_to_kana",
+   "prompt": "rajio",
+   "promptTranslation": {
+    "id": "radio",
+    "en": "radio"
+   },
+   "options": [
+    "ラジト",
+    "ラシオ",
+    "リジオ",
+    "ラジオ"
+   ],
+   "answer": "ラジオ",
+   "explanation_id": "\"rajio\" (radio) ditulis ラジオ.",
+   "explanation_en": "\"rajio\" (radio) is written ラジオ.",
+   "distractorNotes": {
+    "リジオ": {
+     "id": "リジオ dibaca \"rijio\" (bukan kata yang dimaksud).",
+     "en": "リジオ is read \"rijio\" (not the word asked for)."
+    },
+    "ラシオ": {
+     "id": "ラシオ dibaca \"rashio\" (bukan kata yang dimaksud). Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ラシオ is read \"rashio\" (not the word asked for). The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ラジト": {
+     "id": "ラジト dibaca \"rajito\" (bukan kata yang dimaksud).",
+     "en": "ラジト is read \"rajito\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q081",
+   "type": "kana_to_romaji",
+   "prompt": "バナナ",
+   "audioText": "バナナ",
+   "promptTranslation": {
+    "id": "pisang",
+    "en": "banana"
+   },
+   "options": [
+    "bamana",
+    "banana",
+    "bunana",
+    "bawana"
+   ],
+   "answer": "banana",
+   "explanation_id": "バナナ dibaca \"banana\" dan artinya \"pisang\".",
+   "explanation_en": "バナナ is read \"banana\" and means \"banana\".",
+   "distractorNotes": {
+    "bawana": {
+     "id": "バワナ dibaca \"bawana\" (bukan kata yang dimaksud).",
+     "en": "バワナ is read \"bawana\" (not the word asked for)."
+    },
+    "bamana": {
+     "id": "バマナ dibaca \"bamana\" (bukan kata yang dimaksud).",
+     "en": "バマナ is read \"bamana\" (not the word asked for)."
+    },
+    "bunana": {
+     "id": "ブナナ dibaca \"bunana\" (bukan kata yang dimaksud).",
+     "en": "ブナナ is read \"bunana\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q082",
+   "type": "romaji_to_kana",
+   "prompt": "banana",
+   "promptTranslation": {
+    "id": "pisang",
+    "en": "banana"
+   },
+   "options": [
+    "バナナ",
+    "バワナ",
+    "バマナ",
+    "ブナナ"
+   ],
+   "answer": "バナナ",
+   "explanation_id": "\"banana\" (pisang) ditulis バナナ.",
+   "explanation_en": "\"banana\" (banana) is written バナナ.",
+   "distractorNotes": {
+    "バワナ": {
+     "id": "バワナ dibaca \"bawana\" (bukan kata yang dimaksud).",
+     "en": "バワナ is read \"bawana\" (not the word asked for)."
+    },
+    "バマナ": {
+     "id": "バマナ dibaca \"bamana\" (bukan kata yang dimaksud).",
+     "en": "バマナ is read \"bamana\" (not the word asked for)."
+    },
+    "ブナナ": {
+     "id": "ブナナ dibaca \"bunana\" (bukan kata yang dimaksud).",
+     "en": "ブナナ is read \"bunana\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q083",
+   "type": "kana_to_romaji",
+   "prompt": "ドア",
+   "audioText": "ドア",
+   "promptTranslation": {
+    "id": "pintu",
+    "en": "door"
+   },
+   "options": [
+    "doa",
+    "daa",
+    "toa",
+    "doma"
+   ],
+   "answer": "doa",
+   "explanation_id": "ドア dibaca \"doa\" dan artinya \"pintu\".",
+   "explanation_en": "ドア is read \"doa\" and means \"door\".",
+   "distractorNotes": {
+    "daa": {
+     "id": "ダア dibaca \"daa\" (bukan kata yang dimaksud).",
+     "en": "ダア is read \"daa\" (not the word asked for)."
+    },
+    "toa": {
+     "id": "トア dibaca \"toa\" (bukan kata yang dimaksud). Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "トア is read \"toa\" (not the word asked for). The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "doma": {
+     "id": "ドマ dibaca \"doma\" (bukan kata yang dimaksud). マ (ma) diakhiri coretan kecil ke kanan bawah; ア (a) punya garis panjang melengkung ke kiri bawah.",
+     "en": "ドマ is read \"doma\" (not the word asked for). マ (ma) ends with a small stroke to the lower right; ア (a) has a long stroke curving down to the left."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q084",
+   "type": "romaji_to_kana",
+   "prompt": "doa",
+   "promptTranslation": {
+    "id": "pintu",
+    "en": "door"
+   },
+   "options": [
+    "ドマ",
+    "トア",
+    "ドア",
+    "ダア"
+   ],
+   "answer": "ドア",
+   "explanation_id": "\"doa\" (pintu) ditulis ドア.",
+   "explanation_en": "\"doa\" (door) is written ドア.",
+   "distractorNotes": {
+    "ダア": {
+     "id": "ダア dibaca \"daa\" (bukan kata yang dimaksud).",
+     "en": "ダア is read \"daa\" (not the word asked for)."
+    },
+    "トア": {
+     "id": "トア dibaca \"toa\" (bukan kata yang dimaksud). Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "トア is read \"toa\" (not the word asked for). The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "ドマ": {
+     "id": "ドマ dibaca \"doma\" (bukan kata yang dimaksud). マ (ma) diakhiri coretan kecil ke kanan bawah; ア (a) punya garis panjang melengkung ke kiri bawah.",
+     "en": "ドマ is read \"doma\" (not the word asked for). マ (ma) ends with a small stroke to the lower right; ア (a) has a long stroke curving down to the left."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q085",
+   "type": "kana_to_romaji",
+   "prompt": "ガム",
+   "audioText": "ガム",
+   "promptTranslation": {
+    "id": "permen karet",
+    "en": "chewing gum"
+   },
+   "options": [
+    "damu",
+    "gabu",
+    "gayu",
+    "gamu"
+   ],
+   "answer": "gamu",
+   "explanation_id": "ガム dibaca \"gamu\" dan artinya \"permen karet\".",
+   "explanation_en": "ガム is read \"gamu\" and means \"chewing gum\".",
+   "distractorNotes": {
+    "damu": {
+     "id": "ダム dibaca \"damu\" (bukan kata yang dimaksud).",
+     "en": "ダム is read \"damu\" (not the word asked for)."
+    },
+    "gabu": {
+     "id": "ガブ dibaca \"gabu\" (bukan kata yang dimaksud).",
+     "en": "ガブ is read \"gabu\" (not the word asked for)."
+    },
+    "gayu": {
+     "id": "ガユ dibaca \"gayu\" (bukan kata yang dimaksud).",
+     "en": "ガユ is read \"gayu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q086",
+   "type": "romaji_to_kana",
+   "prompt": "gamu",
+   "promptTranslation": {
+    "id": "permen karet",
+    "en": "chewing gum"
+   },
+   "options": [
+    "ガユ",
+    "ガブ",
+    "ガム",
+    "ダム"
+   ],
+   "answer": "ガム",
+   "explanation_id": "\"gamu\" (permen karet) ditulis ガム.",
+   "explanation_en": "\"gamu\" (chewing gum) is written ガム.",
+   "distractorNotes": {
+    "ダム": {
+     "id": "ダム dibaca \"damu\" (bukan kata yang dimaksud).",
+     "en": "ダム is read \"damu\" (not the word asked for)."
+    },
+    "ガブ": {
+     "id": "ガブ dibaca \"gabu\" (bukan kata yang dimaksud).",
+     "en": "ガブ is read \"gabu\" (not the word asked for)."
+    },
+    "ガユ": {
+     "id": "ガユ dibaca \"gayu\" (bukan kata yang dimaksud).",
+     "en": "ガユ is read \"gayu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q087",
+   "type": "kana_to_romaji",
+   "prompt": "ビル",
+   "audioText": "ビル",
+   "promptTranslation": {
+    "id": "gedung",
+    "en": "building"
+   },
+   "options": [
+    "biku",
+    "baru",
+    "biru",
+    "biro"
+   ],
+   "answer": "biru",
+   "explanation_id": "ビル dibaca \"biru\" dan artinya \"gedung\".",
+   "explanation_en": "ビル is read \"biru\" and means \"building\".",
+   "distractorNotes": {
+    "biro": {
+     "id": "ビロ dibaca \"biro\" (bukan kata yang dimaksud).",
+     "en": "ビロ is read \"biro\" (not the word asked for)."
+    },
+    "biku": {
+     "id": "ビク dibaca \"biku\" (bukan kata yang dimaksud).",
+     "en": "ビク is read \"biku\" (not the word asked for)."
+    },
+    "baru": {
+     "id": "バル dibaca \"baru\" (bukan kata yang dimaksud).",
+     "en": "バル is read \"baru\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q088",
+   "type": "romaji_to_kana",
+   "prompt": "biru",
+   "promptTranslation": {
+    "id": "gedung",
+    "en": "building"
+   },
+   "options": [
+    "ビル",
+    "ビク",
+    "バル",
+    "ビロ"
+   ],
+   "answer": "ビル",
+   "explanation_id": "\"biru\" (gedung) ditulis ビル.",
+   "explanation_en": "\"biru\" (building) is written ビル.",
+   "distractorNotes": {
+    "ビロ": {
+     "id": "ビロ dibaca \"biro\" (bukan kata yang dimaksud).",
+     "en": "ビロ is read \"biro\" (not the word asked for)."
+    },
+    "ビク": {
+     "id": "ビク dibaca \"biku\" (bukan kata yang dimaksud).",
+     "en": "ビク is read \"biku\" (not the word asked for)."
+    },
+    "バル": {
+     "id": "バル dibaca \"baru\" (bukan kata yang dimaksud).",
+     "en": "バル is read \"baru\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q089",
+   "type": "kana_to_romaji",
+   "prompt": "ズボン",
+   "audioText": "ズボン",
+   "promptTranslation": {
+    "id": "celana panjang",
+    "en": "trousers"
+   },
+   "options": [
+    "zubon",
+    "zubono",
+    "zuboso",
+    "zudon"
+   ],
+   "answer": "zubon",
+   "explanation_id": "ズボン dibaca \"zubon\" dan artinya \"celana panjang\".",
+   "explanation_en": "ズボン is read \"zubon\" and means \"trousers\".",
+   "distractorNotes": {
+    "zudon": {
+     "id": "ズドン dibaca \"zudon\" (bukan kata yang dimaksud).",
+     "en": "ズドン is read \"zudon\" (not the word asked for)."
+    },
+    "zubono": {
+     "id": "ズボノ dibaca \"zubono\" (bukan kata yang dimaksud).",
+     "en": "ズボノ is read \"zubono\" (not the word asked for)."
+    },
+    "zuboso": {
+     "id": "ズボソ dibaca \"zuboso\" (bukan kata yang dimaksud). ソ (so): coretan pendek di atas, garis panjang dari atas ke bawah. ン (n): titik di kiri, garis panjang dari bawah ke atas.",
+     "en": "ズボソ is read \"zuboso\" (not the word asked for). ソ (so): short stroke on top, long stroke drawn downward. ン (n): dot on the left, long stroke drawn upward."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q090",
+   "type": "romaji_to_kana",
+   "prompt": "zubon",
+   "promptTranslation": {
+    "id": "celana panjang",
+    "en": "trousers"
+   },
+   "options": [
+    "ズボン",
+    "ズボノ",
+    "ズドン",
+    "ズボソ"
+   ],
+   "answer": "ズボン",
+   "explanation_id": "\"zubon\" (celana panjang) ditulis ズボン.",
+   "explanation_en": "\"zubon\" (trousers) is written ズボン.",
+   "distractorNotes": {
+    "ズドン": {
+     "id": "ズドン dibaca \"zudon\" (bukan kata yang dimaksud).",
+     "en": "ズドン is read \"zudon\" (not the word asked for)."
+    },
+    "ズボノ": {
+     "id": "ズボノ dibaca \"zubono\" (bukan kata yang dimaksud).",
+     "en": "ズボノ is read \"zubono\" (not the word asked for)."
+    },
+    "ズボソ": {
+     "id": "ズボソ dibaca \"zuboso\" (bukan kata yang dimaksud). ソ (so): coretan pendek di atas, garis panjang dari atas ke bawah. ン (n): titik di kiri, garis panjang dari bawah ke atas.",
+     "en": "ズボソ is read \"zuboso\" (not the word asked for). ソ (so): short stroke on top, long stroke drawn downward. ン (n): dot on the left, long stroke drawn upward."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q091",
+   "type": "kana_to_romaji",
+   "prompt": "デザイン",
+   "audioText": "デザイン",
+   "promptTranslation": {
+    "id": "desain",
+    "en": "design"
+   },
+   "options": [
+    "rezain",
+    "dezaio",
+    "deain",
+    "dezain"
+   ],
+   "answer": "dezain",
+   "explanation_id": "デザイン dibaca \"dezain\" dan artinya \"desain\".",
+   "explanation_en": "デザイン is read \"dezain\" and means \"design\".",
+   "distractorNotes": {
+    "deain": {
+     "id": "デアイン dibaca \"deain\" (bukan kata yang dimaksud).",
+     "en": "デアイン is read \"deain\" (not the word asked for)."
+    },
+    "rezain": {
+     "id": "レザイン dibaca \"rezain\" (bukan kata yang dimaksud).",
+     "en": "レザイン is read \"rezain\" (not the word asked for)."
+    },
+    "dezaio": {
+     "id": "デザイオ dibaca \"dezaio\" (bukan kata yang dimaksud).",
+     "en": "デザイオ is read \"dezaio\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q092",
+   "type": "romaji_to_kana",
+   "prompt": "dezain",
+   "promptTranslation": {
+    "id": "desain",
+    "en": "design"
+   },
+   "options": [
+    "デザイオ",
+    "レザイン",
+    "デザイン",
+    "デアイン"
+   ],
+   "answer": "デザイン",
+   "explanation_id": "\"dezain\" (desain) ditulis デザイン.",
+   "explanation_en": "\"dezain\" (design) is written デザイン.",
+   "distractorNotes": {
+    "デアイン": {
+     "id": "デアイン dibaca \"deain\" (bukan kata yang dimaksud).",
+     "en": "デアイン is read \"deain\" (not the word asked for)."
+    },
+    "レザイン": {
+     "id": "レザイン dibaca \"rezain\" (bukan kata yang dimaksud).",
+     "en": "レザイン is read \"rezain\" (not the word asked for)."
+    },
+    "デザイオ": {
+     "id": "デザイオ dibaca \"dezaio\" (bukan kata yang dimaksud).",
+     "en": "デザイオ is read \"dezaio\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q093",
+   "type": "kana_to_romaji",
+   "prompt": "バス",
+   "audioText": "バス",
+   "promptTranslation": {
+    "id": "bus",
+    "en": "bus"
+   },
+   "options": [
+    "banu",
+    "base",
+    "basu",
+    "nasu"
+   ],
+   "answer": "basu",
+   "explanation_id": "バス dibaca \"basu\" dan artinya \"bus\".",
+   "explanation_en": "バス is read \"basu\" and means \"bus\".",
+   "distractorNotes": {
+    "banu": {
+     "id": "バヌ dibaca \"banu\" (bukan kata yang dimaksud). ヌ (nu) punya coretan miring tambahan yang menyilang; ス (su) tidak.",
+     "en": "バヌ is read \"banu\" (not the word asked for). ヌ (nu) has an extra diagonal stroke crossing it; ス (su) does not."
+    },
+    "nasu": {
+     "id": "ナス dibaca \"nasu\" (bukan kata yang dimaksud).",
+     "en": "ナス is read \"nasu\" (not the word asked for)."
+    },
+    "base": {
+     "id": "バセ dibaca \"base\" (bukan kata yang dimaksud).",
+     "en": "バセ is read \"base\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q094",
+   "type": "romaji_to_kana",
+   "prompt": "basu",
+   "promptTranslation": {
+    "id": "bus",
+    "en": "bus"
+   },
+   "options": [
+    "バヌ",
+    "バセ",
+    "ナス",
+    "バス"
+   ],
+   "answer": "バス",
+   "explanation_id": "\"basu\" (bus) ditulis バス.",
+   "explanation_en": "\"basu\" (bus) is written バス.",
+   "distractorNotes": {
+    "バヌ": {
+     "id": "バヌ dibaca \"banu\" (bukan kata yang dimaksud). ヌ (nu) punya coretan miring tambahan yang menyilang; ス (su) tidak.",
+     "en": "バヌ is read \"banu\" (not the word asked for). ヌ (nu) has an extra diagonal stroke crossing it; ス (su) does not."
+    },
+    "ナス": {
+     "id": "ナス dibaca \"nasu\" (bukan kata yang dimaksud).",
+     "en": "ナス is read \"nasu\" (not the word asked for)."
+    },
+    "バセ": {
+     "id": "バセ dibaca \"base\" (bukan kata yang dimaksud).",
+     "en": "バセ is read \"base\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q095",
+   "type": "kana_to_romaji",
+   "prompt": "ゴルフ",
+   "audioText": "ゴルフ",
+   "promptTranslation": {
+    "id": "golf",
+    "en": "golf"
+   },
+   "options": [
+    "gorifu",
+    "gorufu",
+    "goruyu",
+    "girufu"
+   ],
+   "answer": "gorufu",
+   "explanation_id": "ゴルフ dibaca \"gorufu\" dan artinya \"golf\".",
+   "explanation_en": "ゴルフ is read \"gorufu\" and means \"golf\".",
+   "distractorNotes": {
+    "goruyu": {
+     "id": "ゴルユ dibaca \"goruyu\" (bukan kata yang dimaksud).",
+     "en": "ゴルユ is read \"goruyu\" (not the word asked for)."
+    },
+    "gorifu": {
+     "id": "ゴリフ dibaca \"gorifu\" (bukan kata yang dimaksud).",
+     "en": "ゴリフ is read \"gorifu\" (not the word asked for)."
+    },
+    "girufu": {
+     "id": "ギルフ dibaca \"girufu\" (bukan kata yang dimaksud).",
+     "en": "ギルフ is read \"girufu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q096",
+   "type": "romaji_to_kana",
+   "prompt": "gorufu",
+   "promptTranslation": {
+    "id": "golf",
+    "en": "golf"
+   },
+   "options": [
+    "ゴルユ",
+    "ギルフ",
+    "ゴルフ",
+    "ゴリフ"
+   ],
+   "answer": "ゴルフ",
+   "explanation_id": "\"gorufu\" (golf) ditulis ゴルフ.",
+   "explanation_en": "\"gorufu\" (golf) is written ゴルフ.",
+   "distractorNotes": {
+    "ゴルユ": {
+     "id": "ゴルユ dibaca \"goruyu\" (bukan kata yang dimaksud).",
+     "en": "ゴルユ is read \"goruyu\" (not the word asked for)."
+    },
+    "ゴリフ": {
+     "id": "ゴリフ dibaca \"gorifu\" (bukan kata yang dimaksud).",
+     "en": "ゴリフ is read \"gorifu\" (not the word asked for)."
+    },
+    "ギルフ": {
+     "id": "ギルフ dibaca \"girufu\" (bukan kata yang dimaksud).",
+     "en": "ギルフ is read \"girufu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q097",
+   "type": "kana_to_romaji",
+   "prompt": "オレンジ",
+   "audioText": "オレンジ",
+   "promptTranslation": {
+    "id": "jeruk, oranye",
+    "en": "orange"
+   },
+   "options": [
+    "orenki",
+    "orunji",
+    "oenji",
+    "orenji"
+   ],
+   "answer": "orenji",
+   "explanation_id": "オレンジ dibaca \"orenji\" dan artinya \"jeruk, oranye\".",
+   "explanation_en": "オレンジ is read \"orenji\" and means \"orange\".",
+   "distractorNotes": {
+    "oenji": {
+     "id": "オエンジ dibaca \"oenji\" (bukan kata yang dimaksud).",
+     "en": "オエンジ is read \"oenji\" (not the word asked for)."
+    },
+    "orenki": {
+     "id": "オレンキ dibaca \"orenki\" (bukan kata yang dimaksud).",
+     "en": "オレンキ is read \"orenki\" (not the word asked for)."
+    },
+    "orunji": {
+     "id": "オルンジ dibaca \"orunji\" (bukan kata yang dimaksud).",
+     "en": "オルンジ is read \"orunji\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  },
+  {
+   "id": "k07-q098",
+   "type": "romaji_to_kana",
+   "prompt": "orenji",
+   "promptTranslation": {
+    "id": "jeruk, oranye",
+    "en": "orange"
+   },
+   "options": [
+    "オエンジ",
+    "オレンジ",
+    "オレンキ",
+    "オルンジ"
+   ],
+   "answer": "オレンジ",
+   "explanation_id": "\"orenji\" (jeruk, oranye) ditulis オレンジ.",
+   "explanation_en": "\"orenji\" (orange) is written オレンジ.",
+   "distractorNotes": {
+    "オエンジ": {
+     "id": "オエンジ dibaca \"oenji\" (bukan kata yang dimaksud).",
+     "en": "オエンジ is read \"oenji\" (not the word asked for)."
+    },
+    "オレンキ": {
+     "id": "オレンキ dibaca \"orenki\" (bukan kata yang dimaksud).",
+     "en": "オレンキ is read \"orenki\" (not the word asked for)."
+    },
+    "オルンジ": {
+     "id": "オルンジ dibaca \"orunji\" (bukan kata yang dimaksud).",
+     "en": "オルンジ is read \"orunji\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k07"
+  }
+ ]
+}

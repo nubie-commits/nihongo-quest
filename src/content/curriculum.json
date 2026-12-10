@@ -1,0 +1,251 @@
+{
+  "levels": [
+    {
+      "id": "kana",
+      "title": {
+        "id": "Level 0: Kana",
+        "en": "Level 0: Kana"
+      },
+      "subtitle": {
+        "id": "Hiragana & katakana",
+        "en": "Hiragana & katakana"
+      },
+      "comingSoon": false,
+      "stages": [
+        {
+          "id": "h01",
+          "title": {
+            "id": "Hiragana: あ & か",
+            "en": "Hiragana: あ & か"
+          },
+          "glyph": "あ"
+        },
+        {
+          "id": "h02",
+          "title": {
+            "id": "Hiragana: さ & た",
+            "en": "Hiragana: さ & た"
+          },
+          "glyph": "さ"
+        },
+        {
+          "id": "h03",
+          "title": {
+            "id": "Hiragana: な & は",
+            "en": "Hiragana: な & は"
+          },
+          "glyph": "な"
+        },
+        {
+          "id": "h04",
+          "title": {
+            "id": "Hiragana: ま & や",
+            "en": "Hiragana: ま & や"
+          },
+          "glyph": "ま"
+        },
+        {
+          "id": "h05",
+          "title": {
+            "id": "Hiragana: ら, わ, ん",
+            "en": "Hiragana: ら, わ, ん"
+          },
+          "glyph": "ら"
+        },
+        {
+          "id": "h06",
+          "title": {
+            "id": "Ulangan hiragana dasar",
+            "en": "Basic hiragana review"
+          },
+          "glyph": "★"
+        },
+        {
+          "id": "h07",
+          "title": {
+            "id": "Dakuten: が ざ だ ば",
+            "en": "Dakuten: が ざ だ ば"
+          },
+          "glyph": "が"
+        },
+        {
+          "id": "h08",
+          "title": {
+            "id": "Handakuten: ぱ + ulangan",
+            "en": "Handakuten: ぱ + review"
+          },
+          "glyph": "ぱ"
+        },
+        {
+          "id": "h09",
+          "title": {
+            "id": "Kombinasi: きゃ しゃ ちゃ",
+            "en": "Combinations: きゃ しゃ ちゃ"
+          },
+          "glyph": "きゃ"
+        },
+        {
+          "id": "h10",
+          "title": {
+            "id": "Kombinasi: ぎゃ じゃ びゃ ぴゃ",
+            "en": "Combinations: ぎゃ じゃ びゃ ぴゃ"
+          },
+          "glyph": "じゃ"
+        },
+        {
+          "id": "h11",
+          "title": {
+            "id": "っ kecil & vokal panjang",
+            "en": "Small っ & long vowels"
+          },
+          "glyph": "っ"
+        },
+        {
+          "id": "k01",
+          "title": {
+            "id": "Katakana: ア & カ",
+            "en": "Katakana: ア & カ"
+          },
+          "glyph": "ア"
+        },
+        {
+          "id": "k02",
+          "title": {
+            "id": "Katakana: サ & タ",
+            "en": "Katakana: サ & タ"
+          },
+          "glyph": "サ"
+        },
+        {
+          "id": "k03",
+          "title": {
+            "id": "Katakana: ナ & ハ",
+            "en": "Katakana: ナ & ハ"
+          },
+          "glyph": "ナ"
+        },
+        {
+          "id": "k04",
+          "title": {
+            "id": "Katakana: マ & ヤ",
+            "en": "Katakana: マ & ヤ"
+          },
+          "glyph": "マ"
+        },
+        {
+          "id": "k05",
+          "title": {
+            "id": "Katakana: ラ, ワ, ン",
+            "en": "Katakana: ラ, ワ, ン"
+          },
+          "glyph": "ラ"
+        },
+        {
+          "id": "k06",
+          "title": {
+            "id": "Ulangan katakana dasar",
+            "en": "Basic katakana review"
+          },
+          "glyph": "★"
+        },
+        {
+          "id": "k07",
+          "title": {
+            "id": "Dakuten: ガ ザ ダ バ",
+            "en": "Dakuten: ガ ザ ダ バ"
+          },
+          "glyph": "ガ"
+        },
+        {
+          "id": "k08",
+          "title": {
+            "id": "Handakuten: パ + ulangan",
+            "en": "Handakuten: パ + review"
+          },
+          "glyph": "パ"
+        },
+        {
+          "id": "k09",
+          "title": {
+            "id": "Kombinasi: キャ シャ チャ",
+            "en": "Combinations: キャ シャ チャ"
+          },
+          "glyph": "キャ"
+        },
+        {
+          "id": "k10",
+          "title": {
+            "id": "Kombinasi: ギャ ジャ ビャ ピャ",
+            "en": "Combinations: ギャ ジャ ビャ ピャ"
+          },
+          "glyph": "ジャ"
+        },
+        {
+          "id": "k11",
+          "title": {
+            "id": "ッ kecil & tanda ー",
+            "en": "Small ッ & the ー mark"
+          },
+          "glyph": "ー"
+        },
+        {
+          "id": "k12",
+          "title": {
+            "id": "Katakana khusus: ティ ファ シェ",
+            "en": "Special katakana: ティ ファ シェ"
+          },
+          "glyph": "ファ"
+        }
+      ],
+      "boss": {
+        "id": "kana-boss",
+        "title": {
+          "id": "Ujian Bos: Kana",
+          "en": "Boss Test: Kana"
+        }
+      }
+    },
+    {
+      "id": "n5",
+      "title": {
+        "id": "Level 1: N5",
+        "en": "Level 1: N5"
+      },
+      "subtitle": {
+        "id": "Tata bahasa & kosakata dasar",
+        "en": "Basic grammar & vocabulary"
+      },
+      "comingSoon": true,
+      "stages": [],
+      "boss": null
+    },
+    {
+      "id": "n4",
+      "title": {
+        "id": "Level 2: N4",
+        "en": "Level 2: N4"
+      },
+      "subtitle": {
+        "id": "Bentuk kata kerja & percakapan sehari-hari",
+        "en": "Verb forms & everyday conversation"
+      },
+      "comingSoon": true,
+      "stages": [],
+      "boss": null
+    },
+    {
+      "id": "n3",
+      "title": {
+        "id": "Level 3: N3",
+        "en": "Level 3: N3"
+      },
+      "subtitle": {
+        "id": "Segera hadir",
+        "en": "Coming later"
+      },
+      "comingSoon": true,
+      "stages": [],
+      "boss": null
+    }
+  ]
+}

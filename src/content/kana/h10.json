@@ -1,0 +1,2671 @@
+{
+ "id": "h10",
+ "level": "kana",
+ "title": {
+  "id": "Kombinasi: ぎゃ じゃ びゃ ぴゃ",
+  "en": "Combinations: ぎゃ じゃ びゃ ぴゃ"
+ },
+ "intro": {
+  "id": "Kombinasi dengan dakuten dan handakuten. Hati-hati: びょういん (rumah sakit) ≠ びよういん (salon).",
+  "en": "Combinations with dakuten and handakuten. Careful: びょういん (hospital) ≠ びよういん (beauty salon)."
+ },
+ "drawCount": 12,
+ "questions": [
+  {
+   "id": "h10-q001",
+   "type": "kana_to_romaji",
+   "prompt": "ぎゃ",
+   "audioText": "ぎゃ",
+   "options": [
+    "ya",
+    "kya",
+    "gyu",
+    "gya"
+   ],
+   "answer": "gya",
+   "explanation_id": "ぎゃ dibaca \"gya\".",
+   "explanation_en": "ぎゃ is read \"gya\".",
+   "distractorNotes": {
+    "ya": {
+     "id": "\"ya\" adalah bacaan や.",
+     "en": "\"ya\" is the reading of や."
+    },
+    "gyu": {
+     "id": "\"gyu\" adalah bacaan ぎゅ.",
+     "en": "\"gyu\" is the reading of ぎゅ."
+    },
+    "kya": {
+     "id": "\"kya\" adalah bacaan きゃ.",
+     "en": "\"kya\" is the reading of きゃ."
+    }
+   },
+   "example": {
+    "jp": "ぎゃく",
+    "romaji": "gyaku",
+    "id": "kebalikan",
+    "en": "opposite"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぎゃ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q002",
+   "type": "romaji_to_kana",
+   "prompt": "gya",
+   "options": [
+    "が",
+    "りゃ",
+    "ひゃ",
+    "ぎゃ"
+   ],
+   "answer": "ぎゃ",
+   "explanation_id": "\"gya\" ditulis ぎゃ dalam hiragana.",
+   "explanation_en": "\"gya\" is written ぎゃ in hiragana.",
+   "distractorNotes": {
+    "が": {
+     "id": "が dibaca \"ga\".",
+     "en": "が is read \"ga\"."
+    },
+    "りゃ": {
+     "id": "りゃ dibaca \"rya\".",
+     "en": "りゃ is read \"rya\"."
+    },
+    "ひゃ": {
+     "id": "ひゃ dibaca \"hya\".",
+     "en": "ひゃ is read \"hya\"."
+    }
+   },
+   "example": {
+    "jp": "ぎゃく",
+    "romaji": "gyaku",
+    "id": "kebalikan",
+    "en": "opposite"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぎゃ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q003",
+   "type": "kana_typed",
+   "prompt": "ぎゃ",
+   "audioText": "ぎゃ",
+   "answer": [
+    "gya"
+   ],
+   "explanation_id": "ぎゃ dibaca \"gya\".",
+   "explanation_en": "ぎゃ is read \"gya\".",
+   "example": {
+    "jp": "ぎゃく",
+    "romaji": "gyaku",
+    "id": "kebalikan",
+    "en": "opposite"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぎゃ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q004",
+   "type": "listening",
+   "prompt": "ぎゃ",
+   "audioText": "ぎゃ",
+   "options": [
+    "や",
+    "りゃ",
+    "ぎょ",
+    "ぎゃ"
+   ],
+   "answer": "ぎゃ",
+   "explanation_id": "Yang diucapkan adalah ぎゃ (gya).",
+   "explanation_en": "The sound was ぎゃ (gya).",
+   "distractorNotes": {
+    "ぎょ": {
+     "id": "ぎょ dibaca \"gyo\".",
+     "en": "ぎょ is read \"gyo\"."
+    },
+    "や": {
+     "id": "や dibaca \"ya\".",
+     "en": "や is read \"ya\"."
+    },
+    "りゃ": {
+     "id": "りゃ dibaca \"rya\".",
+     "en": "りゃ is read \"rya\"."
+    }
+   },
+   "example": {
+    "jp": "ぎゃく",
+    "romaji": "gyaku",
+    "id": "kebalikan",
+    "en": "opposite"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぎゃ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q005",
+   "type": "kana_to_romaji",
+   "prompt": "ぎゅ",
+   "audioText": "ぎゅ",
+   "options": [
+    "gyu",
+    "yu",
+    "hyu",
+    "kyu"
+   ],
+   "answer": "gyu",
+   "explanation_id": "ぎゅ dibaca \"gyu\".",
+   "explanation_en": "ぎゅ is read \"gyu\".",
+   "distractorNotes": {
+    "hyu": {
+     "id": "\"hyu\" adalah bacaan ひゅ.",
+     "en": "\"hyu\" is the reading of ひゅ."
+    },
+    "yu": {
+     "id": "\"yu\" adalah bacaan ゆ.",
+     "en": "\"yu\" is the reading of ゆ."
+    },
+    "kyu": {
+     "id": "\"kyu\" adalah bacaan きゅ.",
+     "en": "\"kyu\" is the reading of きゅ."
+    }
+   },
+   "example": {
+    "jp": "ぎゅうにゅう",
+    "romaji": "gyuunyuu",
+    "id": "susu",
+    "en": "milk"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぎゅ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q006",
+   "type": "romaji_to_kana",
+   "prompt": "gyu",
+   "options": [
+    "ぴゅ",
+    "ぎゅ",
+    "にゅ",
+    "ぎょ"
+   ],
+   "answer": "ぎゅ",
+   "explanation_id": "\"gyu\" ditulis ぎゅ dalam hiragana.",
+   "explanation_en": "\"gyu\" is written ぎゅ in hiragana.",
+   "distractorNotes": {
+    "ぎょ": {
+     "id": "ぎょ dibaca \"gyo\".",
+     "en": "ぎょ is read \"gyo\"."
+    },
+    "にゅ": {
+     "id": "にゅ dibaca \"nyu\".",
+     "en": "にゅ is read \"nyu\"."
+    },
+    "ぴゅ": {
+     "id": "ぴゅ dibaca \"pyu\".",
+     "en": "ぴゅ is read \"pyu\"."
+    }
+   },
+   "example": {
+    "jp": "ぎゅうにゅう",
+    "romaji": "gyuunyuu",
+    "id": "susu",
+    "en": "milk"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぎゅ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q007",
+   "type": "kana_typed",
+   "prompt": "ぎゅ",
+   "audioText": "ぎゅ",
+   "answer": [
+    "gyu"
+   ],
+   "explanation_id": "ぎゅ dibaca \"gyu\".",
+   "explanation_en": "ぎゅ is read \"gyu\".",
+   "example": {
+    "jp": "ぎゅうにゅう",
+    "romaji": "gyuunyuu",
+    "id": "susu",
+    "en": "milk"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぎゅ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q008",
+   "type": "listening",
+   "prompt": "ぎゅ",
+   "audioText": "ぎゅ",
+   "options": [
+    "ぎゅ",
+    "ぴゅ",
+    "みゅ",
+    "りゅ"
+   ],
+   "answer": "ぎゅ",
+   "explanation_id": "Yang diucapkan adalah ぎゅ (gyu).",
+   "explanation_en": "The sound was ぎゅ (gyu).",
+   "distractorNotes": {
+    "りゅ": {
+     "id": "りゅ dibaca \"ryu\".",
+     "en": "りゅ is read \"ryu\"."
+    },
+    "ぴゅ": {
+     "id": "ぴゅ dibaca \"pyu\".",
+     "en": "ぴゅ is read \"pyu\"."
+    },
+    "みゅ": {
+     "id": "みゅ dibaca \"myu\".",
+     "en": "みゅ is read \"myu\"."
+    }
+   },
+   "example": {
+    "jp": "ぎゅうにゅう",
+    "romaji": "gyuunyuu",
+    "id": "susu",
+    "en": "milk"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぎゅ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q009",
+   "type": "kana_to_romaji",
+   "prompt": "ぎょ",
+   "audioText": "ぎょ",
+   "options": [
+    "gyo",
+    "byo",
+    "yo",
+    "ryo"
+   ],
+   "answer": "gyo",
+   "explanation_id": "ぎょ dibaca \"gyo\".",
+   "explanation_en": "ぎょ is read \"gyo\".",
+   "distractorNotes": {
+    "byo": {
+     "id": "\"byo\" adalah bacaan びょ.",
+     "en": "\"byo\" is the reading of びょ."
+    },
+    "yo": {
+     "id": "\"yo\" adalah bacaan よ.",
+     "en": "\"yo\" is the reading of よ."
+    },
+    "ryo": {
+     "id": "\"ryo\" adalah bacaan りょ.",
+     "en": "\"ryo\" is the reading of りょ."
+    }
+   },
+   "example": {
+    "jp": "きんぎょ",
+    "romaji": "kingyo",
+    "id": "ikan mas koki",
+    "en": "goldfish"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぎょ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q010",
+   "type": "romaji_to_kana",
+   "prompt": "gyo",
+   "options": [
+    "にょ",
+    "ぎょ",
+    "ぴょ",
+    "ひょ"
+   ],
+   "answer": "ぎょ",
+   "explanation_id": "\"gyo\" ditulis ぎょ dalam hiragana.",
+   "explanation_en": "\"gyo\" is written ぎょ in hiragana.",
+   "distractorNotes": {
+    "にょ": {
+     "id": "にょ dibaca \"nyo\".",
+     "en": "にょ is read \"nyo\"."
+    },
+    "ひょ": {
+     "id": "ひょ dibaca \"hyo\".",
+     "en": "ひょ is read \"hyo\"."
+    },
+    "ぴょ": {
+     "id": "ぴょ dibaca \"pyo\".",
+     "en": "ぴょ is read \"pyo\"."
+    }
+   },
+   "example": {
+    "jp": "きんぎょ",
+    "romaji": "kingyo",
+    "id": "ikan mas koki",
+    "en": "goldfish"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぎょ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q011",
+   "type": "kana_typed",
+   "prompt": "ぎょ",
+   "audioText": "ぎょ",
+   "answer": [
+    "gyo"
+   ],
+   "explanation_id": "ぎょ dibaca \"gyo\".",
+   "explanation_en": "ぎょ is read \"gyo\".",
+   "example": {
+    "jp": "きんぎょ",
+    "romaji": "kingyo",
+    "id": "ikan mas koki",
+    "en": "goldfish"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぎょ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q012",
+   "type": "listening",
+   "prompt": "ぎょ",
+   "audioText": "ぎょ",
+   "options": [
+    "ぎょ",
+    "ぴょ",
+    "ぎゃ",
+    "ぎゅ"
+   ],
+   "answer": "ぎょ",
+   "explanation_id": "Yang diucapkan adalah ぎょ (gyo).",
+   "explanation_en": "The sound was ぎょ (gyo).",
+   "distractorNotes": {
+    "ぎゅ": {
+     "id": "ぎゅ dibaca \"gyu\".",
+     "en": "ぎゅ is read \"gyu\"."
+    },
+    "ぎゃ": {
+     "id": "ぎゃ dibaca \"gya\".",
+     "en": "ぎゃ is read \"gya\"."
+    },
+    "ぴょ": {
+     "id": "ぴょ dibaca \"pyo\".",
+     "en": "ぴょ is read \"pyo\"."
+    }
+   },
+   "example": {
+    "jp": "きんぎょ",
+    "romaji": "kingyo",
+    "id": "ikan mas koki",
+    "en": "goldfish"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぎょ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q013",
+   "type": "kana_to_romaji",
+   "prompt": "じゃ",
+   "audioText": "じゃ",
+   "options": [
+    "sa",
+    "ja",
+    "ka",
+    "a"
+   ],
+   "answer": "ja",
+   "explanation_id": "じゃ dibaca \"ja\".",
+   "explanation_en": "じゃ is read \"ja\".",
+   "distractorNotes": {
+    "a": {
+     "id": "\"a\" adalah bacaan あ.",
+     "en": "\"a\" is the reading of あ."
+    },
+    "sa": {
+     "id": "\"sa\" adalah bacaan さ.",
+     "en": "\"sa\" is the reading of さ."
+    },
+    "ka": {
+     "id": "\"ka\" adalah bacaan か.",
+     "en": "\"ka\" is the reading of か."
+    }
+   },
+   "example": {
+    "jp": "じゃあね",
+    "romaji": "jaa ne",
+    "id": "dah, sampai jumpa",
+    "en": "bye, see you"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:じゃ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q014",
+   "type": "romaji_to_kana",
+   "prompt": "ja",
+   "options": [
+    "じゃ",
+    "ば",
+    "ま",
+    "な"
+   ],
+   "answer": "じゃ",
+   "explanation_id": "\"ja\" ditulis じゃ dalam hiragana.",
+   "explanation_en": "\"ja\" is written じゃ in hiragana.",
+   "distractorNotes": {
+    "ば": {
+     "id": "ば dibaca \"ba\".",
+     "en": "ば is read \"ba\"."
+    },
+    "な": {
+     "id": "な dibaca \"na\".",
+     "en": "な is read \"na\"."
+    },
+    "ま": {
+     "id": "ま dibaca \"ma\".",
+     "en": "ま is read \"ma\"."
+    }
+   },
+   "example": {
+    "jp": "じゃあね",
+    "romaji": "jaa ne",
+    "id": "dah, sampai jumpa",
+    "en": "bye, see you"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:じゃ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q015",
+   "type": "kana_typed",
+   "prompt": "じゃ",
+   "audioText": "じゃ",
+   "answer": [
+    "ja",
+    "zya",
+    "jya"
+   ],
+   "explanation_id": "じゃ dibaca \"ja\". Ejaan lain yang juga diterima: zya, jya.",
+   "explanation_en": "じゃ is read \"ja\". Also accepted: zya, jya.",
+   "example": {
+    "jp": "じゃあね",
+    "romaji": "jaa ne",
+    "id": "dah, sampai jumpa",
+    "en": "bye, see you"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:じゃ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q016",
+   "type": "listening",
+   "prompt": "じゃ",
+   "audioText": "じゃ",
+   "options": [
+    "か",
+    "じゅ",
+    "ま",
+    "じゃ"
+   ],
+   "answer": "じゃ",
+   "explanation_id": "Yang diucapkan adalah じゃ (ja).",
+   "explanation_en": "The sound was じゃ (ja).",
+   "distractorNotes": {
+    "じゅ": {
+     "id": "じゅ dibaca \"ju\".",
+     "en": "じゅ is read \"ju\"."
+    },
+    "か": {
+     "id": "か dibaca \"ka\".",
+     "en": "か is read \"ka\"."
+    },
+    "ま": {
+     "id": "ま dibaca \"ma\".",
+     "en": "ま is read \"ma\"."
+    }
+   },
+   "example": {
+    "jp": "じゃあね",
+    "romaji": "jaa ne",
+    "id": "dah, sampai jumpa",
+    "en": "bye, see you"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:じゃ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q017",
+   "type": "kana_to_romaji",
+   "prompt": "じゅ",
+   "audioText": "じゅ",
+   "options": [
+    "su",
+    "ji",
+    "ru",
+    "ju"
+   ],
+   "answer": "ju",
+   "explanation_id": "じゅ dibaca \"ju\".",
+   "explanation_en": "じゅ is read \"ju\".",
+   "distractorNotes": {
+    "ru": {
+     "id": "\"ru\" adalah bacaan る.",
+     "en": "\"ru\" is the reading of る."
+    },
+    "ji": {
+     "id": "\"ji\" adalah bacaan じ.",
+     "en": "\"ji\" is the reading of じ."
+    },
+    "su": {
+     "id": "\"su\" adalah bacaan す.",
+     "en": "\"su\" is the reading of す."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:じゅ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q018",
+   "type": "romaji_to_kana",
+   "prompt": "ju",
+   "options": [
+    "ぐ",
+    "じゃ",
+    "じゅ",
+    "じょ"
+   ],
+   "answer": "じゅ",
+   "explanation_id": "\"ju\" ditulis じゅ dalam hiragana.",
+   "explanation_en": "\"ju\" is written じゅ in hiragana.",
+   "distractorNotes": {
+    "じょ": {
+     "id": "じょ dibaca \"jo\".",
+     "en": "じょ is read \"jo\"."
+    },
+    "じゃ": {
+     "id": "じゃ dibaca \"ja\".",
+     "en": "じゃ is read \"ja\"."
+    },
+    "ぐ": {
+     "id": "ぐ dibaca \"gu\".",
+     "en": "ぐ is read \"gu\"."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:じゅ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q019",
+   "type": "kana_typed",
+   "prompt": "じゅ",
+   "audioText": "じゅ",
+   "answer": [
+    "ju",
+    "zyu",
+    "jyu"
+   ],
+   "explanation_id": "じゅ dibaca \"ju\". Ejaan lain yang juga diterima: zyu, jyu.",
+   "explanation_en": "じゅ is read \"ju\". Also accepted: zyu, jyu.",
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:じゅ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q020",
+   "type": "listening",
+   "prompt": "じゅ",
+   "audioText": "じゅ",
+   "options": [
+    "ゆ",
+    "じゅ",
+    "す",
+    "ぬ"
+   ],
+   "answer": "じゅ",
+   "explanation_id": "Yang diucapkan adalah じゅ (ju).",
+   "explanation_en": "The sound was じゅ (ju).",
+   "distractorNotes": {
+    "ゆ": {
+     "id": "ゆ dibaca \"yu\".",
+     "en": "ゆ is read \"yu\"."
+    },
+    "す": {
+     "id": "す dibaca \"su\".",
+     "en": "す is read \"su\"."
+    },
+    "ぬ": {
+     "id": "ぬ dibaca \"nu\".",
+     "en": "ぬ is read \"nu\"."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:じゅ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q021",
+   "type": "kana_to_romaji",
+   "prompt": "じょ",
+   "audioText": "じょ",
+   "options": [
+    "ro",
+    "jo",
+    "mo",
+    "so"
+   ],
+   "answer": "jo",
+   "explanation_id": "じょ dibaca \"jo\".",
+   "explanation_en": "じょ is read \"jo\".",
+   "distractorNotes": {
+    "ro": {
+     "id": "\"ro\" adalah bacaan ろ.",
+     "en": "\"ro\" is the reading of ろ."
+    },
+    "mo": {
+     "id": "\"mo\" adalah bacaan も.",
+     "en": "\"mo\" is the reading of も."
+    },
+    "so": {
+     "id": "\"so\" adalah bacaan そ.",
+     "en": "\"so\" is the reading of そ."
+    }
+   },
+   "example": {
+    "jp": "じょうず",
+    "romaji": "jouzu",
+    "id": "pandai",
+    "en": "skilful"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:じょ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q022",
+   "type": "romaji_to_kana",
+   "prompt": "jo",
+   "options": [
+    "そ",
+    "じょ",
+    "じゅ",
+    "ご"
+   ],
+   "answer": "じょ",
+   "explanation_id": "\"jo\" ditulis じょ dalam hiragana.",
+   "explanation_en": "\"jo\" is written じょ in hiragana.",
+   "distractorNotes": {
+    "じゅ": {
+     "id": "じゅ dibaca \"ju\".",
+     "en": "じゅ is read \"ju\"."
+    },
+    "そ": {
+     "id": "そ dibaca \"so\".",
+     "en": "そ is read \"so\"."
+    },
+    "ご": {
+     "id": "ご dibaca \"go\".",
+     "en": "ご is read \"go\"."
+    }
+   },
+   "example": {
+    "jp": "じょうず",
+    "romaji": "jouzu",
+    "id": "pandai",
+    "en": "skilful"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:じょ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q023",
+   "type": "kana_typed",
+   "prompt": "じょ",
+   "audioText": "じょ",
+   "answer": [
+    "jo",
+    "zyo",
+    "jyo"
+   ],
+   "explanation_id": "じょ dibaca \"jo\". Ejaan lain yang juga diterima: zyo, jyo.",
+   "explanation_en": "じょ is read \"jo\". Also accepted: zyo, jyo.",
+   "example": {
+    "jp": "じょうず",
+    "romaji": "jouzu",
+    "id": "pandai",
+    "en": "skilful"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:じょ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q024",
+   "type": "listening",
+   "prompt": "じょ",
+   "audioText": "じょ",
+   "options": [
+    "じょ",
+    "じゃ",
+    "ほ",
+    "ど"
+   ],
+   "answer": "じょ",
+   "explanation_id": "Yang diucapkan adalah じょ (jo).",
+   "explanation_en": "The sound was じょ (jo).",
+   "distractorNotes": {
+    "ほ": {
+     "id": "ほ dibaca \"ho\".",
+     "en": "ほ is read \"ho\"."
+    },
+    "じゃ": {
+     "id": "じゃ dibaca \"ja\".",
+     "en": "じゃ is read \"ja\"."
+    },
+    "ど": {
+     "id": "ど dibaca \"do\".",
+     "en": "ど is read \"do\"."
+    }
+   },
+   "example": {
+    "jp": "じょうず",
+    "romaji": "jouzu",
+    "id": "pandai",
+    "en": "skilful"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:じょ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q025",
+   "type": "kana_to_romaji",
+   "prompt": "びゃ",
+   "audioText": "びゃ",
+   "options": [
+    "ba",
+    "kya",
+    "byu",
+    "bya"
+   ],
+   "answer": "bya",
+   "explanation_id": "びゃ dibaca \"bya\".",
+   "explanation_en": "びゃ is read \"bya\".",
+   "distractorNotes": {
+    "byu": {
+     "id": "\"byu\" adalah bacaan びゅ.",
+     "en": "\"byu\" is the reading of びゅ."
+    },
+    "ba": {
+     "id": "\"ba\" adalah bacaan ば.",
+     "en": "\"ba\" is the reading of ば."
+    },
+    "kya": {
+     "id": "\"kya\" adalah bacaan きゃ.",
+     "en": "\"kya\" is the reading of きゃ."
+    }
+   },
+   "example": {
+    "jp": "さんびゃく",
+    "romaji": "sanbyaku",
+    "id": "tiga ratus",
+    "en": "three hundred"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:びゃ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q026",
+   "type": "romaji_to_kana",
+   "prompt": "bya",
+   "options": [
+    "りゃ",
+    "ひゃ",
+    "びょ",
+    "びゃ"
+   ],
+   "answer": "びゃ",
+   "explanation_id": "\"bya\" ditulis びゃ dalam hiragana.",
+   "explanation_en": "\"bya\" is written びゃ in hiragana.",
+   "distractorNotes": {
+    "びょ": {
+     "id": "びょ dibaca \"byo\".",
+     "en": "びょ is read \"byo\"."
+    },
+    "りゃ": {
+     "id": "りゃ dibaca \"rya\".",
+     "en": "りゃ is read \"rya\"."
+    },
+    "ひゃ": {
+     "id": "ひゃ dibaca \"hya\".",
+     "en": "ひゃ is read \"hya\"."
+    }
+   },
+   "example": {
+    "jp": "さんびゃく",
+    "romaji": "sanbyaku",
+    "id": "tiga ratus",
+    "en": "three hundred"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:びゃ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q027",
+   "type": "kana_typed",
+   "prompt": "びゃ",
+   "audioText": "びゃ",
+   "answer": [
+    "bya"
+   ],
+   "explanation_id": "びゃ dibaca \"bya\".",
+   "explanation_en": "びゃ is read \"bya\".",
+   "example": {
+    "jp": "さんびゃく",
+    "romaji": "sanbyaku",
+    "id": "tiga ratus",
+    "en": "three hundred"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:びゃ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q028",
+   "type": "listening",
+   "prompt": "びゃ",
+   "audioText": "びゃ",
+   "options": [
+    "びゃ",
+    "ば",
+    "びょ",
+    "りゃ"
+   ],
+   "answer": "びゃ",
+   "explanation_id": "Yang diucapkan adalah びゃ (bya).",
+   "explanation_en": "The sound was びゃ (bya).",
+   "distractorNotes": {
+    "びょ": {
+     "id": "びょ dibaca \"byo\".",
+     "en": "びょ is read \"byo\"."
+    },
+    "ば": {
+     "id": "ば dibaca \"ba\".",
+     "en": "ば is read \"ba\"."
+    },
+    "りゃ": {
+     "id": "りゃ dibaca \"rya\".",
+     "en": "りゃ is read \"rya\"."
+    }
+   },
+   "example": {
+    "jp": "さんびゃく",
+    "romaji": "sanbyaku",
+    "id": "tiga ratus",
+    "en": "three hundred"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:びゃ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q029",
+   "type": "kana_to_romaji",
+   "prompt": "びゅ",
+   "audioText": "びゅ",
+   "options": [
+    "yu",
+    "bya",
+    "byu",
+    "hyu"
+   ],
+   "answer": "byu",
+   "explanation_id": "びゅ dibaca \"byu\".",
+   "explanation_en": "びゅ is read \"byu\".",
+   "distractorNotes": {
+    "bya": {
+     "id": "\"bya\" adalah bacaan びゃ.",
+     "en": "\"bya\" is the reading of びゃ."
+    },
+    "hyu": {
+     "id": "\"hyu\" adalah bacaan ひゅ.",
+     "en": "\"hyu\" is the reading of ひゅ."
+    },
+    "yu": {
+     "id": "\"yu\" adalah bacaan ゆ.",
+     "en": "\"yu\" is the reading of ゆ."
+    }
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:びゅ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q030",
+   "type": "romaji_to_kana",
+   "prompt": "byu",
+   "options": [
+    "りゅ",
+    "びゃ",
+    "びゅ",
+    "ぴゅ"
+   ],
+   "answer": "びゅ",
+   "explanation_id": "\"byu\" ditulis びゅ dalam hiragana.",
+   "explanation_en": "\"byu\" is written びゅ in hiragana.",
+   "distractorNotes": {
+    "びゃ": {
+     "id": "びゃ dibaca \"bya\".",
+     "en": "びゃ is read \"bya\"."
+    },
+    "りゅ": {
+     "id": "りゅ dibaca \"ryu\".",
+     "en": "りゅ is read \"ryu\"."
+    },
+    "ぴゅ": {
+     "id": "ぴゅ dibaca \"pyu\".",
+     "en": "ぴゅ is read \"pyu\"."
+    }
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:びゅ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q031",
+   "type": "kana_typed",
+   "prompt": "びゅ",
+   "audioText": "びゅ",
+   "answer": [
+    "byu"
+   ],
+   "explanation_id": "びゅ dibaca \"byu\".",
+   "explanation_en": "びゅ is read \"byu\".",
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:びゅ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q032",
+   "type": "listening",
+   "prompt": "びゅ",
+   "audioText": "びゅ",
+   "options": [
+    "ゆ",
+    "みゅ",
+    "びゅ",
+    "びゃ"
+   ],
+   "answer": "びゅ",
+   "explanation_id": "Yang diucapkan adalah びゅ (byu).",
+   "explanation_en": "The sound was びゅ (byu).",
+   "distractorNotes": {
+    "みゅ": {
+     "id": "みゅ dibaca \"myu\".",
+     "en": "みゅ is read \"myu\"."
+    },
+    "ゆ": {
+     "id": "ゆ dibaca \"yu\".",
+     "en": "ゆ is read \"yu\"."
+    },
+    "びゃ": {
+     "id": "びゃ dibaca \"bya\".",
+     "en": "びゃ is read \"bya\"."
+    }
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:びゅ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q033",
+   "type": "kana_to_romaji",
+   "prompt": "びょ",
+   "audioText": "びょ",
+   "options": [
+    "nyo",
+    "gyo",
+    "ryo",
+    "byo"
+   ],
+   "answer": "byo",
+   "explanation_id": "びょ dibaca \"byo\".",
+   "explanation_en": "びょ is read \"byo\".",
+   "distractorNotes": {
+    "ryo": {
+     "id": "\"ryo\" adalah bacaan りょ.",
+     "en": "\"ryo\" is the reading of りょ."
+    },
+    "nyo": {
+     "id": "\"nyo\" adalah bacaan にょ.",
+     "en": "\"nyo\" is the reading of にょ."
+    },
+    "gyo": {
+     "id": "\"gyo\" adalah bacaan ぎょ.",
+     "en": "\"gyo\" is the reading of ぎょ."
+    }
+   },
+   "example": {
+    "jp": "びょういん",
+    "romaji": "byouin",
+    "id": "rumah sakit",
+    "en": "hospital"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:びょ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q034",
+   "type": "romaji_to_kana",
+   "prompt": "byo",
+   "options": [
+    "びょ",
+    "びゅ",
+    "りょ",
+    "ぎょ"
+   ],
+   "answer": "びょ",
+   "explanation_id": "\"byo\" ditulis びょ dalam hiragana.",
+   "explanation_en": "\"byo\" is written びょ in hiragana.",
+   "distractorNotes": {
+    "びゅ": {
+     "id": "びゅ dibaca \"byu\".",
+     "en": "びゅ is read \"byu\"."
+    },
+    "ぎょ": {
+     "id": "ぎょ dibaca \"gyo\".",
+     "en": "ぎょ is read \"gyo\"."
+    },
+    "りょ": {
+     "id": "りょ dibaca \"ryo\".",
+     "en": "りょ is read \"ryo\"."
+    }
+   },
+   "example": {
+    "jp": "びょういん",
+    "romaji": "byouin",
+    "id": "rumah sakit",
+    "en": "hospital"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:びょ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q035",
+   "type": "kana_typed",
+   "prompt": "びょ",
+   "audioText": "びょ",
+   "answer": [
+    "byo"
+   ],
+   "explanation_id": "びょ dibaca \"byo\".",
+   "explanation_en": "びょ is read \"byo\".",
+   "example": {
+    "jp": "びょういん",
+    "romaji": "byouin",
+    "id": "rumah sakit",
+    "en": "hospital"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:びょ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q036",
+   "type": "listening",
+   "prompt": "びょ",
+   "audioText": "びょ",
+   "options": [
+    "びゃ",
+    "みょ",
+    "ぴょ",
+    "びょ"
+   ],
+   "answer": "びょ",
+   "explanation_id": "Yang diucapkan adalah びょ (byo).",
+   "explanation_en": "The sound was びょ (byo).",
+   "distractorNotes": {
+    "みょ": {
+     "id": "みょ dibaca \"myo\".",
+     "en": "みょ is read \"myo\"."
+    },
+    "びゃ": {
+     "id": "びゃ dibaca \"bya\".",
+     "en": "びゃ is read \"bya\"."
+    },
+    "ぴょ": {
+     "id": "ぴょ dibaca \"pyo\".",
+     "en": "ぴょ is read \"pyo\"."
+    }
+   },
+   "example": {
+    "jp": "びょういん",
+    "romaji": "byouin",
+    "id": "rumah sakit",
+    "en": "hospital"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:びょ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q037",
+   "type": "kana_to_romaji",
+   "prompt": "ぴゃ",
+   "audioText": "ぴゃ",
+   "options": [
+    "pya",
+    "hya",
+    "ya",
+    "kya"
+   ],
+   "answer": "pya",
+   "explanation_id": "ぴゃ dibaca \"pya\".",
+   "explanation_en": "ぴゃ is read \"pya\".",
+   "distractorNotes": {
+    "kya": {
+     "id": "\"kya\" adalah bacaan きゃ.",
+     "en": "\"kya\" is the reading of きゃ."
+    },
+    "hya": {
+     "id": "\"hya\" adalah bacaan ひゃ.",
+     "en": "\"hya\" is the reading of ひゃ."
+    },
+    "ya": {
+     "id": "\"ya\" adalah bacaan や.",
+     "en": "\"ya\" is the reading of や."
+    }
+   },
+   "example": {
+    "jp": "はっぴゃく",
+    "romaji": "happyaku",
+    "id": "delapan ratus",
+    "en": "eight hundred"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぴゃ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q038",
+   "type": "romaji_to_kana",
+   "prompt": "pya",
+   "options": [
+    "ぴゃ",
+    "ぎゃ",
+    "ひゃ",
+    "ぴゅ"
+   ],
+   "answer": "ぴゃ",
+   "explanation_id": "\"pya\" ditulis ぴゃ dalam hiragana.",
+   "explanation_en": "\"pya\" is written ぴゃ in hiragana.",
+   "distractorNotes": {
+    "ぴゅ": {
+     "id": "ぴゅ dibaca \"pyu\".",
+     "en": "ぴゅ is read \"pyu\"."
+    },
+    "ひゃ": {
+     "id": "ひゃ dibaca \"hya\".",
+     "en": "ひゃ is read \"hya\"."
+    },
+    "ぎゃ": {
+     "id": "ぎゃ dibaca \"gya\".",
+     "en": "ぎゃ is read \"gya\"."
+    }
+   },
+   "example": {
+    "jp": "はっぴゃく",
+    "romaji": "happyaku",
+    "id": "delapan ratus",
+    "en": "eight hundred"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぴゃ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q039",
+   "type": "kana_typed",
+   "prompt": "ぴゃ",
+   "audioText": "ぴゃ",
+   "answer": [
+    "pya"
+   ],
+   "explanation_id": "ぴゃ dibaca \"pya\".",
+   "explanation_en": "ぴゃ is read \"pya\".",
+   "example": {
+    "jp": "はっぴゃく",
+    "romaji": "happyaku",
+    "id": "delapan ratus",
+    "en": "eight hundred"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぴゃ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q040",
+   "type": "listening",
+   "prompt": "ぴゃ",
+   "audioText": "ぴゃ",
+   "options": [
+    "りゃ",
+    "ぴゃ",
+    "ひゃ",
+    "や"
+   ],
+   "answer": "ぴゃ",
+   "explanation_id": "Yang diucapkan adalah ぴゃ (pya).",
+   "explanation_en": "The sound was ぴゃ (pya).",
+   "distractorNotes": {
+    "や": {
+     "id": "や dibaca \"ya\".",
+     "en": "や is read \"ya\"."
+    },
+    "ひゃ": {
+     "id": "ひゃ dibaca \"hya\".",
+     "en": "ひゃ is read \"hya\"."
+    },
+    "りゃ": {
+     "id": "りゃ dibaca \"rya\".",
+     "en": "りゃ is read \"rya\"."
+    }
+   },
+   "example": {
+    "jp": "はっぴゃく",
+    "romaji": "happyaku",
+    "id": "delapan ratus",
+    "en": "eight hundred"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぴゃ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q041",
+   "type": "kana_to_romaji",
+   "prompt": "ぴゅ",
+   "audioText": "ぴゅ",
+   "options": [
+    "pyu",
+    "ryu",
+    "pu",
+    "byu"
+   ],
+   "answer": "pyu",
+   "explanation_id": "ぴゅ dibaca \"pyu\".",
+   "explanation_en": "ぴゅ is read \"pyu\".",
+   "distractorNotes": {
+    "pu": {
+     "id": "\"pu\" adalah bacaan ぷ.",
+     "en": "\"pu\" is the reading of ぷ."
+    },
+    "ryu": {
+     "id": "\"ryu\" adalah bacaan りゅ.",
+     "en": "\"ryu\" is the reading of りゅ."
+    },
+    "byu": {
+     "id": "\"byu\" adalah bacaan びゅ.",
+     "en": "\"byu\" is the reading of びゅ."
+    }
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぴゅ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q042",
+   "type": "romaji_to_kana",
+   "prompt": "pyu",
+   "options": [
+    "ゆ",
+    "りゅ",
+    "にゅ",
+    "ぴゅ"
+   ],
+   "answer": "ぴゅ",
+   "explanation_id": "\"pyu\" ditulis ぴゅ dalam hiragana.",
+   "explanation_en": "\"pyu\" is written ぴゅ in hiragana.",
+   "distractorNotes": {
+    "りゅ": {
+     "id": "りゅ dibaca \"ryu\".",
+     "en": "りゅ is read \"ryu\"."
+    },
+    "にゅ": {
+     "id": "にゅ dibaca \"nyu\".",
+     "en": "にゅ is read \"nyu\"."
+    },
+    "ゆ": {
+     "id": "ゆ dibaca \"yu\".",
+     "en": "ゆ is read \"yu\"."
+    }
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぴゅ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q043",
+   "type": "kana_typed",
+   "prompt": "ぴゅ",
+   "audioText": "ぴゅ",
+   "answer": [
+    "pyu"
+   ],
+   "explanation_id": "ぴゅ dibaca \"pyu\".",
+   "explanation_en": "ぴゅ is read \"pyu\".",
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぴゅ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q044",
+   "type": "listening",
+   "prompt": "ぴゅ",
+   "audioText": "ぴゅ",
+   "options": [
+    "きゅ",
+    "りゅ",
+    "ぴゅ",
+    "ぎゅ"
+   ],
+   "answer": "ぴゅ",
+   "explanation_id": "Yang diucapkan adalah ぴゅ (pyu).",
+   "explanation_en": "The sound was ぴゅ (pyu).",
+   "distractorNotes": {
+    "ぎゅ": {
+     "id": "ぎゅ dibaca \"gyu\".",
+     "en": "ぎゅ is read \"gyu\"."
+    },
+    "りゅ": {
+     "id": "りゅ dibaca \"ryu\".",
+     "en": "りゅ is read \"ryu\"."
+    },
+    "きゅ": {
+     "id": "きゅ dibaca \"kyu\".",
+     "en": "きゅ is read \"kyu\"."
+    }
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぴゅ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q045",
+   "type": "kana_to_romaji",
+   "prompt": "ぴょ",
+   "audioText": "ぴょ",
+   "options": [
+    "po",
+    "pyu",
+    "pyo",
+    "gyo"
+   ],
+   "answer": "pyo",
+   "explanation_id": "ぴょ dibaca \"pyo\".",
+   "explanation_en": "ぴょ is read \"pyo\".",
+   "distractorNotes": {
+    "gyo": {
+     "id": "\"gyo\" adalah bacaan ぎょ.",
+     "en": "\"gyo\" is the reading of ぎょ."
+    },
+    "pyu": {
+     "id": "\"pyu\" adalah bacaan ぴゅ.",
+     "en": "\"pyu\" is the reading of ぴゅ."
+    },
+    "po": {
+     "id": "\"po\" adalah bacaan ぽ.",
+     "en": "\"po\" is the reading of ぽ."
+    }
+   },
+   "example": {
+    "jp": "ぴょんぴょん",
+    "romaji": "pyonpyon",
+    "id": "melompat-lompat",
+    "en": "hopping"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぴょ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q046",
+   "type": "romaji_to_kana",
+   "prompt": "pyo",
+   "options": [
+    "よ",
+    "ぴゅ",
+    "びょ",
+    "ぴょ"
+   ],
+   "answer": "ぴょ",
+   "explanation_id": "\"pyo\" ditulis ぴょ dalam hiragana.",
+   "explanation_en": "\"pyo\" is written ぴょ in hiragana.",
+   "distractorNotes": {
+    "よ": {
+     "id": "よ dibaca \"yo\".",
+     "en": "よ is read \"yo\"."
+    },
+    "びょ": {
+     "id": "びょ dibaca \"byo\".",
+     "en": "びょ is read \"byo\"."
+    },
+    "ぴゅ": {
+     "id": "ぴゅ dibaca \"pyu\".",
+     "en": "ぴゅ is read \"pyu\"."
+    }
+   },
+   "example": {
+    "jp": "ぴょんぴょん",
+    "romaji": "pyonpyon",
+    "id": "melompat-lompat",
+    "en": "hopping"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぴょ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q047",
+   "type": "kana_typed",
+   "prompt": "ぴょ",
+   "audioText": "ぴょ",
+   "answer": [
+    "pyo"
+   ],
+   "explanation_id": "ぴょ dibaca \"pyo\".",
+   "explanation_en": "ぴょ is read \"pyo\".",
+   "example": {
+    "jp": "ぴょんぴょん",
+    "romaji": "pyonpyon",
+    "id": "melompat-lompat",
+    "en": "hopping"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぴょ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q048",
+   "type": "listening",
+   "prompt": "ぴょ",
+   "audioText": "ぴょ",
+   "options": [
+    "ぴょ",
+    "ぴゃ",
+    "りょ",
+    "よ"
+   ],
+   "answer": "ぴょ",
+   "explanation_id": "Yang diucapkan adalah ぴょ (pyo).",
+   "explanation_en": "The sound was ぴょ (pyo).",
+   "distractorNotes": {
+    "よ": {
+     "id": "よ dibaca \"yo\".",
+     "en": "よ is read \"yo\"."
+    },
+    "りょ": {
+     "id": "りょ dibaca \"ryo\".",
+     "en": "りょ is read \"ryo\"."
+    },
+    "ぴゃ": {
+     "id": "ぴゃ dibaca \"pya\".",
+     "en": "ぴゃ is read \"pya\"."
+    }
+   },
+   "example": {
+    "jp": "ぴょんぴょん",
+    "romaji": "pyonpyon",
+    "id": "melompat-lompat",
+    "en": "hopping"
+   },
+   "tags": [
+    "kana:hiragana",
+    "row:yoonVoiced",
+    "char:ぴょ"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q049",
+   "type": "kana_to_romaji",
+   "prompt": "じゅぎょう",
+   "audioText": "じゅぎょう",
+   "promptTranslation": {
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "options": [
+    "jugiyou",
+    "jiyugyou",
+    "jugyo",
+    "jugyou"
+   ],
+   "answer": "jugyou",
+   "explanation_id": "じゅぎょう dibaca \"jugyou\" dan artinya \"pelajaran di kelas\".",
+   "explanation_en": "じゅぎょう is read \"jugyou\" and means \"class, lesson\".",
+   "distractorNotes": {
+    "jugyo": {
+     "id": "じゅぎょ dibaca \"jugyo\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "じゅぎょ is read \"jugyo\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "jiyugyou": {
+     "id": "じゆぎょう dibaca \"jiyugyou\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "じゆぎょう is read \"jiyugyou\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "jugiyou": {
+     "id": "じゅぎよう dibaca \"jugiyou\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "じゅぎよう is read \"jugiyou\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    }
+   },
+   "example": {
+    "jp": "ぎゅうにゅう",
+    "romaji": "gyuunyuu",
+    "id": "susu",
+    "en": "milk"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q050",
+   "type": "romaji_to_kana",
+   "prompt": "jugyou",
+   "promptTranslation": {
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "options": [
+    "じゆぎょう",
+    "じゅぎよう",
+    "じゅぎょ",
+    "じゅぎょう"
+   ],
+   "answer": "じゅぎょう",
+   "explanation_id": "\"jugyou\" (pelajaran di kelas) ditulis じゅぎょう.",
+   "explanation_en": "\"jugyou\" (class, lesson) is written じゅぎょう.",
+   "distractorNotes": {
+    "じゅぎょ": {
+     "id": "じゅぎょ dibaca \"jugyo\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "じゅぎょ is read \"jugyo\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "じゆぎょう": {
+     "id": "じゆぎょう dibaca \"jiyugyou\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "じゆぎょう is read \"jiyugyou\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "じゅぎよう": {
+     "id": "じゅぎよう dibaca \"jugiyou\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "じゅぎよう is read \"jugiyou\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    }
+   },
+   "example": {
+    "jp": "ぎゅうにゅう",
+    "romaji": "gyuunyuu",
+    "id": "susu",
+    "en": "milk"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q051",
+   "type": "kana_to_romaji",
+   "prompt": "ぎゅうにゅう",
+   "audioText": "ぎゅうにゅう",
+   "promptTranslation": {
+    "id": "susu",
+    "en": "milk"
+   },
+   "options": [
+    "gyuunyu",
+    "gyuunyuu",
+    "gyunyuu",
+    "giyuunyuu"
+   ],
+   "answer": "gyuunyuu",
+   "explanation_id": "ぎゅうにゅう dibaca \"gyuunyuu\" dan artinya \"susu\".",
+   "explanation_en": "ぎゅうにゅう is read \"gyuunyuu\" and means \"milk\".",
+   "distractorNotes": {
+    "gyunyuu": {
+     "id": "ぎゅにゅう dibaca \"gyunyuu\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ぎゅにゅう is read \"gyunyuu\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "gyuunyu": {
+     "id": "ぎゅうにゅ dibaca \"gyuunyu\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ぎゅうにゅ is read \"gyuunyu\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "giyuunyuu": {
+     "id": "ぎゆうにゅう dibaca \"giyuunyuu\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "ぎゆうにゅう is read \"giyuunyuu\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q052",
+   "type": "romaji_to_kana",
+   "prompt": "gyuunyuu",
+   "promptTranslation": {
+    "id": "susu",
+    "en": "milk"
+   },
+   "options": [
+    "ぎゅうにゅ",
+    "ぎゆうにゅう",
+    "ぎゅうにゅう",
+    "ぎゅにゅう"
+   ],
+   "answer": "ぎゅうにゅう",
+   "explanation_id": "\"gyuunyuu\" (susu) ditulis ぎゅうにゅう.",
+   "explanation_en": "\"gyuunyuu\" (milk) is written ぎゅうにゅう.",
+   "distractorNotes": {
+    "ぎゅにゅう": {
+     "id": "ぎゅにゅう dibaca \"gyunyuu\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ぎゅにゅう is read \"gyunyuu\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "ぎゅうにゅ": {
+     "id": "ぎゅうにゅ dibaca \"gyuunyu\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "ぎゅうにゅ is read \"gyuunyu\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "ぎゆうにゅう": {
+     "id": "ぎゆうにゅう dibaca \"giyuunyuu\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "ぎゆうにゅう is read \"giyuunyuu\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q053",
+   "type": "kana_to_romaji",
+   "prompt": "びょういん",
+   "audioText": "びょういん",
+   "promptTranslation": {
+    "id": "rumah sakit",
+    "en": "hospital"
+   },
+   "options": [
+    "byouin",
+    "biyouin",
+    "pyouin",
+    "byoin"
+   ],
+   "answer": "byouin",
+   "explanation_id": "びょういん dibaca \"byouin\" dan artinya \"rumah sakit\".",
+   "explanation_en": "びょういん is read \"byouin\" and means \"hospital\".",
+   "distractorNotes": {
+    "byoin": {
+     "id": "びょいん dibaca \"byoin\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "びょいん is read \"byoin\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "biyouin": {
+     "id": "びよういん dibaca \"biyouin\" dan artinya \"salon kecantikan\". ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "びよういん is read \"biyouin\" and means \"beauty salon\". A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "pyouin": {
+     "id": "ぴょういん dibaca \"pyouin\" (bukan kata yang dimaksud).",
+     "en": "ぴょういん is read \"pyouin\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q054",
+   "type": "romaji_to_kana",
+   "prompt": "byouin",
+   "promptTranslation": {
+    "id": "rumah sakit",
+    "en": "hospital"
+   },
+   "options": [
+    "ぴょういん",
+    "びよういん",
+    "びょういん",
+    "びょいん"
+   ],
+   "answer": "びょういん",
+   "explanation_id": "\"byouin\" (rumah sakit) ditulis びょういん.",
+   "explanation_en": "\"byouin\" (hospital) is written びょういん.",
+   "distractorNotes": {
+    "びょいん": {
+     "id": "びょいん dibaca \"byoin\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "びょいん is read \"byoin\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "びよういん": {
+     "id": "びよういん dibaca \"biyouin\" dan artinya \"salon kecantikan\". ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "びよういん is read \"biyouin\" and means \"beauty salon\". A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "ぴょういん": {
+     "id": "ぴょういん dibaca \"pyouin\" (bukan kata yang dimaksud).",
+     "en": "ぴょういん is read \"pyouin\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q055",
+   "type": "kana_to_romaji",
+   "prompt": "びよういん",
+   "audioText": "びよういん",
+   "promptTranslation": {
+    "id": "salon kecantikan",
+    "en": "beauty salon"
+   },
+   "options": [
+    "hiyouin",
+    "biyouin",
+    "biyoin",
+    "niyouin"
+   ],
+   "answer": "biyouin",
+   "explanation_id": "びよういん dibaca \"biyouin\" dan artinya \"salon kecantikan\".",
+   "explanation_en": "びよういん is read \"biyouin\" and means \"beauty salon\".",
+   "distractorNotes": {
+    "biyoin": {
+     "id": "びよいん dibaca \"biyoin\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "びよいん is read \"biyoin\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "hiyouin": {
+     "id": "ひよういん dibaca \"hiyouin\" (bukan kata yang dimaksud). Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ひよういん is read \"hiyouin\" (not the word asked for). The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "niyouin": {
+     "id": "によういん dibaca \"niyouin\" (bukan kata yang dimaksud).",
+     "en": "によういん is read \"niyouin\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q056",
+   "type": "romaji_to_kana",
+   "prompt": "biyouin",
+   "promptTranslation": {
+    "id": "salon kecantikan",
+    "en": "beauty salon"
+   },
+   "options": [
+    "ひよういん",
+    "によういん",
+    "びよういん",
+    "びよいん"
+   ],
+   "answer": "びよういん",
+   "explanation_id": "\"biyouin\" (salon kecantikan) ditulis びよういん.",
+   "explanation_en": "\"biyouin\" (beauty salon) is written びよういん.",
+   "distractorNotes": {
+    "びよいん": {
+     "id": "びよいん dibaca \"biyoin\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "びよいん is read \"biyoin\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "ひよういん": {
+     "id": "ひよういん dibaca \"hiyouin\" (bukan kata yang dimaksud). Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ひよういん is read \"hiyouin\" (not the word asked for). The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    },
+    "によういん": {
+     "id": "によういん dibaca \"niyouin\" (bukan kata yang dimaksud).",
+     "en": "によういん is read \"niyouin\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q057",
+   "type": "kana_to_romaji",
+   "prompt": "びょうき",
+   "audioText": "びょうき",
+   "promptTranslation": {
+    "id": "sakit, penyakit",
+    "en": "illness"
+   },
+   "options": [
+    "byoki",
+    "youki",
+    "byouki",
+    "biyouki"
+   ],
+   "answer": "byouki",
+   "explanation_id": "びょうき dibaca \"byouki\" dan artinya \"sakit, penyakit\".",
+   "explanation_en": "びょうき is read \"byouki\" and means \"illness\".",
+   "distractorNotes": {
+    "byoki": {
+     "id": "びょき dibaca \"byoki\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "びょき is read \"byoki\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "biyouki": {
+     "id": "びようき dibaca \"biyouki\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "びようき is read \"biyouki\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "youki": {
+     "id": "ようき dibaca \"youki\" (bukan kata yang dimaksud).",
+     "en": "ようき is read \"youki\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q058",
+   "type": "romaji_to_kana",
+   "prompt": "byouki",
+   "promptTranslation": {
+    "id": "sakit, penyakit",
+    "en": "illness"
+   },
+   "options": [
+    "びょき",
+    "びょうき",
+    "ようき",
+    "びようき"
+   ],
+   "answer": "びょうき",
+   "explanation_id": "\"byouki\" (sakit, penyakit) ditulis びょうき.",
+   "explanation_en": "\"byouki\" (illness) is written びょうき.",
+   "distractorNotes": {
+    "びょき": {
+     "id": "びょき dibaca \"byoki\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "びょき is read \"byoki\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "びようき": {
+     "id": "びようき dibaca \"biyouki\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "びようき is read \"biyouki\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "ようき": {
+     "id": "ようき dibaca \"youki\" (bukan kata yang dimaksud).",
+     "en": "ようき is read \"youki\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q059",
+   "type": "kana_to_romaji",
+   "prompt": "じょうず",
+   "audioText": "じょうず",
+   "promptTranslation": {
+    "id": "pandai",
+    "en": "skilful"
+   },
+   "options": [
+    "jiyouzu",
+    "jozu",
+    "jouzu",
+    "touzu"
+   ],
+   "answer": "jouzu",
+   "explanation_id": "じょうず dibaca \"jouzu\" dan artinya \"pandai\".",
+   "explanation_en": "じょうず is read \"jouzu\" and means \"skilful\".",
+   "distractorNotes": {
+    "jozu": {
+     "id": "じょず dibaca \"jozu\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "じょず is read \"jozu\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "jiyouzu": {
+     "id": "じようず dibaca \"jiyouzu\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "じようず is read \"jiyouzu\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "touzu": {
+     "id": "とうず dibaca \"touzu\" (bukan kata yang dimaksud).",
+     "en": "とうず is read \"touzu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q060",
+   "type": "romaji_to_kana",
+   "prompt": "jouzu",
+   "promptTranslation": {
+    "id": "pandai",
+    "en": "skilful"
+   },
+   "options": [
+    "じようず",
+    "じょず",
+    "とうず",
+    "じょうず"
+   ],
+   "answer": "じょうず",
+   "explanation_id": "\"jouzu\" (pandai) ditulis じょうず.",
+   "explanation_en": "\"jouzu\" (skilful) is written じょうず.",
+   "distractorNotes": {
+    "じょず": {
+     "id": "じょず dibaca \"jozu\" (bukan kata yang dimaksud). Perhatikan vokal panjang: diucapkan dua ketukan dan bisa mengubah arti.",
+     "en": "じょず is read \"jozu\" (not the word asked for). Watch the long vowel: it lasts two beats and can change the meaning."
+    },
+    "じようず": {
+     "id": "じようず dibaca \"jiyouzu\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "じようず is read \"jiyouzu\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "とうず": {
+     "id": "とうず dibaca \"touzu\" (bukan kata yang dimaksud).",
+     "en": "とうず is read \"touzu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q061",
+   "type": "kana_to_romaji",
+   "prompt": "さんびゃく",
+   "audioText": "さんびゃく",
+   "promptTranslation": {
+    "id": "tiga ratus",
+    "en": "three hundred"
+   },
+   "options": [
+    "kinbyaku",
+    "chinbyaku",
+    "sanbyaku",
+    "sanbiyaku"
+   ],
+   "answer": "sanbyaku",
+   "explanation_id": "さんびゃく dibaca \"sanbyaku\" dan artinya \"tiga ratus\".",
+   "explanation_en": "さんびゃく is read \"sanbyaku\" and means \"three hundred\".",
+   "distractorNotes": {
+    "sanbiyaku": {
+     "id": "さんびやく dibaca \"sanbiyaku\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "さんびやく is read \"sanbiyaku\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "kinbyaku": {
+     "id": "きんびゃく dibaca \"kinbyaku\" (bukan kata yang dimaksud). き (ki) punya dua garis mendatar; さ (sa) hanya satu.",
+     "en": "きんびゃく is read \"kinbyaku\" (not the word asked for). き (ki) has two horizontal lines; さ (sa) has one."
+    },
+    "chinbyaku": {
+     "id": "ちんびゃく dibaca \"chinbyaku\" (bukan kata yang dimaksud). さ (sa) dan ち (chi) seperti bayangan cermin: perhatikan arah lengkung bawahnya.",
+     "en": "ちんびゃく is read \"chinbyaku\" (not the word asked for). さ (sa) and ち (chi) are near mirror images: check which way the lower curve faces."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q062",
+   "type": "romaji_to_kana",
+   "prompt": "sanbyaku",
+   "promptTranslation": {
+    "id": "tiga ratus",
+    "en": "three hundred"
+   },
+   "options": [
+    "さんびゃく",
+    "きんびゃく",
+    "ちんびゃく",
+    "さんびやく"
+   ],
+   "answer": "さんびゃく",
+   "explanation_id": "\"sanbyaku\" (tiga ratus) ditulis さんびゃく.",
+   "explanation_en": "\"sanbyaku\" (three hundred) is written さんびゃく.",
+   "distractorNotes": {
+    "さんびやく": {
+     "id": "さんびやく dibaca \"sanbiyaku\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "さんびやく is read \"sanbiyaku\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "きんびゃく": {
+     "id": "きんびゃく dibaca \"kinbyaku\" (bukan kata yang dimaksud). き (ki) punya dua garis mendatar; さ (sa) hanya satu.",
+     "en": "きんびゃく is read \"kinbyaku\" (not the word asked for). き (ki) has two horizontal lines; さ (sa) has one."
+    },
+    "ちんびゃく": {
+     "id": "ちんびゃく dibaca \"chinbyaku\" (bukan kata yang dimaksud). さ (sa) dan ち (chi) seperti bayangan cermin: perhatikan arah lengkung bawahnya.",
+     "en": "ちんびゃく is read \"chinbyaku\" (not the word asked for). さ (sa) and ち (chi) are near mirror images: check which way the lower curve faces."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q063",
+   "type": "kana_to_romaji",
+   "prompt": "きんぎょ",
+   "audioText": "きんぎょ",
+   "promptTranslation": {
+    "id": "ikan mas koki",
+    "en": "goldfish"
+   },
+   "options": [
+    "kingiyo",
+    "kingyo",
+    "sangyo",
+    "gingyo"
+   ],
+   "answer": "kingyo",
+   "explanation_id": "きんぎょ dibaca \"kingyo\" dan artinya \"ikan mas koki\".",
+   "explanation_en": "きんぎょ is read \"kingyo\" and means \"goldfish\".",
+   "distractorNotes": {
+    "kingiyo": {
+     "id": "きんぎよ dibaca \"kingiyo\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "きんぎよ is read \"kingiyo\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "sangyo": {
+     "id": "さんぎょ dibaca \"sangyo\" (bukan kata yang dimaksud). き (ki) punya dua garis mendatar; さ (sa) hanya satu.",
+     "en": "さんぎょ is read \"sangyo\" (not the word asked for). き (ki) has two horizontal lines; さ (sa) has one."
+    },
+    "gingyo": {
+     "id": "ぎんぎょ dibaca \"gingyo\" (bukan kata yang dimaksud). Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ぎんぎょ is read \"gingyo\" (not the word asked for). The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q064",
+   "type": "romaji_to_kana",
+   "prompt": "kingyo",
+   "promptTranslation": {
+    "id": "ikan mas koki",
+    "en": "goldfish"
+   },
+   "options": [
+    "さんぎょ",
+    "きんぎょ",
+    "きんぎよ",
+    "ぎんぎょ"
+   ],
+   "answer": "きんぎょ",
+   "explanation_id": "\"kingyo\" (ikan mas koki) ditulis きんぎょ.",
+   "explanation_en": "\"kingyo\" (goldfish) is written きんぎょ.",
+   "distractorNotes": {
+    "きんぎよ": {
+     "id": "きんぎよ dibaca \"kingiyo\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "きんぎよ is read \"kingiyo\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "さんぎょ": {
+     "id": "さんぎょ dibaca \"sangyo\" (bukan kata yang dimaksud). き (ki) punya dua garis mendatar; さ (sa) hanya satu.",
+     "en": "さんぎょ is read \"sangyo\" (not the word asked for). き (ki) has two horizontal lines; さ (sa) has one."
+    },
+    "ぎんぎょ": {
+     "id": "ぎんぎょ dibaca \"gingyo\" (bukan kata yang dimaksud). Dua garis kecil ゛ (dakuten) membuat bunyi bersuara: k→g, s→z, t→d, h→b.",
+     "en": "ぎんぎょ is read \"gingyo\" (not the word asked for). The two ticks ゛ (dakuten) voice the sound: k→g, s→z, t→d, h→b."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q065",
+   "type": "kana_to_romaji",
+   "prompt": "ぎゃく",
+   "audioText": "ぎゃく",
+   "promptTranslation": {
+    "id": "kebalikan",
+    "en": "opposite"
+   },
+   "options": [
+    "gyaku",
+    "ryaku",
+    "giyaku",
+    "gaku"
+   ],
+   "answer": "gyaku",
+   "explanation_id": "ぎゃく dibaca \"gyaku\" dan artinya \"kebalikan\".",
+   "explanation_en": "ぎゃく is read \"gyaku\" and means \"opposite\".",
+   "distractorNotes": {
+    "giyaku": {
+     "id": "ぎやく dibaca \"giyaku\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "ぎやく is read \"giyaku\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "gaku": {
+     "id": "がく dibaca \"gaku\" (bukan kata yang dimaksud).",
+     "en": "がく is read \"gaku\" (not the word asked for)."
+    },
+    "ryaku": {
+     "id": "りゃく dibaca \"ryaku\" (bukan kata yang dimaksud).",
+     "en": "りゃく is read \"ryaku\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q066",
+   "type": "romaji_to_kana",
+   "prompt": "gyaku",
+   "promptTranslation": {
+    "id": "kebalikan",
+    "en": "opposite"
+   },
+   "options": [
+    "がく",
+    "りゃく",
+    "ぎゃく",
+    "ぎやく"
+   ],
+   "answer": "ぎゃく",
+   "explanation_id": "\"gyaku\" (kebalikan) ditulis ぎゃく.",
+   "explanation_en": "\"gyaku\" (opposite) is written ぎゃく.",
+   "distractorNotes": {
+    "ぎやく": {
+     "id": "ぎやく dibaca \"giyaku\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "ぎやく is read \"giyaku\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "がく": {
+     "id": "がく dibaca \"gaku\" (bukan kata yang dimaksud).",
+     "en": "がく is read \"gaku\" (not the word asked for)."
+    },
+    "りゃく": {
+     "id": "りゃく dibaca \"ryaku\" (bukan kata yang dimaksud).",
+     "en": "りゃく is read \"ryaku\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q067",
+   "type": "kana_to_romaji",
+   "prompt": "じしょ",
+   "audioText": "じしょ",
+   "promptTranslation": {
+    "id": "kamus",
+    "en": "dictionary"
+   },
+   "options": [
+    "jishiyo",
+    "isho",
+    "kisho",
+    "jisho"
+   ],
+   "answer": "jisho",
+   "explanation_id": "じしょ dibaca \"jisho\" dan artinya \"kamus\".",
+   "explanation_en": "じしょ is read \"jisho\" and means \"dictionary\".",
+   "distractorNotes": {
+    "jishiyo": {
+     "id": "じしよ dibaca \"jishiyo\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "じしよ is read \"jishiyo\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "isho": {
+     "id": "いしょ dibaca \"isho\" (bukan kata yang dimaksud).",
+     "en": "いしょ is read \"isho\" (not the word asked for)."
+    },
+    "kisho": {
+     "id": "きしょ dibaca \"kisho\" (bukan kata yang dimaksud).",
+     "en": "きしょ is read \"kisho\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  },
+  {
+   "id": "h10-q068",
+   "type": "romaji_to_kana",
+   "prompt": "jisho",
+   "promptTranslation": {
+    "id": "kamus",
+    "en": "dictionary"
+   },
+   "options": [
+    "いしょ",
+    "じしよ",
+    "きしょ",
+    "じしょ"
+   ],
+   "answer": "じしょ",
+   "explanation_id": "\"jisho\" (kamus) ditulis じしょ.",
+   "explanation_en": "\"jisho\" (dictionary) is written じしょ.",
+   "distractorNotes": {
+    "じしよ": {
+     "id": "じしよ dibaca \"jishiyo\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "じしよ is read \"jishiyo\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "いしょ": {
+     "id": "いしょ dibaca \"isho\" (bukan kata yang dimaksud).",
+     "en": "いしょ is read \"isho\" (not the word asked for)."
+    },
+    "きしょ": {
+     "id": "きしょ dibaca \"kisho\" (bukan kata yang dimaksud).",
+     "en": "きしょ is read \"kisho\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "じゅぎょう",
+    "romaji": "jugyou",
+    "id": "pelajaran di kelas",
+    "en": "class, lesson"
+   },
+   "tags": [
+    "kana:hiragana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "h10"
+  }
+ ]
+}

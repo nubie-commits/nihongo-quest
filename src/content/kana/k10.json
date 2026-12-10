@@ -1,0 +1,1938 @@
+{
+ "id": "k10",
+ "level": "kana",
+ "title": {
+  "id": "Kombinasi: ギャ ジャ ビャ ピャ",
+  "en": "Combinations: ギャ ジャ ビャ ピャ"
+ },
+ "intro": {
+  "id": "Kombinasi katakana dengan dakuten dan handakuten.",
+  "en": "Katakana combinations with dakuten and handakuten."
+ },
+ "drawCount": 12,
+ "questions": [
+  {
+   "id": "k10-q001",
+   "type": "kana_to_romaji",
+   "prompt": "ギャ",
+   "audioText": "ギャ",
+   "options": [
+    "mya",
+    "gya",
+    "gyo",
+    "bya"
+   ],
+   "answer": "gya",
+   "explanation_id": "ギャ dibaca \"gya\".",
+   "explanation_en": "ギャ is read \"gya\".",
+   "distractorNotes": {
+    "bya": {
+     "id": "\"bya\" adalah bacaan ビャ.",
+     "en": "\"bya\" is the reading of ビャ."
+    },
+    "gyo": {
+     "id": "\"gyo\" adalah bacaan ギョ.",
+     "en": "\"gyo\" is the reading of ギョ."
+    },
+    "mya": {
+     "id": "\"mya\" adalah bacaan ミャ.",
+     "en": "\"mya\" is the reading of ミャ."
+    }
+   },
+   "example": {
+    "jp": "ギャラリー",
+    "romaji": "gyararii",
+    "id": "galeri",
+    "en": "gallery"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ギャ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q002",
+   "type": "romaji_to_kana",
+   "prompt": "gya",
+   "options": [
+    "ギョ",
+    "ギャ",
+    "ニャ",
+    "リャ"
+   ],
+   "answer": "ギャ",
+   "explanation_id": "\"gya\" ditulis ギャ dalam katakana.",
+   "explanation_en": "\"gya\" is written ギャ in katakana.",
+   "distractorNotes": {
+    "リャ": {
+     "id": "リャ dibaca \"rya\".",
+     "en": "リャ is read \"rya\"."
+    },
+    "ニャ": {
+     "id": "ニャ dibaca \"nya\".",
+     "en": "ニャ is read \"nya\"."
+    },
+    "ギョ": {
+     "id": "ギョ dibaca \"gyo\".",
+     "en": "ギョ is read \"gyo\"."
+    }
+   },
+   "example": {
+    "jp": "ギャラリー",
+    "romaji": "gyararii",
+    "id": "galeri",
+    "en": "gallery"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ギャ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q003",
+   "type": "kana_typed",
+   "prompt": "ギャ",
+   "audioText": "ギャ",
+   "answer": [
+    "gya"
+   ],
+   "explanation_id": "ギャ dibaca \"gya\".",
+   "explanation_en": "ギャ is read \"gya\".",
+   "example": {
+    "jp": "ギャラリー",
+    "romaji": "gyararii",
+    "id": "galeri",
+    "en": "gallery"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ギャ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q004",
+   "type": "listening",
+   "prompt": "ギャ",
+   "audioText": "ギャ",
+   "options": [
+    "ビャ",
+    "ミャ",
+    "ニャ",
+    "ギャ"
+   ],
+   "answer": "ギャ",
+   "explanation_id": "Yang diucapkan adalah ギャ (gya).",
+   "explanation_en": "The sound was ギャ (gya).",
+   "distractorNotes": {
+    "ミャ": {
+     "id": "ミャ dibaca \"mya\".",
+     "en": "ミャ is read \"mya\"."
+    },
+    "ニャ": {
+     "id": "ニャ dibaca \"nya\".",
+     "en": "ニャ is read \"nya\"."
+    },
+    "ビャ": {
+     "id": "ビャ dibaca \"bya\".",
+     "en": "ビャ is read \"bya\"."
+    }
+   },
+   "example": {
+    "jp": "ギャラリー",
+    "romaji": "gyararii",
+    "id": "galeri",
+    "en": "gallery"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ギャ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q005",
+   "type": "kana_to_romaji",
+   "prompt": "ギュ",
+   "audioText": "ギュ",
+   "options": [
+    "yu",
+    "gyu",
+    "hyu",
+    "gya"
+   ],
+   "answer": "gyu",
+   "explanation_id": "ギュ dibaca \"gyu\".",
+   "explanation_en": "ギュ is read \"gyu\".",
+   "distractorNotes": {
+    "yu": {
+     "id": "\"yu\" adalah bacaan ユ.",
+     "en": "\"yu\" is the reading of ユ."
+    },
+    "gya": {
+     "id": "\"gya\" adalah bacaan ギャ.",
+     "en": "\"gya\" is the reading of ギャ."
+    },
+    "hyu": {
+     "id": "\"hyu\" adalah bacaan ヒュ.",
+     "en": "\"hyu\" is the reading of ヒュ."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ギュ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q006",
+   "type": "romaji_to_kana",
+   "prompt": "gyu",
+   "options": [
+    "ニュ",
+    "ギュ",
+    "ビュ",
+    "キュ"
+   ],
+   "answer": "ギュ",
+   "explanation_id": "\"gyu\" ditulis ギュ dalam katakana.",
+   "explanation_en": "\"gyu\" is written ギュ in katakana.",
+   "distractorNotes": {
+    "ビュ": {
+     "id": "ビュ dibaca \"byu\".",
+     "en": "ビュ is read \"byu\"."
+    },
+    "ニュ": {
+     "id": "ニュ dibaca \"nyu\".",
+     "en": "ニュ is read \"nyu\"."
+    },
+    "キュ": {
+     "id": "キュ dibaca \"kyu\".",
+     "en": "キュ is read \"kyu\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ギュ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q007",
+   "type": "kana_typed",
+   "prompt": "ギュ",
+   "audioText": "ギュ",
+   "answer": [
+    "gyu"
+   ],
+   "explanation_id": "ギュ dibaca \"gyu\".",
+   "explanation_en": "ギュ is read \"gyu\".",
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ギュ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q008",
+   "type": "listening",
+   "prompt": "ギュ",
+   "audioText": "ギュ",
+   "options": [
+    "ギュ",
+    "リュ",
+    "ビュ",
+    "ニュ"
+   ],
+   "answer": "ギュ",
+   "explanation_id": "Yang diucapkan adalah ギュ (gyu).",
+   "explanation_en": "The sound was ギュ (gyu).",
+   "distractorNotes": {
+    "リュ": {
+     "id": "リュ dibaca \"ryu\".",
+     "en": "リュ is read \"ryu\"."
+    },
+    "ビュ": {
+     "id": "ビュ dibaca \"byu\".",
+     "en": "ビュ is read \"byu\"."
+    },
+    "ニュ": {
+     "id": "ニュ dibaca \"nyu\".",
+     "en": "ニュ is read \"nyu\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ギュ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q009",
+   "type": "kana_to_romaji",
+   "prompt": "ギョ",
+   "audioText": "ギョ",
+   "options": [
+    "gya",
+    "gyo",
+    "ryo",
+    "hyo"
+   ],
+   "answer": "gyo",
+   "explanation_id": "ギョ dibaca \"gyo\".",
+   "explanation_en": "ギョ is read \"gyo\".",
+   "distractorNotes": {
+    "ryo": {
+     "id": "\"ryo\" adalah bacaan リョ.",
+     "en": "\"ryo\" is the reading of リョ."
+    },
+    "hyo": {
+     "id": "\"hyo\" adalah bacaan ヒョ.",
+     "en": "\"hyo\" is the reading of ヒョ."
+    },
+    "gya": {
+     "id": "\"gya\" adalah bacaan ギャ.",
+     "en": "\"gya\" is the reading of ギャ."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ギョ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q010",
+   "type": "romaji_to_kana",
+   "prompt": "gyo",
+   "options": [
+    "ビョ",
+    "ギャ",
+    "ヨ",
+    "ギョ"
+   ],
+   "answer": "ギョ",
+   "explanation_id": "\"gyo\" ditulis ギョ dalam katakana.",
+   "explanation_en": "\"gyo\" is written ギョ in katakana.",
+   "distractorNotes": {
+    "ギャ": {
+     "id": "ギャ dibaca \"gya\".",
+     "en": "ギャ is read \"gya\"."
+    },
+    "ビョ": {
+     "id": "ビョ dibaca \"byo\".",
+     "en": "ビョ is read \"byo\"."
+    },
+    "ヨ": {
+     "id": "ヨ dibaca \"yo\".",
+     "en": "ヨ is read \"yo\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ギョ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q011",
+   "type": "kana_typed",
+   "prompt": "ギョ",
+   "audioText": "ギョ",
+   "answer": [
+    "gyo"
+   ],
+   "explanation_id": "ギョ dibaca \"gyo\".",
+   "explanation_en": "ギョ is read \"gyo\".",
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ギョ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q012",
+   "type": "listening",
+   "prompt": "ギョ",
+   "audioText": "ギョ",
+   "options": [
+    "キョ",
+    "ヨ",
+    "リョ",
+    "ギョ"
+   ],
+   "answer": "ギョ",
+   "explanation_id": "Yang diucapkan adalah ギョ (gyo).",
+   "explanation_en": "The sound was ギョ (gyo).",
+   "distractorNotes": {
+    "キョ": {
+     "id": "キョ dibaca \"kyo\".",
+     "en": "キョ is read \"kyo\"."
+    },
+    "リョ": {
+     "id": "リョ dibaca \"ryo\".",
+     "en": "リョ is read \"ryo\"."
+    },
+    "ヨ": {
+     "id": "ヨ dibaca \"yo\".",
+     "en": "ヨ is read \"yo\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ギョ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q013",
+   "type": "kana_to_romaji",
+   "prompt": "ジャ",
+   "audioText": "ジャ",
+   "options": [
+    "sa",
+    "na",
+    "ja",
+    "da"
+   ],
+   "answer": "ja",
+   "explanation_id": "ジャ dibaca \"ja\".",
+   "explanation_en": "ジャ is read \"ja\".",
+   "distractorNotes": {
+    "na": {
+     "id": "\"na\" adalah bacaan ナ.",
+     "en": "\"na\" is the reading of ナ."
+    },
+    "da": {
+     "id": "\"da\" adalah bacaan ダ.",
+     "en": "\"da\" is the reading of ダ."
+    },
+    "sa": {
+     "id": "\"sa\" adalah bacaan サ.",
+     "en": "\"sa\" is the reading of サ."
+    }
+   },
+   "example": {
+    "jp": "ジャム",
+    "romaji": "jamu",
+    "id": "selai",
+    "en": "jam"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ジャ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q014",
+   "type": "romaji_to_kana",
+   "prompt": "ja",
+   "options": [
+    "ジャ",
+    "カ",
+    "ジュ",
+    "ラ"
+   ],
+   "answer": "ジャ",
+   "explanation_id": "\"ja\" ditulis ジャ dalam katakana.",
+   "explanation_en": "\"ja\" is written ジャ in katakana.",
+   "distractorNotes": {
+    "ラ": {
+     "id": "ラ dibaca \"ra\".",
+     "en": "ラ is read \"ra\"."
+    },
+    "ジュ": {
+     "id": "ジュ dibaca \"ju\".",
+     "en": "ジュ is read \"ju\"."
+    },
+    "カ": {
+     "id": "カ dibaca \"ka\".",
+     "en": "カ is read \"ka\"."
+    }
+   },
+   "example": {
+    "jp": "ジャム",
+    "romaji": "jamu",
+    "id": "selai",
+    "en": "jam"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ジャ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q015",
+   "type": "kana_typed",
+   "prompt": "ジャ",
+   "audioText": "ジャ",
+   "answer": [
+    "ja",
+    "zya",
+    "jya"
+   ],
+   "explanation_id": "ジャ dibaca \"ja\". Ejaan lain yang juga diterima: zya, jya.",
+   "explanation_en": "ジャ is read \"ja\". Also accepted: zya, jya.",
+   "example": {
+    "jp": "ジャム",
+    "romaji": "jamu",
+    "id": "selai",
+    "en": "jam"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ジャ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q016",
+   "type": "listening",
+   "prompt": "ジャ",
+   "audioText": "ジャ",
+   "options": [
+    "ジャ",
+    "ガ",
+    "ア",
+    "ジ"
+   ],
+   "answer": "ジャ",
+   "explanation_id": "Yang diucapkan adalah ジャ (ja).",
+   "explanation_en": "The sound was ジャ (ja).",
+   "distractorNotes": {
+    "ア": {
+     "id": "ア dibaca \"a\".",
+     "en": "ア is read \"a\"."
+    },
+    "ジ": {
+     "id": "ジ dibaca \"ji\".",
+     "en": "ジ is read \"ji\"."
+    },
+    "ガ": {
+     "id": "ガ dibaca \"ga\".",
+     "en": "ガ is read \"ga\"."
+    }
+   },
+   "example": {
+    "jp": "ジャム",
+    "romaji": "jamu",
+    "id": "selai",
+    "en": "jam"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ジャ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q017",
+   "type": "kana_to_romaji",
+   "prompt": "ジュ",
+   "audioText": "ジュ",
+   "options": [
+    "zu",
+    "pu",
+    "su",
+    "ju"
+   ],
+   "answer": "ju",
+   "explanation_id": "ジュ dibaca \"ju\".",
+   "explanation_en": "ジュ is read \"ju\".",
+   "distractorNotes": {
+    "zu": {
+     "id": "\"zu\" adalah bacaan ズ.",
+     "en": "\"zu\" is the reading of ズ."
+    },
+    "su": {
+     "id": "\"su\" adalah bacaan ス.",
+     "en": "\"su\" is the reading of ス."
+    },
+    "pu": {
+     "id": "\"pu\" adalah bacaan プ.",
+     "en": "\"pu\" is the reading of プ."
+    }
+   },
+   "example": {
+    "jp": "ジュース",
+    "romaji": "juusu",
+    "id": "jus",
+    "en": "juice"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ジュ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q018",
+   "type": "romaji_to_kana",
+   "prompt": "ju",
+   "options": [
+    "ス",
+    "ズ",
+    "ジョ",
+    "ジュ"
+   ],
+   "answer": "ジュ",
+   "explanation_id": "\"ju\" ditulis ジュ dalam katakana.",
+   "explanation_en": "\"ju\" is written ジュ in katakana.",
+   "distractorNotes": {
+    "ズ": {
+     "id": "ズ dibaca \"zu\".",
+     "en": "ズ is read \"zu\"."
+    },
+    "ジョ": {
+     "id": "ジョ dibaca \"jo\".",
+     "en": "ジョ is read \"jo\"."
+    },
+    "ス": {
+     "id": "ス dibaca \"su\".",
+     "en": "ス is read \"su\"."
+    }
+   },
+   "example": {
+    "jp": "ジュース",
+    "romaji": "juusu",
+    "id": "jus",
+    "en": "juice"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ジュ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q019",
+   "type": "kana_typed",
+   "prompt": "ジュ",
+   "audioText": "ジュ",
+   "answer": [
+    "ju",
+    "zyu",
+    "jyu"
+   ],
+   "explanation_id": "ジュ dibaca \"ju\". Ejaan lain yang juga diterima: zyu, jyu.",
+   "explanation_en": "ジュ is read \"ju\". Also accepted: zyu, jyu.",
+   "example": {
+    "jp": "ジュース",
+    "romaji": "juusu",
+    "id": "jus",
+    "en": "juice"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ジュ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q020",
+   "type": "listening",
+   "prompt": "ジュ",
+   "audioText": "ジュ",
+   "options": [
+    "ジュ",
+    "プ",
+    "ウ",
+    "ム"
+   ],
+   "answer": "ジュ",
+   "explanation_id": "Yang diucapkan adalah ジュ (ju).",
+   "explanation_en": "The sound was ジュ (ju).",
+   "distractorNotes": {
+    "ム": {
+     "id": "ム dibaca \"mu\".",
+     "en": "ム is read \"mu\"."
+    },
+    "ウ": {
+     "id": "ウ dibaca \"u\".",
+     "en": "ウ is read \"u\"."
+    },
+    "プ": {
+     "id": "プ dibaca \"pu\".",
+     "en": "プ is read \"pu\"."
+    }
+   },
+   "example": {
+    "jp": "ジュース",
+    "romaji": "juusu",
+    "id": "jus",
+    "en": "juice"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ジュ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q021",
+   "type": "kana_to_romaji",
+   "prompt": "ジョ",
+   "audioText": "ジョ",
+   "options": [
+    "jo",
+    "zo",
+    "ji",
+    "yo"
+   ],
+   "answer": "jo",
+   "explanation_id": "ジョ dibaca \"jo\".",
+   "explanation_en": "ジョ is read \"jo\".",
+   "distractorNotes": {
+    "zo": {
+     "id": "\"zo\" adalah bacaan ゾ.",
+     "en": "\"zo\" is the reading of ゾ."
+    },
+    "yo": {
+     "id": "\"yo\" adalah bacaan ヨ.",
+     "en": "\"yo\" is the reading of ヨ."
+    },
+    "ji": {
+     "id": "\"ji\" adalah bacaan ジ.",
+     "en": "\"ji\" is the reading of ジ."
+    }
+   },
+   "example": {
+    "jp": "ジョギング",
+    "romaji": "jogingu",
+    "id": "joging",
+    "en": "jogging"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ジョ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q022",
+   "type": "romaji_to_kana",
+   "prompt": "jo",
+   "options": [
+    "ト",
+    "ホ",
+    "ジョ",
+    "ド"
+   ],
+   "answer": "ジョ",
+   "explanation_id": "\"jo\" ditulis ジョ dalam katakana.",
+   "explanation_en": "\"jo\" is written ジョ in katakana.",
+   "distractorNotes": {
+    "ド": {
+     "id": "ド dibaca \"do\".",
+     "en": "ド is read \"do\"."
+    },
+    "ホ": {
+     "id": "ホ dibaca \"ho\".",
+     "en": "ホ is read \"ho\"."
+    },
+    "ト": {
+     "id": "ト dibaca \"to\".",
+     "en": "ト is read \"to\"."
+    }
+   },
+   "example": {
+    "jp": "ジョギング",
+    "romaji": "jogingu",
+    "id": "joging",
+    "en": "jogging"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ジョ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q023",
+   "type": "kana_typed",
+   "prompt": "ジョ",
+   "audioText": "ジョ",
+   "answer": [
+    "jo",
+    "zyo",
+    "jyo"
+   ],
+   "explanation_id": "ジョ dibaca \"jo\". Ejaan lain yang juga diterima: zyo, jyo.",
+   "explanation_en": "ジョ is read \"jo\". Also accepted: zyo, jyo.",
+   "example": {
+    "jp": "ジョギング",
+    "romaji": "jogingu",
+    "id": "joging",
+    "en": "jogging"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ジョ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q024",
+   "type": "listening",
+   "prompt": "ジョ",
+   "audioText": "ジョ",
+   "options": [
+    "コ",
+    "ジョ",
+    "ゴ",
+    "ボ"
+   ],
+   "answer": "ジョ",
+   "explanation_id": "Yang diucapkan adalah ジョ (jo).",
+   "explanation_en": "The sound was ジョ (jo).",
+   "distractorNotes": {
+    "コ": {
+     "id": "コ dibaca \"ko\".",
+     "en": "コ is read \"ko\"."
+    },
+    "ゴ": {
+     "id": "ゴ dibaca \"go\".",
+     "en": "ゴ is read \"go\"."
+    },
+    "ボ": {
+     "id": "ボ dibaca \"bo\".",
+     "en": "ボ is read \"bo\"."
+    }
+   },
+   "example": {
+    "jp": "ジョギング",
+    "romaji": "jogingu",
+    "id": "joging",
+    "en": "jogging"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ジョ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q025",
+   "type": "kana_to_romaji",
+   "prompt": "ビャ",
+   "audioText": "ビャ",
+   "options": [
+    "bya",
+    "byo",
+    "byu",
+    "pya"
+   ],
+   "answer": "bya",
+   "explanation_id": "ビャ dibaca \"bya\".",
+   "explanation_en": "ビャ is read \"bya\".",
+   "distractorNotes": {
+    "byo": {
+     "id": "\"byo\" adalah bacaan ビョ.",
+     "en": "\"byo\" is the reading of ビョ."
+    },
+    "pya": {
+     "id": "\"pya\" adalah bacaan ピャ.",
+     "en": "\"pya\" is the reading of ピャ."
+    },
+    "byu": {
+     "id": "\"byu\" adalah bacaan ビュ.",
+     "en": "\"byu\" is the reading of ビュ."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ビャ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q026",
+   "type": "romaji_to_kana",
+   "prompt": "bya",
+   "options": [
+    "ギャ",
+    "ピャ",
+    "ビュ",
+    "ビャ"
+   ],
+   "answer": "ビャ",
+   "explanation_id": "\"bya\" ditulis ビャ dalam katakana.",
+   "explanation_en": "\"bya\" is written ビャ in katakana.",
+   "distractorNotes": {
+    "ギャ": {
+     "id": "ギャ dibaca \"gya\".",
+     "en": "ギャ is read \"gya\"."
+    },
+    "ピャ": {
+     "id": "ピャ dibaca \"pya\".",
+     "en": "ピャ is read \"pya\"."
+    },
+    "ビュ": {
+     "id": "ビュ dibaca \"byu\".",
+     "en": "ビュ is read \"byu\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ビャ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q027",
+   "type": "kana_typed",
+   "prompt": "ビャ",
+   "audioText": "ビャ",
+   "answer": [
+    "bya"
+   ],
+   "explanation_id": "ビャ dibaca \"bya\".",
+   "explanation_en": "ビャ is read \"bya\".",
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ビャ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q028",
+   "type": "listening",
+   "prompt": "ビャ",
+   "audioText": "ビャ",
+   "options": [
+    "ビャ",
+    "ピャ",
+    "リャ",
+    "ミャ"
+   ],
+   "answer": "ビャ",
+   "explanation_id": "Yang diucapkan adalah ビャ (bya).",
+   "explanation_en": "The sound was ビャ (bya).",
+   "distractorNotes": {
+    "ミャ": {
+     "id": "ミャ dibaca \"mya\".",
+     "en": "ミャ is read \"mya\"."
+    },
+    "リャ": {
+     "id": "リャ dibaca \"rya\".",
+     "en": "リャ is read \"rya\"."
+    },
+    "ピャ": {
+     "id": "ピャ dibaca \"pya\".",
+     "en": "ピャ is read \"pya\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ビャ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q029",
+   "type": "kana_to_romaji",
+   "prompt": "ビュ",
+   "audioText": "ビュ",
+   "options": [
+    "yu",
+    "bu",
+    "myu",
+    "byu"
+   ],
+   "answer": "byu",
+   "explanation_id": "ビュ dibaca \"byu\".",
+   "explanation_en": "ビュ is read \"byu\".",
+   "distractorNotes": {
+    "myu": {
+     "id": "\"myu\" adalah bacaan ミュ.",
+     "en": "\"myu\" is the reading of ミュ."
+    },
+    "bu": {
+     "id": "\"bu\" adalah bacaan ブ.",
+     "en": "\"bu\" is the reading of ブ."
+    },
+    "yu": {
+     "id": "\"yu\" adalah bacaan ユ.",
+     "en": "\"yu\" is the reading of ユ."
+    }
+   },
+   "example": {
+    "jp": "ビュッフェ",
+    "romaji": "byuffe",
+    "id": "prasmanan",
+    "en": "buffet"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ビュ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q030",
+   "type": "romaji_to_kana",
+   "prompt": "byu",
+   "options": [
+    "ヒュ",
+    "ビャ",
+    "ビュ",
+    "ブ"
+   ],
+   "answer": "ビュ",
+   "explanation_id": "\"byu\" ditulis ビュ dalam katakana.",
+   "explanation_en": "\"byu\" is written ビュ in katakana.",
+   "distractorNotes": {
+    "ビャ": {
+     "id": "ビャ dibaca \"bya\".",
+     "en": "ビャ is read \"bya\"."
+    },
+    "ヒュ": {
+     "id": "ヒュ dibaca \"hyu\".",
+     "en": "ヒュ is read \"hyu\"."
+    },
+    "ブ": {
+     "id": "ブ dibaca \"bu\".",
+     "en": "ブ is read \"bu\"."
+    }
+   },
+   "example": {
+    "jp": "ビュッフェ",
+    "romaji": "byuffe",
+    "id": "prasmanan",
+    "en": "buffet"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ビュ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q031",
+   "type": "kana_typed",
+   "prompt": "ビュ",
+   "audioText": "ビュ",
+   "answer": [
+    "byu"
+   ],
+   "explanation_id": "ビュ dibaca \"byu\".",
+   "explanation_en": "ビュ is read \"byu\".",
+   "example": {
+    "jp": "ビュッフェ",
+    "romaji": "byuffe",
+    "id": "prasmanan",
+    "en": "buffet"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ビュ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q032",
+   "type": "listening",
+   "prompt": "ビュ",
+   "audioText": "ビュ",
+   "options": [
+    "リュ",
+    "ビュ",
+    "ニュ",
+    "ビョ"
+   ],
+   "answer": "ビュ",
+   "explanation_id": "Yang diucapkan adalah ビュ (byu).",
+   "explanation_en": "The sound was ビュ (byu).",
+   "distractorNotes": {
+    "リュ": {
+     "id": "リュ dibaca \"ryu\".",
+     "en": "リュ is read \"ryu\"."
+    },
+    "ビョ": {
+     "id": "ビョ dibaca \"byo\".",
+     "en": "ビョ is read \"byo\"."
+    },
+    "ニュ": {
+     "id": "ニュ dibaca \"nyu\".",
+     "en": "ニュ is read \"nyu\"."
+    }
+   },
+   "example": {
+    "jp": "ビュッフェ",
+    "romaji": "byuffe",
+    "id": "prasmanan",
+    "en": "buffet"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ビュ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q033",
+   "type": "kana_to_romaji",
+   "prompt": "ビョ",
+   "audioText": "ビョ",
+   "options": [
+    "nyo",
+    "gyo",
+    "ryo",
+    "byo"
+   ],
+   "answer": "byo",
+   "explanation_id": "ビョ dibaca \"byo\".",
+   "explanation_en": "ビョ is read \"byo\".",
+   "distractorNotes": {
+    "gyo": {
+     "id": "\"gyo\" adalah bacaan ギョ.",
+     "en": "\"gyo\" is the reading of ギョ."
+    },
+    "nyo": {
+     "id": "\"nyo\" adalah bacaan ニョ.",
+     "en": "\"nyo\" is the reading of ニョ."
+    },
+    "ryo": {
+     "id": "\"ryo\" adalah bacaan リョ.",
+     "en": "\"ryo\" is the reading of リョ."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ビョ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q034",
+   "type": "romaji_to_kana",
+   "prompt": "byo",
+   "options": [
+    "ビョ",
+    "ピョ",
+    "ミョ",
+    "リョ"
+   ],
+   "answer": "ビョ",
+   "explanation_id": "\"byo\" ditulis ビョ dalam katakana.",
+   "explanation_en": "\"byo\" is written ビョ in katakana.",
+   "distractorNotes": {
+    "ピョ": {
+     "id": "ピョ dibaca \"pyo\".",
+     "en": "ピョ is read \"pyo\"."
+    },
+    "リョ": {
+     "id": "リョ dibaca \"ryo\".",
+     "en": "リョ is read \"ryo\"."
+    },
+    "ミョ": {
+     "id": "ミョ dibaca \"myo\".",
+     "en": "ミョ is read \"myo\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ビョ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q035",
+   "type": "kana_typed",
+   "prompt": "ビョ",
+   "audioText": "ビョ",
+   "answer": [
+    "byo"
+   ],
+   "explanation_id": "ビョ dibaca \"byo\".",
+   "explanation_en": "ビョ is read \"byo\".",
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ビョ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q036",
+   "type": "listening",
+   "prompt": "ビョ",
+   "audioText": "ビョ",
+   "options": [
+    "ビャ",
+    "ミョ",
+    "ビョ",
+    "ギョ"
+   ],
+   "answer": "ビョ",
+   "explanation_id": "Yang diucapkan adalah ビョ (byo).",
+   "explanation_en": "The sound was ビョ (byo).",
+   "distractorNotes": {
+    "ビャ": {
+     "id": "ビャ dibaca \"bya\".",
+     "en": "ビャ is read \"bya\"."
+    },
+    "ミョ": {
+     "id": "ミョ dibaca \"myo\".",
+     "en": "ミョ is read \"myo\"."
+    },
+    "ギョ": {
+     "id": "ギョ dibaca \"gyo\".",
+     "en": "ギョ is read \"gyo\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ビョ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q037",
+   "type": "kana_to_romaji",
+   "prompt": "ピャ",
+   "audioText": "ピャ",
+   "options": [
+    "ya",
+    "pyo",
+    "mya",
+    "pya"
+   ],
+   "answer": "pya",
+   "explanation_id": "ピャ dibaca \"pya\".",
+   "explanation_en": "ピャ is read \"pya\".",
+   "distractorNotes": {
+    "ya": {
+     "id": "\"ya\" adalah bacaan ヤ.",
+     "en": "\"ya\" is the reading of ヤ."
+    },
+    "pyo": {
+     "id": "\"pyo\" adalah bacaan ピョ.",
+     "en": "\"pyo\" is the reading of ピョ."
+    },
+    "mya": {
+     "id": "\"mya\" adalah bacaan ミャ.",
+     "en": "\"mya\" is the reading of ミャ."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ピャ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q038",
+   "type": "romaji_to_kana",
+   "prompt": "pya",
+   "options": [
+    "キャ",
+    "パ",
+    "ヤ",
+    "ピャ"
+   ],
+   "answer": "ピャ",
+   "explanation_id": "\"pya\" ditulis ピャ dalam katakana.",
+   "explanation_en": "\"pya\" is written ピャ in katakana.",
+   "distractorNotes": {
+    "パ": {
+     "id": "パ dibaca \"pa\".",
+     "en": "パ is read \"pa\"."
+    },
+    "ヤ": {
+     "id": "ヤ dibaca \"ya\".",
+     "en": "ヤ is read \"ya\"."
+    },
+    "キャ": {
+     "id": "キャ dibaca \"kya\".",
+     "en": "キャ is read \"kya\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ピャ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q039",
+   "type": "kana_typed",
+   "prompt": "ピャ",
+   "audioText": "ピャ",
+   "answer": [
+    "pya"
+   ],
+   "explanation_id": "ピャ dibaca \"pya\".",
+   "explanation_en": "ピャ is read \"pya\".",
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ピャ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q040",
+   "type": "listening",
+   "prompt": "ピャ",
+   "audioText": "ピャ",
+   "options": [
+    "パ",
+    "ピャ",
+    "ヤ",
+    "ピュ"
+   ],
+   "answer": "ピャ",
+   "explanation_id": "Yang diucapkan adalah ピャ (pya).",
+   "explanation_en": "The sound was ピャ (pya).",
+   "distractorNotes": {
+    "ヤ": {
+     "id": "ヤ dibaca \"ya\".",
+     "en": "ヤ is read \"ya\"."
+    },
+    "ピュ": {
+     "id": "ピュ dibaca \"pyu\".",
+     "en": "ピュ is read \"pyu\"."
+    },
+    "パ": {
+     "id": "パ dibaca \"pa\".",
+     "en": "パ is read \"pa\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ピャ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q041",
+   "type": "kana_to_romaji",
+   "prompt": "ピュ",
+   "audioText": "ピュ",
+   "options": [
+    "hyu",
+    "pyu",
+    "nyu",
+    "ryu"
+   ],
+   "answer": "pyu",
+   "explanation_id": "ピュ dibaca \"pyu\".",
+   "explanation_en": "ピュ is read \"pyu\".",
+   "distractorNotes": {
+    "ryu": {
+     "id": "\"ryu\" adalah bacaan リュ.",
+     "en": "\"ryu\" is the reading of リュ."
+    },
+    "hyu": {
+     "id": "\"hyu\" adalah bacaan ヒュ.",
+     "en": "\"hyu\" is the reading of ヒュ."
+    },
+    "nyu": {
+     "id": "\"nyu\" adalah bacaan ニュ.",
+     "en": "\"nyu\" is the reading of ニュ."
+    }
+   },
+   "example": {
+    "jp": "コンピューター",
+    "romaji": "konpyuutaa",
+    "id": "komputer",
+    "en": "computer"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ピュ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q042",
+   "type": "romaji_to_kana",
+   "prompt": "pyu",
+   "options": [
+    "プ",
+    "ピュ",
+    "ピャ",
+    "ミュ"
+   ],
+   "answer": "ピュ",
+   "explanation_id": "\"pyu\" ditulis ピュ dalam katakana.",
+   "explanation_en": "\"pyu\" is written ピュ in katakana.",
+   "distractorNotes": {
+    "ピャ": {
+     "id": "ピャ dibaca \"pya\".",
+     "en": "ピャ is read \"pya\"."
+    },
+    "ミュ": {
+     "id": "ミュ dibaca \"myu\".",
+     "en": "ミュ is read \"myu\"."
+    },
+    "プ": {
+     "id": "プ dibaca \"pu\".",
+     "en": "プ is read \"pu\"."
+    }
+   },
+   "example": {
+    "jp": "コンピューター",
+    "romaji": "konpyuutaa",
+    "id": "komputer",
+    "en": "computer"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ピュ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q043",
+   "type": "kana_typed",
+   "prompt": "ピュ",
+   "audioText": "ピュ",
+   "answer": [
+    "pyu"
+   ],
+   "explanation_id": "ピュ dibaca \"pyu\".",
+   "explanation_en": "ピュ is read \"pyu\".",
+   "example": {
+    "jp": "コンピューター",
+    "romaji": "konpyuutaa",
+    "id": "komputer",
+    "en": "computer"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ピュ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q044",
+   "type": "listening",
+   "prompt": "ピュ",
+   "audioText": "ピュ",
+   "options": [
+    "ビュ",
+    "ピュ",
+    "キュ",
+    "ギュ"
+   ],
+   "answer": "ピュ",
+   "explanation_id": "Yang diucapkan adalah ピュ (pyu).",
+   "explanation_en": "The sound was ピュ (pyu).",
+   "distractorNotes": {
+    "キュ": {
+     "id": "キュ dibaca \"kyu\".",
+     "en": "キュ is read \"kyu\"."
+    },
+    "ギュ": {
+     "id": "ギュ dibaca \"gyu\".",
+     "en": "ギュ is read \"gyu\"."
+    },
+    "ビュ": {
+     "id": "ビュ dibaca \"byu\".",
+     "en": "ビュ is read \"byu\"."
+    }
+   },
+   "example": {
+    "jp": "コンピューター",
+    "romaji": "konpyuutaa",
+    "id": "komputer",
+    "en": "computer"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ピュ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q045",
+   "type": "kana_to_romaji",
+   "prompt": "ピョ",
+   "audioText": "ピョ",
+   "options": [
+    "pyo",
+    "byo",
+    "pya",
+    "yo"
+   ],
+   "answer": "pyo",
+   "explanation_id": "ピョ dibaca \"pyo\".",
+   "explanation_en": "ピョ is read \"pyo\".",
+   "distractorNotes": {
+    "pya": {
+     "id": "\"pya\" adalah bacaan ピャ.",
+     "en": "\"pya\" is the reading of ピャ."
+    },
+    "yo": {
+     "id": "\"yo\" adalah bacaan ヨ.",
+     "en": "\"yo\" is the reading of ヨ."
+    },
+    "byo": {
+     "id": "\"byo\" adalah bacaan ビョ.",
+     "en": "\"byo\" is the reading of ビョ."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ピョ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q046",
+   "type": "romaji_to_kana",
+   "prompt": "pyo",
+   "options": [
+    "ピョ",
+    "ポ",
+    "ピュ",
+    "ミョ"
+   ],
+   "answer": "ピョ",
+   "explanation_id": "\"pyo\" ditulis ピョ dalam katakana.",
+   "explanation_en": "\"pyo\" is written ピョ in katakana.",
+   "distractorNotes": {
+    "ポ": {
+     "id": "ポ dibaca \"po\".",
+     "en": "ポ is read \"po\"."
+    },
+    "ミョ": {
+     "id": "ミョ dibaca \"myo\".",
+     "en": "ミョ is read \"myo\"."
+    },
+    "ピュ": {
+     "id": "ピュ dibaca \"pyu\".",
+     "en": "ピュ is read \"pyu\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ピョ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q047",
+   "type": "kana_typed",
+   "prompt": "ピョ",
+   "audioText": "ピョ",
+   "answer": [
+    "pyo"
+   ],
+   "explanation_id": "ピョ dibaca \"pyo\".",
+   "explanation_en": "ピョ is read \"pyo\".",
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ピョ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q048",
+   "type": "listening",
+   "prompt": "ピョ",
+   "audioText": "ピョ",
+   "options": [
+    "ピョ",
+    "ヨ",
+    "ビョ",
+    "ポ"
+   ],
+   "answer": "ピョ",
+   "explanation_id": "Yang diucapkan adalah ピョ (pyo).",
+   "explanation_en": "The sound was ピョ (pyo).",
+   "distractorNotes": {
+    "ビョ": {
+     "id": "ビョ dibaca \"byo\".",
+     "en": "ビョ is read \"byo\"."
+    },
+    "ポ": {
+     "id": "ポ dibaca \"po\".",
+     "en": "ポ is read \"po\"."
+    },
+    "ヨ": {
+     "id": "ヨ dibaca \"yo\".",
+     "en": "ヨ is read \"yo\"."
+    }
+   },
+   "tags": [
+    "kana:katakana",
+    "row:yoonVoiced",
+    "char:ピョ"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q049",
+   "type": "kana_to_romaji",
+   "prompt": "ジャム",
+   "audioText": "ジャム",
+   "promptTranslation": {
+    "id": "selai",
+    "en": "jam"
+   },
+   "options": [
+    "ramu",
+    "pamu",
+    "jiyamu",
+    "jamu"
+   ],
+   "answer": "jamu",
+   "explanation_id": "ジャム dibaca \"jamu\" dan artinya \"selai\".",
+   "explanation_en": "ジャム is read \"jamu\" and means \"jam\".",
+   "distractorNotes": {
+    "jiyamu": {
+     "id": "ジヤム dibaca \"jiyamu\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "ジヤム is read \"jiyamu\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "pamu": {
+     "id": "パム dibaca \"pamu\" (bukan kata yang dimaksud).",
+     "en": "パム is read \"pamu\" (not the word asked for)."
+    },
+    "ramu": {
+     "id": "ラム dibaca \"ramu\" (bukan kata yang dimaksud).",
+     "en": "ラム is read \"ramu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ジャズ",
+    "romaji": "jazu",
+    "id": "musik jazz",
+    "en": "jazz"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q050",
+   "type": "romaji_to_kana",
+   "prompt": "jamu",
+   "promptTranslation": {
+    "id": "selai",
+    "en": "jam"
+   },
+   "options": [
+    "ラム",
+    "パム",
+    "ジャム",
+    "ジヤム"
+   ],
+   "answer": "ジャム",
+   "explanation_id": "\"jamu\" (selai) ditulis ジャム.",
+   "explanation_en": "\"jamu\" (jam) is written ジャム.",
+   "distractorNotes": {
+    "ジヤム": {
+     "id": "ジヤム dibaca \"jiyamu\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "ジヤム is read \"jiyamu\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "パム": {
+     "id": "パム dibaca \"pamu\" (bukan kata yang dimaksud).",
+     "en": "パム is read \"pamu\" (not the word asked for)."
+    },
+    "ラム": {
+     "id": "ラム dibaca \"ramu\" (bukan kata yang dimaksud).",
+     "en": "ラム is read \"ramu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ジャズ",
+    "romaji": "jazu",
+    "id": "musik jazz",
+    "en": "jazz"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q051",
+   "type": "kana_to_romaji",
+   "prompt": "ジャズ",
+   "audioText": "ジャズ",
+   "promptTranslation": {
+    "id": "musik jazz",
+    "en": "jazz"
+   },
+   "options": [
+    "jizu",
+    "juzu",
+    "jiyazu",
+    "jazu"
+   ],
+   "answer": "jazu",
+   "explanation_id": "ジャズ dibaca \"jazu\" dan artinya \"musik jazz\".",
+   "explanation_en": "ジャズ is read \"jazu\" and means \"jazz\".",
+   "distractorNotes": {
+    "jiyazu": {
+     "id": "ジヤズ dibaca \"jiyazu\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "ジヤズ is read \"jiyazu\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "jizu": {
+     "id": "ジズ dibaca \"jizu\" (bukan kata yang dimaksud).",
+     "en": "ジズ is read \"jizu\" (not the word asked for)."
+    },
+    "juzu": {
+     "id": "ジュズ dibaca \"juzu\" (bukan kata yang dimaksud).",
+     "en": "ジュズ is read \"juzu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ジャム",
+    "romaji": "jamu",
+    "id": "selai",
+    "en": "jam"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q052",
+   "type": "romaji_to_kana",
+   "prompt": "jazu",
+   "promptTranslation": {
+    "id": "musik jazz",
+    "en": "jazz"
+   },
+   "options": [
+    "ジズ",
+    "ジャズ",
+    "ジヤズ",
+    "ジュズ"
+   ],
+   "answer": "ジャズ",
+   "explanation_id": "\"jazu\" (musik jazz) ditulis ジャズ.",
+   "explanation_en": "\"jazu\" (jazz) is written ジャズ.",
+   "distractorNotes": {
+    "ジヤズ": {
+     "id": "ジヤズ dibaca \"jiyazu\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "ジヤズ is read \"jiyazu\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "ジズ": {
+     "id": "ジズ dibaca \"jizu\" (bukan kata yang dimaksud).",
+     "en": "ジズ is read \"jizu\" (not the word asked for)."
+    },
+    "ジュズ": {
+     "id": "ジュズ dibaca \"juzu\" (bukan kata yang dimaksud).",
+     "en": "ジュズ is read \"juzu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ジャム",
+    "romaji": "jamu",
+    "id": "selai",
+    "en": "jam"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q053",
+   "type": "kana_to_romaji",
+   "prompt": "ジョギング",
+   "audioText": "ジョギング",
+   "promptTranslation": {
+    "id": "joging",
+    "en": "jogging"
+   },
+   "options": [
+    "sogingu",
+    "zogingu",
+    "jiyogingu",
+    "jogingu"
+   ],
+   "answer": "jogingu",
+   "explanation_id": "ジョギング dibaca \"jogingu\" dan artinya \"joging\".",
+   "explanation_en": "ジョギング is read \"jogingu\" and means \"jogging\".",
+   "distractorNotes": {
+    "jiyogingu": {
+     "id": "ジヨギング dibaca \"jiyogingu\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "ジヨギング is read \"jiyogingu\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "zogingu": {
+     "id": "ゾギング dibaca \"zogingu\" (bukan kata yang dimaksud).",
+     "en": "ゾギング is read \"zogingu\" (not the word asked for)."
+    },
+    "sogingu": {
+     "id": "ソギング dibaca \"sogingu\" (bukan kata yang dimaksud).",
+     "en": "ソギング is read \"sogingu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ジャム",
+    "romaji": "jamu",
+    "id": "selai",
+    "en": "jam"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  },
+  {
+   "id": "k10-q054",
+   "type": "romaji_to_kana",
+   "prompt": "jogingu",
+   "promptTranslation": {
+    "id": "joging",
+    "en": "jogging"
+   },
+   "options": [
+    "ゾギング",
+    "ジヨギング",
+    "ジョギング",
+    "ソギング"
+   ],
+   "answer": "ジョギング",
+   "explanation_id": "\"jogingu\" (joging) ditulis ジョギング.",
+   "explanation_en": "\"jogingu\" (jogging) is written ジョギング.",
+   "distractorNotes": {
+    "ジヨギング": {
+     "id": "ジヨギング dibaca \"jiyogingu\" (bukan kata yang dimaksud). ゃ/ゅ/ょ kecil bergabung dengan huruf sebelumnya menjadi satu ketukan; versi besar dibaca terpisah.",
+     "en": "ジヨギング is read \"jiyogingu\" (not the word asked for). A small ゃ/ゅ/ょ merges with the kana before it into one beat; the big version is read separately."
+    },
+    "ゾギング": {
+     "id": "ゾギング dibaca \"zogingu\" (bukan kata yang dimaksud).",
+     "en": "ゾギング is read \"zogingu\" (not the word asked for)."
+    },
+    "ソギング": {
+     "id": "ソギング dibaca \"sogingu\" (bukan kata yang dimaksud).",
+     "en": "ソギング is read \"sogingu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ジャム",
+    "romaji": "jamu",
+    "id": "selai",
+    "en": "jam"
+   },
+   "tags": [
+    "kana:katakana",
+    "word",
+    "focus:yoon"
+   ],
+   "level": "kana",
+   "stage": "k10"
+  }
+ ]
+}

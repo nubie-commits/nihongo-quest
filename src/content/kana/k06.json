@@ -1,0 +1,4341 @@
+{
+ "id": "k06",
+ "level": "kana",
+ "title": {
+  "id": "Ulangan katakana dasar",
+  "en": "Basic katakana review"
+ },
+ "intro": {
+  "id": "Campuran semua 46 katakana dasar.",
+  "en": "A mix of all 46 basic katakana."
+ },
+ "drawCount": 12,
+ "questions": [
+  {
+   "id": "k06-q001",
+   "type": "kana_typed",
+   "prompt": "ア",
+   "audioText": "ア",
+   "answer": [
+    "a"
+   ],
+   "explanation_id": "ア dibaca \"a\".",
+   "explanation_en": "ア is read \"a\".",
+   "example": {
+    "jp": "アイス",
+    "romaji": "aisu",
+    "id": "es krim",
+    "en": "ice cream"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:a",
+    "char:ア"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q002",
+   "type": "romaji_to_kana",
+   "prompt": "a",
+   "options": [
+    "カ",
+    "ハ",
+    "ア",
+    "マ"
+   ],
+   "answer": "ア",
+   "explanation_id": "\"a\" ditulis ア dalam katakana.",
+   "explanation_en": "\"a\" is written ア in katakana.",
+   "distractorNotes": {
+    "カ": {
+     "id": "カ dibaca \"ka\".",
+     "en": "カ is read \"ka\"."
+    },
+    "マ": {
+     "id": "マ dibaca \"ma\". マ (ma) diakhiri coretan kecil ke kanan bawah; ア (a) punya garis panjang melengkung ke kiri bawah.",
+     "en": "マ is read \"ma\". マ (ma) ends with a small stroke to the lower right; ア (a) has a long stroke curving down to the left."
+    },
+    "ハ": {
+     "id": "ハ dibaca \"ha\".",
+     "en": "ハ is read \"ha\"."
+    }
+   },
+   "example": {
+    "jp": "アイス",
+    "romaji": "aisu",
+    "id": "es krim",
+    "en": "ice cream"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:a",
+    "char:ア"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q003",
+   "type": "listening",
+   "prompt": "イ",
+   "audioText": "イ",
+   "options": [
+    "キ",
+    "ウ",
+    "イ",
+    "ミ"
+   ],
+   "answer": "イ",
+   "explanation_id": "Yang diucapkan adalah イ (i).",
+   "explanation_en": "The sound was イ (i).",
+   "distractorNotes": {
+    "ウ": {
+     "id": "ウ dibaca \"u\".",
+     "en": "ウ is read \"u\"."
+    },
+    "キ": {
+     "id": "キ dibaca \"ki\".",
+     "en": "キ is read \"ki\"."
+    },
+    "ミ": {
+     "id": "ミ dibaca \"mi\".",
+     "en": "ミ is read \"mi\"."
+    }
+   },
+   "example": {
+    "jp": "イギリス",
+    "romaji": "igirisu",
+    "id": "Inggris",
+    "en": "the UK"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:a",
+    "char:イ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q004",
+   "type": "kana_to_romaji",
+   "prompt": "イ",
+   "audioText": "イ",
+   "options": [
+    "i",
+    "e",
+    "ni",
+    "hi"
+   ],
+   "answer": "i",
+   "explanation_id": "イ dibaca \"i\".",
+   "explanation_en": "イ is read \"i\".",
+   "distractorNotes": {
+    "e": {
+     "id": "\"e\" adalah bacaan エ.",
+     "en": "\"e\" is the reading of エ."
+    },
+    "ni": {
+     "id": "\"ni\" adalah bacaan ニ.",
+     "en": "\"ni\" is the reading of ニ."
+    },
+    "hi": {
+     "id": "\"hi\" adalah bacaan ヒ.",
+     "en": "\"hi\" is the reading of ヒ."
+    }
+   },
+   "example": {
+    "jp": "イギリス",
+    "romaji": "igirisu",
+    "id": "Inggris",
+    "en": "the UK"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:a",
+    "char:イ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q005",
+   "type": "listening",
+   "prompt": "ウ",
+   "audioText": "ウ",
+   "options": [
+    "ワ",
+    "ユ",
+    "フ",
+    "ウ"
+   ],
+   "answer": "ウ",
+   "explanation_id": "Yang diucapkan adalah ウ (u).",
+   "explanation_en": "The sound was ウ (u).",
+   "distractorNotes": {
+    "フ": {
+     "id": "フ dibaca \"fu\". ウ (u) punya coretan kecil di atas; ワ (wa) seperti ウ tanpa coretan itu; フ (fu) hanya satu garis melengkung tanpa sisi kiri.",
+     "en": "フ is read \"fu\". ウ (u) has a small stroke on top; ワ (wa) is ウ without it; フ (fu) is a single curved stroke with no left side."
+    },
+    "ユ": {
+     "id": "ユ dibaca \"yu\".",
+     "en": "ユ is read \"yu\"."
+    },
+    "ワ": {
+     "id": "ワ dibaca \"wa\". ウ (u) punya coretan kecil di atas; ワ (wa) seperti ウ tanpa coretan itu; フ (fu) hanya satu garis melengkung tanpa sisi kiri.",
+     "en": "ワ is read \"wa\". ウ (u) has a small stroke on top; ワ (wa) is ウ without it; フ (fu) is a single curved stroke with no left side."
+    }
+   },
+   "example": {
+    "jp": "ウイルス",
+    "romaji": "uirusu",
+    "id": "virus",
+    "en": "virus"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:a",
+    "char:ウ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q006",
+   "type": "romaji_to_kana",
+   "prompt": "u",
+   "options": [
+    "イ",
+    "ク",
+    "フ",
+    "ウ"
+   ],
+   "answer": "ウ",
+   "explanation_id": "\"u\" ditulis ウ dalam katakana.",
+   "explanation_en": "\"u\" is written ウ in katakana.",
+   "distractorNotes": {
+    "イ": {
+     "id": "イ dibaca \"i\".",
+     "en": "イ is read \"i\"."
+    },
+    "ク": {
+     "id": "ク dibaca \"ku\".",
+     "en": "ク is read \"ku\"."
+    },
+    "フ": {
+     "id": "フ dibaca \"fu\". ウ (u) punya coretan kecil di atas; ワ (wa) seperti ウ tanpa coretan itu; フ (fu) hanya satu garis melengkung tanpa sisi kiri.",
+     "en": "フ is read \"fu\". ウ (u) has a small stroke on top; ワ (wa) is ウ without it; フ (fu) is a single curved stroke with no left side."
+    }
+   },
+   "example": {
+    "jp": "ウイルス",
+    "romaji": "uirusu",
+    "id": "virus",
+    "en": "virus"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:a",
+    "char:ウ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q007",
+   "type": "romaji_to_kana",
+   "prompt": "e",
+   "options": [
+    "ウ",
+    "エ",
+    "セ",
+    "テ"
+   ],
+   "answer": "エ",
+   "explanation_id": "\"e\" ditulis エ dalam katakana.",
+   "explanation_en": "\"e\" is written エ in katakana.",
+   "distractorNotes": {
+    "セ": {
+     "id": "セ dibaca \"se\".",
+     "en": "セ is read \"se\"."
+    },
+    "ウ": {
+     "id": "ウ dibaca \"u\".",
+     "en": "ウ is read \"u\"."
+    },
+    "テ": {
+     "id": "テ dibaca \"te\".",
+     "en": "テ is read \"te\"."
+    }
+   },
+   "example": {
+    "jp": "エアコン",
+    "romaji": "eakon",
+    "id": "AC (pendingin ruangan)",
+    "en": "air conditioner"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:a",
+    "char:エ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q008",
+   "type": "kana_to_romaji",
+   "prompt": "エ",
+   "audioText": "エ",
+   "options": [
+    "ne",
+    "e",
+    "n",
+    "o"
+   ],
+   "answer": "e",
+   "explanation_id": "エ dibaca \"e\".",
+   "explanation_en": "エ is read \"e\".",
+   "distractorNotes": {
+    "n": {
+     "id": "\"n\" adalah bacaan ン.",
+     "en": "\"n\" is the reading of ン."
+    },
+    "ne": {
+     "id": "\"ne\" adalah bacaan ネ.",
+     "en": "\"ne\" is the reading of ネ."
+    },
+    "o": {
+     "id": "\"o\" adalah bacaan オ.",
+     "en": "\"o\" is the reading of オ."
+    }
+   },
+   "example": {
+    "jp": "エアコン",
+    "romaji": "eakon",
+    "id": "AC (pendingin ruangan)",
+    "en": "air conditioner"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:a",
+    "char:エ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q009",
+   "type": "kana_typed",
+   "prompt": "オ",
+   "audioText": "オ",
+   "answer": [
+    "o"
+   ],
+   "explanation_id": "オ dibaca \"o\".",
+   "explanation_en": "オ is read \"o\".",
+   "example": {
+    "jp": "オレンジ",
+    "romaji": "orenji",
+    "id": "jeruk, oranye",
+    "en": "orange"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:a",
+    "char:オ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q010",
+   "type": "romaji_to_kana",
+   "prompt": "o",
+   "options": [
+    "ホ",
+    "コ",
+    "オ",
+    "ロ"
+   ],
+   "answer": "オ",
+   "explanation_id": "\"o\" ditulis オ dalam katakana.",
+   "explanation_en": "\"o\" is written オ in katakana.",
+   "distractorNotes": {
+    "コ": {
+     "id": "コ dibaca \"ko\".",
+     "en": "コ is read \"ko\"."
+    },
+    "ロ": {
+     "id": "ロ dibaca \"ro\".",
+     "en": "ロ is read \"ro\"."
+    },
+    "ホ": {
+     "id": "ホ dibaca \"ho\".",
+     "en": "ホ is read \"ho\"."
+    }
+   },
+   "example": {
+    "jp": "オレンジ",
+    "romaji": "orenji",
+    "id": "jeruk, oranye",
+    "en": "orange"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:a",
+    "char:オ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q011",
+   "type": "kana_typed",
+   "prompt": "カ",
+   "audioText": "カ",
+   "answer": [
+    "ka"
+   ],
+   "explanation_id": "カ dibaca \"ka\".",
+   "explanation_en": "カ is read \"ka\".",
+   "example": {
+    "jp": "カメラ",
+    "romaji": "kamera",
+    "id": "kamera",
+    "en": "camera"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:k",
+    "char:カ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q012",
+   "type": "romaji_to_kana",
+   "prompt": "ka",
+   "options": [
+    "ア",
+    "カ",
+    "マ",
+    "ヤ"
+   ],
+   "answer": "カ",
+   "explanation_id": "\"ka\" ditulis カ dalam katakana.",
+   "explanation_en": "\"ka\" is written カ in katakana.",
+   "distractorNotes": {
+    "ア": {
+     "id": "ア dibaca \"a\".",
+     "en": "ア is read \"a\"."
+    },
+    "ヤ": {
+     "id": "ヤ dibaca \"ya\".",
+     "en": "ヤ is read \"ya\"."
+    },
+    "マ": {
+     "id": "マ dibaca \"ma\".",
+     "en": "マ is read \"ma\"."
+    }
+   },
+   "example": {
+    "jp": "カメラ",
+    "romaji": "kamera",
+    "id": "kamera",
+    "en": "camera"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:k",
+    "char:カ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q013",
+   "type": "kana_to_romaji",
+   "prompt": "キ",
+   "audioText": "キ",
+   "options": [
+    "ku",
+    "ka",
+    "ri",
+    "ki"
+   ],
+   "answer": "ki",
+   "explanation_id": "キ dibaca \"ki\".",
+   "explanation_en": "キ is read \"ki\".",
+   "distractorNotes": {
+    "ka": {
+     "id": "\"ka\" adalah bacaan カ.",
+     "en": "\"ka\" is the reading of カ."
+    },
+    "ku": {
+     "id": "\"ku\" adalah bacaan ク.",
+     "en": "\"ku\" is the reading of ク."
+    },
+    "ri": {
+     "id": "\"ri\" adalah bacaan リ.",
+     "en": "\"ri\" is the reading of リ."
+    }
+   },
+   "example": {
+    "jp": "キロ",
+    "romaji": "kiro",
+    "id": "kilo",
+    "en": "kilo"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:k",
+    "char:キ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q014",
+   "type": "kana_typed",
+   "prompt": "キ",
+   "audioText": "キ",
+   "answer": [
+    "ki"
+   ],
+   "explanation_id": "キ dibaca \"ki\".",
+   "explanation_en": "キ is read \"ki\".",
+   "example": {
+    "jp": "キロ",
+    "romaji": "kiro",
+    "id": "kilo",
+    "en": "kilo"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:k",
+    "char:キ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q015",
+   "type": "kana_typed",
+   "prompt": "ク",
+   "audioText": "ク",
+   "answer": [
+    "ku"
+   ],
+   "explanation_id": "ク dibaca \"ku\".",
+   "explanation_en": "ク is read \"ku\".",
+   "example": {
+    "jp": "クラス",
+    "romaji": "kurasu",
+    "id": "kelas",
+    "en": "class"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:k",
+    "char:ク"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q016",
+   "type": "romaji_to_kana",
+   "prompt": "ku",
+   "options": [
+    "ク",
+    "タ",
+    "ケ",
+    "ユ"
+   ],
+   "answer": "ク",
+   "explanation_id": "\"ku\" ditulis ク dalam katakana.",
+   "explanation_en": "\"ku\" is written ク in katakana.",
+   "distractorNotes": {
+    "ケ": {
+     "id": "ケ dibaca \"ke\". タ (ta) = ク (ku) + coretan kecil di dalam. ケ (ke) punya garis mendatar yang menjulur ke kanan.",
+     "en": "ケ is read \"ke\". タ (ta) = ク (ku) + a small stroke inside. ケ (ke) has a horizontal line sticking out to the right."
+    },
+    "ユ": {
+     "id": "ユ dibaca \"yu\".",
+     "en": "ユ is read \"yu\"."
+    },
+    "タ": {
+     "id": "タ dibaca \"ta\". タ (ta) = ク (ku) + coretan kecil di dalam. ケ (ke) punya garis mendatar yang menjulur ke kanan.",
+     "en": "タ is read \"ta\". タ (ta) = ク (ku) + a small stroke inside. ケ (ke) has a horizontal line sticking out to the right."
+    }
+   },
+   "example": {
+    "jp": "クラス",
+    "romaji": "kurasu",
+    "id": "kelas",
+    "en": "class"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:k",
+    "char:ク"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q017",
+   "type": "kana_to_romaji",
+   "prompt": "ケ",
+   "audioText": "ケ",
+   "options": [
+    "me",
+    "ne",
+    "ke",
+    "ta"
+   ],
+   "answer": "ke",
+   "explanation_id": "ケ dibaca \"ke\".",
+   "explanation_en": "ケ is read \"ke\".",
+   "distractorNotes": {
+    "me": {
+     "id": "\"me\" adalah bacaan メ.",
+     "en": "\"me\" is the reading of メ."
+    },
+    "ne": {
+     "id": "\"ne\" adalah bacaan ネ.",
+     "en": "\"ne\" is the reading of ネ."
+    },
+    "ta": {
+     "id": "\"ta\" adalah bacaan タ. タ (ta) = ク (ku) + coretan kecil di dalam. ケ (ke) punya garis mendatar yang menjulur ke kanan.",
+     "en": "\"ta\" is the reading of タ. タ (ta) = ク (ku) + a small stroke inside. ケ (ke) has a horizontal line sticking out to the right."
+    }
+   },
+   "example": {
+    "jp": "ケーキ",
+    "romaji": "keeki",
+    "id": "kue",
+    "en": "cake"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:k",
+    "char:ケ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q018",
+   "type": "kana_typed",
+   "prompt": "ケ",
+   "audioText": "ケ",
+   "answer": [
+    "ke"
+   ],
+   "explanation_id": "ケ dibaca \"ke\".",
+   "explanation_en": "ケ is read \"ke\".",
+   "example": {
+    "jp": "ケーキ",
+    "romaji": "keeki",
+    "id": "kue",
+    "en": "cake"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:k",
+    "char:ケ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q019",
+   "type": "romaji_to_kana",
+   "prompt": "ko",
+   "options": [
+    "オ",
+    "ユ",
+    "ク",
+    "コ"
+   ],
+   "answer": "コ",
+   "explanation_id": "\"ko\" ditulis コ dalam katakana.",
+   "explanation_en": "\"ko\" is written コ in katakana.",
+   "distractorNotes": {
+    "ユ": {
+     "id": "ユ dibaca \"yu\". コ (ko) seperti kotak terbuka di kiri; garis bawah ユ (yu) memanjang melewati sisi tegaknya.",
+     "en": "ユ is read \"yu\". コ (ko) is a box open on the left; the bottom line of ユ (yu) extends past its vertical side."
+    },
+    "オ": {
+     "id": "オ dibaca \"o\".",
+     "en": "オ is read \"o\"."
+    },
+    "ク": {
+     "id": "ク dibaca \"ku\".",
+     "en": "ク is read \"ku\"."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:k",
+    "char:コ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q020",
+   "type": "kana_typed",
+   "prompt": "コ",
+   "audioText": "コ",
+   "answer": [
+    "ko"
+   ],
+   "explanation_id": "コ dibaca \"ko\".",
+   "explanation_en": "コ is read \"ko\".",
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:k",
+    "char:コ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q021",
+   "type": "romaji_to_kana",
+   "prompt": "sa",
+   "options": [
+    "ヤ",
+    "マ",
+    "サ",
+    "ス"
+   ],
+   "answer": "サ",
+   "explanation_id": "\"sa\" ditulis サ dalam katakana.",
+   "explanation_en": "\"sa\" is written サ in katakana.",
+   "distractorNotes": {
+    "ヤ": {
+     "id": "ヤ dibaca \"ya\".",
+     "en": "ヤ is read \"ya\"."
+    },
+    "ス": {
+     "id": "ス dibaca \"su\".",
+     "en": "ス is read \"su\"."
+    },
+    "マ": {
+     "id": "マ dibaca \"ma\".",
+     "en": "マ is read \"ma\"."
+    }
+   },
+   "example": {
+    "jp": "サラダ",
+    "romaji": "sarada",
+    "id": "salad",
+    "en": "salad"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:s",
+    "char:サ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q022",
+   "type": "listening",
+   "prompt": "サ",
+   "audioText": "サ",
+   "options": [
+    "ヤ",
+    "ワ",
+    "ハ",
+    "サ"
+   ],
+   "answer": "サ",
+   "explanation_id": "Yang diucapkan adalah サ (sa).",
+   "explanation_en": "The sound was サ (sa).",
+   "distractorNotes": {
+    "ワ": {
+     "id": "ワ dibaca \"wa\".",
+     "en": "ワ is read \"wa\"."
+    },
+    "ハ": {
+     "id": "ハ dibaca \"ha\".",
+     "en": "ハ is read \"ha\"."
+    },
+    "ヤ": {
+     "id": "ヤ dibaca \"ya\".",
+     "en": "ヤ is read \"ya\"."
+    }
+   },
+   "example": {
+    "jp": "サラダ",
+    "romaji": "sarada",
+    "id": "salad",
+    "en": "salad"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:s",
+    "char:サ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q023",
+   "type": "kana_typed",
+   "prompt": "シ",
+   "audioText": "シ",
+   "answer": [
+    "shi",
+    "si"
+   ],
+   "explanation_id": "シ dibaca \"shi\". Ejaan lain yang juga diterima: si. Dalam romaji Hepburn ditulis \"shi\", bunyinya mirip \"syi\". Sistem lain menulis \"si\".",
+   "explanation_en": "シ is read \"shi\". Also accepted: si. Hepburn romaji writes \"shi\" (some systems write \"si\").",
+   "example": {
+    "jp": "システム",
+    "romaji": "shisutemu",
+    "id": "sistem",
+    "en": "system"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:s",
+    "char:シ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q024",
+   "type": "kana_to_romaji",
+   "prompt": "シ",
+   "audioText": "シ",
+   "options": [
+    "shi",
+    "chi",
+    "ki",
+    "mi"
+   ],
+   "answer": "shi",
+   "explanation_id": "シ dibaca \"shi\". Dalam romaji Hepburn ditulis \"shi\", bunyinya mirip \"syi\". Sistem lain menulis \"si\".",
+   "explanation_en": "シ is read \"shi\". Hepburn romaji writes \"shi\" (some systems write \"si\").",
+   "distractorNotes": {
+    "mi": {
+     "id": "\"mi\" adalah bacaan ミ.",
+     "en": "\"mi\" is the reading of ミ."
+    },
+    "chi": {
+     "id": "\"chi\" adalah bacaan チ.",
+     "en": "\"chi\" is the reading of チ."
+    },
+    "ki": {
+     "id": "\"ki\" adalah bacaan キ.",
+     "en": "\"ki\" is the reading of キ."
+    }
+   },
+   "example": {
+    "jp": "システム",
+    "romaji": "shisutemu",
+    "id": "sistem",
+    "en": "system"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:s",
+    "char:シ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q025",
+   "type": "kana_typed",
+   "prompt": "ス",
+   "audioText": "ス",
+   "answer": [
+    "su"
+   ],
+   "explanation_id": "ス dibaca \"su\".",
+   "explanation_en": "ス is read \"su\".",
+   "example": {
+    "jp": "スポーツ",
+    "romaji": "supootsu",
+    "id": "olahraga",
+    "en": "sports"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:s",
+    "char:ス"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q026",
+   "type": "listening",
+   "prompt": "ス",
+   "audioText": "ス",
+   "options": [
+    "ス",
+    "ム",
+    "ウ",
+    "フ"
+   ],
+   "answer": "ス",
+   "explanation_id": "Yang diucapkan adalah ス (su).",
+   "explanation_en": "The sound was ス (su).",
+   "distractorNotes": {
+    "ウ": {
+     "id": "ウ dibaca \"u\".",
+     "en": "ウ is read \"u\"."
+    },
+    "フ": {
+     "id": "フ dibaca \"fu\".",
+     "en": "フ is read \"fu\"."
+    },
+    "ム": {
+     "id": "ム dibaca \"mu\".",
+     "en": "ム is read \"mu\"."
+    }
+   },
+   "example": {
+    "jp": "スポーツ",
+    "romaji": "supootsu",
+    "id": "olahraga",
+    "en": "sports"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:s",
+    "char:ス"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q027",
+   "type": "kana_typed",
+   "prompt": "セ",
+   "audioText": "セ",
+   "answer": [
+    "se"
+   ],
+   "explanation_id": "セ dibaca \"se\".",
+   "explanation_en": "セ is read \"se\".",
+   "example": {
+    "jp": "セーター",
+    "romaji": "seetaa",
+    "id": "sweter",
+    "en": "sweater"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:s",
+    "char:セ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q028",
+   "type": "listening",
+   "prompt": "セ",
+   "audioText": "セ",
+   "options": [
+    "テ",
+    "エ",
+    "サ",
+    "セ"
+   ],
+   "answer": "セ",
+   "explanation_id": "Yang diucapkan adalah セ (se).",
+   "explanation_en": "The sound was セ (se).",
+   "distractorNotes": {
+    "テ": {
+     "id": "テ dibaca \"te\".",
+     "en": "テ is read \"te\"."
+    },
+    "エ": {
+     "id": "エ dibaca \"e\".",
+     "en": "エ is read \"e\"."
+    },
+    "サ": {
+     "id": "サ dibaca \"sa\".",
+     "en": "サ is read \"sa\"."
+    }
+   },
+   "example": {
+    "jp": "セーター",
+    "romaji": "seetaa",
+    "id": "sweter",
+    "en": "sweater"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:s",
+    "char:セ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q029",
+   "type": "kana_to_romaji",
+   "prompt": "ソ",
+   "audioText": "ソ",
+   "options": [
+    "yo",
+    "su",
+    "so",
+    "sa"
+   ],
+   "answer": "so",
+   "explanation_id": "ソ dibaca \"so\".",
+   "explanation_en": "ソ is read \"so\".",
+   "distractorNotes": {
+    "sa": {
+     "id": "\"sa\" adalah bacaan サ.",
+     "en": "\"sa\" is the reading of サ."
+    },
+    "su": {
+     "id": "\"su\" adalah bacaan ス.",
+     "en": "\"su\" is the reading of ス."
+    },
+    "yo": {
+     "id": "\"yo\" adalah bacaan ヨ.",
+     "en": "\"yo\" is the reading of ヨ."
+    }
+   },
+   "example": {
+    "jp": "ソファ",
+    "romaji": "sofa",
+    "id": "sofa",
+    "en": "sofa"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:s",
+    "char:ソ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q030",
+   "type": "romaji_to_kana",
+   "prompt": "so",
+   "options": [
+    "ソ",
+    "ン",
+    "ホ",
+    "ト"
+   ],
+   "answer": "ソ",
+   "explanation_id": "\"so\" ditulis ソ dalam katakana.",
+   "explanation_en": "\"so\" is written ソ in katakana.",
+   "distractorNotes": {
+    "ト": {
+     "id": "ト dibaca \"to\".",
+     "en": "ト is read \"to\"."
+    },
+    "ホ": {
+     "id": "ホ dibaca \"ho\".",
+     "en": "ホ is read \"ho\"."
+    },
+    "ン": {
+     "id": "ン dibaca \"n\". ソ (so): coretan pendek di atas, garis panjang dari atas ke bawah. ン (n): titik di kiri, garis panjang dari bawah ke atas.",
+     "en": "ン is read \"n\". ソ (so): short stroke on top, long stroke drawn downward. ン (n): dot on the left, long stroke drawn upward."
+    }
+   },
+   "example": {
+    "jp": "ソファ",
+    "romaji": "sofa",
+    "id": "sofa",
+    "en": "sofa"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:s",
+    "char:ソ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q031",
+   "type": "listening",
+   "prompt": "タ",
+   "audioText": "タ",
+   "options": [
+    "テ",
+    "タ",
+    "ケ",
+    "ト"
+   ],
+   "answer": "タ",
+   "explanation_id": "Yang diucapkan adalah タ (ta).",
+   "explanation_en": "The sound was タ (ta).",
+   "distractorNotes": {
+    "テ": {
+     "id": "テ dibaca \"te\".",
+     "en": "テ is read \"te\"."
+    },
+    "ケ": {
+     "id": "ケ dibaca \"ke\". タ (ta) = ク (ku) + coretan kecil di dalam. ケ (ke) punya garis mendatar yang menjulur ke kanan.",
+     "en": "ケ is read \"ke\". タ (ta) = ク (ku) + a small stroke inside. ケ (ke) has a horizontal line sticking out to the right."
+    },
+    "ト": {
+     "id": "ト dibaca \"to\".",
+     "en": "ト is read \"to\"."
+    }
+   },
+   "example": {
+    "jp": "タクシー",
+    "romaji": "takushii",
+    "id": "taksi",
+    "en": "taxi"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:t",
+    "char:タ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q032",
+   "type": "romaji_to_kana",
+   "prompt": "ta",
+   "options": [
+    "ト",
+    "ナ",
+    "ケ",
+    "タ"
+   ],
+   "answer": "タ",
+   "explanation_id": "\"ta\" ditulis タ dalam katakana.",
+   "explanation_en": "\"ta\" is written タ in katakana.",
+   "distractorNotes": {
+    "ト": {
+     "id": "ト dibaca \"to\".",
+     "en": "ト is read \"to\"."
+    },
+    "ケ": {
+     "id": "ケ dibaca \"ke\". タ (ta) = ク (ku) + coretan kecil di dalam. ケ (ke) punya garis mendatar yang menjulur ke kanan.",
+     "en": "ケ is read \"ke\". タ (ta) = ク (ku) + a small stroke inside. ケ (ke) has a horizontal line sticking out to the right."
+    },
+    "ナ": {
+     "id": "ナ dibaca \"na\".",
+     "en": "ナ is read \"na\"."
+    }
+   },
+   "example": {
+    "jp": "タクシー",
+    "romaji": "takushii",
+    "id": "taksi",
+    "en": "taxi"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:t",
+    "char:タ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q033",
+   "type": "kana_typed",
+   "prompt": "チ",
+   "audioText": "チ",
+   "answer": [
+    "chi",
+    "ti"
+   ],
+   "explanation_id": "チ dibaca \"chi\". Ejaan lain yang juga diterima: ti. Ditulis \"chi\", bunyinya seperti \"ci\" dalam bahasa Indonesia.",
+   "explanation_en": "チ is read \"chi\". Also accepted: ti. Written \"chi\", pronounced like \"chee\".",
+   "example": {
+    "jp": "チーズ",
+    "romaji": "chiizu",
+    "id": "keju",
+    "en": "cheese"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:t",
+    "char:チ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q034",
+   "type": "listening",
+   "prompt": "チ",
+   "audioText": "チ",
+   "options": [
+    "テ",
+    "ミ",
+    "ヒ",
+    "チ"
+   ],
+   "answer": "チ",
+   "explanation_id": "Yang diucapkan adalah チ (chi). Ditulis \"chi\", bunyinya seperti \"ci\" dalam bahasa Indonesia.",
+   "explanation_en": "The sound was チ (chi). Written \"chi\", pronounced like \"chee\".",
+   "distractorNotes": {
+    "ミ": {
+     "id": "ミ dibaca \"mi\".",
+     "en": "ミ is read \"mi\"."
+    },
+    "テ": {
+     "id": "テ dibaca \"te\". チ (chi): garis tegak menembus garis mendatar. テ (te): dua garis mendatar sejajar, garis bawahnya tidak tertembus.",
+     "en": "テ is read \"te\". チ (chi): the vertical stroke crosses the horizontal one. テ (te): two parallel horizontal lines, nothing crosses them."
+    },
+    "ヒ": {
+     "id": "ヒ dibaca \"hi\".",
+     "en": "ヒ is read \"hi\"."
+    }
+   },
+   "example": {
+    "jp": "チーズ",
+    "romaji": "chiizu",
+    "id": "keju",
+    "en": "cheese"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:t",
+    "char:チ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q035",
+   "type": "listening",
+   "prompt": "ツ",
+   "audioText": "ツ",
+   "options": [
+    "ツ",
+    "シ",
+    "ユ",
+    "タ"
+   ],
+   "answer": "ツ",
+   "explanation_id": "Yang diucapkan adalah ツ (tsu). Ditulis \"tsu\": bunyi \"ts\" seperti di akhir kata bahasa Inggris \"cats\".",
+   "explanation_en": "The sound was ツ (tsu). Written \"tsu\": the \"ts\" sound at the end of \"cats\".",
+   "distractorNotes": {
+    "ユ": {
+     "id": "ユ dibaca \"yu\".",
+     "en": "ユ is read \"yu\"."
+    },
+    "シ": {
+     "id": "シ dibaca \"shi\". シ (shi): dua titik berjajar di kiri dan garis panjang ditarik dari bawah ke atas. ツ (tsu): dua titik di atas dan garis panjang ditarik dari atas ke bawah.",
+     "en": "シ is read \"shi\". シ (shi): two dots on the left, long stroke drawn upward. ツ (tsu): two dots on top, long stroke drawn downward."
+    },
+    "タ": {
+     "id": "タ dibaca \"ta\".",
+     "en": "タ is read \"ta\"."
+    }
+   },
+   "example": {
+    "jp": "ツアー",
+    "romaji": "tsuaa",
+    "id": "tur",
+    "en": "tour"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:t",
+    "char:ツ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q036",
+   "type": "kana_to_romaji",
+   "prompt": "ツ",
+   "audioText": "ツ",
+   "options": [
+    "tsu",
+    "yu",
+    "sa",
+    "shi"
+   ],
+   "answer": "tsu",
+   "explanation_id": "ツ dibaca \"tsu\". Ditulis \"tsu\": bunyi \"ts\" seperti di akhir kata bahasa Inggris \"cats\".",
+   "explanation_en": "ツ is read \"tsu\". Written \"tsu\": the \"ts\" sound at the end of \"cats\".",
+   "distractorNotes": {
+    "sa": {
+     "id": "\"sa\" adalah bacaan サ.",
+     "en": "\"sa\" is the reading of サ."
+    },
+    "shi": {
+     "id": "\"shi\" adalah bacaan シ. シ (shi): dua titik berjajar di kiri dan garis panjang ditarik dari bawah ke atas. ツ (tsu): dua titik di atas dan garis panjang ditarik dari atas ke bawah.",
+     "en": "\"shi\" is the reading of シ. シ (shi): two dots on the left, long stroke drawn upward. ツ (tsu): two dots on top, long stroke drawn downward."
+    },
+    "yu": {
+     "id": "\"yu\" adalah bacaan ユ.",
+     "en": "\"yu\" is the reading of ユ."
+    }
+   },
+   "example": {
+    "jp": "ツアー",
+    "romaji": "tsuaa",
+    "id": "tur",
+    "en": "tour"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:t",
+    "char:ツ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q037",
+   "type": "kana_typed",
+   "prompt": "テ",
+   "audioText": "テ",
+   "answer": [
+    "te"
+   ],
+   "explanation_id": "テ dibaca \"te\".",
+   "explanation_en": "テ is read \"te\".",
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:t",
+    "char:テ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q038",
+   "type": "listening",
+   "prompt": "テ",
+   "audioText": "テ",
+   "options": [
+    "テ",
+    "ト",
+    "エ",
+    "ヘ"
+   ],
+   "answer": "テ",
+   "explanation_id": "Yang diucapkan adalah テ (te).",
+   "explanation_en": "The sound was テ (te).",
+   "distractorNotes": {
+    "ヘ": {
+     "id": "ヘ dibaca \"he\".",
+     "en": "ヘ is read \"he\"."
+    },
+    "エ": {
+     "id": "エ dibaca \"e\".",
+     "en": "エ is read \"e\"."
+    },
+    "ト": {
+     "id": "ト dibaca \"to\".",
+     "en": "ト is read \"to\"."
+    }
+   },
+   "example": {
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:t",
+    "char:テ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q039",
+   "type": "romaji_to_kana",
+   "prompt": "to",
+   "options": [
+    "ト",
+    "ノ",
+    "ロ",
+    "ソ"
+   ],
+   "answer": "ト",
+   "explanation_id": "\"to\" ditulis ト dalam katakana.",
+   "explanation_en": "\"to\" is written ト in katakana.",
+   "distractorNotes": {
+    "ロ": {
+     "id": "ロ dibaca \"ro\".",
+     "en": "ロ is read \"ro\"."
+    },
+    "ノ": {
+     "id": "ノ dibaca \"no\".",
+     "en": "ノ is read \"no\"."
+    },
+    "ソ": {
+     "id": "ソ dibaca \"so\".",
+     "en": "ソ is read \"so\"."
+    }
+   },
+   "example": {
+    "jp": "トイレ",
+    "romaji": "toire",
+    "id": "toilet",
+    "en": "toilet"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:t",
+    "char:ト"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q040",
+   "type": "kana_typed",
+   "prompt": "ト",
+   "audioText": "ト",
+   "answer": [
+    "to"
+   ],
+   "explanation_id": "ト dibaca \"to\".",
+   "explanation_en": "ト is read \"to\".",
+   "example": {
+    "jp": "トイレ",
+    "romaji": "toire",
+    "id": "toilet",
+    "en": "toilet"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:t",
+    "char:ト"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q041",
+   "type": "kana_to_romaji",
+   "prompt": "ナ",
+   "audioText": "ナ",
+   "options": [
+    "na",
+    "n",
+    "ta",
+    "ne"
+   ],
+   "answer": "na",
+   "explanation_id": "ナ dibaca \"na\".",
+   "explanation_en": "ナ is read \"na\".",
+   "distractorNotes": {
+    "ta": {
+     "id": "\"ta\" adalah bacaan タ.",
+     "en": "\"ta\" is the reading of タ."
+    },
+    "n": {
+     "id": "\"n\" adalah bacaan ン.",
+     "en": "\"n\" is the reading of ン."
+    },
+    "ne": {
+     "id": "\"ne\" adalah bacaan ネ.",
+     "en": "\"ne\" is the reading of ネ."
+    }
+   },
+   "example": {
+    "jp": "ナイフ",
+    "romaji": "naifu",
+    "id": "pisau",
+    "en": "knife"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:n",
+    "char:ナ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q042",
+   "type": "kana_typed",
+   "prompt": "ナ",
+   "audioText": "ナ",
+   "answer": [
+    "na"
+   ],
+   "explanation_id": "ナ dibaca \"na\".",
+   "explanation_en": "ナ is read \"na\".",
+   "example": {
+    "jp": "ナイフ",
+    "romaji": "naifu",
+    "id": "pisau",
+    "en": "knife"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:n",
+    "char:ナ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q043",
+   "type": "kana_typed",
+   "prompt": "ニ",
+   "audioText": "ニ",
+   "answer": [
+    "ni"
+   ],
+   "explanation_id": "ニ dibaca \"ni\".",
+   "explanation_en": "ニ is read \"ni\".",
+   "example": {
+    "jp": "テニス",
+    "romaji": "tenisu",
+    "id": "tenis",
+    "en": "tennis"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:n",
+    "char:ニ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q044",
+   "type": "romaji_to_kana",
+   "prompt": "ni",
+   "options": [
+    "ネ",
+    "ミ",
+    "ニ",
+    "ヒ"
+   ],
+   "answer": "ニ",
+   "explanation_id": "\"ni\" ditulis ニ dalam katakana.",
+   "explanation_en": "\"ni\" is written ニ in katakana.",
+   "distractorNotes": {
+    "ヒ": {
+     "id": "ヒ dibaca \"hi\".",
+     "en": "ヒ is read \"hi\"."
+    },
+    "ミ": {
+     "id": "ミ dibaca \"mi\".",
+     "en": "ミ is read \"mi\"."
+    },
+    "ネ": {
+     "id": "ネ dibaca \"ne\".",
+     "en": "ネ is read \"ne\"."
+    }
+   },
+   "example": {
+    "jp": "テニス",
+    "romaji": "tenisu",
+    "id": "tenis",
+    "en": "tennis"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:n",
+    "char:ニ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q045",
+   "type": "kana_typed",
+   "prompt": "ヌ",
+   "audioText": "ヌ",
+   "answer": [
+    "nu"
+   ],
+   "explanation_id": "ヌ dibaca \"nu\".",
+   "explanation_en": "ヌ is read \"nu\".",
+   "example": {
+    "jp": "カヌー",
+    "romaji": "kanuu",
+    "id": "kano",
+    "en": "canoe"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:n",
+    "char:ヌ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q046",
+   "type": "kana_to_romaji",
+   "prompt": "ヌ",
+   "audioText": "ヌ",
+   "options": [
+    "yu",
+    "ru",
+    "ni",
+    "nu"
+   ],
+   "answer": "nu",
+   "explanation_id": "ヌ dibaca \"nu\".",
+   "explanation_en": "ヌ is read \"nu\".",
+   "distractorNotes": {
+    "ru": {
+     "id": "\"ru\" adalah bacaan ル.",
+     "en": "\"ru\" is the reading of ル."
+    },
+    "ni": {
+     "id": "\"ni\" adalah bacaan ニ.",
+     "en": "\"ni\" is the reading of ニ."
+    },
+    "yu": {
+     "id": "\"yu\" adalah bacaan ユ.",
+     "en": "\"yu\" is the reading of ユ."
+    }
+   },
+   "example": {
+    "jp": "カヌー",
+    "romaji": "kanuu",
+    "id": "kano",
+    "en": "canoe"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:n",
+    "char:ヌ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q047",
+   "type": "listening",
+   "prompt": "ネ",
+   "audioText": "ネ",
+   "options": [
+    "セ",
+    "レ",
+    "ネ",
+    "ヌ"
+   ],
+   "answer": "ネ",
+   "explanation_id": "Yang diucapkan adalah ネ (ne).",
+   "explanation_en": "The sound was ネ (ne).",
+   "distractorNotes": {
+    "レ": {
+     "id": "レ dibaca \"re\".",
+     "en": "レ is read \"re\"."
+    },
+    "ヌ": {
+     "id": "ヌ dibaca \"nu\".",
+     "en": "ヌ is read \"nu\"."
+    },
+    "セ": {
+     "id": "セ dibaca \"se\".",
+     "en": "セ is read \"se\"."
+    }
+   },
+   "example": {
+    "jp": "ネクタイ",
+    "romaji": "nekutai",
+    "id": "dasi",
+    "en": "necktie"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:n",
+    "char:ネ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q048",
+   "type": "romaji_to_kana",
+   "prompt": "ne",
+   "options": [
+    "エ",
+    "テ",
+    "ニ",
+    "ネ"
+   ],
+   "answer": "ネ",
+   "explanation_id": "\"ne\" ditulis ネ dalam katakana.",
+   "explanation_en": "\"ne\" is written ネ in katakana.",
+   "distractorNotes": {
+    "ニ": {
+     "id": "ニ dibaca \"ni\".",
+     "en": "ニ is read \"ni\"."
+    },
+    "テ": {
+     "id": "テ dibaca \"te\".",
+     "en": "テ is read \"te\"."
+    },
+    "エ": {
+     "id": "エ dibaca \"e\".",
+     "en": "エ is read \"e\"."
+    }
+   },
+   "example": {
+    "jp": "ネクタイ",
+    "romaji": "nekutai",
+    "id": "dasi",
+    "en": "necktie"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:n",
+    "char:ネ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q049",
+   "type": "kana_to_romaji",
+   "prompt": "ノ",
+   "audioText": "ノ",
+   "options": [
+    "ko",
+    "ho",
+    "no",
+    "to"
+   ],
+   "answer": "no",
+   "explanation_id": "ノ dibaca \"no\".",
+   "explanation_en": "ノ is read \"no\".",
+   "distractorNotes": {
+    "ho": {
+     "id": "\"ho\" adalah bacaan ホ.",
+     "en": "\"ho\" is the reading of ホ."
+    },
+    "to": {
+     "id": "\"to\" adalah bacaan ト.",
+     "en": "\"to\" is the reading of ト."
+    },
+    "ko": {
+     "id": "\"ko\" adalah bacaan コ.",
+     "en": "\"ko\" is the reading of コ."
+    }
+   },
+   "example": {
+    "jp": "ノート",
+    "romaji": "nooto",
+    "id": "buku tulis",
+    "en": "notebook"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:n",
+    "char:ノ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q050",
+   "type": "kana_typed",
+   "prompt": "ノ",
+   "audioText": "ノ",
+   "answer": [
+    "no"
+   ],
+   "explanation_id": "ノ dibaca \"no\".",
+   "explanation_en": "ノ is read \"no\".",
+   "example": {
+    "jp": "ノート",
+    "romaji": "nooto",
+    "id": "buku tulis",
+    "en": "notebook"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:n",
+    "char:ノ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q051",
+   "type": "romaji_to_kana",
+   "prompt": "ha",
+   "options": [
+    "ナ",
+    "ワ",
+    "ハ",
+    "カ"
+   ],
+   "answer": "ハ",
+   "explanation_id": "\"ha\" ditulis ハ dalam katakana. Biasanya dibaca \"ha\", tetapi sebagai partikel topik dibaca \"wa\".",
+   "explanation_en": "\"ha\" is written ハ in katakana. Normally \"ha\", but read \"wa\" when used as the topic particle.",
+   "distractorNotes": {
+    "カ": {
+     "id": "カ dibaca \"ka\".",
+     "en": "カ is read \"ka\"."
+    },
+    "ワ": {
+     "id": "ワ dibaca \"wa\".",
+     "en": "ワ is read \"wa\"."
+    },
+    "ナ": {
+     "id": "ナ dibaca \"na\".",
+     "en": "ナ is read \"na\"."
+    }
+   },
+   "example": {
+    "jp": "ハンカチ",
+    "romaji": "hankachi",
+    "id": "sapu tangan",
+    "en": "handkerchief"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:h",
+    "char:ハ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q052",
+   "type": "kana_typed",
+   "prompt": "ハ",
+   "audioText": "ハ",
+   "answer": [
+    "ha"
+   ],
+   "explanation_id": "ハ dibaca \"ha\". Biasanya dibaca \"ha\", tetapi sebagai partikel topik dibaca \"wa\".",
+   "explanation_en": "ハ is read \"ha\". Normally \"ha\", but read \"wa\" when used as the topic particle.",
+   "example": {
+    "jp": "ハンカチ",
+    "romaji": "hankachi",
+    "id": "sapu tangan",
+    "en": "handkerchief"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:h",
+    "char:ハ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q053",
+   "type": "listening",
+   "prompt": "ヒ",
+   "audioText": "ヒ",
+   "options": [
+    "ヘ",
+    "ヒ",
+    "ミ",
+    "ニ"
+   ],
+   "answer": "ヒ",
+   "explanation_id": "Yang diucapkan adalah ヒ (hi).",
+   "explanation_en": "The sound was ヒ (hi).",
+   "distractorNotes": {
+    "ニ": {
+     "id": "ニ dibaca \"ni\".",
+     "en": "ニ is read \"ni\"."
+    },
+    "ヘ": {
+     "id": "ヘ dibaca \"he\".",
+     "en": "ヘ is read \"he\"."
+    },
+    "ミ": {
+     "id": "ミ dibaca \"mi\".",
+     "en": "ミ is read \"mi\"."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:h",
+    "char:ヒ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q054",
+   "type": "kana_to_romaji",
+   "prompt": "ヒ",
+   "audioText": "ヒ",
+   "options": [
+    "i",
+    "ha",
+    "shi",
+    "hi"
+   ],
+   "answer": "hi",
+   "explanation_id": "ヒ dibaca \"hi\".",
+   "explanation_en": "ヒ is read \"hi\".",
+   "distractorNotes": {
+    "i": {
+     "id": "\"i\" adalah bacaan イ.",
+     "en": "\"i\" is the reading of イ."
+    },
+    "ha": {
+     "id": "\"ha\" adalah bacaan ハ.",
+     "en": "\"ha\" is the reading of ハ."
+    },
+    "shi": {
+     "id": "\"shi\" adalah bacaan シ.",
+     "en": "\"shi\" is the reading of シ."
+    }
+   },
+   "example": {
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:h",
+    "char:ヒ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q055",
+   "type": "listening",
+   "prompt": "フ",
+   "audioText": "フ",
+   "options": [
+    "ク",
+    "ウ",
+    "ユ",
+    "フ"
+   ],
+   "answer": "フ",
+   "explanation_id": "Yang diucapkan adalah フ (fu). Ditulis \"fu\": bibir tidak bersentuhan, bunyinya di antara \"f\" dan \"h\".",
+   "explanation_en": "The sound was フ (fu). Written \"fu\": the lips do not touch, a sound between \"f\" and \"h\".",
+   "distractorNotes": {
+    "ユ": {
+     "id": "ユ dibaca \"yu\".",
+     "en": "ユ is read \"yu\"."
+    },
+    "ク": {
+     "id": "ク dibaca \"ku\".",
+     "en": "ク is read \"ku\"."
+    },
+    "ウ": {
+     "id": "ウ dibaca \"u\". ウ (u) punya coretan kecil di atas; ワ (wa) seperti ウ tanpa coretan itu; フ (fu) hanya satu garis melengkung tanpa sisi kiri.",
+     "en": "ウ is read \"u\". ウ (u) has a small stroke on top; ワ (wa) is ウ without it; フ (fu) is a single curved stroke with no left side."
+    }
+   },
+   "example": {
+    "jp": "フランス",
+    "romaji": "furansu",
+    "id": "Prancis",
+    "en": "France"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:h",
+    "char:フ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q056",
+   "type": "kana_typed",
+   "prompt": "フ",
+   "audioText": "フ",
+   "answer": [
+    "fu",
+    "hu"
+   ],
+   "explanation_id": "フ dibaca \"fu\". Ejaan lain yang juga diterima: hu. Ditulis \"fu\": bibir tidak bersentuhan, bunyinya di antara \"f\" dan \"h\".",
+   "explanation_en": "フ is read \"fu\". Also accepted: hu. Written \"fu\": the lips do not touch, a sound between \"f\" and \"h\".",
+   "example": {
+    "jp": "フランス",
+    "romaji": "furansu",
+    "id": "Prancis",
+    "en": "France"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:h",
+    "char:フ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q057",
+   "type": "romaji_to_kana",
+   "prompt": "he",
+   "options": [
+    "セ",
+    "ハ",
+    "エ",
+    "ヘ"
+   ],
+   "answer": "ヘ",
+   "explanation_id": "\"he\" ditulis ヘ dalam katakana. Biasanya dibaca \"he\", tetapi sebagai partikel arah dibaca \"e\".",
+   "explanation_en": "\"he\" is written ヘ in katakana. Normally \"he\", but read \"e\" when used as the direction particle.",
+   "distractorNotes": {
+    "エ": {
+     "id": "エ dibaca \"e\".",
+     "en": "エ is read \"e\"."
+    },
+    "セ": {
+     "id": "セ dibaca \"se\".",
+     "en": "セ is read \"se\"."
+    },
+    "ハ": {
+     "id": "ハ dibaca \"ha\".",
+     "en": "ハ is read \"ha\"."
+    }
+   },
+   "example": {
+    "jp": "ヘリコプター",
+    "romaji": "herikoputaa",
+    "id": "helikopter",
+    "en": "helicopter"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:h",
+    "char:ヘ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q058",
+   "type": "kana_typed",
+   "prompt": "ヘ",
+   "audioText": "ヘ",
+   "answer": [
+    "he"
+   ],
+   "explanation_id": "ヘ dibaca \"he\". Biasanya dibaca \"he\", tetapi sebagai partikel arah dibaca \"e\".",
+   "explanation_en": "ヘ is read \"he\". Normally \"he\", but read \"e\" when used as the direction particle.",
+   "example": {
+    "jp": "ヘリコプター",
+    "romaji": "herikoputaa",
+    "id": "helikopter",
+    "en": "helicopter"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:h",
+    "char:ヘ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q059",
+   "type": "romaji_to_kana",
+   "prompt": "ho",
+   "options": [
+    "ヒ",
+    "ロ",
+    "ヨ",
+    "ホ"
+   ],
+   "answer": "ホ",
+   "explanation_id": "\"ho\" ditulis ホ dalam katakana.",
+   "explanation_en": "\"ho\" is written ホ in katakana.",
+   "distractorNotes": {
+    "ヒ": {
+     "id": "ヒ dibaca \"hi\".",
+     "en": "ヒ is read \"hi\"."
+    },
+    "ロ": {
+     "id": "ロ dibaca \"ro\".",
+     "en": "ロ is read \"ro\"."
+    },
+    "ヨ": {
+     "id": "ヨ dibaca \"yo\".",
+     "en": "ヨ is read \"yo\"."
+    }
+   },
+   "example": {
+    "jp": "ホテル",
+    "romaji": "hoteru",
+    "id": "hotel",
+    "en": "hotel"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:h",
+    "char:ホ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q060",
+   "type": "kana_typed",
+   "prompt": "ホ",
+   "audioText": "ホ",
+   "answer": [
+    "ho"
+   ],
+   "explanation_id": "ホ dibaca \"ho\".",
+   "explanation_en": "ホ is read \"ho\".",
+   "example": {
+    "jp": "ホテル",
+    "romaji": "hoteru",
+    "id": "hotel",
+    "en": "hotel"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:h",
+    "char:ホ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q061",
+   "type": "listening",
+   "prompt": "マ",
+   "audioText": "マ",
+   "options": [
+    "ラ",
+    "ア",
+    "マ",
+    "サ"
+   ],
+   "answer": "マ",
+   "explanation_id": "Yang diucapkan adalah マ (ma).",
+   "explanation_en": "The sound was マ (ma).",
+   "distractorNotes": {
+    "ラ": {
+     "id": "ラ dibaca \"ra\".",
+     "en": "ラ is read \"ra\"."
+    },
+    "ア": {
+     "id": "ア dibaca \"a\". マ (ma) diakhiri coretan kecil ke kanan bawah; ア (a) punya garis panjang melengkung ke kiri bawah.",
+     "en": "ア is read \"a\". マ (ma) ends with a small stroke to the lower right; ア (a) has a long stroke curving down to the left."
+    },
+    "サ": {
+     "id": "サ dibaca \"sa\".",
+     "en": "サ is read \"sa\"."
+    }
+   },
+   "example": {
+    "jp": "マスク",
+    "romaji": "masuku",
+    "id": "masker",
+    "en": "mask"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:m",
+    "char:マ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q062",
+   "type": "romaji_to_kana",
+   "prompt": "ma",
+   "options": [
+    "ヤ",
+    "ア",
+    "ミ",
+    "マ"
+   ],
+   "answer": "マ",
+   "explanation_id": "\"ma\" ditulis マ dalam katakana.",
+   "explanation_en": "\"ma\" is written マ in katakana.",
+   "distractorNotes": {
+    "ア": {
+     "id": "ア dibaca \"a\". マ (ma) diakhiri coretan kecil ke kanan bawah; ア (a) punya garis panjang melengkung ke kiri bawah.",
+     "en": "ア is read \"a\". マ (ma) ends with a small stroke to the lower right; ア (a) has a long stroke curving down to the left."
+    },
+    "ヤ": {
+     "id": "ヤ dibaca \"ya\".",
+     "en": "ヤ is read \"ya\"."
+    },
+    "ミ": {
+     "id": "ミ dibaca \"mi\".",
+     "en": "ミ is read \"mi\"."
+    }
+   },
+   "example": {
+    "jp": "マスク",
+    "romaji": "masuku",
+    "id": "masker",
+    "en": "mask"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:m",
+    "char:マ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q063",
+   "type": "kana_to_romaji",
+   "prompt": "ミ",
+   "audioText": "ミ",
+   "options": [
+    "ki",
+    "me",
+    "mi",
+    "hi"
+   ],
+   "answer": "mi",
+   "explanation_id": "ミ dibaca \"mi\".",
+   "explanation_en": "ミ is read \"mi\".",
+   "distractorNotes": {
+    "ki": {
+     "id": "\"ki\" adalah bacaan キ.",
+     "en": "\"ki\" is the reading of キ."
+    },
+    "me": {
+     "id": "\"me\" adalah bacaan メ.",
+     "en": "\"me\" is the reading of メ."
+    },
+    "hi": {
+     "id": "\"hi\" adalah bacaan ヒ.",
+     "en": "\"hi\" is the reading of ヒ."
+    }
+   },
+   "example": {
+    "jp": "ミルク",
+    "romaji": "miruku",
+    "id": "susu",
+    "en": "milk"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:m",
+    "char:ミ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q064",
+   "type": "listening",
+   "prompt": "ミ",
+   "audioText": "ミ",
+   "options": [
+    "ニ",
+    "イ",
+    "ヒ",
+    "ミ"
+   ],
+   "answer": "ミ",
+   "explanation_id": "Yang diucapkan adalah ミ (mi).",
+   "explanation_en": "The sound was ミ (mi).",
+   "distractorNotes": {
+    "イ": {
+     "id": "イ dibaca \"i\".",
+     "en": "イ is read \"i\"."
+    },
+    "ニ": {
+     "id": "ニ dibaca \"ni\".",
+     "en": "ニ is read \"ni\"."
+    },
+    "ヒ": {
+     "id": "ヒ dibaca \"hi\".",
+     "en": "ヒ is read \"hi\"."
+    }
+   },
+   "example": {
+    "jp": "ミルク",
+    "romaji": "miruku",
+    "id": "susu",
+    "en": "milk"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:m",
+    "char:ミ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q065",
+   "type": "kana_typed",
+   "prompt": "ム",
+   "audioText": "ム",
+   "answer": [
+    "mu"
+   ],
+   "explanation_id": "ム dibaca \"mu\".",
+   "explanation_en": "ム is read \"mu\".",
+   "example": {
+    "jp": "ゲーム",
+    "romaji": "geemu",
+    "id": "permainan, gim",
+    "en": "game"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:m",
+    "char:ム"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q066",
+   "type": "romaji_to_kana",
+   "prompt": "mu",
+   "options": [
+    "メ",
+    "ル",
+    "フ",
+    "ム"
+   ],
+   "answer": "ム",
+   "explanation_id": "\"mu\" ditulis ム dalam katakana.",
+   "explanation_en": "\"mu\" is written ム in katakana.",
+   "distractorNotes": {
+    "ル": {
+     "id": "ル dibaca \"ru\".",
+     "en": "ル is read \"ru\"."
+    },
+    "フ": {
+     "id": "フ dibaca \"fu\".",
+     "en": "フ is read \"fu\"."
+    },
+    "メ": {
+     "id": "メ dibaca \"me\".",
+     "en": "メ is read \"me\"."
+    }
+   },
+   "example": {
+    "jp": "ゲーム",
+    "romaji": "geemu",
+    "id": "permainan, gim",
+    "en": "game"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:m",
+    "char:ム"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q067",
+   "type": "romaji_to_kana",
+   "prompt": "me",
+   "options": [
+    "メ",
+    "ノ",
+    "ケ",
+    "マ"
+   ],
+   "answer": "メ",
+   "explanation_id": "\"me\" ditulis メ dalam katakana.",
+   "explanation_en": "\"me\" is written メ in katakana.",
+   "distractorNotes": {
+    "ケ": {
+     "id": "ケ dibaca \"ke\".",
+     "en": "ケ is read \"ke\"."
+    },
+    "ノ": {
+     "id": "ノ dibaca \"no\". メ (me) = ノ (no) + coretan yang menyilang.",
+     "en": "ノ is read \"no\". メ (me) = ノ (no) + a crossing stroke."
+    },
+    "マ": {
+     "id": "マ dibaca \"ma\".",
+     "en": "マ is read \"ma\"."
+    }
+   },
+   "example": {
+    "jp": "メロン",
+    "romaji": "meron",
+    "id": "melon",
+    "en": "melon"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:m",
+    "char:メ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q068",
+   "type": "kana_to_romaji",
+   "prompt": "メ",
+   "audioText": "メ",
+   "options": [
+    "ma",
+    "ne",
+    "te",
+    "me"
+   ],
+   "answer": "me",
+   "explanation_id": "メ dibaca \"me\".",
+   "explanation_en": "メ is read \"me\".",
+   "distractorNotes": {
+    "te": {
+     "id": "\"te\" adalah bacaan テ.",
+     "en": "\"te\" is the reading of テ."
+    },
+    "ma": {
+     "id": "\"ma\" adalah bacaan マ.",
+     "en": "\"ma\" is the reading of マ."
+    },
+    "ne": {
+     "id": "\"ne\" adalah bacaan ネ.",
+     "en": "\"ne\" is the reading of ネ."
+    }
+   },
+   "example": {
+    "jp": "メロン",
+    "romaji": "meron",
+    "id": "melon",
+    "en": "melon"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:m",
+    "char:メ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q069",
+   "type": "romaji_to_kana",
+   "prompt": "mo",
+   "options": [
+    "ミ",
+    "ト",
+    "モ",
+    "マ"
+   ],
+   "answer": "モ",
+   "explanation_id": "\"mo\" ditulis モ dalam katakana.",
+   "explanation_en": "\"mo\" is written モ in katakana.",
+   "distractorNotes": {
+    "マ": {
+     "id": "マ dibaca \"ma\".",
+     "en": "マ is read \"ma\"."
+    },
+    "ト": {
+     "id": "ト dibaca \"to\".",
+     "en": "ト is read \"to\"."
+    },
+    "ミ": {
+     "id": "ミ dibaca \"mi\".",
+     "en": "ミ is read \"mi\"."
+    }
+   },
+   "example": {
+    "jp": "モデル",
+    "romaji": "moderu",
+    "id": "model",
+    "en": "model"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:m",
+    "char:モ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q070",
+   "type": "kana_to_romaji",
+   "prompt": "モ",
+   "audioText": "モ",
+   "options": [
+    "me",
+    "no",
+    "ma",
+    "mo"
+   ],
+   "answer": "mo",
+   "explanation_id": "モ dibaca \"mo\".",
+   "explanation_en": "モ is read \"mo\".",
+   "distractorNotes": {
+    "me": {
+     "id": "\"me\" adalah bacaan メ.",
+     "en": "\"me\" is the reading of メ."
+    },
+    "no": {
+     "id": "\"no\" adalah bacaan ノ.",
+     "en": "\"no\" is the reading of ノ."
+    },
+    "ma": {
+     "id": "\"ma\" adalah bacaan マ.",
+     "en": "\"ma\" is the reading of マ."
+    }
+   },
+   "example": {
+    "jp": "モデル",
+    "romaji": "moderu",
+    "id": "model",
+    "en": "model"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:m",
+    "char:モ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q071",
+   "type": "kana_typed",
+   "prompt": "ヤ",
+   "audioText": "ヤ",
+   "answer": [
+    "ya"
+   ],
+   "explanation_id": "ヤ dibaca \"ya\".",
+   "explanation_en": "ヤ is read \"ya\".",
+   "example": {
+    "jp": "タイヤ",
+    "romaji": "taiya",
+    "id": "ban",
+    "en": "tyre"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:y",
+    "char:ヤ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q072",
+   "type": "listening",
+   "prompt": "ヤ",
+   "audioText": "ヤ",
+   "options": [
+    "タ",
+    "ユ",
+    "ナ",
+    "ヤ"
+   ],
+   "answer": "ヤ",
+   "explanation_id": "Yang diucapkan adalah ヤ (ya).",
+   "explanation_en": "The sound was ヤ (ya).",
+   "distractorNotes": {
+    "ナ": {
+     "id": "ナ dibaca \"na\".",
+     "en": "ナ is read \"na\"."
+    },
+    "タ": {
+     "id": "タ dibaca \"ta\".",
+     "en": "タ is read \"ta\"."
+    },
+    "ユ": {
+     "id": "ユ dibaca \"yu\".",
+     "en": "ユ is read \"yu\"."
+    }
+   },
+   "example": {
+    "jp": "タイヤ",
+    "romaji": "taiya",
+    "id": "ban",
+    "en": "tyre"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:y",
+    "char:ヤ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q073",
+   "type": "kana_to_romaji",
+   "prompt": "ユ",
+   "audioText": "ユ",
+   "options": [
+    "ko",
+    "yu",
+    "ya",
+    "fu"
+   ],
+   "answer": "yu",
+   "explanation_id": "ユ dibaca \"yu\".",
+   "explanation_en": "ユ is read \"yu\".",
+   "distractorNotes": {
+    "fu": {
+     "id": "\"fu\" adalah bacaan フ.",
+     "en": "\"fu\" is the reading of フ."
+    },
+    "ya": {
+     "id": "\"ya\" adalah bacaan ヤ.",
+     "en": "\"ya\" is the reading of ヤ."
+    },
+    "ko": {
+     "id": "\"ko\" adalah bacaan コ. コ (ko) seperti kotak terbuka di kiri; garis bawah ユ (yu) memanjang melewati sisi tegaknya.",
+     "en": "\"ko\" is the reading of コ. コ (ko) is a box open on the left; the bottom line of ユ (yu) extends past its vertical side."
+    }
+   },
+   "example": {
+    "jp": "ユニフォーム",
+    "romaji": "yunifoomu",
+    "id": "seragam",
+    "en": "uniform"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:y",
+    "char:ユ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q074",
+   "type": "kana_typed",
+   "prompt": "ユ",
+   "audioText": "ユ",
+   "answer": [
+    "yu"
+   ],
+   "explanation_id": "ユ dibaca \"yu\".",
+   "explanation_en": "ユ is read \"yu\".",
+   "example": {
+    "jp": "ユニフォーム",
+    "romaji": "yunifoomu",
+    "id": "seragam",
+    "en": "uniform"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:y",
+    "char:ユ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q075",
+   "type": "listening",
+   "prompt": "ヨ",
+   "audioText": "ヨ",
+   "options": [
+    "ヨ",
+    "オ",
+    "モ",
+    "ト"
+   ],
+   "answer": "ヨ",
+   "explanation_id": "Yang diucapkan adalah ヨ (yo).",
+   "explanation_en": "The sound was ヨ (yo).",
+   "distractorNotes": {
+    "モ": {
+     "id": "モ dibaca \"mo\".",
+     "en": "モ is read \"mo\"."
+    },
+    "オ": {
+     "id": "オ dibaca \"o\".",
+     "en": "オ is read \"o\"."
+    },
+    "ト": {
+     "id": "ト dibaca \"to\".",
+     "en": "ト is read \"to\"."
+    }
+   },
+   "example": {
+    "jp": "ヨーロッパ",
+    "romaji": "yooroppa",
+    "id": "Eropa",
+    "en": "Europe"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:y",
+    "char:ヨ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q076",
+   "type": "kana_to_romaji",
+   "prompt": "ヨ",
+   "audioText": "ヨ",
+   "options": [
+    "mo",
+    "ro",
+    "no",
+    "yo"
+   ],
+   "answer": "yo",
+   "explanation_id": "ヨ dibaca \"yo\".",
+   "explanation_en": "ヨ is read \"yo\".",
+   "distractorNotes": {
+    "mo": {
+     "id": "\"mo\" adalah bacaan モ.",
+     "en": "\"mo\" is the reading of モ."
+    },
+    "ro": {
+     "id": "\"ro\" adalah bacaan ロ.",
+     "en": "\"ro\" is the reading of ロ."
+    },
+    "no": {
+     "id": "\"no\" adalah bacaan ノ.",
+     "en": "\"no\" is the reading of ノ."
+    }
+   },
+   "example": {
+    "jp": "ヨーロッパ",
+    "romaji": "yooroppa",
+    "id": "Eropa",
+    "en": "Europe"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:y",
+    "char:ヨ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q077",
+   "type": "kana_typed",
+   "prompt": "ラ",
+   "audioText": "ラ",
+   "answer": [
+    "ra"
+   ],
+   "explanation_id": "ラ dibaca \"ra\". Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "ラ is read \"ra\". The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "example": {
+    "jp": "ラジオ",
+    "romaji": "rajio",
+    "id": "radio",
+    "en": "radio"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:r",
+    "char:ラ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q078",
+   "type": "kana_to_romaji",
+   "prompt": "ラ",
+   "audioText": "ラ",
+   "options": [
+    "ra",
+    "re",
+    "ru",
+    "ta"
+   ],
+   "answer": "ra",
+   "explanation_id": "ラ dibaca \"ra\". Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "ラ is read \"ra\". The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "distractorNotes": {
+    "re": {
+     "id": "\"re\" adalah bacaan レ.",
+     "en": "\"re\" is the reading of レ."
+    },
+    "ta": {
+     "id": "\"ta\" adalah bacaan タ.",
+     "en": "\"ta\" is the reading of タ."
+    },
+    "ru": {
+     "id": "\"ru\" adalah bacaan ル.",
+     "en": "\"ru\" is the reading of ル."
+    }
+   },
+   "example": {
+    "jp": "ラジオ",
+    "romaji": "rajio",
+    "id": "radio",
+    "en": "radio"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:r",
+    "char:ラ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q079",
+   "type": "kana_to_romaji",
+   "prompt": "リ",
+   "audioText": "リ",
+   "options": [
+    "ri",
+    "hi",
+    "mi",
+    "ni"
+   ],
+   "answer": "ri",
+   "explanation_id": "リ dibaca \"ri\". Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "リ is read \"ri\". The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "distractorNotes": {
+    "mi": {
+     "id": "\"mi\" adalah bacaan ミ.",
+     "en": "\"mi\" is the reading of ミ."
+    },
+    "hi": {
+     "id": "\"hi\" adalah bacaan ヒ.",
+     "en": "\"hi\" is the reading of ヒ."
+    },
+    "ni": {
+     "id": "\"ni\" adalah bacaan ニ.",
+     "en": "\"ni\" is the reading of ニ."
+    }
+   },
+   "example": {
+    "jp": "リモコン",
+    "romaji": "rimokon",
+    "id": "remote control",
+    "en": "remote control"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:r",
+    "char:リ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q080",
+   "type": "kana_typed",
+   "prompt": "リ",
+   "audioText": "リ",
+   "answer": [
+    "ri"
+   ],
+   "explanation_id": "リ dibaca \"ri\". Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "リ is read \"ri\". The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "example": {
+    "jp": "リモコン",
+    "romaji": "rimokon",
+    "id": "remote control",
+    "en": "remote control"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:r",
+    "char:リ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q081",
+   "type": "listening",
+   "prompt": "ル",
+   "audioText": "ル",
+   "options": [
+    "ル",
+    "レ",
+    "リ",
+    "ウ"
+   ],
+   "answer": "ル",
+   "explanation_id": "Yang diucapkan adalah ル (ru). Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "The sound was ル (ru). The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "distractorNotes": {
+    "リ": {
+     "id": "リ dibaca \"ri\".",
+     "en": "リ is read \"ri\"."
+    },
+    "レ": {
+     "id": "レ dibaca \"re\".",
+     "en": "レ is read \"re\"."
+    },
+    "ウ": {
+     "id": "ウ dibaca \"u\".",
+     "en": "ウ is read \"u\"."
+    }
+   },
+   "example": {
+    "jp": "ルール",
+    "romaji": "ruuru",
+    "id": "aturan",
+    "en": "rule"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:r",
+    "char:ル"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q082",
+   "type": "kana_to_romaji",
+   "prompt": "ル",
+   "audioText": "ル",
+   "options": [
+    "nu",
+    "ru",
+    "fu",
+    "mu"
+   ],
+   "answer": "ru",
+   "explanation_id": "ル dibaca \"ru\". Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "ル is read \"ru\". The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "distractorNotes": {
+    "fu": {
+     "id": "\"fu\" adalah bacaan フ.",
+     "en": "\"fu\" is the reading of フ."
+    },
+    "mu": {
+     "id": "\"mu\" adalah bacaan ム.",
+     "en": "\"mu\" is the reading of ム."
+    },
+    "nu": {
+     "id": "\"nu\" adalah bacaan ヌ.",
+     "en": "\"nu\" is the reading of ヌ."
+    }
+   },
+   "example": {
+    "jp": "ルール",
+    "romaji": "ruuru",
+    "id": "aturan",
+    "en": "rule"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:r",
+    "char:ル"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q083",
+   "type": "romaji_to_kana",
+   "prompt": "re",
+   "options": [
+    "ラ",
+    "メ",
+    "ヘ",
+    "レ"
+   ],
+   "answer": "レ",
+   "explanation_id": "\"re\" ditulis レ dalam katakana. Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "\"re\" is written レ in katakana. The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "distractorNotes": {
+    "メ": {
+     "id": "メ dibaca \"me\".",
+     "en": "メ is read \"me\"."
+    },
+    "ラ": {
+     "id": "ラ dibaca \"ra\".",
+     "en": "ラ is read \"ra\"."
+    },
+    "ヘ": {
+     "id": "ヘ dibaca \"he\".",
+     "en": "ヘ is read \"he\"."
+    }
+   },
+   "example": {
+    "jp": "レストラン",
+    "romaji": "resutoran",
+    "id": "restoran",
+    "en": "restaurant"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:r",
+    "char:レ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q084",
+   "type": "kana_to_romaji",
+   "prompt": "レ",
+   "audioText": "レ",
+   "options": [
+    "re",
+    "e",
+    "ri",
+    "ro"
+   ],
+   "answer": "re",
+   "explanation_id": "レ dibaca \"re\". Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "レ is read \"re\". The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "distractorNotes": {
+    "ri": {
+     "id": "\"ri\" adalah bacaan リ.",
+     "en": "\"ri\" is the reading of リ."
+    },
+    "e": {
+     "id": "\"e\" adalah bacaan エ.",
+     "en": "\"e\" is the reading of エ."
+    },
+    "ro": {
+     "id": "\"ro\" adalah bacaan ロ.",
+     "en": "\"ro\" is the reading of ロ."
+    }
+   },
+   "example": {
+    "jp": "レストラン",
+    "romaji": "resutoran",
+    "id": "restoran",
+    "en": "restaurant"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:r",
+    "char:レ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q085",
+   "type": "romaji_to_kana",
+   "prompt": "ro",
+   "options": [
+    "ロ",
+    "レ",
+    "コ",
+    "ト"
+   ],
+   "answer": "ロ",
+   "explanation_id": "\"ro\" ditulis ロ dalam katakana. Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "\"ro\" is written ロ in katakana. The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "distractorNotes": {
+    "コ": {
+     "id": "コ dibaca \"ko\". ロ (ro) adalah kotak tertutup; コ (ko) terbuka di kiri.",
+     "en": "コ is read \"ko\". ロ (ro) is a closed box; コ (ko) is open on the left."
+    },
+    "ト": {
+     "id": "ト dibaca \"to\".",
+     "en": "ト is read \"to\"."
+    },
+    "レ": {
+     "id": "レ dibaca \"re\".",
+     "en": "レ is read \"re\"."
+    }
+   },
+   "example": {
+    "jp": "ロボット",
+    "romaji": "robotto",
+    "id": "robot",
+    "en": "robot"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:r",
+    "char:ロ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q086",
+   "type": "kana_to_romaji",
+   "prompt": "ロ",
+   "audioText": "ロ",
+   "options": [
+    "ho",
+    "ra",
+    "o",
+    "ro"
+   ],
+   "answer": "ro",
+   "explanation_id": "ロ dibaca \"ro\". Bunyi \"r\" Jepang lembut, di antara \"r\" dan \"l\": lidah hanya menyentuh langit-langit sekali.",
+   "explanation_en": "ロ is read \"ro\". The Japanese \"r\" is a light tap between \"r\" and \"l\".",
+   "distractorNotes": {
+    "o": {
+     "id": "\"o\" adalah bacaan オ.",
+     "en": "\"o\" is the reading of オ."
+    },
+    "ho": {
+     "id": "\"ho\" adalah bacaan ホ.",
+     "en": "\"ho\" is the reading of ホ."
+    },
+    "ra": {
+     "id": "\"ra\" adalah bacaan ラ.",
+     "en": "\"ra\" is the reading of ラ."
+    }
+   },
+   "example": {
+    "jp": "ロボット",
+    "romaji": "robotto",
+    "id": "robot",
+    "en": "robot"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:r",
+    "char:ロ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q087",
+   "type": "romaji_to_kana",
+   "prompt": "wa",
+   "options": [
+    "ラ",
+    "ワ",
+    "マ",
+    "ヤ"
+   ],
+   "answer": "ワ",
+   "explanation_id": "\"wa\" ditulis ワ dalam katakana.",
+   "explanation_en": "\"wa\" is written ワ in katakana.",
+   "distractorNotes": {
+    "ヤ": {
+     "id": "ヤ dibaca \"ya\".",
+     "en": "ヤ is read \"ya\"."
+    },
+    "ラ": {
+     "id": "ラ dibaca \"ra\".",
+     "en": "ラ is read \"ra\"."
+    },
+    "マ": {
+     "id": "マ dibaca \"ma\".",
+     "en": "マ is read \"ma\"."
+    }
+   },
+   "example": {
+    "jp": "ワイン",
+    "romaji": "wain",
+    "id": "anggur (minuman), wine",
+    "en": "wine"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:w",
+    "char:ワ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q088",
+   "type": "kana_to_romaji",
+   "prompt": "ワ",
+   "audioText": "ワ",
+   "options": [
+    "wa",
+    "ha",
+    "u",
+    "ka"
+   ],
+   "answer": "wa",
+   "explanation_id": "ワ dibaca \"wa\".",
+   "explanation_en": "ワ is read \"wa\".",
+   "distractorNotes": {
+    "u": {
+     "id": "\"u\" adalah bacaan ウ. ウ (u) punya coretan kecil di atas; ワ (wa) seperti ウ tanpa coretan itu; フ (fu) hanya satu garis melengkung tanpa sisi kiri.",
+     "en": "\"u\" is the reading of ウ. ウ (u) has a small stroke on top; ワ (wa) is ウ without it; フ (fu) is a single curved stroke with no left side."
+    },
+    "ha": {
+     "id": "\"ha\" adalah bacaan ハ.",
+     "en": "\"ha\" is the reading of ハ."
+    },
+    "ka": {
+     "id": "\"ka\" adalah bacaan カ.",
+     "en": "\"ka\" is the reading of カ."
+    }
+   },
+   "example": {
+    "jp": "ワイン",
+    "romaji": "wain",
+    "id": "anggur (minuman), wine",
+    "en": "wine"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:w",
+    "char:ワ"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q089",
+   "type": "romaji_to_kana",
+   "prompt": "n",
+   "options": [
+    "ネ",
+    "ナ",
+    "ニ",
+    "ン"
+   ],
+   "answer": "ン",
+   "explanation_id": "\"n\" ditulis ン dalam katakana. Satu-satunya huruf tanpa vokal. Muncul di akhir suku kata, seperti di ほん (hon, buku).",
+   "explanation_en": "\"n\" is written ン in katakana. The only kana without a vowel. It closes a syllable, as in ほん (hon, book).",
+   "distractorNotes": {
+    "ニ": {
+     "id": "ニ dibaca \"ni\".",
+     "en": "ニ is read \"ni\"."
+    },
+    "ナ": {
+     "id": "ナ dibaca \"na\".",
+     "en": "ナ is read \"na\"."
+    },
+    "ネ": {
+     "id": "ネ dibaca \"ne\".",
+     "en": "ネ is read \"ne\"."
+    }
+   },
+   "example": {
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:w",
+    "char:ン"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q090",
+   "type": "listening",
+   "prompt": "ン",
+   "audioText": "ン",
+   "options": [
+    "ウ",
+    "オ",
+    "ネ",
+    "ン"
+   ],
+   "answer": "ン",
+   "explanation_id": "Yang diucapkan adalah ン (n). Satu-satunya huruf tanpa vokal. Muncul di akhir suku kata, seperti di ほん (hon, buku).",
+   "explanation_en": "The sound was ン (n). The only kana without a vowel. It closes a syllable, as in ほん (hon, book).",
+   "distractorNotes": {
+    "ネ": {
+     "id": "ネ dibaca \"ne\".",
+     "en": "ネ is read \"ne\"."
+    },
+    "ウ": {
+     "id": "ウ dibaca \"u\".",
+     "en": "ウ is read \"u\"."
+    },
+    "オ": {
+     "id": "オ dibaca \"o\".",
+     "en": "オ is read \"o\"."
+    }
+   },
+   "example": {
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:w",
+    "char:ン"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q091",
+   "type": "kana_to_romaji",
+   "prompt": "ココア",
+   "audioText": "ココア",
+   "promptTranslation": {
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "options": [
+    "kokoa",
+    "kokoma",
+    "koyua",
+    "kokoi"
+   ],
+   "answer": "kokoa",
+   "explanation_id": "ココア dibaca \"kokoa\" dan artinya \"cokelat panas\".",
+   "explanation_en": "ココア is read \"kokoa\" and means \"cocoa\".",
+   "distractorNotes": {
+    "koyua": {
+     "id": "コユア dibaca \"koyua\" (bukan kata yang dimaksud). コ (ko) seperti kotak terbuka di kiri; garis bawah ユ (yu) memanjang melewati sisi tegaknya.",
+     "en": "コユア is read \"koyua\" (not the word asked for). コ (ko) is a box open on the left; the bottom line of ユ (yu) extends past its vertical side."
+    },
+    "kokoi": {
+     "id": "ココイ dibaca \"kokoi\" (bukan kata yang dimaksud).",
+     "en": "ココイ is read \"kokoi\" (not the word asked for)."
+    },
+    "kokoma": {
+     "id": "ココマ dibaca \"kokoma\" (bukan kata yang dimaksud). マ (ma) diakhiri coretan kecil ke kanan bawah; ア (a) punya garis panjang melengkung ke kiri bawah.",
+     "en": "ココマ is read \"kokoma\" (not the word asked for). マ (ma) ends with a small stroke to the lower right; ア (a) has a long stroke curving down to the left."
+    }
+   },
+   "example": {
+    "jp": "カカオ",
+    "romaji": "kakao",
+    "id": "kakao",
+    "en": "cacao"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q092",
+   "type": "kana_to_romaji",
+   "prompt": "カカオ",
+   "audioText": "カカオ",
+   "promptTranslation": {
+    "id": "kakao",
+    "en": "cacao"
+   },
+   "options": [
+    "kakaso",
+    "kakau",
+    "kakao",
+    "kukao"
+   ],
+   "answer": "kakao",
+   "explanation_id": "カカオ dibaca \"kakao\" dan artinya \"kakao\".",
+   "explanation_en": "カカオ is read \"kakao\" and means \"cacao\".",
+   "distractorNotes": {
+    "kukao": {
+     "id": "クカオ dibaca \"kukao\" (bukan kata yang dimaksud).",
+     "en": "クカオ is read \"kukao\" (not the word asked for)."
+    },
+    "kakau": {
+     "id": "カカウ dibaca \"kakau\" (bukan kata yang dimaksud).",
+     "en": "カカウ is read \"kakau\" (not the word asked for)."
+    },
+    "kakaso": {
+     "id": "カカソ dibaca \"kakaso\" (bukan kata yang dimaksud).",
+     "en": "カカソ is read \"kakaso\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q093",
+   "type": "kana_to_romaji",
+   "prompt": "テスト",
+   "audioText": "テスト",
+   "promptTranslation": {
+    "id": "ujian, tes",
+    "en": "test"
+   },
+   "options": [
+    "tesuto",
+    "teseto",
+    "tesuo",
+    "temuto"
+   ],
+   "answer": "tesuto",
+   "explanation_id": "テスト dibaca \"tesuto\" dan artinya \"ujian, tes\".",
+   "explanation_en": "テスト is read \"tesuto\" and means \"test\".",
+   "distractorNotes": {
+    "temuto": {
+     "id": "テムト dibaca \"temuto\" (bukan kata yang dimaksud).",
+     "en": "テムト is read \"temuto\" (not the word asked for)."
+    },
+    "teseto": {
+     "id": "テセト dibaca \"teseto\" (bukan kata yang dimaksud).",
+     "en": "テセト is read \"teseto\" (not the word asked for)."
+    },
+    "tesuo": {
+     "id": "テスオ dibaca \"tesuo\" (bukan kata yang dimaksud).",
+     "en": "テスオ is read \"tesuo\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q094",
+   "type": "kana_to_romaji",
+   "prompt": "タコス",
+   "audioText": "タコス",
+   "promptTranslation": {
+    "id": "taco",
+    "en": "tacos"
+   },
+   "options": [
+    "taosu",
+    "kekosu",
+    "kukosu",
+    "takosu"
+   ],
+   "answer": "takosu",
+   "explanation_id": "タコス dibaca \"takosu\" dan artinya \"taco\".",
+   "explanation_en": "タコス is read \"takosu\" and means \"tacos\".",
+   "distractorNotes": {
+    "kukosu": {
+     "id": "クコス dibaca \"kukosu\" (bukan kata yang dimaksud). タ (ta) = ク (ku) + coretan kecil di dalam. ケ (ke) punya garis mendatar yang menjulur ke kanan.",
+     "en": "クコス is read \"kukosu\" (not the word asked for). タ (ta) = ク (ku) + a small stroke inside. ケ (ke) has a horizontal line sticking out to the right."
+    },
+    "taosu": {
+     "id": "タオス dibaca \"taosu\" (bukan kata yang dimaksud).",
+     "en": "タオス is read \"taosu\" (not the word asked for)."
+    },
+    "kekosu": {
+     "id": "ケコス dibaca \"kekosu\" (bukan kata yang dimaksud). タ (ta) = ク (ku) + coretan kecil di dalam. ケ (ke) punya garis mendatar yang menjulur ke kanan.",
+     "en": "ケコス is read \"kekosu\" (not the word asked for). タ (ta) = ク (ku) + a small stroke inside. ケ (ke) has a horizontal line sticking out to the right."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q095",
+   "type": "kana_to_romaji",
+   "prompt": "アイス",
+   "audioText": "アイス",
+   "promptTranslation": {
+    "id": "es krim",
+    "en": "ice cream"
+   },
+   "options": [
+    "aiso",
+    "amisu",
+    "aisu",
+    "ausu"
+   ],
+   "answer": "aisu",
+   "explanation_id": "アイス dibaca \"aisu\" dan artinya \"es krim\".",
+   "explanation_en": "アイス is read \"aisu\" and means \"ice cream\".",
+   "distractorNotes": {
+    "ausu": {
+     "id": "アウス dibaca \"ausu\" (bukan kata yang dimaksud).",
+     "en": "アウス is read \"ausu\" (not the word asked for)."
+    },
+    "amisu": {
+     "id": "アミス dibaca \"amisu\" (bukan kata yang dimaksud).",
+     "en": "アミス is read \"amisu\" (not the word asked for)."
+    },
+    "aiso": {
+     "id": "アイソ dibaca \"aiso\" (bukan kata yang dimaksud).",
+     "en": "アイソ is read \"aiso\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q096",
+   "type": "kana_to_romaji",
+   "prompt": "ネクタイ",
+   "audioText": "ネクタイ",
+   "promptTranslation": {
+    "id": "dasi",
+    "en": "necktie"
+   },
+   "options": [
+    "nekutaa",
+    "nekutai",
+    "nekunai",
+    "tekutai"
+   ],
+   "answer": "nekutai",
+   "explanation_id": "ネクタイ dibaca \"nekutai\" dan artinya \"dasi\".",
+   "explanation_en": "ネクタイ is read \"nekutai\" and means \"necktie\".",
+   "distractorNotes": {
+    "tekutai": {
+     "id": "テクタイ dibaca \"tekutai\" (bukan kata yang dimaksud).",
+     "en": "テクタイ is read \"tekutai\" (not the word asked for)."
+    },
+    "nekutaa": {
+     "id": "ネクタア dibaca \"nekutaa\" (bukan kata yang dimaksud).",
+     "en": "ネクタア is read \"nekutaa\" (not the word asked for)."
+    },
+    "nekunai": {
+     "id": "ネクナイ dibaca \"nekunai\" (bukan kata yang dimaksud).",
+     "en": "ネクナイ is read \"nekunai\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q097",
+   "type": "kana_to_romaji",
+   "prompt": "テニス",
+   "audioText": "テニス",
+   "promptTranslation": {
+    "id": "tenis",
+    "en": "tennis"
+   },
+   "options": [
+    "enisu",
+    "tekisu",
+    "tenisu",
+    "teninu"
+   ],
+   "answer": "tenisu",
+   "explanation_id": "テニス dibaca \"tenisu\" dan artinya \"tenis\".",
+   "explanation_en": "テニス is read \"tenisu\" and means \"tennis\".",
+   "distractorNotes": {
+    "enisu": {
+     "id": "エニス dibaca \"enisu\" (bukan kata yang dimaksud).",
+     "en": "エニス is read \"enisu\" (not the word asked for)."
+    },
+    "teninu": {
+     "id": "テニヌ dibaca \"teninu\" (bukan kata yang dimaksud). ヌ (nu) punya coretan miring tambahan yang menyilang; ス (su) tidak.",
+     "en": "テニヌ is read \"teninu\" (not the word asked for). ヌ (nu) has an extra diagonal stroke crossing it; ス (su) does not."
+    },
+    "tekisu": {
+     "id": "テキス dibaca \"tekisu\" (bukan kata yang dimaksud).",
+     "en": "テキス is read \"tekisu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q098",
+   "type": "kana_to_romaji",
+   "prompt": "ナイフ",
+   "audioText": "ナイフ",
+   "promptTranslation": {
+    "id": "pisau",
+    "en": "knife"
+   },
+   "options": [
+    "nahifu",
+    "nairu",
+    "naiu",
+    "naifu"
+   ],
+   "answer": "naifu",
+   "explanation_id": "ナイフ dibaca \"naifu\" dan artinya \"pisau\".",
+   "explanation_en": "ナイフ is read \"naifu\" and means \"knife\".",
+   "distractorNotes": {
+    "naiu": {
+     "id": "ナイウ dibaca \"naiu\" (bukan kata yang dimaksud). ウ (u) punya coretan kecil di atas; ワ (wa) seperti ウ tanpa coretan itu; フ (fu) hanya satu garis melengkung tanpa sisi kiri.",
+     "en": "ナイウ is read \"naiu\" (not the word asked for). ウ (u) has a small stroke on top; ワ (wa) is ウ without it; フ (fu) is a single curved stroke with no left side."
+    },
+    "nahifu": {
+     "id": "ナヒフ dibaca \"nahifu\" (bukan kata yang dimaksud).",
+     "en": "ナヒフ is read \"nahifu\" (not the word asked for)."
+    },
+    "nairu": {
+     "id": "ナイル dibaca \"nairu\" (bukan kata yang dimaksud).",
+     "en": "ナイル is read \"nairu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q099",
+   "type": "kana_to_romaji",
+   "prompt": "トマト",
+   "audioText": "トマト",
+   "promptTranslation": {
+    "id": "tomat",
+    "en": "tomato"
+   },
+   "options": [
+    "yomato",
+    "toyato",
+    "tomato",
+    "tomano"
+   ],
+   "answer": "tomato",
+   "explanation_id": "トマト dibaca \"tomato\" dan artinya \"tomat\".",
+   "explanation_en": "トマト is read \"tomato\" and means \"tomato\".",
+   "distractorNotes": {
+    "tomano": {
+     "id": "トマノ dibaca \"tomano\" (bukan kata yang dimaksud).",
+     "en": "トマノ is read \"tomano\" (not the word asked for)."
+    },
+    "toyato": {
+     "id": "トヤト dibaca \"toyato\" (bukan kata yang dimaksud).",
+     "en": "トヤト is read \"toyato\" (not the word asked for)."
+    },
+    "yomato": {
+     "id": "ヨマト dibaca \"yomato\" (bukan kata yang dimaksud).",
+     "en": "ヨマト is read \"yomato\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q100",
+   "type": "kana_to_romaji",
+   "prompt": "マスク",
+   "audioText": "マスク",
+   "promptTranslation": {
+    "id": "masker",
+    "en": "mask"
+   },
+   "options": [
+    "manuku",
+    "mamuku",
+    "masuku",
+    "rasuku"
+   ],
+   "answer": "masuku",
+   "explanation_id": "マスク dibaca \"masuku\" dan artinya \"masker\".",
+   "explanation_en": "マスク is read \"masuku\" and means \"mask\".",
+   "distractorNotes": {
+    "mamuku": {
+     "id": "マムク dibaca \"mamuku\" (bukan kata yang dimaksud).",
+     "en": "マムク is read \"mamuku\" (not the word asked for)."
+    },
+    "rasuku": {
+     "id": "ラスク dibaca \"rasuku\" (bukan kata yang dimaksud).",
+     "en": "ラスク is read \"rasuku\" (not the word asked for)."
+    },
+    "manuku": {
+     "id": "マヌク dibaca \"manuku\" (bukan kata yang dimaksud). ヌ (nu) punya coretan miring tambahan yang menyilang; ス (su) tidak.",
+     "en": "マヌク is read \"manuku\" (not the word asked for). ヌ (nu) has an extra diagonal stroke crossing it; ス (su) does not."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q101",
+   "type": "kana_to_romaji",
+   "prompt": "メモ",
+   "audioText": "メモ",
+   "promptTranslation": {
+    "id": "catatan",
+    "en": "memo"
+   },
+   "options": [
+    "nomo",
+    "meno",
+    "memo",
+    "momo"
+   ],
+   "answer": "memo",
+   "explanation_id": "メモ dibaca \"memo\" dan artinya \"catatan\".",
+   "explanation_en": "メモ is read \"memo\" and means \"memo\".",
+   "distractorNotes": {
+    "meno": {
+     "id": "メノ dibaca \"meno\" (bukan kata yang dimaksud).",
+     "en": "メノ is read \"meno\" (not the word asked for)."
+    },
+    "momo": {
+     "id": "モモ dibaca \"momo\" (bukan kata yang dimaksud).",
+     "en": "モモ is read \"momo\" (not the word asked for)."
+    },
+    "nomo": {
+     "id": "ノモ dibaca \"nomo\" (bukan kata yang dimaksud). メ (me) = ノ (no) + coretan yang menyilang.",
+     "en": "ノモ is read \"nomo\" (not the word asked for). メ (me) = ノ (no) + a crossing stroke."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q102",
+   "type": "kana_to_romaji",
+   "prompt": "ハム",
+   "audioText": "ハム",
+   "promptTranslation": {
+    "id": "ham (daging asap)",
+    "en": "ham"
+   },
+   "options": [
+    "hamu",
+    "mamu",
+    "hayu",
+    "samu"
+   ],
+   "answer": "hamu",
+   "explanation_id": "ハム dibaca \"hamu\" dan artinya \"ham (daging asap)\".",
+   "explanation_en": "ハム is read \"hamu\" and means \"ham\".",
+   "distractorNotes": {
+    "hayu": {
+     "id": "ハユ dibaca \"hayu\" (bukan kata yang dimaksud).",
+     "en": "ハユ is read \"hayu\" (not the word asked for)."
+    },
+    "samu": {
+     "id": "サム dibaca \"samu\" (bukan kata yang dimaksud).",
+     "en": "サム is read \"samu\" (not the word asked for)."
+    },
+    "mamu": {
+     "id": "マム dibaca \"mamu\" (bukan kata yang dimaksud).",
+     "en": "マム is read \"mamu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q103",
+   "type": "kana_to_romaji",
+   "prompt": "ミス",
+   "audioText": "ミス",
+   "promptTranslation": {
+    "id": "kesalahan",
+    "en": "mistake"
+   },
+   "options": [
+    "risu",
+    "miu",
+    "misu",
+    "miku"
+   ],
+   "answer": "misu",
+   "explanation_id": "ミス dibaca \"misu\" dan artinya \"kesalahan\".",
+   "explanation_en": "ミス is read \"misu\" and means \"mistake\".",
+   "distractorNotes": {
+    "risu": {
+     "id": "リス dibaca \"risu\" (bukan kata yang dimaksud).",
+     "en": "リス is read \"risu\" (not the word asked for)."
+    },
+    "miu": {
+     "id": "ミウ dibaca \"miu\" (bukan kata yang dimaksud).",
+     "en": "ミウ is read \"miu\" (not the word asked for)."
+    },
+    "miku": {
+     "id": "ミク dibaca \"miku\" (bukan kata yang dimaksud).",
+     "en": "ミク is read \"miku\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q104",
+   "type": "kana_to_romaji",
+   "prompt": "ホテル",
+   "audioText": "ホテル",
+   "promptTranslation": {
+    "id": "hotel",
+    "en": "hotel"
+   },
+   "options": [
+    "yoteru",
+    "hoteku",
+    "hoteru",
+    "hoeru"
+   ],
+   "answer": "hoteru",
+   "explanation_id": "ホテル dibaca \"hoteru\" dan artinya \"hotel\".",
+   "explanation_en": "ホテル is read \"hoteru\" and means \"hotel\".",
+   "distractorNotes": {
+    "hoteku": {
+     "id": "ホテク dibaca \"hoteku\" (bukan kata yang dimaksud).",
+     "en": "ホテク is read \"hoteku\" (not the word asked for)."
+    },
+    "yoteru": {
+     "id": "ヨテル dibaca \"yoteru\" (bukan kata yang dimaksud).",
+     "en": "ヨテル is read \"yoteru\" (not the word asked for)."
+    },
+    "hoeru": {
+     "id": "ホエル dibaca \"hoeru\" (bukan kata yang dimaksud).",
+     "en": "ホエル is read \"hoeru\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q105",
+   "type": "kana_to_romaji",
+   "prompt": "レモン",
+   "audioText": "レモン",
+   "promptTranslation": {
+    "id": "lemon",
+    "en": "lemon"
+   },
+   "options": [
+    "temon",
+    "renon",
+    "remoe",
+    "remon"
+   ],
+   "answer": "remon",
+   "explanation_id": "レモン dibaca \"remon\" dan artinya \"lemon\".",
+   "explanation_en": "レモン is read \"remon\" and means \"lemon\".",
+   "distractorNotes": {
+    "remoe": {
+     "id": "レモエ dibaca \"remoe\" (bukan kata yang dimaksud).",
+     "en": "レモエ is read \"remoe\" (not the word asked for)."
+    },
+    "temon": {
+     "id": "テモン dibaca \"temon\" (bukan kata yang dimaksud).",
+     "en": "テモン is read \"temon\" (not the word asked for)."
+    },
+    "renon": {
+     "id": "レノン dibaca \"renon\" (bukan kata yang dimaksud).",
+     "en": "レノン is read \"renon\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q106",
+   "type": "kana_to_romaji",
+   "prompt": "ワイン",
+   "audioText": "ワイン",
+   "promptTranslation": {
+    "id": "anggur (minuman), wine",
+    "en": "wine"
+   },
+   "options": [
+    "wain",
+    "wainu",
+    "waan",
+    "uin"
+   ],
+   "answer": "wain",
+   "explanation_id": "ワイン dibaca \"wain\" dan artinya \"anggur (minuman), wine\".",
+   "explanation_en": "ワイン is read \"wain\" and means \"wine\".",
+   "distractorNotes": {
+    "wainu": {
+     "id": "ワイヌ dibaca \"wainu\" (bukan kata yang dimaksud).",
+     "en": "ワイヌ is read \"wainu\" (not the word asked for)."
+    },
+    "uin": {
+     "id": "ウイン dibaca \"uin\" (bukan kata yang dimaksud). ウ (u) punya coretan kecil di atas; ワ (wa) seperti ウ tanpa coretan itu; フ (fu) hanya satu garis melengkung tanpa sisi kiri.",
+     "en": "ウイン is read \"uin\" (not the word asked for). ウ (u) has a small stroke on top; ワ (wa) is ウ without it; フ (fu) is a single curved stroke with no left side."
+    },
+    "waan": {
+     "id": "ワアン dibaca \"waan\" (bukan kata yang dimaksud).",
+     "en": "ワアン is read \"waan\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q107",
+   "type": "kana_to_romaji",
+   "prompt": "カメラ",
+   "audioText": "カメラ",
+   "promptTranslation": {
+    "id": "kamera",
+    "en": "camera"
+   },
+   "options": [
+    "kaera",
+    "kamera",
+    "kanora",
+    "kumera"
+   ],
+   "answer": "kamera",
+   "explanation_id": "カメラ dibaca \"kamera\" dan artinya \"kamera\".",
+   "explanation_en": "カメラ is read \"kamera\" and means \"camera\".",
+   "distractorNotes": {
+    "kumera": {
+     "id": "クメラ dibaca \"kumera\" (bukan kata yang dimaksud).",
+     "en": "クメラ is read \"kumera\" (not the word asked for)."
+    },
+    "kaera": {
+     "id": "カエラ dibaca \"kaera\" (bukan kata yang dimaksud).",
+     "en": "カエラ is read \"kaera\" (not the word asked for)."
+    },
+    "kanora": {
+     "id": "カノラ dibaca \"kanora\" (bukan kata yang dimaksud). メ (me) = ノ (no) + coretan yang menyilang.",
+     "en": "カノラ is read \"kanora\" (not the word asked for). メ (me) = ノ (no) + a crossing stroke."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q108",
+   "type": "kana_to_romaji",
+   "prompt": "メロン",
+   "audioText": "メロン",
+   "promptTranslation": {
+    "id": "melon",
+    "en": "melon"
+   },
+   "options": [
+    "menon",
+    "meron",
+    "mekon",
+    "meton"
+   ],
+   "answer": "meron",
+   "explanation_id": "メロン dibaca \"meron\" dan artinya \"melon\".",
+   "explanation_en": "メロン is read \"meron\" and means \"melon\".",
+   "distractorNotes": {
+    "menon": {
+     "id": "メノン dibaca \"menon\" (bukan kata yang dimaksud).",
+     "en": "メノン is read \"menon\" (not the word asked for)."
+    },
+    "meton": {
+     "id": "メトン dibaca \"meton\" (bukan kata yang dimaksud).",
+     "en": "メトン is read \"meton\" (not the word asked for)."
+    },
+    "mekon": {
+     "id": "メコン dibaca \"mekon\" (bukan kata yang dimaksud). ロ (ro) adalah kotak tertutup; コ (ko) terbuka di kiri.",
+     "en": "メコン is read \"mekon\" (not the word asked for). ロ (ro) is a closed box; コ (ko) is open on the left."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q109",
+   "type": "kana_to_romaji",
+   "prompt": "トイレ",
+   "audioText": "トイレ",
+   "promptTranslation": {
+    "id": "toilet",
+    "en": "toilet"
+   },
+   "options": [
+    "toire",
+    "tohire",
+    "toie",
+    "teire"
+   ],
+   "answer": "toire",
+   "explanation_id": "トイレ dibaca \"toire\" dan artinya \"toilet\".",
+   "explanation_en": "トイレ is read \"toire\" and means \"toilet\".",
+   "distractorNotes": {
+    "teire": {
+     "id": "テイレ dibaca \"teire\" (bukan kata yang dimaksud).",
+     "en": "テイレ is read \"teire\" (not the word asked for)."
+    },
+    "toie": {
+     "id": "トイエ dibaca \"toie\" (bukan kata yang dimaksud).",
+     "en": "トイエ is read \"toie\" (not the word asked for)."
+    },
+    "tohire": {
+     "id": "トヒレ dibaca \"tohire\" (bukan kata yang dimaksud).",
+     "en": "トヒレ is read \"tohire\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q110",
+   "type": "kana_to_romaji",
+   "prompt": "アニメ",
+   "audioText": "アニメ",
+   "promptTranslation": {
+    "id": "anime",
+    "en": "anime"
+   },
+   "options": [
+    "aneme",
+    "anume",
+    "ranime",
+    "anime"
+   ],
+   "answer": "anime",
+   "explanation_id": "アニメ dibaca \"anime\" dan artinya \"anime\".",
+   "explanation_en": "アニメ is read \"anime\" and means \"anime\".",
+   "distractorNotes": {
+    "aneme": {
+     "id": "アネメ dibaca \"aneme\" (bukan kata yang dimaksud).",
+     "en": "アネメ is read \"aneme\" (not the word asked for)."
+    },
+    "anume": {
+     "id": "アヌメ dibaca \"anume\" (bukan kata yang dimaksud).",
+     "en": "アヌメ is read \"anume\" (not the word asked for)."
+    },
+    "ranime": {
+     "id": "ラニメ dibaca \"ranime\" (bukan kata yang dimaksud).",
+     "en": "ラニメ is read \"ranime\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q111",
+   "type": "kana_to_romaji",
+   "prompt": "ミルク",
+   "audioText": "ミルク",
+   "promptTranslation": {
+    "id": "susu",
+    "en": "milk"
+   },
+   "options": [
+    "miruta",
+    "miruku",
+    "miruke",
+    "miruru"
+   ],
+   "answer": "miruku",
+   "explanation_id": "ミルク dibaca \"miruku\" dan artinya \"susu\".",
+   "explanation_en": "ミルク is read \"miruku\" and means \"milk\".",
+   "distractorNotes": {
+    "miruru": {
+     "id": "ミルル dibaca \"miruru\" (bukan kata yang dimaksud).",
+     "en": "ミルル is read \"miruru\" (not the word asked for)."
+    },
+    "miruta": {
+     "id": "ミルタ dibaca \"miruta\" (bukan kata yang dimaksud). タ (ta) = ク (ku) + coretan kecil di dalam. ケ (ke) punya garis mendatar yang menjulur ke kanan.",
+     "en": "ミルタ is read \"miruta\" (not the word asked for). タ (ta) = ク (ku) + a small stroke inside. ケ (ke) has a horizontal line sticking out to the right."
+    },
+    "miruke": {
+     "id": "ミルケ dibaca \"miruke\" (bukan kata yang dimaksud). タ (ta) = ク (ku) + coretan kecil di dalam. ケ (ke) punya garis mendatar yang menjulur ke kanan.",
+     "en": "ミルケ is read \"miruke\" (not the word asked for). タ (ta) = ク (ku) + a small stroke inside. ケ (ke) has a horizontal line sticking out to the right."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q112",
+   "type": "kana_to_romaji",
+   "prompt": "レストラン",
+   "audioText": "レストラン",
+   "promptTranslation": {
+    "id": "restoran",
+    "en": "restaurant"
+   },
+   "options": [
+    "resuoran",
+    "refutoran",
+    "resutorai",
+    "resutoran"
+   ],
+   "answer": "resutoran",
+   "explanation_id": "レストラン dibaca \"resutoran\" dan artinya \"restoran\".",
+   "explanation_en": "レストラン is read \"resutoran\" and means \"restaurant\".",
+   "distractorNotes": {
+    "resutorai": {
+     "id": "レストライ dibaca \"resutorai\" (bukan kata yang dimaksud).",
+     "en": "レストライ is read \"resutorai\" (not the word asked for)."
+    },
+    "refutoran": {
+     "id": "レフトラン dibaca \"refutoran\" (bukan kata yang dimaksud).",
+     "en": "レフトラン is read \"refutoran\" (not the word asked for)."
+    },
+    "resuoran": {
+     "id": "レスオラン dibaca \"resuoran\" (bukan kata yang dimaksud).",
+     "en": "レスオラン is read \"resuoran\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  },
+  {
+   "id": "k06-q113",
+   "type": "kana_to_romaji",
+   "prompt": "インク",
+   "audioText": "インク",
+   "promptTranslation": {
+    "id": "tinta",
+    "en": "ink"
+   },
+   "options": [
+    "inuku",
+    "inta",
+    "inke",
+    "inku"
+   ],
+   "answer": "inku",
+   "explanation_id": "インク dibaca \"inku\" dan artinya \"tinta\".",
+   "explanation_en": "インク is read \"inku\" and means \"ink\".",
+   "distractorNotes": {
+    "inuku": {
+     "id": "イヌク dibaca \"inuku\" (bukan kata yang dimaksud).",
+     "en": "イヌク is read \"inuku\" (not the word asked for)."
+    },
+    "inta": {
+     "id": "インタ dibaca \"inta\" (bukan kata yang dimaksud). タ (ta) = ク (ku) + coretan kecil di dalam. ケ (ke) punya garis mendatar yang menjulur ke kanan.",
+     "en": "インタ is read \"inta\" (not the word asked for). タ (ta) = ク (ku) + a small stroke inside. ケ (ke) has a horizontal line sticking out to the right."
+    },
+    "inke": {
+     "id": "インケ dibaca \"inke\" (bukan kata yang dimaksud). タ (ta) = ク (ku) + coretan kecil di dalam. ケ (ke) punya garis mendatar yang menjulur ke kanan.",
+     "en": "インケ is read \"inke\" (not the word asked for). タ (ta) = ク (ku) + a small stroke inside. ケ (ke) has a horizontal line sticking out to the right."
+    }
+   },
+   "example": {
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k06"
+  }
+ ]
+}

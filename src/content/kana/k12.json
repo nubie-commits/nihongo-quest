@@ -1,0 +1,2876 @@
+{
+ "id": "k12",
+ "level": "kana",
+ "title": {
+  "id": "Katakana khusus: ティ ファ シェ",
+  "en": "Special katakana: ティ ファ シェ"
+ },
+ "intro": {
+  "id": "Kombinasi khusus untuk bunyi asing yang tidak ada dalam bahasa Jepang asli, seperti ティ (ti) dan ファ (fa).",
+  "en": "Special combinations for foreign sounds not found in native Japanese, like ティ (ti) and ファ (fa)."
+ },
+ "drawCount": 12,
+ "questions": [
+  {
+   "id": "k12-q001",
+   "type": "kana_to_romaji",
+   "prompt": "ティ",
+   "audioText": "ティ",
+   "options": [
+    "ni",
+    "to",
+    "ti",
+    "ki"
+   ],
+   "answer": "ti",
+   "explanation_id": "ティ dibaca \"ti\".",
+   "explanation_en": "ティ is read \"ti\".",
+   "distractorNotes": {
+    "ni": {
+     "id": "\"ni\" adalah bacaan ニ.",
+     "en": "\"ni\" is the reading of ニ."
+    },
+    "to": {
+     "id": "\"to\" adalah bacaan ト.",
+     "en": "\"to\" is the reading of ト."
+    },
+    "ki": {
+     "id": "\"ki\" adalah bacaan キ.",
+     "en": "\"ki\" is the reading of キ."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ティ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q002",
+   "type": "romaji_to_kana",
+   "prompt": "ti",
+   "options": [
+    "ギ",
+    "ウィ",
+    "ピ",
+    "ティ"
+   ],
+   "answer": "ティ",
+   "explanation_id": "\"ti\" ditulis ティ dalam katakana.",
+   "explanation_en": "\"ti\" is written ティ in katakana.",
+   "distractorNotes": {
+    "ギ": {
+     "id": "ギ dibaca \"gi\".",
+     "en": "ギ is read \"gi\"."
+    },
+    "ピ": {
+     "id": "ピ dibaca \"pi\".",
+     "en": "ピ is read \"pi\"."
+    },
+    "ウィ": {
+     "id": "ウィ dibaca \"wi\".",
+     "en": "ウィ is read \"wi\"."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ティ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q003",
+   "type": "kana_typed",
+   "prompt": "ティ",
+   "audioText": "ティ",
+   "answer": [
+    "ti"
+   ],
+   "explanation_id": "ティ dibaca \"ti\".",
+   "explanation_en": "ティ is read \"ti\".",
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ティ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q004",
+   "type": "listening",
+   "prompt": "ティ",
+   "audioText": "ティ",
+   "options": [
+    "ジ",
+    "ティ",
+    "ミ",
+    "フィ"
+   ],
+   "answer": "ティ",
+   "explanation_id": "Yang diucapkan adalah ティ (ti).",
+   "explanation_en": "The sound was ティ (ti).",
+   "distractorNotes": {
+    "フィ": {
+     "id": "フィ dibaca \"fi\".",
+     "en": "フィ is read \"fi\"."
+    },
+    "ジ": {
+     "id": "ジ dibaca \"ji\".",
+     "en": "ジ is read \"ji\"."
+    },
+    "ミ": {
+     "id": "ミ dibaca \"mi\".",
+     "en": "ミ is read \"mi\"."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ティ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q005",
+   "type": "kana_to_romaji",
+   "prompt": "ディ",
+   "audioText": "ディ",
+   "options": [
+    "i",
+    "pi",
+    "di",
+    "de"
+   ],
+   "answer": "di",
+   "explanation_id": "ディ dibaca \"di\".",
+   "explanation_en": "ディ is read \"di\".",
+   "distractorNotes": {
+    "de": {
+     "id": "\"de\" adalah bacaan デ.",
+     "en": "\"de\" is the reading of デ."
+    },
+    "pi": {
+     "id": "\"pi\" adalah bacaan ピ.",
+     "en": "\"pi\" is the reading of ピ."
+    },
+    "i": {
+     "id": "\"i\" adalah bacaan イ.",
+     "en": "\"i\" is the reading of イ."
+    }
+   },
+   "example": {
+    "jp": "ディナー",
+    "romaji": "dinaa",
+    "id": "makan malam",
+    "en": "dinner"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ディ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q006",
+   "type": "romaji_to_kana",
+   "prompt": "di",
+   "options": [
+    "キ",
+    "ディ",
+    "ティ",
+    "ウィ"
+   ],
+   "answer": "ディ",
+   "explanation_id": "\"di\" ditulis ディ dalam katakana.",
+   "explanation_en": "\"di\" is written ディ in katakana.",
+   "distractorNotes": {
+    "キ": {
+     "id": "キ dibaca \"ki\".",
+     "en": "キ is read \"ki\"."
+    },
+    "ウィ": {
+     "id": "ウィ dibaca \"wi\".",
+     "en": "ウィ is read \"wi\"."
+    },
+    "ティ": {
+     "id": "ティ dibaca \"ti\".",
+     "en": "ティ is read \"ti\"."
+    }
+   },
+   "example": {
+    "jp": "ディナー",
+    "romaji": "dinaa",
+    "id": "makan malam",
+    "en": "dinner"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ディ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q007",
+   "type": "kana_typed",
+   "prompt": "ディ",
+   "audioText": "ディ",
+   "answer": [
+    "di"
+   ],
+   "explanation_id": "ディ dibaca \"di\".",
+   "explanation_en": "ディ is read \"di\".",
+   "example": {
+    "jp": "ディナー",
+    "romaji": "dinaa",
+    "id": "makan malam",
+    "en": "dinner"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ディ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q008",
+   "type": "listening",
+   "prompt": "ディ",
+   "audioText": "ディ",
+   "options": [
+    "ミ",
+    "キ",
+    "ジ",
+    "ディ"
+   ],
+   "answer": "ディ",
+   "explanation_id": "Yang diucapkan adalah ディ (di).",
+   "explanation_en": "The sound was ディ (di).",
+   "distractorNotes": {
+    "ジ": {
+     "id": "ジ dibaca \"ji\".",
+     "en": "ジ is read \"ji\"."
+    },
+    "キ": {
+     "id": "キ dibaca \"ki\".",
+     "en": "キ is read \"ki\"."
+    },
+    "ミ": {
+     "id": "ミ dibaca \"mi\".",
+     "en": "ミ is read \"mi\"."
+    }
+   },
+   "example": {
+    "jp": "ディナー",
+    "romaji": "dinaa",
+    "id": "makan malam",
+    "en": "dinner"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ディ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q009",
+   "type": "kana_to_romaji",
+   "prompt": "ファ",
+   "audioText": "ファ",
+   "options": [
+    "pa",
+    "wa",
+    "fa",
+    "ra"
+   ],
+   "answer": "fa",
+   "explanation_id": "ファ dibaca \"fa\".",
+   "explanation_en": "ファ is read \"fa\".",
+   "distractorNotes": {
+    "pa": {
+     "id": "\"pa\" adalah bacaan パ.",
+     "en": "\"pa\" is the reading of パ."
+    },
+    "wa": {
+     "id": "\"wa\" adalah bacaan ワ.",
+     "en": "\"wa\" is the reading of ワ."
+    },
+    "ra": {
+     "id": "\"ra\" adalah bacaan ラ.",
+     "en": "\"ra\" is the reading of ラ."
+    }
+   },
+   "example": {
+    "jp": "ファイル",
+    "romaji": "fairu",
+    "id": "map berkas, file",
+    "en": "file"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ファ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q010",
+   "type": "romaji_to_kana",
+   "prompt": "fa",
+   "options": [
+    "ファ",
+    "サ",
+    "ラ",
+    "フォ"
+   ],
+   "answer": "ファ",
+   "explanation_id": "\"fa\" ditulis ファ dalam katakana.",
+   "explanation_en": "\"fa\" is written ファ in katakana.",
+   "distractorNotes": {
+    "サ": {
+     "id": "サ dibaca \"sa\".",
+     "en": "サ is read \"sa\"."
+    },
+    "フォ": {
+     "id": "フォ dibaca \"fo\".",
+     "en": "フォ is read \"fo\"."
+    },
+    "ラ": {
+     "id": "ラ dibaca \"ra\".",
+     "en": "ラ is read \"ra\"."
+    }
+   },
+   "example": {
+    "jp": "ファイル",
+    "romaji": "fairu",
+    "id": "map berkas, file",
+    "en": "file"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ファ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q011",
+   "type": "kana_typed",
+   "prompt": "ファ",
+   "audioText": "ファ",
+   "answer": [
+    "fa"
+   ],
+   "explanation_id": "ファ dibaca \"fa\".",
+   "explanation_en": "ファ is read \"fa\".",
+   "example": {
+    "jp": "ファイル",
+    "romaji": "fairu",
+    "id": "map berkas, file",
+    "en": "file"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ファ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q012",
+   "type": "listening",
+   "prompt": "ファ",
+   "audioText": "ファ",
+   "options": [
+    "サ",
+    "タ",
+    "ファ",
+    "ワ"
+   ],
+   "answer": "ファ",
+   "explanation_id": "Yang diucapkan adalah ファ (fa).",
+   "explanation_en": "The sound was ファ (fa).",
+   "distractorNotes": {
+    "タ": {
+     "id": "タ dibaca \"ta\".",
+     "en": "タ is read \"ta\"."
+    },
+    "ワ": {
+     "id": "ワ dibaca \"wa\".",
+     "en": "ワ is read \"wa\"."
+    },
+    "サ": {
+     "id": "サ dibaca \"sa\".",
+     "en": "サ is read \"sa\"."
+    }
+   },
+   "example": {
+    "jp": "ファイル",
+    "romaji": "fairu",
+    "id": "map berkas, file",
+    "en": "file"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ファ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q013",
+   "type": "kana_to_romaji",
+   "prompt": "フィ",
+   "audioText": "フィ",
+   "options": [
+    "pi",
+    "fi",
+    "fo",
+    "ni"
+   ],
+   "answer": "fi",
+   "explanation_id": "フィ dibaca \"fi\".",
+   "explanation_en": "フィ is read \"fi\".",
+   "distractorNotes": {
+    "pi": {
+     "id": "\"pi\" adalah bacaan ピ.",
+     "en": "\"pi\" is the reading of ピ."
+    },
+    "fo": {
+     "id": "\"fo\" adalah bacaan フォ.",
+     "en": "\"fo\" is the reading of フォ."
+    },
+    "ni": {
+     "id": "\"ni\" adalah bacaan ニ.",
+     "en": "\"ni\" is the reading of ニ."
+    }
+   },
+   "example": {
+    "jp": "フィルム",
+    "romaji": "firumu",
+    "id": "film (rol)",
+    "en": "film (roll)"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:フィ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q014",
+   "type": "romaji_to_kana",
+   "prompt": "fi",
+   "options": [
+    "ディ",
+    "ニ",
+    "フィ",
+    "ジ"
+   ],
+   "answer": "フィ",
+   "explanation_id": "\"fi\" ditulis フィ dalam katakana.",
+   "explanation_en": "\"fi\" is written フィ in katakana.",
+   "distractorNotes": {
+    "ディ": {
+     "id": "ディ dibaca \"di\".",
+     "en": "ディ is read \"di\"."
+    },
+    "ジ": {
+     "id": "ジ dibaca \"ji\".",
+     "en": "ジ is read \"ji\"."
+    },
+    "ニ": {
+     "id": "ニ dibaca \"ni\".",
+     "en": "ニ is read \"ni\"."
+    }
+   },
+   "example": {
+    "jp": "フィルム",
+    "romaji": "firumu",
+    "id": "film (rol)",
+    "en": "film (roll)"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:フィ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q015",
+   "type": "kana_typed",
+   "prompt": "フィ",
+   "audioText": "フィ",
+   "answer": [
+    "fi"
+   ],
+   "explanation_id": "フィ dibaca \"fi\".",
+   "explanation_en": "フィ is read \"fi\".",
+   "example": {
+    "jp": "フィルム",
+    "romaji": "firumu",
+    "id": "film (rol)",
+    "en": "film (roll)"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:フィ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q016",
+   "type": "listening",
+   "prompt": "フィ",
+   "audioText": "フィ",
+   "options": [
+    "ディ",
+    "フィ",
+    "ファ",
+    "ジ"
+   ],
+   "answer": "フィ",
+   "explanation_id": "Yang diucapkan adalah フィ (fi).",
+   "explanation_en": "The sound was フィ (fi).",
+   "distractorNotes": {
+    "ディ": {
+     "id": "ディ dibaca \"di\".",
+     "en": "ディ is read \"di\"."
+    },
+    "ジ": {
+     "id": "ジ dibaca \"ji\".",
+     "en": "ジ is read \"ji\"."
+    },
+    "ファ": {
+     "id": "ファ dibaca \"fa\".",
+     "en": "ファ is read \"fa\"."
+    }
+   },
+   "example": {
+    "jp": "フィルム",
+    "romaji": "firumu",
+    "id": "film (rol)",
+    "en": "film (roll)"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:フィ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q017",
+   "type": "kana_to_romaji",
+   "prompt": "フェ",
+   "audioText": "フェ",
+   "options": [
+    "fi",
+    "fe",
+    "fo",
+    "me"
+   ],
+   "answer": "fe",
+   "explanation_id": "フェ dibaca \"fe\".",
+   "explanation_en": "フェ is read \"fe\".",
+   "distractorNotes": {
+    "fi": {
+     "id": "\"fi\" adalah bacaan フィ.",
+     "en": "\"fi\" is the reading of フィ."
+    },
+    "me": {
+     "id": "\"me\" adalah bacaan メ.",
+     "en": "\"me\" is the reading of メ."
+    },
+    "fo": {
+     "id": "\"fo\" adalah bacaan フォ.",
+     "en": "\"fo\" is the reading of フォ."
+    }
+   },
+   "example": {
+    "jp": "カフェ",
+    "romaji": "kafe",
+    "id": "kafe",
+    "en": "café"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:フェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q018",
+   "type": "romaji_to_kana",
+   "prompt": "fe",
+   "options": [
+    "フェ",
+    "ペ",
+    "ヘ",
+    "ジェ"
+   ],
+   "answer": "フェ",
+   "explanation_id": "\"fe\" ditulis フェ dalam katakana.",
+   "explanation_en": "\"fe\" is written フェ in katakana.",
+   "distractorNotes": {
+    "ジェ": {
+     "id": "ジェ dibaca \"je\".",
+     "en": "ジェ is read \"je\"."
+    },
+    "ペ": {
+     "id": "ペ dibaca \"pe\".",
+     "en": "ペ is read \"pe\"."
+    },
+    "ヘ": {
+     "id": "ヘ dibaca \"he\".",
+     "en": "ヘ is read \"he\"."
+    }
+   },
+   "example": {
+    "jp": "カフェ",
+    "romaji": "kafe",
+    "id": "kafe",
+    "en": "café"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:フェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q019",
+   "type": "kana_typed",
+   "prompt": "フェ",
+   "audioText": "フェ",
+   "answer": [
+    "fe"
+   ],
+   "explanation_id": "フェ dibaca \"fe\".",
+   "explanation_en": "フェ is read \"fe\".",
+   "example": {
+    "jp": "カフェ",
+    "romaji": "kafe",
+    "id": "kafe",
+    "en": "café"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:フェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q020",
+   "type": "listening",
+   "prompt": "フェ",
+   "audioText": "フェ",
+   "options": [
+    "フェ",
+    "ケ",
+    "ネ",
+    "デ"
+   ],
+   "answer": "フェ",
+   "explanation_id": "Yang diucapkan adalah フェ (fe).",
+   "explanation_en": "The sound was フェ (fe).",
+   "distractorNotes": {
+    "ケ": {
+     "id": "ケ dibaca \"ke\".",
+     "en": "ケ is read \"ke\"."
+    },
+    "デ": {
+     "id": "デ dibaca \"de\".",
+     "en": "デ is read \"de\"."
+    },
+    "ネ": {
+     "id": "ネ dibaca \"ne\".",
+     "en": "ネ is read \"ne\"."
+    }
+   },
+   "example": {
+    "jp": "カフェ",
+    "romaji": "kafe",
+    "id": "kafe",
+    "en": "café"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:フェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q021",
+   "type": "kana_to_romaji",
+   "prompt": "フォ",
+   "audioText": "フォ",
+   "options": [
+    "o",
+    "fo",
+    "jo",
+    "ro"
+   ],
+   "answer": "fo",
+   "explanation_id": "フォ dibaca \"fo\".",
+   "explanation_en": "フォ is read \"fo\".",
+   "distractorNotes": {
+    "ro": {
+     "id": "\"ro\" adalah bacaan ロ.",
+     "en": "\"ro\" is the reading of ロ."
+    },
+    "jo": {
+     "id": "\"jo\" adalah bacaan ジョ.",
+     "en": "\"jo\" is the reading of ジョ."
+    },
+    "o": {
+     "id": "\"o\" adalah bacaan オ.",
+     "en": "\"o\" is the reading of オ."
+    }
+   },
+   "example": {
+    "jp": "フォーク",
+    "romaji": "fooku",
+    "id": "garpu",
+    "en": "fork"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:フォ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q022",
+   "type": "romaji_to_kana",
+   "prompt": "fo",
+   "options": [
+    "フォ",
+    "ト",
+    "ヨ",
+    "ジョ"
+   ],
+   "answer": "フォ",
+   "explanation_id": "\"fo\" ditulis フォ dalam katakana.",
+   "explanation_en": "\"fo\" is written フォ in katakana.",
+   "distractorNotes": {
+    "ヨ": {
+     "id": "ヨ dibaca \"yo\".",
+     "en": "ヨ is read \"yo\"."
+    },
+    "ト": {
+     "id": "ト dibaca \"to\".",
+     "en": "ト is read \"to\"."
+    },
+    "ジョ": {
+     "id": "ジョ dibaca \"jo\".",
+     "en": "ジョ is read \"jo\"."
+    }
+   },
+   "example": {
+    "jp": "フォーク",
+    "romaji": "fooku",
+    "id": "garpu",
+    "en": "fork"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:フォ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q023",
+   "type": "kana_typed",
+   "prompt": "フォ",
+   "audioText": "フォ",
+   "answer": [
+    "fo"
+   ],
+   "explanation_id": "フォ dibaca \"fo\".",
+   "explanation_en": "フォ is read \"fo\".",
+   "example": {
+    "jp": "フォーク",
+    "romaji": "fooku",
+    "id": "garpu",
+    "en": "fork"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:フォ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q024",
+   "type": "listening",
+   "prompt": "フォ",
+   "audioText": "フォ",
+   "options": [
+    "ゴ",
+    "ノ",
+    "フォ",
+    "ホ"
+   ],
+   "answer": "フォ",
+   "explanation_id": "Yang diucapkan adalah フォ (fo).",
+   "explanation_en": "The sound was フォ (fo).",
+   "distractorNotes": {
+    "ゴ": {
+     "id": "ゴ dibaca \"go\".",
+     "en": "ゴ is read \"go\"."
+    },
+    "ノ": {
+     "id": "ノ dibaca \"no\".",
+     "en": "ノ is read \"no\"."
+    },
+    "ホ": {
+     "id": "ホ dibaca \"ho\".",
+     "en": "ホ is read \"ho\"."
+    }
+   },
+   "example": {
+    "jp": "フォーク",
+    "romaji": "fooku",
+    "id": "garpu",
+    "en": "fork"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:フォ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q025",
+   "type": "kana_to_romaji",
+   "prompt": "ウィ",
+   "audioText": "ウィ",
+   "options": [
+    "gi",
+    "ki",
+    "wi",
+    "pi"
+   ],
+   "answer": "wi",
+   "explanation_id": "ウィ dibaca \"wi\".",
+   "explanation_en": "ウィ is read \"wi\".",
+   "distractorNotes": {
+    "ki": {
+     "id": "\"ki\" adalah bacaan キ.",
+     "en": "\"ki\" is the reading of キ."
+    },
+    "pi": {
+     "id": "\"pi\" adalah bacaan ピ.",
+     "en": "\"pi\" is the reading of ピ."
+    },
+    "gi": {
+     "id": "\"gi\" adalah bacaan ギ.",
+     "en": "\"gi\" is the reading of ギ."
+    }
+   },
+   "example": {
+    "jp": "ウィーン",
+    "romaji": "wiin",
+    "id": "Wina (Austria)",
+    "en": "Vienna"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ウィ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q026",
+   "type": "romaji_to_kana",
+   "prompt": "wi",
+   "options": [
+    "イ",
+    "リ",
+    "ウィ",
+    "フィ"
+   ],
+   "answer": "ウィ",
+   "explanation_id": "\"wi\" ditulis ウィ dalam katakana.",
+   "explanation_en": "\"wi\" is written ウィ in katakana.",
+   "distractorNotes": {
+    "フィ": {
+     "id": "フィ dibaca \"fi\".",
+     "en": "フィ is read \"fi\"."
+    },
+    "リ": {
+     "id": "リ dibaca \"ri\".",
+     "en": "リ is read \"ri\"."
+    },
+    "イ": {
+     "id": "イ dibaca \"i\".",
+     "en": "イ is read \"i\"."
+    }
+   },
+   "example": {
+    "jp": "ウィーン",
+    "romaji": "wiin",
+    "id": "Wina (Austria)",
+    "en": "Vienna"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ウィ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q027",
+   "type": "kana_typed",
+   "prompt": "ウィ",
+   "audioText": "ウィ",
+   "answer": [
+    "wi"
+   ],
+   "explanation_id": "ウィ dibaca \"wi\".",
+   "explanation_en": "ウィ is read \"wi\".",
+   "example": {
+    "jp": "ウィーン",
+    "romaji": "wiin",
+    "id": "Wina (Austria)",
+    "en": "Vienna"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ウィ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q028",
+   "type": "listening",
+   "prompt": "ウィ",
+   "audioText": "ウィ",
+   "options": [
+    "ウィ",
+    "キ",
+    "ビ",
+    "ミ"
+   ],
+   "answer": "ウィ",
+   "explanation_id": "Yang diucapkan adalah ウィ (wi).",
+   "explanation_en": "The sound was ウィ (wi).",
+   "distractorNotes": {
+    "ビ": {
+     "id": "ビ dibaca \"bi\".",
+     "en": "ビ is read \"bi\"."
+    },
+    "ミ": {
+     "id": "ミ dibaca \"mi\".",
+     "en": "ミ is read \"mi\"."
+    },
+    "キ": {
+     "id": "キ dibaca \"ki\".",
+     "en": "キ is read \"ki\"."
+    }
+   },
+   "example": {
+    "jp": "ウィーン",
+    "romaji": "wiin",
+    "id": "Wina (Austria)",
+    "en": "Vienna"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ウィ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q029",
+   "type": "kana_to_romaji",
+   "prompt": "ウェ",
+   "audioText": "ウェ",
+   "options": [
+    "e",
+    "ke",
+    "wi",
+    "we"
+   ],
+   "answer": "we",
+   "explanation_id": "ウェ dibaca \"we\".",
+   "explanation_en": "ウェ is read \"we\".",
+   "distractorNotes": {
+    "ke": {
+     "id": "\"ke\" adalah bacaan ケ.",
+     "en": "\"ke\" is the reading of ケ."
+    },
+    "e": {
+     "id": "\"e\" adalah bacaan エ.",
+     "en": "\"e\" is the reading of エ."
+    },
+    "wi": {
+     "id": "\"wi\" adalah bacaan ウィ.",
+     "en": "\"wi\" is the reading of ウィ."
+    }
+   },
+   "example": {
+    "jp": "ウェブ",
+    "romaji": "webu",
+    "id": "web",
+    "en": "web"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ウェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q030",
+   "type": "romaji_to_kana",
+   "prompt": "we",
+   "options": [
+    "セ",
+    "ジェ",
+    "ウェ",
+    "ケ"
+   ],
+   "answer": "ウェ",
+   "explanation_id": "\"we\" ditulis ウェ dalam katakana.",
+   "explanation_en": "\"we\" is written ウェ in katakana.",
+   "distractorNotes": {
+    "ジェ": {
+     "id": "ジェ dibaca \"je\".",
+     "en": "ジェ is read \"je\"."
+    },
+    "ケ": {
+     "id": "ケ dibaca \"ke\".",
+     "en": "ケ is read \"ke\"."
+    },
+    "セ": {
+     "id": "セ dibaca \"se\".",
+     "en": "セ is read \"se\"."
+    }
+   },
+   "example": {
+    "jp": "ウェブ",
+    "romaji": "webu",
+    "id": "web",
+    "en": "web"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ウェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q031",
+   "type": "kana_typed",
+   "prompt": "ウェ",
+   "audioText": "ウェ",
+   "answer": [
+    "we"
+   ],
+   "explanation_id": "ウェ dibaca \"we\".",
+   "explanation_en": "ウェ is read \"we\".",
+   "example": {
+    "jp": "ウェブ",
+    "romaji": "webu",
+    "id": "web",
+    "en": "web"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ウェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q032",
+   "type": "listening",
+   "prompt": "ウェ",
+   "audioText": "ウェ",
+   "options": [
+    "ウェ",
+    "ゲ",
+    "セ",
+    "ジェ"
+   ],
+   "answer": "ウェ",
+   "explanation_id": "Yang diucapkan adalah ウェ (we).",
+   "explanation_en": "The sound was ウェ (we).",
+   "distractorNotes": {
+    "ジェ": {
+     "id": "ジェ dibaca \"je\".",
+     "en": "ジェ is read \"je\"."
+    },
+    "ゲ": {
+     "id": "ゲ dibaca \"ge\".",
+     "en": "ゲ is read \"ge\"."
+    },
+    "セ": {
+     "id": "セ dibaca \"se\".",
+     "en": "セ is read \"se\"."
+    }
+   },
+   "example": {
+    "jp": "ウェブ",
+    "romaji": "webu",
+    "id": "web",
+    "en": "web"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ウェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q033",
+   "type": "kana_to_romaji",
+   "prompt": "ウォ",
+   "audioText": "ウォ",
+   "options": [
+    "bo",
+    "ro",
+    "o",
+    "wo"
+   ],
+   "answer": "wo",
+   "explanation_id": "ウォ dibaca \"wo\".",
+   "explanation_en": "ウォ is read \"wo\".",
+   "distractorNotes": {
+    "ro": {
+     "id": "\"ro\" adalah bacaan ロ.",
+     "en": "\"ro\" is the reading of ロ."
+    },
+    "o": {
+     "id": "\"o\" adalah bacaan オ.",
+     "en": "\"o\" is the reading of オ."
+    },
+    "bo": {
+     "id": "\"bo\" adalah bacaan ボ.",
+     "en": "\"bo\" is the reading of ボ."
+    }
+   },
+   "example": {
+    "jp": "ウォーキング",
+    "romaji": "wookingu",
+    "id": "jalan kaki (olahraga)",
+    "en": "walking (exercise)"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ウォ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q034",
+   "type": "romaji_to_kana",
+   "prompt": "wo",
+   "options": [
+    "ウィ",
+    "ボ",
+    "ウォ",
+    "オ"
+   ],
+   "answer": "ウォ",
+   "explanation_id": "\"wo\" ditulis ウォ dalam katakana.",
+   "explanation_en": "\"wo\" is written ウォ in katakana.",
+   "distractorNotes": {
+    "オ": {
+     "id": "オ dibaca \"o\".",
+     "en": "オ is read \"o\"."
+    },
+    "ボ": {
+     "id": "ボ dibaca \"bo\".",
+     "en": "ボ is read \"bo\"."
+    },
+    "ウィ": {
+     "id": "ウィ dibaca \"wi\".",
+     "en": "ウィ is read \"wi\"."
+    }
+   },
+   "example": {
+    "jp": "ウォーキング",
+    "romaji": "wookingu",
+    "id": "jalan kaki (olahraga)",
+    "en": "walking (exercise)"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ウォ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q035",
+   "type": "kana_typed",
+   "prompt": "ウォ",
+   "audioText": "ウォ",
+   "answer": [
+    "wo"
+   ],
+   "explanation_id": "ウォ dibaca \"wo\".",
+   "explanation_en": "ウォ is read \"wo\".",
+   "example": {
+    "jp": "ウォーキング",
+    "romaji": "wookingu",
+    "id": "jalan kaki (olahraga)",
+    "en": "walking (exercise)"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ウォ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q036",
+   "type": "listening",
+   "prompt": "ウォ",
+   "audioText": "ウォ",
+   "options": [
+    "ウェ",
+    "ト",
+    "オ",
+    "ウォ"
+   ],
+   "answer": "ウォ",
+   "explanation_id": "Yang diucapkan adalah ウォ (wo).",
+   "explanation_en": "The sound was ウォ (wo).",
+   "distractorNotes": {
+    "オ": {
+     "id": "オ dibaca \"o\".",
+     "en": "オ is read \"o\"."
+    },
+    "ウェ": {
+     "id": "ウェ dibaca \"we\".",
+     "en": "ウェ is read \"we\"."
+    },
+    "ト": {
+     "id": "ト dibaca \"to\".",
+     "en": "ト is read \"to\"."
+    }
+   },
+   "example": {
+    "jp": "ウォーキング",
+    "romaji": "wookingu",
+    "id": "jalan kaki (olahraga)",
+    "en": "walking (exercise)"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ウォ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q037",
+   "type": "kana_to_romaji",
+   "prompt": "シェ",
+   "audioText": "シェ",
+   "options": [
+    "shi",
+    "she",
+    "he",
+    "sha"
+   ],
+   "answer": "she",
+   "explanation_id": "シェ dibaca \"she\".",
+   "explanation_en": "シェ is read \"she\".",
+   "distractorNotes": {
+    "shi": {
+     "id": "\"shi\" adalah bacaan シ.",
+     "en": "\"shi\" is the reading of シ."
+    },
+    "sha": {
+     "id": "\"sha\" adalah bacaan シャ.",
+     "en": "\"sha\" is the reading of シャ."
+    },
+    "he": {
+     "id": "\"he\" adalah bacaan ヘ.",
+     "en": "\"he\" is the reading of ヘ."
+    }
+   },
+   "example": {
+    "jp": "シェフ",
+    "romaji": "shefu",
+    "id": "koki",
+    "en": "chef"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:シェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q038",
+   "type": "romaji_to_kana",
+   "prompt": "she",
+   "options": [
+    "ヘ",
+    "チェ",
+    "シュ",
+    "シェ"
+   ],
+   "answer": "シェ",
+   "explanation_id": "\"she\" ditulis シェ dalam katakana.",
+   "explanation_en": "\"she\" is written シェ in katakana.",
+   "distractorNotes": {
+    "シュ": {
+     "id": "シュ dibaca \"shu\".",
+     "en": "シュ is read \"shu\"."
+    },
+    "ヘ": {
+     "id": "ヘ dibaca \"he\".",
+     "en": "ヘ is read \"he\"."
+    },
+    "チェ": {
+     "id": "チェ dibaca \"che\".",
+     "en": "チェ is read \"che\"."
+    }
+   },
+   "example": {
+    "jp": "シェフ",
+    "romaji": "shefu",
+    "id": "koki",
+    "en": "chef"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:シェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q039",
+   "type": "kana_typed",
+   "prompt": "シェ",
+   "audioText": "シェ",
+   "answer": [
+    "she",
+    "sye"
+   ],
+   "explanation_id": "シェ dibaca \"she\". Ejaan lain yang juga diterima: sye.",
+   "explanation_en": "シェ is read \"she\". Also accepted: sye.",
+   "example": {
+    "jp": "シェフ",
+    "romaji": "shefu",
+    "id": "koki",
+    "en": "chef"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:シェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q040",
+   "type": "listening",
+   "prompt": "シェ",
+   "audioText": "シェ",
+   "options": [
+    "ヘ",
+    "シャ",
+    "セ",
+    "シェ"
+   ],
+   "answer": "シェ",
+   "explanation_id": "Yang diucapkan adalah シェ (she).",
+   "explanation_en": "The sound was シェ (she).",
+   "distractorNotes": {
+    "シャ": {
+     "id": "シャ dibaca \"sha\".",
+     "en": "シャ is read \"sha\"."
+    },
+    "セ": {
+     "id": "セ dibaca \"se\".",
+     "en": "セ is read \"se\"."
+    },
+    "ヘ": {
+     "id": "ヘ dibaca \"he\".",
+     "en": "ヘ is read \"he\"."
+    }
+   },
+   "example": {
+    "jp": "シェフ",
+    "romaji": "shefu",
+    "id": "koki",
+    "en": "chef"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:シェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q041",
+   "type": "kana_to_romaji",
+   "prompt": "ジェ",
+   "audioText": "ジェ",
+   "options": [
+    "ja",
+    "e",
+    "je",
+    "ze"
+   ],
+   "answer": "je",
+   "explanation_id": "ジェ dibaca \"je\".",
+   "explanation_en": "ジェ is read \"je\".",
+   "distractorNotes": {
+    "e": {
+     "id": "\"e\" adalah bacaan エ.",
+     "en": "\"e\" is the reading of エ."
+    },
+    "ja": {
+     "id": "\"ja\" adalah bacaan ジャ.",
+     "en": "\"ja\" is the reading of ジャ."
+    },
+    "ze": {
+     "id": "\"ze\" adalah bacaan ゼ.",
+     "en": "\"ze\" is the reading of ゼ."
+    }
+   },
+   "example": {
+    "jp": "ジェット",
+    "romaji": "jetto",
+    "id": "jet",
+    "en": "jet"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ジェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q042",
+   "type": "romaji_to_kana",
+   "prompt": "je",
+   "options": [
+    "ネ",
+    "ジェ",
+    "ジ",
+    "デ"
+   ],
+   "answer": "ジェ",
+   "explanation_id": "\"je\" ditulis ジェ dalam katakana.",
+   "explanation_en": "\"je\" is written ジェ in katakana.",
+   "distractorNotes": {
+    "ジ": {
+     "id": "ジ dibaca \"ji\".",
+     "en": "ジ is read \"ji\"."
+    },
+    "デ": {
+     "id": "デ dibaca \"de\".",
+     "en": "デ is read \"de\"."
+    },
+    "ネ": {
+     "id": "ネ dibaca \"ne\".",
+     "en": "ネ is read \"ne\"."
+    }
+   },
+   "example": {
+    "jp": "ジェット",
+    "romaji": "jetto",
+    "id": "jet",
+    "en": "jet"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ジェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q043",
+   "type": "kana_typed",
+   "prompt": "ジェ",
+   "audioText": "ジェ",
+   "answer": [
+    "je",
+    "zye",
+    "jye"
+   ],
+   "explanation_id": "ジェ dibaca \"je\". Ejaan lain yang juga diterima: zye, jye.",
+   "explanation_en": "ジェ is read \"je\". Also accepted: zye, jye.",
+   "example": {
+    "jp": "ジェット",
+    "romaji": "jetto",
+    "id": "jet",
+    "en": "jet"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ジェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q044",
+   "type": "listening",
+   "prompt": "ジェ",
+   "audioText": "ジェ",
+   "options": [
+    "ヘ",
+    "ジョ",
+    "ネ",
+    "ジェ"
+   ],
+   "answer": "ジェ",
+   "explanation_id": "Yang diucapkan adalah ジェ (je).",
+   "explanation_en": "The sound was ジェ (je).",
+   "distractorNotes": {
+    "ネ": {
+     "id": "ネ dibaca \"ne\".",
+     "en": "ネ is read \"ne\"."
+    },
+    "ジョ": {
+     "id": "ジョ dibaca \"jo\".",
+     "en": "ジョ is read \"jo\"."
+    },
+    "ヘ": {
+     "id": "ヘ dibaca \"he\".",
+     "en": "ヘ is read \"he\"."
+    }
+   },
+   "example": {
+    "jp": "ジェット",
+    "romaji": "jetto",
+    "id": "jet",
+    "en": "jet"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:ジェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q045",
+   "type": "kana_to_romaji",
+   "prompt": "チェ",
+   "audioText": "チェ",
+   "options": [
+    "she",
+    "chu",
+    "che",
+    "he"
+   ],
+   "answer": "che",
+   "explanation_id": "チェ dibaca \"che\".",
+   "explanation_en": "チェ is read \"che\".",
+   "distractorNotes": {
+    "he": {
+     "id": "\"he\" adalah bacaan ヘ.",
+     "en": "\"he\" is the reading of ヘ."
+    },
+    "she": {
+     "id": "\"she\" adalah bacaan シェ.",
+     "en": "\"she\" is the reading of シェ."
+    },
+    "chu": {
+     "id": "\"chu\" adalah bacaan チュ.",
+     "en": "\"chu\" is the reading of チュ."
+    }
+   },
+   "example": {
+    "jp": "チェック",
+    "romaji": "chekku",
+    "id": "cek, pemeriksaan",
+    "en": "check"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:チェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q046",
+   "type": "romaji_to_kana",
+   "prompt": "che",
+   "options": [
+    "チ",
+    "チェ",
+    "チャ",
+    "チョ"
+   ],
+   "answer": "チェ",
+   "explanation_id": "\"che\" ditulis チェ dalam katakana.",
+   "explanation_en": "\"che\" is written チェ in katakana.",
+   "distractorNotes": {
+    "チャ": {
+     "id": "チャ dibaca \"cha\".",
+     "en": "チャ is read \"cha\"."
+    },
+    "チョ": {
+     "id": "チョ dibaca \"cho\".",
+     "en": "チョ is read \"cho\"."
+    },
+    "チ": {
+     "id": "チ dibaca \"chi\".",
+     "en": "チ is read \"chi\"."
+    }
+   },
+   "example": {
+    "jp": "チェック",
+    "romaji": "chekku",
+    "id": "cek, pemeriksaan",
+    "en": "check"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:チェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q047",
+   "type": "kana_typed",
+   "prompt": "チェ",
+   "audioText": "チェ",
+   "answer": [
+    "che",
+    "tye",
+    "cye"
+   ],
+   "explanation_id": "チェ dibaca \"che\". Ejaan lain yang juga diterima: tye, cye.",
+   "explanation_en": "チェ is read \"che\". Also accepted: tye, cye.",
+   "example": {
+    "jp": "チェック",
+    "romaji": "chekku",
+    "id": "cek, pemeriksaan",
+    "en": "check"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:チェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q048",
+   "type": "listening",
+   "prompt": "チェ",
+   "audioText": "チェ",
+   "options": [
+    "チェ",
+    "チャ",
+    "ヘ",
+    "シェ"
+   ],
+   "answer": "チェ",
+   "explanation_id": "Yang diucapkan adalah チェ (che).",
+   "explanation_en": "The sound was チェ (che).",
+   "distractorNotes": {
+    "チャ": {
+     "id": "チャ dibaca \"cha\".",
+     "en": "チャ is read \"cha\"."
+    },
+    "ヘ": {
+     "id": "ヘ dibaca \"he\".",
+     "en": "ヘ is read \"he\"."
+    },
+    "シェ": {
+     "id": "シェ dibaca \"she\".",
+     "en": "シェ is read \"she\"."
+    }
+   },
+   "example": {
+    "jp": "チェック",
+    "romaji": "chekku",
+    "id": "cek, pemeriksaan",
+    "en": "check"
+   },
+   "tags": [
+    "kana:katakana",
+    "row:ext",
+    "char:チェ"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q049",
+   "type": "kana_to_romaji",
+   "prompt": "パーティー",
+   "audioText": "パーティー",
+   "promptTranslation": {
+    "id": "pesta",
+    "en": "party"
+   },
+   "options": [
+    "paapii",
+    "paatii",
+    "patii",
+    "paahii"
+   ],
+   "answer": "paatii",
+   "explanation_id": "パーティー dibaca \"paatii\" dan artinya \"pesta\".",
+   "explanation_en": "パーティー is read \"paatii\" and means \"party\".",
+   "distractorNotes": {
+    "paapii": {
+     "id": "パーピー dibaca \"paapii\" (bukan kata yang dimaksud).",
+     "en": "パーピー is read \"paapii\" (not the word asked for)."
+    },
+    "patii": {
+     "id": "パティー dibaca \"patii\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "パティー is read \"patii\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "paahii": {
+     "id": "パーヒー dibaca \"paahii\" (bukan kata yang dimaksud).",
+     "en": "パーヒー is read \"paahii\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ディナー",
+    "romaji": "dinaa",
+    "id": "makan malam",
+    "en": "dinner"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q050",
+   "type": "romaji_to_kana",
+   "prompt": "paatii",
+   "promptTranslation": {
+    "id": "pesta",
+    "en": "party"
+   },
+   "options": [
+    "パティー",
+    "パーピー",
+    "パーティー",
+    "パーヒー"
+   ],
+   "answer": "パーティー",
+   "explanation_id": "\"paatii\" (pesta) ditulis パーティー.",
+   "explanation_en": "\"paatii\" (party) is written パーティー.",
+   "distractorNotes": {
+    "パーピー": {
+     "id": "パーピー dibaca \"paapii\" (bukan kata yang dimaksud).",
+     "en": "パーピー is read \"paapii\" (not the word asked for)."
+    },
+    "パティー": {
+     "id": "パティー dibaca \"patii\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "パティー is read \"patii\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "パーヒー": {
+     "id": "パーヒー dibaca \"paahii\" (bukan kata yang dimaksud).",
+     "en": "パーヒー is read \"paahii\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "ディナー",
+    "romaji": "dinaa",
+    "id": "makan malam",
+    "en": "dinner"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q051",
+   "type": "kana_to_romaji",
+   "prompt": "ディナー",
+   "audioText": "ディナー",
+   "promptTranslation": {
+    "id": "makan malam",
+    "en": "dinner"
+   },
+   "options": [
+    "inaa",
+    "ninaa",
+    "dinoo",
+    "dinaa"
+   ],
+   "answer": "dinaa",
+   "explanation_id": "ディナー dibaca \"dinaa\" dan artinya \"makan malam\".",
+   "explanation_en": "ディナー is read \"dinaa\" and means \"dinner\".",
+   "distractorNotes": {
+    "dinoo": {
+     "id": "ディノー dibaca \"dinoo\" (bukan kata yang dimaksud).",
+     "en": "ディノー is read \"dinoo\" (not the word asked for)."
+    },
+    "ninaa": {
+     "id": "ニナー dibaca \"ninaa\" (bukan kata yang dimaksud).",
+     "en": "ニナー is read \"ninaa\" (not the word asked for)."
+    },
+    "inaa": {
+     "id": "イナー dibaca \"inaa\" (bukan kata yang dimaksud).",
+     "en": "イナー is read \"inaa\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q052",
+   "type": "romaji_to_kana",
+   "prompt": "dinaa",
+   "promptTranslation": {
+    "id": "makan malam",
+    "en": "dinner"
+   },
+   "options": [
+    "ニナー",
+    "イナー",
+    "ディノー",
+    "ディナー"
+   ],
+   "answer": "ディナー",
+   "explanation_id": "\"dinaa\" (makan malam) ditulis ディナー.",
+   "explanation_en": "\"dinaa\" (dinner) is written ディナー.",
+   "distractorNotes": {
+    "ディノー": {
+     "id": "ディノー dibaca \"dinoo\" (bukan kata yang dimaksud).",
+     "en": "ディノー is read \"dinoo\" (not the word asked for)."
+    },
+    "ニナー": {
+     "id": "ニナー dibaca \"ninaa\" (bukan kata yang dimaksud).",
+     "en": "ニナー is read \"ninaa\" (not the word asked for)."
+    },
+    "イナー": {
+     "id": "イナー dibaca \"inaa\" (bukan kata yang dimaksud).",
+     "en": "イナー is read \"inaa\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q053",
+   "type": "kana_to_romaji",
+   "prompt": "ファイル",
+   "audioText": "ファイル",
+   "promptTranslation": {
+    "id": "map berkas, file",
+    "en": "file"
+   },
+   "options": [
+    "fabiru",
+    "fairyu",
+    "fauru",
+    "fairu"
+   ],
+   "answer": "fairu",
+   "explanation_id": "ファイル dibaca \"fairu\" dan artinya \"map berkas, file\".",
+   "explanation_en": "ファイル is read \"fairu\" and means \"file\".",
+   "distractorNotes": {
+    "fairyu": {
+     "id": "ファイリュ dibaca \"fairyu\" (bukan kata yang dimaksud).",
+     "en": "ファイリュ is read \"fairyu\" (not the word asked for)."
+    },
+    "fauru": {
+     "id": "ファウル dibaca \"fauru\" (bukan kata yang dimaksud).",
+     "en": "ファウル is read \"fauru\" (not the word asked for)."
+    },
+    "fabiru": {
+     "id": "ファビル dibaca \"fabiru\" (bukan kata yang dimaksud).",
+     "en": "ファビル is read \"fabiru\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q054",
+   "type": "romaji_to_kana",
+   "prompt": "fairu",
+   "promptTranslation": {
+    "id": "map berkas, file",
+    "en": "file"
+   },
+   "options": [
+    "ファイリュ",
+    "ファウル",
+    "ファビル",
+    "ファイル"
+   ],
+   "answer": "ファイル",
+   "explanation_id": "\"fairu\" (map berkas, file) ditulis ファイル.",
+   "explanation_en": "\"fairu\" (file) is written ファイル.",
+   "distractorNotes": {
+    "ファイリュ": {
+     "id": "ファイリュ dibaca \"fairyu\" (bukan kata yang dimaksud).",
+     "en": "ファイリュ is read \"fairyu\" (not the word asked for)."
+    },
+    "ファウル": {
+     "id": "ファウル dibaca \"fauru\" (bukan kata yang dimaksud).",
+     "en": "ファウル is read \"fauru\" (not the word asked for)."
+    },
+    "ファビル": {
+     "id": "ファビル dibaca \"fabiru\" (bukan kata yang dimaksud).",
+     "en": "ファビル is read \"fabiru\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q055",
+   "type": "kana_to_romaji",
+   "prompt": "フィルム",
+   "audioText": "フィルム",
+   "promptTranslation": {
+    "id": "film (rol)",
+    "en": "film (roll)"
+   },
+   "options": [
+    "firumu",
+    "fiyumu",
+    "nirumu",
+    "firimu"
+   ],
+   "answer": "firumu",
+   "explanation_id": "フィルム dibaca \"firumu\" dan artinya \"film (rol)\".",
+   "explanation_en": "フィルム is read \"firumu\" and means \"film (roll)\".",
+   "distractorNotes": {
+    "fiyumu": {
+     "id": "フィユム dibaca \"fiyumu\" (bukan kata yang dimaksud).",
+     "en": "フィユム is read \"fiyumu\" (not the word asked for)."
+    },
+    "firimu": {
+     "id": "フィリム dibaca \"firimu\" (bukan kata yang dimaksud).",
+     "en": "フィリム is read \"firimu\" (not the word asked for)."
+    },
+    "nirumu": {
+     "id": "ニルム dibaca \"nirumu\" (bukan kata yang dimaksud).",
+     "en": "ニルム is read \"nirumu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q056",
+   "type": "romaji_to_kana",
+   "prompt": "firumu",
+   "promptTranslation": {
+    "id": "film (rol)",
+    "en": "film (roll)"
+   },
+   "options": [
+    "フィユム",
+    "フィルム",
+    "ニルム",
+    "フィリム"
+   ],
+   "answer": "フィルム",
+   "explanation_id": "\"firumu\" (film (rol)) ditulis フィルム.",
+   "explanation_en": "\"firumu\" (film (roll)) is written フィルム.",
+   "distractorNotes": {
+    "フィユム": {
+     "id": "フィユム dibaca \"fiyumu\" (bukan kata yang dimaksud).",
+     "en": "フィユム is read \"fiyumu\" (not the word asked for)."
+    },
+    "フィリム": {
+     "id": "フィリム dibaca \"firimu\" (bukan kata yang dimaksud).",
+     "en": "フィリム is read \"firimu\" (not the word asked for)."
+    },
+    "ニルム": {
+     "id": "ニルム dibaca \"nirumu\" (bukan kata yang dimaksud).",
+     "en": "ニルム is read \"nirumu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q057",
+   "type": "kana_to_romaji",
+   "prompt": "カフェ",
+   "audioText": "カフェ",
+   "promptTranslation": {
+    "id": "kafe",
+    "en": "café"
+   },
+   "options": [
+    "wafe",
+    "kafe",
+    "kake",
+    "kane"
+   ],
+   "answer": "kafe",
+   "explanation_id": "カフェ dibaca \"kafe\" dan artinya \"kafe\".",
+   "explanation_en": "カフェ is read \"kafe\" and means \"café\".",
+   "distractorNotes": {
+    "wafe": {
+     "id": "ワフェ dibaca \"wafe\" (bukan kata yang dimaksud).",
+     "en": "ワフェ is read \"wafe\" (not the word asked for)."
+    },
+    "kane": {
+     "id": "カネ dibaca \"kane\" (bukan kata yang dimaksud).",
+     "en": "カネ is read \"kane\" (not the word asked for)."
+    },
+    "kake": {
+     "id": "カケ dibaca \"kake\" (bukan kata yang dimaksud).",
+     "en": "カケ is read \"kake\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q058",
+   "type": "romaji_to_kana",
+   "prompt": "kafe",
+   "promptTranslation": {
+    "id": "kafe",
+    "en": "café"
+   },
+   "options": [
+    "カケ",
+    "ワフェ",
+    "カフェ",
+    "カネ"
+   ],
+   "answer": "カフェ",
+   "explanation_id": "\"kafe\" (kafe) ditulis カフェ.",
+   "explanation_en": "\"kafe\" (café) is written カフェ.",
+   "distractorNotes": {
+    "ワフェ": {
+     "id": "ワフェ dibaca \"wafe\" (bukan kata yang dimaksud).",
+     "en": "ワフェ is read \"wafe\" (not the word asked for)."
+    },
+    "カネ": {
+     "id": "カネ dibaca \"kane\" (bukan kata yang dimaksud).",
+     "en": "カネ is read \"kane\" (not the word asked for)."
+    },
+    "カケ": {
+     "id": "カケ dibaca \"kake\" (bukan kata yang dimaksud).",
+     "en": "カケ is read \"kake\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q059",
+   "type": "kana_to_romaji",
+   "prompt": "フォーク",
+   "audioText": "フォーク",
+   "promptTranslation": {
+    "id": "garpu",
+    "en": "fork"
+   },
+   "options": [
+    "fooku",
+    "sooku",
+    "fooke",
+    "foku"
+   ],
+   "answer": "fooku",
+   "explanation_id": "フォーク dibaca \"fooku\" dan artinya \"garpu\".",
+   "explanation_en": "フォーク is read \"fooku\" and means \"fork\".",
+   "distractorNotes": {
+    "fooke": {
+     "id": "フォーケ dibaca \"fooke\" (bukan kata yang dimaksud). タ (ta) = ク (ku) + coretan kecil di dalam. ケ (ke) punya garis mendatar yang menjulur ke kanan.",
+     "en": "フォーケ is read \"fooke\" (not the word asked for). タ (ta) = ク (ku) + a small stroke inside. ケ (ke) has a horizontal line sticking out to the right."
+    },
+    "foku": {
+     "id": "フォク dibaca \"foku\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "フォク is read \"foku\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "sooku": {
+     "id": "ソーク dibaca \"sooku\" (bukan kata yang dimaksud).",
+     "en": "ソーク is read \"sooku\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q060",
+   "type": "romaji_to_kana",
+   "prompt": "fooku",
+   "promptTranslation": {
+    "id": "garpu",
+    "en": "fork"
+   },
+   "options": [
+    "フォク",
+    "フォーク",
+    "ソーク",
+    "フォーケ"
+   ],
+   "answer": "フォーク",
+   "explanation_id": "\"fooku\" (garpu) ditulis フォーク.",
+   "explanation_en": "\"fooku\" (fork) is written フォーク.",
+   "distractorNotes": {
+    "フォーケ": {
+     "id": "フォーケ dibaca \"fooke\" (bukan kata yang dimaksud). タ (ta) = ク (ku) + coretan kecil di dalam. ケ (ke) punya garis mendatar yang menjulur ke kanan.",
+     "en": "フォーケ is read \"fooke\" (not the word asked for). タ (ta) = ク (ku) + a small stroke inside. ケ (ke) has a horizontal line sticking out to the right."
+    },
+    "フォク": {
+     "id": "フォク dibaca \"foku\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "フォク is read \"foku\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ソーク": {
+     "id": "ソーク dibaca \"sooku\" (bukan kata yang dimaksud).",
+     "en": "ソーク is read \"sooku\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q061",
+   "type": "kana_to_romaji",
+   "prompt": "ウェブ",
+   "audioText": "ウェブ",
+   "promptTranslation": {
+    "id": "web",
+    "en": "web"
+   },
+   "options": [
+    "wesu",
+    "wabu",
+    "webu",
+    "zebu"
+   ],
+   "answer": "webu",
+   "explanation_id": "ウェブ dibaca \"webu\" dan artinya \"web\".",
+   "explanation_en": "ウェブ is read \"webu\" and means \"web\".",
+   "distractorNotes": {
+    "zebu": {
+     "id": "ゼブ dibaca \"zebu\" (bukan kata yang dimaksud).",
+     "en": "ゼブ is read \"zebu\" (not the word asked for)."
+    },
+    "wabu": {
+     "id": "ワブ dibaca \"wabu\" (bukan kata yang dimaksud).",
+     "en": "ワブ is read \"wabu\" (not the word asked for)."
+    },
+    "wesu": {
+     "id": "ウェス dibaca \"wesu\" (bukan kata yang dimaksud).",
+     "en": "ウェス is read \"wesu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q062",
+   "type": "romaji_to_kana",
+   "prompt": "webu",
+   "promptTranslation": {
+    "id": "web",
+    "en": "web"
+   },
+   "options": [
+    "ウェス",
+    "ウェブ",
+    "ゼブ",
+    "ワブ"
+   ],
+   "answer": "ウェブ",
+   "explanation_id": "\"webu\" (web) ditulis ウェブ.",
+   "explanation_en": "\"webu\" (web) is written ウェブ.",
+   "distractorNotes": {
+    "ゼブ": {
+     "id": "ゼブ dibaca \"zebu\" (bukan kata yang dimaksud).",
+     "en": "ゼブ is read \"zebu\" (not the word asked for)."
+    },
+    "ワブ": {
+     "id": "ワブ dibaca \"wabu\" (bukan kata yang dimaksud).",
+     "en": "ワブ is read \"wabu\" (not the word asked for)."
+    },
+    "ウェス": {
+     "id": "ウェス dibaca \"wesu\" (bukan kata yang dimaksud).",
+     "en": "ウェス is read \"wesu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q063",
+   "type": "kana_to_romaji",
+   "prompt": "シェフ",
+   "audioText": "シェフ",
+   "promptTranslation": {
+    "id": "koki",
+    "en": "chef"
+   },
+   "options": [
+    "shefu",
+    "shufu",
+    "shafu",
+    "shewa"
+   ],
+   "answer": "shefu",
+   "explanation_id": "シェフ dibaca \"shefu\" dan artinya \"koki\".",
+   "explanation_en": "シェフ is read \"shefu\" and means \"chef\".",
+   "distractorNotes": {
+    "shufu": {
+     "id": "シュフ dibaca \"shufu\" (bukan kata yang dimaksud).",
+     "en": "シュフ is read \"shufu\" (not the word asked for)."
+    },
+    "shewa": {
+     "id": "シェワ dibaca \"shewa\" (bukan kata yang dimaksud). ウ (u) punya coretan kecil di atas; ワ (wa) seperti ウ tanpa coretan itu; フ (fu) hanya satu garis melengkung tanpa sisi kiri.",
+     "en": "シェワ is read \"shewa\" (not the word asked for). ウ (u) has a small stroke on top; ワ (wa) is ウ without it; フ (fu) is a single curved stroke with no left side."
+    },
+    "shafu": {
+     "id": "シャフ dibaca \"shafu\" (bukan kata yang dimaksud).",
+     "en": "シャフ is read \"shafu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q064",
+   "type": "romaji_to_kana",
+   "prompt": "shefu",
+   "promptTranslation": {
+    "id": "koki",
+    "en": "chef"
+   },
+   "options": [
+    "シュフ",
+    "シェワ",
+    "シャフ",
+    "シェフ"
+   ],
+   "answer": "シェフ",
+   "explanation_id": "\"shefu\" (koki) ditulis シェフ.",
+   "explanation_en": "\"shefu\" (chef) is written シェフ.",
+   "distractorNotes": {
+    "シュフ": {
+     "id": "シュフ dibaca \"shufu\" (bukan kata yang dimaksud).",
+     "en": "シュフ is read \"shufu\" (not the word asked for)."
+    },
+    "シェワ": {
+     "id": "シェワ dibaca \"shewa\" (bukan kata yang dimaksud). ウ (u) punya coretan kecil di atas; ワ (wa) seperti ウ tanpa coretan itu; フ (fu) hanya satu garis melengkung tanpa sisi kiri.",
+     "en": "シェワ is read \"shewa\" (not the word asked for). ウ (u) has a small stroke on top; ワ (wa) is ウ without it; フ (fu) is a single curved stroke with no left side."
+    },
+    "シャフ": {
+     "id": "シャフ dibaca \"shafu\" (bukan kata yang dimaksud).",
+     "en": "シャフ is read \"shafu\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q065",
+   "type": "kana_to_romaji",
+   "prompt": "ジェット",
+   "audioText": "ジェット",
+   "promptTranslation": {
+    "id": "jet",
+    "en": "jet"
+   },
+   "options": [
+    "jetto",
+    "jatto",
+    "jutto",
+    "jenno"
+   ],
+   "answer": "jetto",
+   "explanation_id": "ジェット dibaca \"jetto\" dan artinya \"jet\".",
+   "explanation_en": "ジェット is read \"jetto\" and means \"jet\".",
+   "distractorNotes": {
+    "jenno": {
+     "id": "ジェッノ dibaca \"jenno\" (bukan kata yang dimaksud).",
+     "en": "ジェッノ is read \"jenno\" (not the word asked for)."
+    },
+    "jatto": {
+     "id": "ジャット dibaca \"jatto\" (bukan kata yang dimaksud).",
+     "en": "ジャット is read \"jatto\" (not the word asked for)."
+    },
+    "jutto": {
+     "id": "ジュット dibaca \"jutto\" (bukan kata yang dimaksud).",
+     "en": "ジュット is read \"jutto\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q066",
+   "type": "romaji_to_kana",
+   "prompt": "jetto",
+   "promptTranslation": {
+    "id": "jet",
+    "en": "jet"
+   },
+   "options": [
+    "ジェット",
+    "ジャット",
+    "ジェッノ",
+    "ジュット"
+   ],
+   "answer": "ジェット",
+   "explanation_id": "\"jetto\" (jet) ditulis ジェット.",
+   "explanation_en": "\"jetto\" (jet) is written ジェット.",
+   "distractorNotes": {
+    "ジェッノ": {
+     "id": "ジェッノ dibaca \"jenno\" (bukan kata yang dimaksud).",
+     "en": "ジェッノ is read \"jenno\" (not the word asked for)."
+    },
+    "ジャット": {
+     "id": "ジャット dibaca \"jatto\" (bukan kata yang dimaksud).",
+     "en": "ジャット is read \"jatto\" (not the word asked for)."
+    },
+    "ジュット": {
+     "id": "ジュット dibaca \"jutto\" (bukan kata yang dimaksud).",
+     "en": "ジュット is read \"jutto\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q067",
+   "type": "kana_to_romaji",
+   "prompt": "チェック",
+   "audioText": "チェック",
+   "promptTranslation": {
+    "id": "cek, pemeriksaan",
+    "en": "check"
+   },
+   "options": [
+    "chekke",
+    "chekku",
+    "chetta",
+    "cheku"
+   ],
+   "answer": "chekku",
+   "explanation_id": "チェック dibaca \"chekku\" dan artinya \"cek, pemeriksaan\".",
+   "explanation_en": "チェック is read \"chekku\" and means \"check\".",
+   "distractorNotes": {
+    "cheku": {
+     "id": "チェク dibaca \"cheku\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "チェク is read \"cheku\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "chekke": {
+     "id": "チェッケ dibaca \"chekke\" (bukan kata yang dimaksud). タ (ta) = ク (ku) + coretan kecil di dalam. ケ (ke) punya garis mendatar yang menjulur ke kanan.",
+     "en": "チェッケ is read \"chekke\" (not the word asked for). タ (ta) = ク (ku) + a small stroke inside. ケ (ke) has a horizontal line sticking out to the right."
+    },
+    "chetta": {
+     "id": "チェッタ dibaca \"chetta\" (bukan kata yang dimaksud). タ (ta) = ク (ku) + coretan kecil di dalam. ケ (ke) punya garis mendatar yang menjulur ke kanan.",
+     "en": "チェッタ is read \"chetta\" (not the word asked for). タ (ta) = ク (ku) + a small stroke inside. ケ (ke) has a horizontal line sticking out to the right."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q068",
+   "type": "romaji_to_kana",
+   "prompt": "chekku",
+   "promptTranslation": {
+    "id": "cek, pemeriksaan",
+    "en": "check"
+   },
+   "options": [
+    "チェック",
+    "チェク",
+    "チェッケ",
+    "チェッタ"
+   ],
+   "answer": "チェック",
+   "explanation_id": "\"chekku\" (cek, pemeriksaan) ditulis チェック.",
+   "explanation_en": "\"chekku\" (check) is written チェック.",
+   "distractorNotes": {
+    "チェク": {
+     "id": "チェク dibaca \"cheku\" (bukan kata yang dimaksud). Perhatikan ッ kecil: konsonan sesudahnya digandakan, ada jeda sejenak.",
+     "en": "チェク is read \"cheku\" (not the word asked for). Watch the small ッ: it doubles the next consonant with a short pause."
+    },
+    "チェッケ": {
+     "id": "チェッケ dibaca \"chekke\" (bukan kata yang dimaksud). タ (ta) = ク (ku) + coretan kecil di dalam. ケ (ke) punya garis mendatar yang menjulur ke kanan.",
+     "en": "チェッケ is read \"chekke\" (not the word asked for). タ (ta) = ク (ku) + a small stroke inside. ケ (ke) has a horizontal line sticking out to the right."
+    },
+    "チェッタ": {
+     "id": "チェッタ dibaca \"chetta\" (bukan kata yang dimaksud). タ (ta) = ク (ku) + coretan kecil di dalam. ケ (ke) punya garis mendatar yang menjulur ke kanan.",
+     "en": "チェッタ is read \"chetta\" (not the word asked for). タ (ta) = ク (ku) + a small stroke inside. ケ (ke) has a horizontal line sticking out to the right."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q069",
+   "type": "kana_to_romaji",
+   "prompt": "ソファ",
+   "audioText": "ソファ",
+   "promptTranslation": {
+    "id": "sofa",
+    "en": "sofa"
+   },
+   "options": [
+    "bofa",
+    "soda",
+    "sofa",
+    "sona"
+   ],
+   "answer": "sofa",
+   "explanation_id": "ソファ dibaca \"sofa\" dan artinya \"sofa\".",
+   "explanation_en": "ソファ is read \"sofa\" and means \"sofa\".",
+   "distractorNotes": {
+    "soda": {
+     "id": "ソダ dibaca \"soda\" (bukan kata yang dimaksud).",
+     "en": "ソダ is read \"soda\" (not the word asked for)."
+    },
+    "bofa": {
+     "id": "ボファ dibaca \"bofa\" (bukan kata yang dimaksud).",
+     "en": "ボファ is read \"bofa\" (not the word asked for)."
+    },
+    "sona": {
+     "id": "ソナ dibaca \"sona\" (bukan kata yang dimaksud).",
+     "en": "ソナ is read \"sona\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q070",
+   "type": "romaji_to_kana",
+   "prompt": "sofa",
+   "promptTranslation": {
+    "id": "sofa",
+    "en": "sofa"
+   },
+   "options": [
+    "ボファ",
+    "ソダ",
+    "ソファ",
+    "ソナ"
+   ],
+   "answer": "ソファ",
+   "explanation_id": "\"sofa\" (sofa) ditulis ソファ.",
+   "explanation_en": "\"sofa\" (sofa) is written ソファ.",
+   "distractorNotes": {
+    "ソダ": {
+     "id": "ソダ dibaca \"soda\" (bukan kata yang dimaksud).",
+     "en": "ソダ is read \"soda\" (not the word asked for)."
+    },
+    "ボファ": {
+     "id": "ボファ dibaca \"bofa\" (bukan kata yang dimaksud).",
+     "en": "ボファ is read \"bofa\" (not the word asked for)."
+    },
+    "ソナ": {
+     "id": "ソナ dibaca \"sona\" (bukan kata yang dimaksud).",
+     "en": "ソナ is read \"sona\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q071",
+   "type": "kana_to_romaji",
+   "prompt": "ウィーン",
+   "audioText": "ウィーン",
+   "promptTranslation": {
+    "id": "Wina (Austria)",
+    "en": "Vienna"
+   },
+   "options": [
+    "hiin",
+    "win",
+    "wiin",
+    "wiii"
+   ],
+   "answer": "wiin",
+   "explanation_id": "ウィーン dibaca \"wiin\" dan artinya \"Wina (Austria)\".",
+   "explanation_en": "ウィーン is read \"wiin\" and means \"Vienna\".",
+   "distractorNotes": {
+    "win": {
+     "id": "ウィン dibaca \"win\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ウィン is read \"win\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "wiii": {
+     "id": "ウィーイ dibaca \"wiii\" (bukan kata yang dimaksud).",
+     "en": "ウィーイ is read \"wiii\" (not the word asked for)."
+    },
+    "hiin": {
+     "id": "ヒーン dibaca \"hiin\" (bukan kata yang dimaksud).",
+     "en": "ヒーン is read \"hiin\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  },
+  {
+   "id": "k12-q072",
+   "type": "romaji_to_kana",
+   "prompt": "wiin",
+   "promptTranslation": {
+    "id": "Wina (Austria)",
+    "en": "Vienna"
+   },
+   "options": [
+    "ウィーン",
+    "ウィーイ",
+    "ウィン",
+    "ヒーン"
+   ],
+   "answer": "ウィーン",
+   "explanation_id": "\"wiin\" (Wina (Austria)) ditulis ウィーン.",
+   "explanation_en": "\"wiin\" (Vienna) is written ウィーン.",
+   "distractorNotes": {
+    "ウィン": {
+     "id": "ウィン dibaca \"win\" (bukan kata yang dimaksud). Tanda ー memanjangkan vokal sebelumnya menjadi dua ketukan.",
+     "en": "ウィン is read \"win\" (not the word asked for). The ー mark lengthens the vowel before it to two beats."
+    },
+    "ウィーイ": {
+     "id": "ウィーイ dibaca \"wiii\" (bukan kata yang dimaksud).",
+     "en": "ウィーイ is read \"wiii\" (not the word asked for)."
+    },
+    "ヒーン": {
+     "id": "ヒーン dibaca \"hiin\" (bukan kata yang dimaksud).",
+     "en": "ヒーン is read \"hiin\" (not the word asked for)."
+    }
+   },
+   "example": {
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
+   },
+   "tags": [
+    "kana:katakana",
+    "word"
+   ],
+   "level": "kana",
+   "stage": "k12"
+  }
+ ]
+}

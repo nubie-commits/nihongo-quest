@@ -1,0 +1,35 @@
+import { HashRouter, Route, Routes } from 'react-router-dom'
+import { UpdateToast } from './components/UpdateToast'
+import { ProgressProvider } from './hooks/useProgress'
+import { SettingsProvider } from './hooks/useSettings'
+import { useT } from './i18n/useT'
+import { Home } from './screens/Home'
+import { PlayRoute } from './screens/Play'
+
+function SkipLink() {
+  const { t } = useT()
+  return (
+    <a href="#main" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus() }}
+      className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-xl focus:bg-ink focus:px-4 focus:py-3 focus:text-bg">
+      {t('skipToContent')}
+    </a>
+  )
+}
+
+export function App() {
+  return (
+    <SettingsProvider>
+      <ProgressProvider>
+        <HashRouter>
+          <SkipLink />
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/play/:id" element={<PlayRoute />} />
+            <Route path="*" element={<Home />} />
+          </Routes>
+          <UpdateToast />
+        </HashRouter>
+      </ProgressProvider>
+    </SettingsProvider>
+  )
+}
