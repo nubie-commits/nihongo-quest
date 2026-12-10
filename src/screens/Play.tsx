@@ -3,74 +3,121 @@ import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
 import { answerFeedback, fanfare } from '../audio/feedback'
 import { hasJapaneseVoice, stopSpeaking } from '../audio/tts'
 import { curriculum, isBossId, loadBoss, loadStage, nextOnMap } from '../content/loader'
-import { answersOf, type Bilingual, type BossFile, type LevelId, type QuestionType, type StageFile } from '../content/schema'
-import { drawBoss, drawQuestions, type BossQuestion } from '../engine/draw'
+import { answersOf, displayOption, type Bilingual, type BossFile, type LevelId, type Question, type QuestionType } from '../content/schema'
+import { db, localDay } from '../db/db'
+import { DAILY_BONUS_XP, DAILY_COUNT, drawDaily } from '../engine/daily'
+import { drawBoss, drawQuestions, withShuffledOptions, type BossQuestion } from '../engine/draw'
 import { correctCount, createSession, isCorrect, sessionReducer, type SessionState } from '../engine/quizSession'
 import { LIVES_PER_ATTEMPT, rankFor, scorePercent, STAGE_PASS_PERCENT, starsFor, FIRST_CLEAR_BONUS } from '../engine/scoring'
-import { useProgress, type AttemptOutcome } from '../hooks/useProgress'
+import { REVIEW_SESSION_SIZE } from '../engine/srs'
+import { shuffle } from '../engine/random'
+import { useProgress, type AttemptOutcome, type PlayMode } from '../hooks/useProgress'
 import { useSettings } from '../hooks/useSettings'
 import { useT } from '../i18n/useT'
 import { ExplanationPanel } from '../components/ExplanationPanel'
-import { Crown, Heart, X } from '../components/Icons'
+import { Calendar, Crown, Heart, Repeat, X } from '../components/Icons'
 import { JpText } from '../components/JpText'
 import { QuestionRenderer } from '../components/questions/QuestionRenderer'
 import { hasJapanese } from '../components/questions/types'
 import { Stars } from '../components/Stars'
 
-interface Loaded {
-  id: string
-  level: LevelId
+/** Everything a play session needs, whatever its mode. */
+interface Source {
+  mode: PlayMode
+  /** Stage or boss id; null for review and daily. */
+  id: string | null
+  level?: LevelId
   title: Bilingual
   intro?: Bilingual
   boss: BossFile | null
-  stage: StageFile | null
-  levelStages: StageFile[]
-  passPercent: number
+  /** null = no pass mark (review, daily). */
+  passPercent: number | null
+  lives: number | null
   count: number
+  draw: (excludeTypes: Set<QuestionType>, recent: Set<string>) => Question[]
 }
 
-/** Remounts per stage so moving on to the next stage starts clean. Locked stages go back to the map. */
+/** /play/:id — remounts per stage so moving on starts clean. Locked stages go back to the map. */
 export function PlayRoute() {
   const { id = '' } = useParams()
   const { ready, isUnlocked } = useProgress()
   if (!ready) return null
   if (!isUnlocked(id)) return <Navigate to="/" replace />
-  return <Play key={id} id={id} />
+  return <Play key={id} mode={isBossId(id) ? 'boss' : 'stage'} id={id} />
 }
 
-function Play({ id }: { id: string }) {
+export function ReviewRoute() {
+  const { ready } = useProgress()
+  return ready ? <Play mode="review" id={null} /> : null
+}
+
+export function DailyRoute() {
+  const { ready } = useProgress()
+  return ready ? <Play mode="daily" id={null} /> : null
+}
+
+async function loadSource(mode: PlayMode, id: string | null, unlocked: string[]): Promise<Source> {
+  if (mode === 'boss' && id) {
+    const boss = await loadBoss(id)
+    const level = curriculum.levels.find((l) => l.id === boss.level)!
+    const levelStages = await Promise.all(level.stages.map((s) => loadStage(s.id)))
+    return {
+      mode, id, level: boss.level, title: boss.title, intro: boss.intro, boss, passPercent: boss.passPercent, lives: null,
+      count: boss.sections.reduce((n, s) => n + s.count, 0),
+      draw: (excludeTypes, recent) => drawBoss(boss, levelStages, { excludeTypes, recent }),
+    }
+  }
+  if (mode === 'stage' && id) {
+    const stage = await loadStage(id)
+    return {
+      mode, id, level: stage.level, title: stage.title, intro: stage.intro, boss: null, passPercent: STAGE_PASS_PERCENT, lives: LIVES_PER_ATTEMPT,
+      count: stage.drawCount,
+      draw: (excludeTypes, recent) => drawQuestions(stage.questions, stage.drawCount, { excludeTypes, recent }),
+    }
+  }
+  if (mode === 'review') {
+    // Oldest-due first; questions whose stage file no longer has them are skipped.
+    const due = await db.srs.where('due').belowOrEqual(localDay()).sortBy('due')
+    const stageIds = [...new Set(due.map((d) => d.stageId))]
+    const files = new Map((await Promise.all(stageIds.map((s) => loadStage(s).catch(() => null)))).filter(Boolean).map((f) => [f!.id, f!]))
+    const pool = due.map((d) => files.get(d.stageId)?.questions.find((q) => q.id === d.questionId)).filter((q): q is Question => !!q)
+    return {
+      mode, id: null, title: { id: 'Ulangan kesalahan', en: 'Mistake review' }, boss: null, passPercent: null, lives: null,
+      count: Math.min(pool.length, REVIEW_SESSION_SIZE),
+      draw: (excludeTypes) => shuffle(pool.filter((q) => !excludeTypes.has(q.type)).slice(0, REVIEW_SESSION_SIZE)).map((q) => withShuffledOptions(q)),
+    }
+  }
+  const files = await Promise.all(unlocked.map((s) => loadStage(s)))
+  return {
+    mode: 'daily', id: null, title: { id: 'Tantangan Harian', en: 'Daily Challenge' }, boss: null, passPercent: null, lives: null,
+    count: DAILY_COUNT,
+    draw: (excludeTypes) => drawDaily(files.map((f) => f.questions), localDay(), excludeTypes),
+  }
+}
+
+function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
   const { t, pick } = useT()
   const navigate = useNavigate()
   const { settings } = useSettings()
   const progress = useProgress()
-  const [loaded, setLoaded] = useState<Loaded | null>(null)
+  const [source, setSource] = useState<Source | null>(null)
   const [error, setError] = useState(false)
   const [noVoice, setNoVoice] = useState(false)
   const [session, dispatch] = useReducer(sessionReducer, null, () => createSession([], LIVES_PER_ATTEMPT))
   const [started, setStarted] = useState(false)
   const [outcome, setOutcome] = useState<AttemptOutcome | null>(null)
   const recorded = useRef(false)
+  // Bumped to rebuild the source (e.g. "review again" after a review session).
+  const [reloadKey, setReloadKey] = useState(0)
 
-  // Load content (a boss also needs every stage of its level) and check for a Japanese voice.
   useEffect(() => {
     let alive = true
     ;(async () => {
       try {
-        const voice = await hasJapaneseVoice()
-        let next: Loaded
-        if (isBossId(id)) {
-          const boss = await loadBoss(id)
-          const level = curriculum.levels.find((l) => l.id === boss.level)!
-          const levelStages = await Promise.all(level.stages.map((s) => loadStage(s.id)))
-          const count = boss.sections.reduce((n, s) => n + s.count, 0)
-          next = { id, level: boss.level, title: boss.title, intro: boss.intro, boss, stage: null, levelStages, passPercent: boss.passPercent, count }
-        } else {
-          const stage = await loadStage(id)
-          next = { id, level: stage.level, title: stage.title, intro: stage.intro, boss: null, stage, levelStages: [], passPercent: STAGE_PASS_PERCENT, count: stage.drawCount }
-        }
+        const [voice, src] = await Promise.all([hasJapaneseVoice(), loadSource(mode, id, progress.unlockedStageIds())])
         if (alive) {
           setNoVoice(!voice)
-          setLoaded(next)
+          setSource(src)
         }
       } catch (e) {
         console.error(e)
@@ -81,35 +128,35 @@ function Play({ id }: { id: string }) {
       alive = false
       stopSpeaking()
     }
-  }, [id])
+    // Load once per mount (or reload); progress changes during play must not reload the source.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [mode, id, reloadKey])
 
   const start = useCallback(() => {
-    if (!loaded) return
+    if (!source) return
     const excludeTypes = new Set<QuestionType>(noVoice ? ['listening'] : [])
-    const recent = new Set(progress.stages[loaded.id]?.lastQuestionIds ?? [])
-    const questions = loaded.boss
-      ? drawBoss(loaded.boss, loaded.levelStages, { excludeTypes, recent })
-      : drawQuestions(loaded.stage!.questions, loaded.count, { excludeTypes, recent })
+    const recent = new Set(source.id ? (progress.stages[source.id]?.lastQuestionIds ?? []) : [])
+    const questions = source.draw(excludeTypes, recent)
     recorded.current = false
     setOutcome(null)
-    dispatch({ type: 'reset', state: createSession(questions, loaded.boss ? null : LIVES_PER_ATTEMPT) })
+    dispatch({ type: 'reset', state: createSession(questions, source.lives) })
     setStarted(true)
-  }, [loaded, noVoice, progress.stages])
+  }, [source, noVoice, progress.stages])
 
   // Save the attempt once when it ends.
   useEffect(() => {
-    if (session.phase !== 'finished' || !loaded || recorded.current) return
+    if (session.phase !== 'finished' || !source || recorded.current) return
     recorded.current = true
     const percent = scorePercent(correctCount(session), session.questions.length)
-    const passed = session.endReason === 'completed' && percent >= loaded.passPercent
-    const stars = passed ? starsFor(percent, loaded.passPercent) : 0
+    const passed = source.passPercent === null || (session.endReason === 'completed' && percent >= source.passPercent)
+    const stars = source.passPercent !== null && passed ? starsFor(percent, source.passPercent) : 0
     progress
-      .recordAttempt({ stageId: loaded.id, level: loaded.level, percent, stars, passed, xp: session.xp, bestCombo: session.bestCombo, answers: session.answers })
+      .recordAttempt({ mode: source.mode, stageId: source.id ?? undefined, level: source.level, percent, stars, passed, xp: session.xp, bestCombo: session.bestCombo, answers: session.answers })
       .then((o) => {
         setOutcome(o)
         if (passed) fanfare(settings)
       })
-  }, [session, loaded, progress, settings])
+  }, [session, source, progress, settings])
 
   const onAnswer = (chosen: string) => {
     const q = session.questions[session.index]
@@ -122,40 +169,54 @@ function Play({ id }: { id: string }) {
   }
 
   if (error) return <Centered><p>{t('loadError')}</p><Link className="mt-4 underline" to="/">{t('home')}</Link></Centered>
-  if (!loaded) return <Centered><p className="text-muted">{t('loading')}</p></Centered>
+  if (!source) return <Centered><p className="text-muted">{t('loading')}</p></Centered>
 
   if (!started) {
-    const best = progress.stages[loaded.id]
+    const best = source.id ? progress.stages[source.id] : undefined
+    const empty = source.count === 0
+    const rules =
+      source.mode === 'boss' ? t('rulesBoss', { n: source.count, p: source.passPercent ?? 0 })
+      : source.mode === 'stage' ? t('rulesStage', { n: source.count, p: source.passPercent ?? 0 })
+      : source.mode === 'daily' ? t('rulesDaily', { n: source.count, b: DAILY_BONUS_XP })
+      : t('rulesReview', { n: source.count })
+    const intro = source.mode === 'review' ? t('reviewIntro') : source.mode === 'daily' ? t('dailyIntro') : source.intro ? pick(source.intro) : null
+    const today = progress.daily?.day === localDay() ? progress.daily : null
     return (
       <div className="mx-auto flex min-h-dvh max-w-xl flex-col px-5 pt-[max(1rem,env(safe-area-inset-top))] pb-[max(1.25rem,env(safe-area-inset-bottom))]">
         <TopClose onClick={() => navigate('/')} label={t('back')} />
         <main id="main" className="flex flex-1 flex-col items-center justify-center text-center">
-          {loaded.boss && <Crown width={56} height={56} className="mb-3 text-gold" />}
-          <h1 className="text-3xl font-extrabold"><JpText text={pick(loaded.title)} /></h1>
-          {loaded.intro && <p className="mt-4 max-w-md text-lg leading-relaxed">{pick(loaded.intro)}</p>}
-          <p className="mt-6 rounded-full bg-surface-2 px-4 py-2 text-sm font-bold text-muted">
-            {loaded.boss ? t('rulesBoss', { n: loaded.count, p: loaded.passPercent }) : t('rulesStage', { n: loaded.count, p: loaded.passPercent })}
-          </p>
+          {source.mode === 'boss' && <Crown width={56} height={56} className="mb-3 text-gold" />}
+          {source.mode === 'review' && <Repeat width={48} height={48} className="mb-3 text-brand-strong" />}
+          {source.mode === 'daily' && <Calendar width={48} height={48} className="mb-3 text-brand-strong" />}
+          <h1 className="text-3xl font-extrabold"><JpText text={pick(source.title)} /></h1>
+          {intro && <p className="mt-4 max-w-md text-lg leading-relaxed">{empty && source.mode === 'review' ? t('reviewEmpty') : intro}</p>}
+          {!empty && <p className="mt-6 rounded-full bg-surface-2 px-4 py-2 text-sm font-bold text-muted">{rules}</p>}
           {best && (
             <div className="mt-4 flex items-center gap-2 text-sm text-muted">
               <Stars n={best.stars} /> {t('bestScore', { n: best.bestScore })}
             </div>
           )}
-          {noVoice && <p role="status" className="mt-6 max-w-md rounded-2xl bg-surface-2 p-3 text-sm text-muted">{t('noVoice')}</p>}
+          {source.mode === 'daily' && today && <p className="mt-4 text-sm font-bold text-ok">{t('dailyDoneToday')} · {t('dailyBest', { n: today.percent })}</p>}
+          {noVoice && !empty && <p role="status" className="mt-6 max-w-md rounded-2xl bg-surface-2 p-3 text-sm text-muted">{t('noVoice')}</p>}
         </main>
-        <PrimaryButton onClick={start}>{t('start')}</PrimaryButton>
+        {empty ? <PrimaryButton onClick={() => navigate('/')}>{t('home')}</PrimaryButton> : <PrimaryButton onClick={start}>{t('start')}</PrimaryButton>}
       </div>
     )
   }
 
   if (session.phase === 'finished') {
-    return <Result loaded={loaded} session={session} outcome={outcome} onRetry={start} />
+    const reload = () => {
+      setStarted(false)
+      setSource(null)
+      setReloadKey((k) => k + 1)
+    }
+    return <Result source={source} session={session} outcome={outcome} onRetry={start} onReload={reload} />
   }
 
   const q = session.questions[session.index]
   const answered = session.phase === 'feedback' ? session.answers[session.answers.length - 1] : null
   const section = (q as BossQuestion).section
-  const sectionTitle = loaded.boss?.sections.find((s) => s.key === section)?.title
+  const sectionTitle = source.boss?.sections.find((s) => s.key === section)?.title
 
   return (
     <div className="mx-auto flex min-h-dvh max-w-xl flex-col px-5 pt-[max(0.75rem,env(safe-area-inset-top))] pb-[max(1rem,env(safe-area-inset-bottom))]">
@@ -175,8 +236,8 @@ function Play({ id }: { id: string }) {
           <span key={session.combo} className="animate-pop rounded-full bg-gold/15 px-2.5 py-0.5 font-extrabold text-gold">{t('combo', { n: session.combo })}</span>
         )}
       </div>
-      <main id="main" className="flex flex-1 flex-col pt-2">
-        <QuestionRenderer question={q} answered={answered} onAnswer={onAnswer} />
+      <main id="main" className={`flex flex-1 flex-col pt-2 ${answered ? 'pb-[45dvh]' : ''}`}>
+        <QuestionRenderer key={q.id} question={q} answered={answered} onAnswer={onAnswer} />
       </main>
       {answered && (
         <ExplanationPanel record={answered} onNext={() => dispatch({ type: 'next' })}
@@ -186,53 +247,60 @@ function Play({ id }: { id: string }) {
   )
 }
 
-function Result({ loaded, session, outcome, onRetry }: { loaded: Loaded; session: SessionState; outcome: AttemptOutcome | null; onRetry: () => void }) {
+function Result({ source, session, outcome, onRetry, onReload }: { source: Source; session: SessionState; outcome: AttemptOutcome | null; onRetry: () => void; onReload: () => void }) {
   const { t, pick, lang } = useT()
   const navigate = useNavigate()
-  const { isUnlocked } = useProgress()
+  const { isUnlocked, dueCount } = useProgress()
   const percent = scorePercent(correctCount(session), session.questions.length)
-  const passed = session.endReason === 'completed' && percent >= loaded.passPercent
-  const stars = passed ? starsFor(percent, loaded.passPercent) : 0
-  const next = nextOnMap(loaded.id)
-  const canContinue = passed && next && isUnlocked(next)
+  const graded = source.passPercent !== null
+  const passed = !graded || (session.endReason === 'completed' && percent >= source.passPercent!)
+  const stars = graded && passed ? starsFor(percent, source.passPercent!) : 0
+  const next = source.id ? nextOnMap(source.id) : null
+  const canContinue = graded && passed && next && isUnlocked(next)
   const rankBefore = outcome && rankFor(outcome.profileBefore.xp).rank
   const rankAfter = outcome && rankFor(outcome.profileAfter.xp).rank
   const mistakes = session.answers.filter((a) => !a.correct)
 
-  const title = loaded.boss
-    ? passed ? t('resultBossPassed') : t('resultBossFailed')
+  const title =
+    source.mode === 'review' ? t('resultReviewDone')
+    : source.mode === 'daily' ? t('resultDailyDone')
+    : source.mode === 'boss' ? (passed ? t('resultBossPassed') : t('resultBossFailed'))
     : passed ? t('resultPassed') : session.endReason === 'out_of_lives' ? t('resultOutOfLives') : t('resultFailed')
+
+  const label = (q: Question, text: string) => {
+    const l = displayOption(q, text, lang)
+    return hasJapanese(l) ? <JpText text={l} /> : l
+  }
 
   return (
     <div className="mx-auto flex min-h-dvh max-w-xl flex-col px-5 pt-[max(1.5rem,env(safe-area-inset-top))] pb-[max(1.25rem,env(safe-area-inset-bottom))]">
       <main id="main" className="flex flex-1 flex-col items-center text-center">
-        <p className="text-sm font-bold text-muted"><JpText text={pick(loaded.title)} /></p>
+        <p className="text-sm font-bold text-muted"><JpText text={pick(source.title)} /></p>
         <h1 className={`mt-2 text-3xl font-extrabold ${passed ? 'text-ok' : 'text-bad'}`}>{title}</h1>
-        <div className="mt-5"><Stars n={stars} size={44} animate /></div>
+        {graded && <div className="mt-5"><Stars n={stars} size={44} animate /></div>}
         <dl className="mt-6 grid w-full grid-cols-3 gap-2">
           <Stat label={t('score')} value={`${percent}%`} />
           <Stat label="XP" value={outcome ? `+${outcome.xpGained}` : '…'} />
           <Stat label={t('bestComboLabel')} value={`×${session.bestCombo}`} />
         </dl>
         {outcome?.firstClear && <p className="mt-3 text-sm font-bold text-brand-strong">{t('firstClear', { n: FIRST_CLEAR_BONUS })}</p>}
+        {outcome?.dailyBonus && <p className="mt-3 text-sm font-bold text-brand-strong">{t('dailyBonus', { n: DAILY_BONUS_XP })}</p>}
         {rankBefore && rankAfter && rankBefore.jp !== rankAfter.jp && (
           <p className="mt-3 animate-pop rounded-2xl bg-gold/15 px-4 py-2 font-extrabold text-gold">
             {t('rankUp', { rank: `${rankAfter.jp} (${lang === 'en' ? rankAfter.en : rankAfter.id})` })}
           </p>
         )}
-        {!passed && <p className="mt-4 max-w-sm text-muted">{t('needPercent', { p: loaded.passPercent })}</p>}
+        {graded && !passed && <p className="mt-4 max-w-sm text-muted">{t('needPercent', { p: source.passPercent! })}</p>}
 
         {mistakes.length > 0 && (
           <details className="mt-6 w-full rounded-2xl border border-line bg-surface p-3 text-left">
             <summary className="min-h-11 cursor-pointer content-center font-bold">{t('mistakes')} ({mistakes.length})</summary>
             <ul className="mt-2 divide-y divide-line">
               {mistakes.map((m, i) => (
-                <li key={i} className="flex items-center justify-between gap-3 py-2">
-                  <span className="text-xl font-bold">{hasJapanese(m.question.prompt) ? <JpText text={m.question.prompt} /> : m.question.prompt}</span>
-                  <span className="text-right text-sm">
-                    <span className="block font-bold text-ok">{answersOf(m.question)[0]}</span>
-                    <span className="block text-bad line-through">{m.chosen}</span>
-                  </span>
+                <li key={i} className="py-2">
+                  <p className="font-bold">{hasJapanese(m.question.prompt) ? <JpText text={m.question.prompt} underline={m.question.target} /> : m.question.prompt}</p>
+                  <p className="text-sm"><span className="font-bold text-ok">✓ {label(m.question, answersOf(m.question)[0])}</span></p>
+                  <p className="text-sm text-bad"><span className="line-through">✗ {label(m.question, m.chosen)}</span></p>
                 </li>
               ))}
             </ul>
@@ -242,13 +310,19 @@ function Result({ loaded, session, outcome, onRetry }: { loaded: Loaded; session
       <div className="mt-6 flex flex-col gap-3">
         {canContinue ? (
           <PrimaryButton onClick={() => navigate(`/play/${next}`)}>{t('continue')}</PrimaryButton>
+        ) : source.mode === 'review' ? (
+          dueCount > 0 ? <PrimaryButton onClick={onReload}>{t('review')} ({t('dueCount', { n: dueCount })})</PrimaryButton> : <PrimaryButton onClick={() => navigate('/')}>{t('home')}</PrimaryButton>
+        ) : source.mode === 'daily' ? (
+          <PrimaryButton onClick={() => navigate('/')}>{t('home')}</PrimaryButton>
         ) : (
           <PrimaryButton onClick={onRetry}>{t('retry')}</PrimaryButton>
         )}
-        <div className="grid grid-cols-2 gap-3">
-          {canContinue && <SecondaryButton onClick={onRetry}>{t('retry')}</SecondaryButton>}
-          <SecondaryButton onClick={() => navigate('/')} className={canContinue ? '' : 'col-span-2'}>{t('home')}</SecondaryButton>
-        </div>
+        {(source.mode === 'stage' || source.mode === 'boss' || (source.mode === 'review' && dueCount > 0)) && (
+          <div className="grid grid-cols-2 gap-3">
+            {canContinue && <SecondaryButton onClick={onRetry}>{t('retry')}</SecondaryButton>}
+            <SecondaryButton onClick={() => navigate('/')} className={canContinue ? '' : 'col-span-2'}>{t('home')}</SecondaryButton>
+          </div>
+        )}
       </div>
     </div>
   )

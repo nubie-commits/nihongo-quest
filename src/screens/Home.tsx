@@ -1,8 +1,8 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { curriculum } from '../content/loader'
 import type { CurriculumLevel } from '../content/schema'
-import { displayStreak } from '../db/db'
+import { displayStreak, localDay } from '../db/db'
 import { rankFor } from '../engine/scoring'
 import { useInstallPrompt } from '../hooks/useInstallPrompt'
 import { useProgress } from '../hooks/useProgress'
@@ -17,7 +17,7 @@ const ZIGZAG = [0, 56, 84, 56, 0, -56, -84, -56]
 export function Home() {
   const { t, pick, lang } = useT()
   const { settings, update } = useSettings()
-  const { profile, ready } = useProgress()
+  const { profile, ready, daily, dueCount } = useProgress()
   const { canInstall, install, dismiss } = useInstallPrompt()
   const { rank, next } = rankFor(profile.xp)
   const streak = displayStreak(profile)
@@ -69,23 +69,32 @@ export function Home() {
         )}
 
         <nav aria-label="Mode" className="mt-4 grid grid-cols-3 gap-2">
-          {[
-            { icon: Calendar, label: t('daily') },
-            { icon: Repeat, label: t('review') },
-            { icon: Timer, label: t('timeAttack') },
-          ].map(({ icon: Icon, label }) => (
-            <button key={label} type="button" disabled aria-disabled="true"
-              className="flex min-h-24 flex-col items-center justify-center gap-1 rounded-2xl border border-line bg-surface p-2 text-center text-sm font-bold text-muted">
-              <Icon width={22} height={22} />
-              <span className="leading-tight">{label}</span>
-              <span className="rounded-full bg-surface-2 px-2 text-xs font-medium">{t('comingPhase')}</span>
-            </button>
-          ))}
+          <ModeLink to="/daily" icon={<Calendar width={22} height={22} />} label={t('daily')}
+            badge={daily?.day === localDay() ? t('dailyDoneToday') : null} highlight={daily?.day !== localDay()} />
+          <ModeLink to="/review" icon={<Repeat width={22} height={22} />} label={t('review')}
+            badge={dueCount > 0 ? t('dueCount', { n: dueCount }) : t('noneDue')} highlight={dueCount > 0} />
+          <div aria-disabled="true"
+            className="flex min-h-24 flex-col items-center justify-center gap-1 rounded-2xl border border-line bg-surface p-2 text-center text-sm font-bold text-muted">
+            <Timer width={22} height={22} />
+            <span className="leading-tight">{t('timeAttack')}</span>
+            <span className="rounded-full bg-surface-2 px-2 text-xs font-medium">{t('comingPhase')}</span>
+          </div>
         </nav>
 
         {ready && curriculum.levels.map((level, li) => <LevelSection key={level.id} level={level} levelIndex={li} pick={pick} />)}
       </main>
     </div>
+  )
+}
+
+function ModeLink({ to, icon, label, badge, highlight }: { to: string; icon: ReactNode; label: string; badge: string | null; highlight: boolean }) {
+  return (
+    <Link to={to}
+      className={`flex min-h-24 flex-col items-center justify-center gap-1 rounded-2xl border-2 p-2 text-center text-sm font-bold transition active:translate-y-[2px] ${highlight ? 'border-brand bg-brand-soft text-brand-strong' : 'border-line bg-surface text-ink'}`}>
+      {icon}
+      <span className="leading-tight">{label}</span>
+      {badge && <span className={`rounded-full px-2 text-xs font-medium ${highlight ? 'bg-brand text-white' : 'bg-surface-2 text-muted'}`}>{badge}</span>}
+    </Link>
   )
 }
 
@@ -148,6 +157,7 @@ function LevelSection({ level, levelIndex, pick }: { level: CurriculumLevel; lev
                 <span className="mt-1.5 flex flex-col items-center">
                   {passed && <Stars n={stars} />}
                   <span className={`mt-0.5 max-w-44 text-center text-sm leading-tight ${open ? 'font-bold' : 'text-muted'}`}>{n.title}</span>
+                  {n.boss && open && !passed && <span className="mt-0.5 max-w-48 text-center text-xs text-muted">{t('bossJump')}</span>}
                 </span>
               </>
             )

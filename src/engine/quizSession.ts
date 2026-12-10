@@ -28,9 +28,13 @@ export function createSession(questions: Question[], lives: number | null): Sess
   return { questions, index: 0, lives, combo: 0, bestCombo: 0, xp: 0, answers: [], phase: 'question', endReason: null }
 }
 
+const squash = (s: string) => s.replace(/[\s　]/g, '')
+
 export function isCorrect(q: Question, chosen: string): boolean {
   const accepted = answersOf(q)
   if (q.type === 'kana_typed') return accepted.map(normalizeRomaji).includes(normalizeRomaji(chosen))
+  // Builder answers are joined tiles: ignore spacing differences.
+  if (q.type === 'builder') return accepted.map(squash).includes(squash(chosen))
   return accepted.includes(chosen)
 }
 

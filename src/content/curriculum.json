@@ -215,8 +215,73 @@
         "id": "Tata bahasa & kosakata dasar",
         "en": "Basic grammar & vocabulary"
       },
-      "comingSoon": true,
-      "stages": [],
+      "comingSoon": false,
+      "stages": [
+        {
+          "id": "n5-01",
+          "glyph": "一",
+          "title": {
+            "id": "Salam & angka",
+            "en": "Greetings & numbers"
+          }
+        },
+        {
+          "id": "n5-02",
+          "glyph": "です",
+          "title": {
+            "id": "です & じゃないです",
+            "en": "です & じゃないです"
+          }
+        },
+        {
+          "id": "n5-03",
+          "glyph": "は",
+          "title": {
+            "id": "は vs が, も, の",
+            "en": "は vs が, も, の"
+          }
+        },
+        {
+          "id": "n5-04",
+          "glyph": "を",
+          "title": {
+            "id": "Partikel を に で へ と",
+            "en": "Particles を に で へ と"
+          }
+        },
+        {
+          "id": "n5-05",
+          "glyph": "これ",
+          "title": {
+            "id": "こそあど",
+            "en": "こそあど (this/that)"
+          }
+        },
+        {
+          "id": "n5-06",
+          "glyph": "大",
+          "title": {
+            "id": "Kata sifat い & な",
+            "en": "い- & な-adjectives"
+          }
+        },
+        {
+          "id": "n5-07",
+          "glyph": "ます",
+          "title": {
+            "id": "Kata kerja ます & lampau",
+            "en": "ます verbs & past"
+          }
+        },
+        {
+          "id": "n5-08",
+          "glyph": "上",
+          "title": {
+            "id": "あります & います",
+            "en": "あります & います"
+          }
+        }
+      ],
       "boss": null
     },
     {

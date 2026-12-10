@@ -4,6 +4,9 @@ import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { answersOf, BossFile, Curriculum, StageFile, type Question } from './schema'
 
+const hasJapanese = (t: string) => /[\u3040-\u30ff\u3400-\u9fff]/.test(t)
+const chars = (t: string) => [...t.replace(/\s/g, '')].sort().join('')
+
 const ROOT = join(__dirname)
 const LEVEL_DIRS = ['kana', 'n5', 'n4', 'n3']
 const CHOICE_TYPES = new Set(['kana_to_romaji', 'romaji_to_kana', 'vocab_jp_id', 'vocab_id_jp', 'particle', 'translate', 'listening', 'kanji_reading', 'grammar', 'reading'])
@@ -32,9 +35,23 @@ function problems(q: Question): string[] {
       for (const k of Object.keys(q.distractorNotes ?? {})) if (!q.options.includes(k)) p.push(`distractor note for unknown option "${k}"`)
     }
   }
+  if (q.options && q.optionsEn && q.optionsEn.length !== q.options.length) p.push('optionsEn must match options in length')
+  // Meaning choices (Indonesian text) need an English twin so the English UI works.
+  if (q.options && !q.optionsEn && q.options.some((o) => !hasJapanese(o) && !/^[\d.,]+$/.test(o) && !/^[a-z]+$/.test(o))) p.push('meaning options need optionsEn')
+  if (!hasJapanese(q.prompt) && q.type !== 'romaji_to_kana' && q.type !== 'listening' && !q.promptEn) p.push('Indonesian prompt needs promptEn')
   if (q.type === 'kana_typed' && q.options) p.push('typed question must not have options')
-  if (q.type === 'builder' && (!q.tiles || q.tiles.join('') !== answers[0])) p.push('builder tiles must join to the answer')
+  if (q.type === 'builder') {
+    if (!q.tiles || q.tiles.length < 2) p.push('builder needs at least two tiles')
+    else {
+      if (q.tiles.join('') !== answers[0]) p.push('builder tiles (in order) must join to the first answer')
+      for (const a of answers) if (chars(a) !== chars(q.tiles.join(''))) p.push(`builder answer "${a}" is not made of the tiles`)
+    }
+  }
   if (q.type === 'listening' && !q.audioText) p.push('listening question needs audioText')
+  if (q.type === 'kanji_reading' && (!q.target || !q.prompt.includes(q.target))) p.push('kanji_reading needs a target that appears in the prompt')
+  if (q.type === 'kanji_reading' && q.target && q.prompt.includes(q.target + '[')) p.push('kanji_reading target must not carry furigana')
+  if (q.type === 'reading' && !q.passage) p.push('reading question needs a passageId that exists in the stage file')
+  if (/[\u3400-\u9fff]\[\s*\]/.test(q.prompt)) p.push('empty furigana')
   // は and が can both be grammatical: such items must say so in their tags and explanation.
   if (q.type === 'particle' && q.options?.includes('は') && q.options.includes('が') && !q.tags.includes('ambiguity-explained')) {
     const other = answers[0] === 'は' ? 'が' : answers[0] === 'が' ? 'は' : null
@@ -58,6 +75,9 @@ describe('content', () => {
       it('file name matches stage id, questions match stage and level', () => {
         expect(f.name).toBe(`${parsed.data.id}.json`)
         expect(parsed.data.questions.filter((q) => q.stage !== parsed.data.id || q.level !== parsed.data.level).map((q) => q.id)).toEqual([])
+      })
+      it('question ids start with the stage id', () => {
+        expect(parsed.data.questions.filter((q) => !q.id.startsWith(parsed.data.id + '-')).map((q) => q.id)).toEqual([])
       })
       it('every question is well-formed', () => {
         const bad = parsed.data.questions.map((q) => ({ id: q.id, p: problems(q) })).filter((x) => x.p.length)

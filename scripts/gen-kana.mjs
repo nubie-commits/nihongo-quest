@@ -4,7 +4,7 @@
 // The JSON files it writes are ordinary content files and may be edited by hand, but
 // re-running this script overwrites them: for lasting changes edit scripts/kana-data.mjs.
 // Output is deterministic (seeded random), so re-running without data changes gives the same files.
-import { writeFileSync, mkdirSync } from 'node:fs'
+import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs'
 import {
   ROWS, EXTENDED, NEVER_DISTRACTOR, NO_REVERSE, LOOKALIKES, TIPS,
   HIRA_EXAMPLES, KATA_EXAMPLES, WORDS,
@@ -392,14 +392,12 @@ const boss = {
 }
 writeFileSync('src/content/kana/kana-boss.json', JSON.stringify(boss, null, 1) + '\n')
 
-const comingSoon = (id, title, subtitle) => ({ id, title, subtitle, comingSoon: true, stages: [], boss: null })
-const curriculum = {
-  levels: [
-    { id: 'kana', title: { id: 'Level 0: Kana', en: 'Level 0: Kana' }, subtitle: { id: 'Hiragana & katakana', en: 'Hiragana & katakana' }, comingSoon: false, stages: curriculumStages, boss: { id: 'kana-boss', title: boss.title } },
-    comingSoon('n5', { id: 'Level 1: N5', en: 'Level 1: N5' }, { id: 'Tata bahasa & kosakata dasar', en: 'Basic grammar & vocabulary' }),
-    comingSoon('n4', { id: 'Level 2: N4', en: 'Level 2: N4' }, { id: 'Bentuk kata kerja & percakapan sehari-hari', en: 'Verb forms & everyday conversation' }),
-    comingSoon('n3', { id: 'Level 3: N3', en: 'Level 3: N3' }, { id: 'Segera hadir', en: 'Coming later' }),
-  ],
-}
-writeFileSync('src/content/curriculum.json', JSON.stringify(curriculum, null, 2) + '\n')
+// Only the kana level is owned by this script: other levels in curriculum.json are kept as they are.
+const kanaLevel = { id: 'kana', title: { id: 'Level 0: Kana', en: 'Level 0: Kana' }, subtitle: { id: 'Hiragana & katakana', en: 'Hiragana & katakana' }, comingSoon: false, stages: curriculumStages, boss: { id: 'kana-boss', title: boss.title } }
+const CURRICULUM = 'src/content/curriculum.json'
+const curriculum = existsSync(CURRICULUM) ? JSON.parse(readFileSync(CURRICULUM, 'utf8')) : { levels: [] }
+const at = curriculum.levels.findIndex((l) => l.id === 'kana')
+if (at >= 0) curriculum.levels[at] = kanaLevel
+else curriculum.levels.unshift(kanaLevel)
+writeFileSync(CURRICULUM, JSON.stringify(curriculum, null, 2) + '\n')
 console.log('done')

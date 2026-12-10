@@ -100,3 +100,55 @@ describe('draw', () => {
     expect(d.some((x) => x.type === 'listening')).toBe(false)
   })
 })
+
+import { addDays, nextSrs, type SrsItem } from './srs'
+import { daySeed, drawDaily } from './daily'
+
+describe('srs', () => {
+  const today = '2026-12-10'
+  const base = { questionId: 'q', stageId: 's', correct: false }
+  it('puts wrong answers in box 1, due today outside review', () => {
+    const it1 = nextSrs(undefined, base, false, today)!
+    expect(it1.box).toBe(1)
+    expect(it1.due).toBe(today)
+  })
+  it('wrong in review is due tomorrow', () => {
+    expect(nextSrs(undefined, base, true, today)!.due).toBe('2026-12-11')
+  })
+  it('promotes on correct review and masters after box 5', () => {
+    const item: SrsItem = { questionId: 'q', stageId: 's', box: 1, due: today, lapses: 1, updatedAt: 0 }
+    const up = nextSrs(item, { ...base, correct: true }, true, today)!
+    expect(up.box).toBe(2)
+    expect(up.due).toBe(addDays(today, 2))
+    expect(nextSrs({ ...item, box: 5 }, { ...base, correct: true }, true, today)).toBeNull()
+  })
+  it('does not move items on correct answers outside review', () => {
+    const item: SrsItem = { questionId: 'q', stageId: 's', box: 2, due: today, lapses: 1, updatedAt: 0 }
+    expect(nextSrs(item, { ...base, correct: true }, false, today)).toBe(item)
+  })
+  it('handles month ends', () => {
+    expect(addDays('2026-12-31', 1)).toBe('2027-01-01')
+  })
+})
+
+describe('daily', () => {
+  const pools = Array.from({ length: 5 }, (_, s) => Array.from({ length: 30 }, (_, i) => ({
+    id: `s${s}-${i}`, type: 'kana_to_romaji' as const, level: 'kana' as const, stage: `s${s}`, prompt: `s${s}p${i}`, options: ['a', 'b'], answer: 'a', explanation_id: 'x', explanation_en: 'x', tags: [],
+  })))
+  it('is the same all day and differs between days', () => {
+    const a = drawDaily(pools, '2026-12-10').map((q) => q.id)
+    expect(drawDaily(pools, '2026-12-10').map((q) => q.id)).toEqual(a)
+    expect(drawDaily(pools, '2026-12-11').map((q) => q.id)).not.toEqual(a)
+    expect(a).toHaveLength(10)
+    expect(new Set(a).size).toBe(10)
+    expect(daySeed('2026-12-10')).not.toBe(daySeed('2026-12-11'))
+  })
+})
+
+describe('builder answers', () => {
+  it('ignore spaces', () => {
+    const b = q('b', { type: 'builder', options: undefined, tiles: ['私は', '学生', 'です'], answer: '私は学生です' })
+    expect(isCorrect(b, '私は 学生 です')).toBe(true)
+    expect(isCorrect(b, '学生は私です')).toBe(false)
+  })
+})

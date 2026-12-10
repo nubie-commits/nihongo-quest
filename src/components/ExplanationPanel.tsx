@@ -1,11 +1,12 @@
 import { useEffect, useRef } from 'react'
-import { answersOf } from '../content/schema'
+import { answersOf, displayOption } from '../content/schema'
 import type { AnswerRecord } from '../engine/quizSession'
 import { useT } from '../i18n/useT'
 import { Check, X } from './Icons'
 import { JpText } from './JpText'
 import { SpeakButton } from './SpeakButton'
 import { hasJapanese } from './questions/types'
+import { completedSentence } from './questions/SentenceParts'
 
 /** Bottom sheet shown after every answer. Never advances on its own. */
 export function ExplanationPanel({ record, onNext, isLast }: { record: AnswerRecord; onNext: () => void; isLast: boolean }) {
@@ -20,7 +21,12 @@ export function ExplanationPanel({ record, onNext, isLast }: { record: AnswerRec
     heading.current?.focus()
   }, [record])
 
-  const Ans = ({ text }: { text: string }) => (hasJapanese(text) ? <JpText text={text} className="text-xl" /> : <span>{text}</span>)
+  const Ans = ({ text }: { text: string }) => {
+    const label = displayOption(q, text, lang)
+    return hasJapanese(label) ? <JpText text={label} className="text-xl" /> : <span>{label}</span>
+  }
+  const blank = (q.type === 'particle' || q.type === 'grammar') && q.prompt.includes('＿')
+  const full = blank ? completedSentence(q) : null
 
   return (
     <section
@@ -45,6 +51,17 @@ export function ExplanationPanel({ record, onNext, isLast }: { record: AnswerRec
             <dt className="text-muted">{t('yourAnswer')}</dt>
             <dd className="font-bold text-bad line-through decoration-2"><Ans text={record.chosen} /></dd>
           </dl>
+        )}
+
+        {full && (
+          <div className="mt-4 flex items-center gap-3">
+            <div className="min-w-0 flex-1">
+              <h3 className="text-sm font-bold uppercase tracking-wide text-muted">{t('fullSentence')}</h3>
+              <p className="mt-1 text-xl font-bold leading-[2.2]"><JpText text={full} /></p>
+              {q.promptTranslation && <p className="text-sm text-muted">{pick(q.promptTranslation)}</p>}
+            </div>
+            <SpeakButton text={full.replace(/（[^）]*）/g, '')} />
+          </div>
         )}
 
         <h3 className="mt-4 text-sm font-bold uppercase tracking-wide text-muted">{t('why')}</h3>

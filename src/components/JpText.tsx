@@ -1,8 +1,11 @@
 import { Fragment } from 'react'
+import { useSettings } from '../hooks/useSettings'
+
+type Part = string | { base: string; reading: string }
 
 /** Splits "私[わたし]は学生[がくせい]です" into plain text and ruby pairs. */
-export function parseFurigana(text: string): Array<string | { base: string; reading: string }> {
-  const out: Array<string | { base: string; reading: string }> = []
+export function parseFurigana(text: string): Part[] {
+  const out: Part[] = []
   const re = /([㐀-鿿豈-﫿々〆ヶ]+)\[([^\]]+)\]/g
   let last = 0
   for (let m = re.exec(text); m; m = re.exec(text)) {
@@ -17,23 +20,37 @@ export function parseFurigana(text: string): Array<string | { base: string; read
 /** Strips furigana markup, leaving the plain Japanese (used for TTS and comparisons). */
 export const plainJp = (text: string) => text.replace(/\[[^\]]+\]/g, '')
 
-export function JpText({ text, furigana = true, className }: { text: string; furigana?: boolean; className?: string }) {
-  return (
-    <span lang="ja" className={className}>
-      {parseFurigana(text).map((part, i) =>
-        typeof part === 'string' ? (
-          <Fragment key={i}>{part}</Fragment>
-        ) : furigana ? (
-          <ruby key={i}>
-            {part.base}
-            <rp>(</rp>
-            <rt>{part.reading}</rt>
-            <rp>)</rp>
-          </ruby>
-        ) : (
-          <Fragment key={i}>{part.base}</Fragment>
-        ),
-      )}
-    </span>
-  )
+/**
+ * Japanese text with optional furigana (follows the furigana setting unless forced).
+ * `underline` marks the first occurrence of a word (kanji reading questions) without furigana.
+ */
+export function JpText({ text, furigana, className, underline }: { text: string; furigana?: boolean; className?: string; underline?: string }) {
+  const { settings } = useSettings()
+  const ruby = furigana ?? settings.furigana
+  const render = (t: string, keyBase: string) =>
+    parseFurigana(t).map((part, i) =>
+      typeof part === 'string' ? (
+        <Fragment key={keyBase + i}>{part}</Fragment>
+      ) : ruby ? (
+        <ruby key={keyBase + i}>
+          {part.base}
+          <rp>(</rp>
+          <rt>{part.reading}</rt>
+          <rp>)</rp>
+        </ruby>
+      ) : (
+        <Fragment key={keyBase + i}>{part.base}</Fragment>
+      ),
+    )
+  if (underline && text.includes(underline)) {
+    const at = text.indexOf(underline)
+    return (
+      <span lang="ja" className={className}>
+        {render(text.slice(0, at), 'a')}
+        <span className="underline decoration-brand decoration-[3px] underline-offset-[6px]">{underline}</span>
+        {render(text.slice(at + underline.length), 'b')}
+      </span>
+    )
+  }
+  return <span lang="ja" className={className}>{render(text, 'x')}</span>
 }

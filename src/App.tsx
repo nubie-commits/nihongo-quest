@@ -4,7 +4,7 @@ import { ProgressProvider } from './hooks/useProgress'
 import { SettingsProvider } from './hooks/useSettings'
 import { useT } from './i18n/useT'
 import { Home } from './screens/Home'
-import { PlayRoute } from './screens/Play'
+import { DailyRoute, PlayRoute, ReviewRoute } from './screens/Play'
 
 function SkipLink() {
   const { t } = useT()
@@ -25,6 +25,8 @@ export function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/play/:id" element={<PlayRoute />} />
+            <Route path="/review" element={<ReviewRoute />} />
+            <Route path="/daily" element={<DailyRoute />} />
             <Route path="*" element={<Home />} />
           </Routes>
           <UpdateToast />

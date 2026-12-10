@@ -1,13 +1,19 @@
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react'
 import { curriculum } from '../content/loader'
 import type { LevelId } from '../content/schema'
-import { db, getProfile, localDay, nextStreak, DEFAULT_PROFILE, type Profile, type StageProgress } from '../db/db'
+import { db, getDaily, getProfile, localDay, nextStreak, DEFAULT_PROFILE, type DailyState, type Profile, type StageProgress } from '../db/db'
+import { DAILY_BONUS_XP } from '../engine/daily'
 import type { AnswerRecord } from '../engine/quizSession'
 import { FIRST_CLEAR_BONUS } from '../engine/scoring'
+import { nextSrs } from '../engine/srs'
+
+export type PlayMode = 'stage' | 'boss' | 'review' | 'daily'
 
 export interface AttemptResult {
-  stageId: string
-  level: LevelId
+  mode: PlayMode
+  /** Stage or boss id (stage and boss modes only). */
+  stageId?: string
+  level?: LevelId
   percent: number
   stars: number
   passed: boolean
@@ -19,6 +25,7 @@ export interface AttemptResult {
 export interface AttemptOutcome {
   xpGained: number
   firstClear: boolean
+  dailyBonus: boolean
   newBest: boolean
   profileBefore: Profile
   profileAfter: Profile
@@ -28,23 +35,34 @@ interface ProgressCtx {
   ready: boolean
   stages: Record<string, StageProgress>
   profile: Profile
+  daily: DailyState | null
+  /** Mistake-review items due today. */
+  dueCount: number
   recordAttempt: (r: AttemptResult) => Promise<AttemptOutcome>
   isPassed: (id: string) => boolean
   isUnlocked: (id: string) => boolean
   isLevelUnlocked: (levelIndex: number) => boolean
+  /** Every stage id the learner can currently open, in map order (no bosses). */
+  unlockedStageIds: () => string[]
 }
 
 const Ctx = createContext<ProgressCtx | null>(null)
+
+const countDue = () => db.srs.where('due').belowOrEqual(localDay()).count()
 
 export function ProgressProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false)
   const [stages, setStages] = useState<Record<string, StageProgress>>({})
   const [profile, setProfile] = useState<Profile>(DEFAULT_PROFILE)
+  const [daily, setDaily] = useState<DailyState | null>(null)
+  const [dueCount, setDueCount] = useState(0)
 
   useEffect(() => {
-    Promise.all([db.stages.toArray(), getProfile()]).then(([rows, p]) => {
+    Promise.all([db.stages.toArray(), getProfile(), getDaily(), countDue()]).then(([rows, p, d, due]) => {
       setStages(Object.fromEntries(rows.map((r) => [r.stageId, r])))
       setProfile(p)
+      setDaily(d)
+      setDueCount(due)
       setReady(true)
     })
   }, [])
@@ -67,35 +85,66 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
       for (const [li, level] of curriculum.levels.entries()) {
         const si = level.stages.findIndex((s) => s.id === id)
         if (si >= 0) return isLevelUnlocked(li) && (si === 0 || isPassed(level.stages[si - 1].id))
-        if (level.boss?.id === id) return isLevelUnlocked(li) && level.stages.every((s) => isPassed(s.id))
+        // The boss is open as soon as its level is: passing it early is a "jump test".
+        if (level.boss?.id === id) return isLevelUnlocked(li)
       }
       return false
     },
     [isLevelUnlocked, isPassed],
   )
 
+  const unlockedStageIds = useCallback(
+    () => curriculum.levels.flatMap((l) => l.stages.map((s) => s.id)).filter((id) => isUnlocked(id)),
+    [isUnlocked],
+  )
+
   const recordAttempt = useCallback(async (r: AttemptResult): Promise<AttemptOutcome> => {
     const now = Date.now()
-    return db.transaction('rw', db.stages, db.answers, db.kv, async () => {
-      const prev = await db.stages.get(r.stageId)
-      const firstClear = r.passed && !prev?.passed
-      const row: StageProgress = {
-        stageId: r.stageId,
-        level: r.level,
-        bestScore: Math.max(prev?.bestScore ?? 0, r.percent),
-        stars: Math.max(prev?.stars ?? 0, r.stars),
-        passed: !!prev?.passed || r.passed,
-        attempts: (prev?.attempts ?? 0) + 1,
-        lastQuestionIds: r.answers.map((a) => a.question.id),
-        updatedAt: now,
+    const today = localDay()
+    const outcome = await db.transaction('rw', [db.stages, db.answers, db.kv, db.srs], async () => {
+      let firstClear = false
+      let newBest = false
+      let row: StageProgress | null = null
+      if ((r.mode === 'stage' || r.mode === 'boss') && r.stageId && r.level) {
+        const prev = await db.stages.get(r.stageId)
+        firstClear = r.passed && !prev?.passed
+        newBest = r.percent > (prev?.bestScore ?? -1)
+        row = {
+          stageId: r.stageId,
+          level: r.level,
+          bestScore: Math.max(prev?.bestScore ?? 0, r.percent),
+          stars: Math.max(prev?.stars ?? 0, r.stars),
+          passed: !!prev?.passed || r.passed,
+          attempts: (prev?.attempts ?? 0) + 1,
+          lastQuestionIds: r.answers.map((a) => a.question.id),
+          updatedAt: now,
+        }
+        await db.stages.put(row)
       }
-      await db.stages.put(row)
+
+      let dailyBonus = false
+      let dailyState: DailyState | null = null
+      if (r.mode === 'daily') {
+        const prev = await getDaily()
+        dailyBonus = prev?.day !== today
+        dailyState = { day: today, percent: Math.max(prev?.day === today ? prev.percent : 0, r.percent) }
+        await db.kv.put({ key: 'daily', value: dailyState })
+      }
+
       await db.answers.bulkAdd(
-        r.answers.map((a) => ({ questionId: a.question.id, stageId: r.stageId, type: a.question.type, tags: a.question.tags, correct: a.correct, chosen: a.chosen, at: now })),
+        r.answers.map((a) => ({ questionId: a.question.id, stageId: a.question.stage, type: a.question.type, tags: a.question.tags, correct: a.correct, chosen: a.chosen, at: now })),
       )
+
+      // Mistake review queue.
+      for (const a of r.answers) {
+        const prev = await db.srs.get(a.question.id)
+        const next = nextSrs(prev, { questionId: a.question.id, stageId: a.question.stage, correct: a.correct }, r.mode === 'review', today, now)
+        if (next === null) await db.srs.delete(a.question.id)
+        else if (next && next !== prev) await db.srs.put(next)
+      }
+
       const before = await getProfile()
-      const xpGained = r.xp + (firstClear ? FIRST_CLEAR_BONUS : 0)
-      const today = localDay()
+      const xpGained = r.xp + (firstClear ? FIRST_CLEAR_BONUS : 0) + (dailyBonus ? DAILY_BONUS_XP : 0)
       const after: Profile = {
         xp: before.xp + xpGained,
         streak: nextStreak(before, today),
@@ -103,13 +152,21 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
         bestCombo: Math.max(before.bestCombo, r.bestCombo),
       }
       await db.kv.put({ key: 'profile', value: after })
-      setStages((s) => ({ ...s, [row.stageId]: row }))
-      setProfile(after)
-      return { xpGained, firstClear, newBest: r.percent > (prev?.bestScore ?? -1), profileBefore: before, profileAfter: after }
+      return { row, dailyState, result: { xpGained, firstClear, dailyBonus, newBest, profileBefore: before, profileAfter: after } }
     })
+    const row = outcome.row
+    if (row) setStages((s) => ({ ...s, [row.stageId]: row }))
+    if (outcome.dailyState) setDaily(outcome.dailyState)
+    setProfile(outcome.result.profileAfter)
+    setDueCount(await countDue())
+    return outcome.result
   }, [])
 
-  return <Ctx.Provider value={{ ready, stages, profile, recordAttempt, isPassed, isUnlocked, isLevelUnlocked }}>{children}</Ctx.Provider>
+  return (
+    <Ctx.Provider value={{ ready, stages, profile, daily, dueCount, recordAttempt, isPassed, isUnlocked, isLevelUnlocked, unlockedStageIds }}>
+      {children}
+    </Ctx.Provider>
+  )
 }
 
 export function useProgress() {

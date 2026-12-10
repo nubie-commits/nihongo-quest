@@ -81,3 +81,9 @@ ruby rt { font-size: 0.5em; color: var(--nq-muted); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 1ms !important; transition-duration: 1ms !important; }
 }
+
+/* Break Japanese only at the spaces between phrases; fall back to any break point if a phrase cannot fit. */
+[lang='ja'] {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}

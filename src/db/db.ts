@@ -1,5 +1,6 @@
 import Dexie, { type Table } from 'dexie'
 import type { LevelId, QuestionType } from '../content/schema'
+import type { SrsItem } from '../engine/srs'
 
 export interface StageProgress {
   stageId: string
@@ -41,6 +42,7 @@ class NihongoDB extends Dexie {
   stages!: Table<StageProgress, string>
   answers!: Table<AnswerLog, number>
   kv!: Table<KV, string>
+  srs!: Table<SrsItem, string>
 
   constructor() {
     super('nihongo-quest')
@@ -49,10 +51,21 @@ class NihongoDB extends Dexie {
       answers: '++id, questionId, stageId, type, at',
       kv: 'key',
     })
+    // v2: mistake review queue.
+    this.version(2).stores({ srs: 'questionId, due, stageId' })
   }
 }
 
 export const db = new NihongoDB()
+
+export interface DailyState {
+  day: string
+  percent: number
+}
+
+export async function getDaily(): Promise<DailyState | null> {
+  return ((await db.kv.get('daily'))?.value as DailyState | undefined) ?? null
+}
 
 export const DEFAULT_PROFILE: Profile = { xp: 0, streak: 0, lastActiveDay: null, bestCombo: 0 }
 
