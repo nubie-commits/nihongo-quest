@@ -10,12 +10,13 @@ import { drawBoss, drawQuestions, withShuffledOptions, type BossQuestion } from 
 import { correctCount, createSession, isCorrect, sessionReducer, type SessionState } from '../engine/quizSession'
 import { LIVES_PER_ATTEMPT, rankFor, scorePercent, STAGE_PASS_PERCENT, starsFor, FIRST_CLEAR_BONUS } from '../engine/scoring'
 import { REVIEW_SESSION_SIZE } from '../engine/srs'
+import { drawTimeAttack, TIME_ATTACK_PENALTY, TIME_ATTACK_SECONDS, timeLeft } from '../engine/timeAttack'
 import { shuffle } from '../engine/random'
 import { useProgress, type AttemptOutcome, type PlayMode } from '../hooks/useProgress'
 import { useSettings } from '../hooks/useSettings'
 import { useT } from '../i18n/useT'
 import { ExplanationPanel } from '../components/ExplanationPanel'
-import { Calendar, Crown, Heart, Repeat, X } from '../components/Icons'
+import { Calendar, Crown, Heart, Repeat, Timer, X } from '../components/Icons'
 import { JpText } from '../components/JpText'
 import { QuestionRenderer } from '../components/questions/QuestionRenderer'
 import { hasJapanese } from '../components/questions/types'
@@ -24,7 +25,7 @@ import { Stars } from '../components/Stars'
 /** Everything a play session needs, whatever its mode. */
 interface Source {
   mode: PlayMode
-  /** Stage or boss id; null for review and daily. */
+  /** Stage or boss id; null for review, daily and Time Attack. */
   id: string | null
   level?: LevelId
   title: Bilingual
@@ -54,6 +55,11 @@ export function ReviewRoute() {
 export function DailyRoute() {
   const { ready } = useProgress()
   return ready ? <Play mode="daily" id={null} /> : null
+}
+
+export function TimeAttackRoute() {
+  const { ready } = useProgress()
+  return ready ? <Play mode="timeattack" id={null} /> : null
 }
 
 async function loadSource(mode: PlayMode, id: string | null, unlocked: string[]): Promise<Source> {
@@ -88,6 +94,13 @@ async function loadSource(mode: PlayMode, id: string | null, unlocked: string[])
     }
   }
   const files = await Promise.all(unlocked.map((s) => loadStage(s)))
+  if (mode === 'timeattack') {
+    return {
+      mode, id: null, title: { id: 'Time Attack', en: 'Time Attack' }, boss: null, passPercent: null, lives: null,
+      count: TIME_ATTACK_SECONDS,
+      draw: () => drawTimeAttack(files.map((f) => f.questions)),
+    }
+  }
   return {
     mode: 'daily', id: null, title: { id: 'Tantangan Harian', en: 'Daily Challenge' }, boss: null, passPercent: null, lives: null,
     count: DAILY_COUNT,
@@ -109,6 +122,28 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
   const recorded = useRef(false)
   // Bumped to rebuild the source (e.g. "review again" after a review session).
   const [reloadKey, setReloadKey] = useState(0)
+
+  // Time Attack clock: counts only while a question waits for an answer (not while reading the explanation
+  // or while the app is in the background). Wrong answers take TIME_ATTACK_PENALTY seconds off.
+  const isTA = mode === 'timeattack'
+  const elapsed = useRef(0)
+  const [, setTick] = useState(0)
+  useEffect(() => {
+    if (!isTA || !started || session.phase !== 'question') return
+    let last = performance.now()
+    const step = () => {
+      const now = performance.now()
+      if (!document.hidden) elapsed.current += now - last
+      last = now
+    }
+    const timer = setInterval(() => { step(); setTick((n) => n + 1) }, 200)
+    return () => { step(); clearInterval(timer) }
+  }, [isTA, started, session.phase, session.index])
+  const wrongCount = session.answers.filter((a) => !a.correct).length
+  const msLeft = isTA ? timeLeft(elapsed.current, wrongCount) : 0
+  useEffect(() => {
+    if (isTA && started && session.phase === 'question' && msLeft <= 0) dispatch({ type: 'timeout' })
+  }, [isTA, started, session.phase, msLeft])
 
   useEffect(() => {
     let alive = true
@@ -138,6 +173,7 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
     const recent = new Set(source.id ? (progress.stages[source.id]?.lastQuestionIds ?? []) : [])
     const questions = source.draw(excludeTypes, recent)
     recorded.current = false
+    elapsed.current = 0
     setOutcome(null)
     dispatch({ type: 'reset', state: createSession(questions, source.lives) })
     setStarted(true)
@@ -147,7 +183,7 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
   useEffect(() => {
     if (session.phase !== 'finished' || !source || recorded.current) return
     recorded.current = true
-    const percent = scorePercent(correctCount(session), session.questions.length)
+    const percent = scorePercent(correctCount(session), source.mode === 'timeattack' ? session.answers.length : session.questions.length)
     const passed = source.passPercent === null || (session.endReason === 'completed' && percent >= source.passPercent)
     const stars = source.passPercent !== null && passed ? starsFor(percent, source.passPercent) : 0
     progress
@@ -174,12 +210,19 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
   if (!started) {
     const best = source.id ? progress.stages[source.id] : undefined
     const empty = source.count === 0
+    // Without a Japanese voice the listening-only boss sections are skipped.
+    const bossCount = source.boss
+      ? source.boss.sections.filter((sec) => !(noVoice && sec.types.every((ty) => ty === 'listening'))).reduce((n, sec) => n + sec.count, 0)
+      : source.count
     const rules =
-      source.mode === 'boss' ? t('rulesBoss', { n: source.count, p: source.passPercent ?? 0 })
+      source.mode === 'boss' ? t('rulesBoss', { n: bossCount, p: source.passPercent ?? 0 })
       : source.mode === 'stage' ? t('rulesStage', { n: source.count, p: source.passPercent ?? 0 })
       : source.mode === 'daily' ? t('rulesDaily', { n: source.count, b: DAILY_BONUS_XP })
+      : source.mode === 'timeattack' ? t('rulesTimeAttack', { s: TIME_ATTACK_SECONDS, p: TIME_ATTACK_PENALTY })
       : t('rulesReview', { n: source.count })
-    const intro = source.mode === 'review' ? t('reviewIntro') : source.mode === 'daily' ? t('dailyIntro') : source.intro ? pick(source.intro) : null
+    const intro =
+      source.mode === 'review' ? t('reviewIntro') : source.mode === 'daily' ? t('dailyIntro') : source.mode === 'timeattack' ? t('timeAttackIntro')
+      : source.intro ? pick(source.intro) : null
     const today = progress.daily?.day === localDay() ? progress.daily : null
     return (
       <div className="mx-auto flex min-h-dvh max-w-xl flex-col px-5 pt-[max(1rem,env(safe-area-inset-top))] pb-[max(1.25rem,env(safe-area-inset-bottom))]">
@@ -188,6 +231,7 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
           {source.mode === 'boss' && <Crown width={56} height={56} className="mb-3 text-gold" />}
           {source.mode === 'review' && <Repeat width={48} height={48} className="mb-3 text-brand-strong" />}
           {source.mode === 'daily' && <Calendar width={48} height={48} className="mb-3 text-brand-strong" />}
+          {source.mode === 'timeattack' && <Timer width={48} height={48} className="mb-3 text-brand-strong" />}
           <h1 className="text-3xl font-extrabold"><JpText text={pick(source.title)} /></h1>
           {intro && <p className="mt-4 max-w-md text-lg leading-relaxed">{empty && source.mode === 'review' ? t('reviewEmpty') : intro}</p>}
           {!empty && <p className="mt-6 rounded-full bg-surface-2 px-4 py-2 text-sm font-bold text-muted">{rules}</p>}
@@ -196,8 +240,9 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
               <Stars n={best.stars} /> {t('bestScore', { n: best.bestScore })}
             </div>
           )}
+          {source.mode === 'timeattack' && progress.timeAttackBest > 0 && <p className="mt-4 text-sm font-bold text-muted">{t('taBest', { n: progress.timeAttackBest })}</p>}
           {source.mode === 'daily' && today && <p className="mt-4 text-sm font-bold text-ok">{t('dailyDoneToday')} · {t('dailyBest', { n: today.percent })}</p>}
-          {noVoice && !empty && <p role="status" className="mt-6 max-w-md rounded-2xl bg-surface-2 p-3 text-sm text-muted">{t('noVoice')}</p>}
+          {noVoice && !empty && source.mode !== 'timeattack' && <p role="status" className="mt-6 max-w-md rounded-2xl bg-surface-2 p-3 text-sm text-muted">{t('noVoice')}</p>}
         </main>
         {empty ? <PrimaryButton onClick={() => navigate('/')}>{t('home')}</PrimaryButton> : <PrimaryButton onClick={start}>{t('start')}</PrimaryButton>}
       </div>
@@ -222,15 +267,28 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
     <div className="mx-auto flex min-h-dvh max-w-xl flex-col px-5 pt-[max(0.75rem,env(safe-area-inset-top))] pb-[max(1rem,env(safe-area-inset-bottom))]">
       <div className="flex items-center gap-3">
         <TopClose onClick={quit} label={t('quit')} />
-        <div className="h-3 flex-1 overflow-hidden rounded-full bg-surface-2" role="progressbar" aria-label={t('question', { i: session.index + 1, n: session.questions.length })}
-          aria-valuemin={0} aria-valuemax={session.questions.length} aria-valuenow={session.index + (answered ? 1 : 0)}>
-          <div className="h-full rounded-full bg-brand transition-all duration-300" style={{ width: `${((session.index + (answered ? 1 : 0)) / session.questions.length) * 100}%` }} />
-        </div>
+        {isTA ? (
+          <>
+            <div className="h-3 flex-1 overflow-hidden rounded-full bg-surface-2" aria-hidden="true">
+              <div className={`h-full rounded-full transition-all duration-200 ${msLeft < 10_000 ? 'bg-bad' : 'bg-gold'}`} style={{ width: `${(msLeft / (TIME_ATTACK_SECONDS * 1000)) * 100}%` }} />
+            </div>
+            <span className={`flex min-w-14 items-center justify-end gap-1 font-extrabold tabular-nums ${msLeft < 10_000 ? 'text-bad' : ''}`} role="timer" aria-label={t('secondsLeft', { n: Math.ceil(msLeft / 1000) })}>
+              <Timer width={18} height={18} />{Math.ceil(msLeft / 1000)}
+            </span>
+          </>
+        ) : (
+          <div className="h-3 flex-1 overflow-hidden rounded-full bg-surface-2" role="progressbar" aria-label={t('question', { i: session.index + 1, n: session.questions.length })}
+            aria-valuemin={0} aria-valuemax={session.questions.length} aria-valuenow={session.index + (answered ? 1 : 0)}>
+            <div className="h-full rounded-full bg-brand transition-all duration-300" style={{ width: `${((session.index + (answered ? 1 : 0)) / session.questions.length) * 100}%` }} />
+          </div>
+        )}
         {session.lives !== null && <Hearts lives={session.lives} />}
       </div>
       <div className="mt-2 flex h-7 items-center justify-between text-sm">
         <span className="text-muted">
-          {sectionTitle ? <JpText text={pick(sectionTitle)} /> : t('question', { i: session.index + 1, n: session.questions.length })}
+          {sectionTitle ? <JpText text={pick(sectionTitle)} />
+            : isTA ? <>{t('taCorrect', { n: correctCount(session) })}{answered && !answered.correct && <span className="ml-2 font-bold text-bad">−{TIME_ATTACK_PENALTY}s</span>}</>
+            : t('question', { i: session.index + 1, n: session.questions.length })}
         </span>
         {session.combo >= 2 && (
           <span key={session.combo} className="animate-pop rounded-full bg-gold/15 px-2.5 py-0.5 font-extrabold text-gold">{t('combo', { n: session.combo })}</span>
@@ -241,7 +299,7 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
       </main>
       {answered && (
         <ExplanationPanel record={answered} onNext={() => dispatch({ type: 'next' })}
-          isLast={session.index + 1 >= session.questions.length || session.lives === 0} />
+          isLast={session.index + 1 >= session.questions.length || session.lives === 0 || (isTA && msLeft <= 0)} />
       )}
     </div>
   )
@@ -251,7 +309,8 @@ function Result({ source, session, outcome, onRetry, onReload }: { source: Sourc
   const { t, pick, lang } = useT()
   const navigate = useNavigate()
   const { isUnlocked, dueCount } = useProgress()
-  const percent = scorePercent(correctCount(session), session.questions.length)
+  const isTA = source.mode === 'timeattack'
+  const percent = scorePercent(correctCount(session), isTA ? session.answers.length : session.questions.length)
   const graded = source.passPercent !== null
   const passed = !graded || (session.endReason === 'completed' && percent >= source.passPercent!)
   const stars = graded && passed ? starsFor(percent, source.passPercent!) : 0
@@ -264,6 +323,7 @@ function Result({ source, session, outcome, onRetry, onReload }: { source: Sourc
   const title =
     source.mode === 'review' ? t('resultReviewDone')
     : source.mode === 'daily' ? t('resultDailyDone')
+    : isTA ? t('resultTimeUp')
     : source.mode === 'boss' ? (passed ? t('resultBossPassed') : t('resultBossFailed'))
     : passed ? t('resultPassed') : session.endReason === 'out_of_lives' ? t('resultOutOfLives') : t('resultFailed')
 
@@ -279,11 +339,17 @@ function Result({ source, session, outcome, onRetry, onReload }: { source: Sourc
         <h1 className={`mt-2 text-3xl font-extrabold ${passed ? 'text-ok' : 'text-bad'}`}>{title}</h1>
         {graded && <div className="mt-5"><Stars n={stars} size={44} animate /></div>}
         <dl className="mt-6 grid w-full grid-cols-3 gap-2">
-          <Stat label={t('score')} value={`${percent}%`} />
+          {isTA ? <Stat label={t('taCorrectLabel')} value={String(correctCount(session))} /> : <Stat label={t('score')} value={`${percent}%`} />}
           <Stat label="XP" value={outcome ? `+${outcome.xpGained}` : '…'} />
           <Stat label={t('bestComboLabel')} value={`×${session.bestCombo}`} />
         </dl>
         {outcome?.firstClear && <p className="mt-3 text-sm font-bold text-brand-strong">{t('firstClear', { n: FIRST_CLEAR_BONUS })}</p>}
+        {isTA && outcome && (
+          <p className={`mt-3 text-sm font-bold ${outcome.newBest ? 'animate-pop text-gold' : 'text-muted'}`}>
+            {outcome.newBest ? t('taNewBest', { n: correctCount(session) }) : t('taBest', { n: outcome.previousBest })}
+            {' · '}{t('taAccuracy', { n: percent })}
+          </p>
+        )}
         {outcome?.dailyBonus && <p className="mt-3 text-sm font-bold text-brand-strong">{t('dailyBonus', { n: DAILY_BONUS_XP })}</p>}
         {rankBefore && rankAfter && rankBefore.jp !== rankAfter.jp && (
           <p className="mt-3 animate-pop rounded-2xl bg-gold/15 px-4 py-2 font-extrabold text-gold">
@@ -312,12 +378,14 @@ function Result({ source, session, outcome, onRetry, onReload }: { source: Sourc
           <PrimaryButton onClick={() => navigate(`/play/${next}`)}>{t('continue')}</PrimaryButton>
         ) : source.mode === 'review' ? (
           dueCount > 0 ? <PrimaryButton onClick={onReload}>{t('review')} ({t('dueCount', { n: dueCount })})</PrimaryButton> : <PrimaryButton onClick={() => navigate('/')}>{t('home')}</PrimaryButton>
+        ) : isTA ? (
+          <PrimaryButton onClick={onRetry}>{t('retry')}</PrimaryButton>
         ) : source.mode === 'daily' ? (
           <PrimaryButton onClick={() => navigate('/')}>{t('home')}</PrimaryButton>
         ) : (
           <PrimaryButton onClick={onRetry}>{t('retry')}</PrimaryButton>
         )}
-        {(source.mode === 'stage' || source.mode === 'boss' || (source.mode === 'review' && dueCount > 0)) && (
+        {(source.mode === 'stage' || source.mode === 'boss' || isTA || (source.mode === 'review' && dueCount > 0)) && (
           <div className="grid grid-cols-2 gap-3">
             {canContinue && <SecondaryButton onClick={onRetry}>{t('retry')}</SecondaryButton>}
             <SecondaryButton onClick={() => navigate('/')} className={canContinue ? '' : 'col-span-2'}>{t('home')}</SecondaryButton>

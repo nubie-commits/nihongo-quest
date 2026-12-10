@@ -1,13 +1,13 @@
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react'
 import { curriculum } from '../content/loader'
 import type { LevelId } from '../content/schema'
-import { db, getDaily, getProfile, localDay, nextStreak, DEFAULT_PROFILE, type DailyState, type Profile, type StageProgress } from '../db/db'
+import { db, getDaily, getProfile, getTimeAttackBest, localDay, nextStreak, DEFAULT_PROFILE, type DailyState, type Profile, type StageProgress } from '../db/db'
 import { DAILY_BONUS_XP } from '../engine/daily'
 import type { AnswerRecord } from '../engine/quizSession'
 import { FIRST_CLEAR_BONUS } from '../engine/scoring'
 import { nextSrs } from '../engine/srs'
 
-export type PlayMode = 'stage' | 'boss' | 'review' | 'daily'
+export type PlayMode = 'stage' | 'boss' | 'review' | 'daily' | 'timeattack'
 
 export interface AttemptResult {
   mode: PlayMode
@@ -26,7 +26,10 @@ export interface AttemptOutcome {
   xpGained: number
   firstClear: boolean
   dailyBonus: boolean
+  /** Stage: best score beaten. Time Attack: personal best beaten. */
   newBest: boolean
+  /** Time Attack personal best before this run. */
+  previousBest: number
   profileBefore: Profile
   profileAfter: Profile
 }
@@ -38,6 +41,8 @@ interface ProgressCtx {
   daily: DailyState | null
   /** Mistake-review items due today. */
   dueCount: number
+  /** Most correct answers in one Time Attack run. */
+  timeAttackBest: number
   recordAttempt: (r: AttemptResult) => Promise<AttemptOutcome>
   isPassed: (id: string) => boolean
   isUnlocked: (id: string) => boolean
@@ -56,9 +61,11 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
   const [profile, setProfile] = useState<Profile>(DEFAULT_PROFILE)
   const [daily, setDaily] = useState<DailyState | null>(null)
   const [dueCount, setDueCount] = useState(0)
+  const [timeAttackBest, setTimeAttackBest] = useState(0)
 
   useEffect(() => {
-    Promise.all([db.stages.toArray(), getProfile(), getDaily(), countDue()]).then(([rows, p, d, due]) => {
+    Promise.all([db.stages.toArray(), getProfile(), getDaily(), countDue(), getTimeAttackBest()]).then(([rows, p, d, due, ta]) => {
+      setTimeAttackBest(ta)
       setStages(Object.fromEntries(rows.map((r) => [r.stageId, r])))
       setProfile(p)
       setDaily(d)
@@ -131,6 +138,18 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
         await db.kv.put({ key: 'daily', value: dailyState })
       }
 
+      let previousBest = 0
+      let taBest: number | null = null
+      if (r.mode === 'timeattack') {
+        previousBest = await getTimeAttackBest()
+        const score = r.answers.filter((a) => a.correct).length
+        newBest = score > previousBest
+        if (newBest) {
+          taBest = score
+          await db.kv.put({ key: 'timeAttackBest', value: score })
+        }
+      }
+
       await db.answers.bulkAdd(
         r.answers.map((a) => ({ questionId: a.question.id, stageId: a.question.stage, type: a.question.type, tags: a.question.tags, correct: a.correct, chosen: a.chosen, at: now })),
       )
@@ -152,18 +171,19 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
         bestCombo: Math.max(before.bestCombo, r.bestCombo),
       }
       await db.kv.put({ key: 'profile', value: after })
-      return { row, dailyState, result: { xpGained, firstClear, dailyBonus, newBest, profileBefore: before, profileAfter: after } }
+      return { row, dailyState, taBest, result: { xpGained, firstClear, dailyBonus, newBest, previousBest, profileBefore: before, profileAfter: after } }
     })
     const row = outcome.row
     if (row) setStages((s) => ({ ...s, [row.stageId]: row }))
     if (outcome.dailyState) setDaily(outcome.dailyState)
+    if (outcome.taBest !== null) setTimeAttackBest(outcome.taBest)
     setProfile(outcome.result.profileAfter)
     setDueCount(await countDue())
     return outcome.result
   }, [])
 
   return (
-    <Ctx.Provider value={{ ready, stages, profile, daily, dueCount, recordAttempt, isPassed, isUnlocked, isLevelUnlocked, unlockedStageIds }}>
+    <Ctx.Provider value={{ ready, stages, profile, daily, dueCount, timeAttackBest, recordAttempt, isPassed, isUnlocked, isLevelUnlocked, unlockedStageIds }}>
       {children}
     </Ctx.Provider>
   )

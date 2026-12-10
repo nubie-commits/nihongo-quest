@@ -67,6 +67,11 @@ export async function getDaily(): Promise<DailyState | null> {
   return ((await db.kv.get('daily'))?.value as DailyState | undefined) ?? null
 }
 
+/** Time Attack personal best: correct answers in one run. */
+export async function getTimeAttackBest(): Promise<number> {
+  return ((await db.kv.get('timeAttackBest'))?.value as number | undefined) ?? 0
+}
+
 export const DEFAULT_PROFILE: Profile = { xp: 0, streak: 0, lastActiveDay: null, bestCombo: 0 }
 
 export async function getProfile(): Promise<Profile> {

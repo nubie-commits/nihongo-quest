@@ -19,10 +19,10 @@ export interface SessionState {
   xp: number
   answers: AnswerRecord[]
   phase: 'question' | 'feedback' | 'finished'
-  endReason: 'completed' | 'out_of_lives' | null
+  endReason: 'completed' | 'out_of_lives' | 'timeout' | null
 }
 
-export type SessionAction = { type: 'answer'; chosen: string } | { type: 'next' } | { type: 'reset'; state: SessionState }
+export type SessionAction = { type: 'answer'; chosen: string } | { type: 'next' } | { type: 'timeout' } | { type: 'reset'; state: SessionState }
 
 export function createSession(questions: Question[], lives: number | null): SessionState {
   return { questions, index: 0, lives, combo: 0, bestCombo: 0, xp: 0, answers: [], phase: 'question', endReason: null }
@@ -58,6 +58,9 @@ export function sessionReducer(state: SessionState, action: SessionAction): Sess
         phase: 'feedback',
       }
     }
+    case 'timeout':
+      // Time Attack: the clock ran out. An unanswered question on screen is simply not counted.
+      return state.phase === 'finished' ? state : { ...state, phase: 'finished', endReason: 'timeout' }
     case 'next': {
       if (state.phase !== 'feedback') return state
       if (state.lives === 0) return { ...state, phase: 'finished', endReason: 'out_of_lives' }

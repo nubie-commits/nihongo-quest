@@ -5,6 +5,8 @@ import { seededRng } from './random'
 import { normalizeRomaji } from './romaji'
 import { createSession, isCorrect, sessionReducer } from './quizSession'
 import { comboBonus, rankFor, scorePercent, starsFor } from './scoring'
+import { accuracy, masteryOf, tallyAnswers, weakest } from './stats'
+import { drawTimeAttack, TIME_ATTACK_TYPES, timeLeft } from './timeAttack'
 
 const q = (id: string, extra: Partial<Question> = {}): Question => ({
   id, type: 'kana_to_romaji', level: 'kana', stage: 't', prompt: id, options: ['a', 'i', 'u', 'e'], answer: 'a',
@@ -150,5 +152,53 @@ describe('builder answers', () => {
     const b = q('b', { type: 'builder', options: undefined, tiles: ['私は', '学生', 'です'], answer: '私は学生です' })
     expect(isCorrect(b, '私は 学生 です')).toBe(true)
     expect(isCorrect(b, '学生は私です')).toBe(false)
+  })
+})
+
+describe('time attack', () => {
+  it('timeout ends the session without counting the open question', () => {
+    let s = createSession([q('a'), q('b'), q('c')], null)
+    s = sessionReducer(s, { type: 'answer', chosen: 'a' })
+    s = sessionReducer(s, { type: 'next' })
+    s = sessionReducer(s, { type: 'timeout' })
+    expect(s.phase).toBe('finished')
+    expect(s.endReason).toBe('timeout')
+    expect(s.answers).toHaveLength(1)
+  })
+  it('wrong answers cost time and the clock never goes negative', () => {
+    expect(timeLeft(10_000, 0)).toBe(50_000)
+    expect(timeLeft(10_000, 2)).toBe(40_000)
+    expect(timeLeft(70_000, 0)).toBe(0)
+  })
+  it('draws only quick one-tap types', () => {
+    const pool = [q('a'), q('b', { type: 'builder' }), q('c', { type: 'listening' }), q('d', { type: 'particle' }), q('e', { type: 'reading' })]
+    const drawn = drawTimeAttack([pool], seededRng(1))
+    expect(drawn.map((x) => x.id).sort()).toEqual(['a', 'd'])
+    expect(drawn.every((x) => TIME_ATTACK_TYPES.has(x.type))).toBe(true)
+  })
+})
+
+describe('stats', () => {
+  const a = (type: Question['type'], tags: string[], correct: boolean) => ({ type, tags, correct })
+  it('tallies by type, particle and kana', () => {
+    const t = tallyAnswers([
+      a('particle', ['particle:wa'], true), a('particle', ['particle:wa'], false), a('particle', ['particle:ga'], true),
+      a('kana_to_romaji', ['char:あ'], true),
+    ])
+    expect(t.overall).toEqual({ correct: 3, total: 4 })
+    expect(t.byType.get('particle')).toEqual({ correct: 2, total: 3 })
+    expect(t.particles.get('wa')).toEqual({ correct: 1, total: 2 })
+    expect(t.chars.get('あ')).toEqual({ correct: 1, total: 1 })
+  })
+  it('ranks weakest first and skips thin data', () => {
+    const m = new Map([['wa', { correct: 1, total: 4 }], ['ga', { correct: 4, total: 4 }], ['ni', { correct: 0, total: 1 }]])
+    expect(weakest(m).map(([k]) => k)).toEqual(['wa', 'ga'])
+    expect(accuracy({ correct: 1, total: 4 })).toBe(25)
+  })
+  it('mastery bands', () => {
+    expect(masteryOf(undefined)).toBe('new')
+    expect(masteryOf({ correct: 1, total: 1 })).toBe('learning')
+    expect(masteryOf({ correct: 3, total: 3 })).toBe('strong')
+    expect(masteryOf({ correct: 1, total: 3 })).toBe('weak')
   })
 })

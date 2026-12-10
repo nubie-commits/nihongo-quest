@@ -8,7 +8,7 @@ import { useInstallPrompt } from '../hooks/useInstallPrompt'
 import { useProgress } from '../hooks/useProgress'
 import { useSettings } from '../hooks/useSettings'
 import { useT } from '../i18n/useT'
-import { Calendar, Crown, Download, Flame, Lock, Moon, Repeat, Sun, Timer } from '../components/Icons'
+import { BarChart, Calendar, Crown, Download, Flame, Lock, Moon, Repeat, Sun, Timer } from '../components/Icons'
 import { Stars } from '../components/Stars'
 
 // Horizontal offsets (px) that make the stage path zig-zag down the screen.
@@ -17,7 +17,7 @@ const ZIGZAG = [0, 56, 84, 56, 0, -56, -84, -56]
 export function Home() {
   const { t, pick, lang } = useT()
   const { settings, update } = useSettings()
-  const { profile, ready, daily, dueCount } = useProgress()
+  const { profile, ready, daily, dueCount, timeAttackBest } = useProgress()
   const { canInstall, install, dismiss } = useInstallPrompt()
   const { rank, next } = rankFor(profile.xp)
   const streak = displayStreak(profile)
@@ -30,6 +30,9 @@ export function Home() {
             <span className="text-brand-strong">日本語</span> Quest
           </h1>
           <div className="ml-auto flex items-center gap-1">
+            <Link to="/stats" aria-label={t('stats')} className="flex h-11 w-11 items-center justify-center rounded-xl text-muted hover:bg-surface-2">
+              <BarChart width={20} height={20} />
+            </Link>
             <button type="button" onClick={() => update({ lang: lang === 'id' ? 'en' : 'id' })} aria-label={t('switchLang')}
               className="h-11 min-w-11 rounded-xl px-2 text-sm font-bold text-muted hover:bg-surface-2">
               {lang === 'id' ? 'EN' : 'ID'}
@@ -73,12 +76,8 @@ export function Home() {
             badge={daily?.day === localDay() ? t('dailyDoneToday') : null} highlight={daily?.day !== localDay()} />
           <ModeLink to="/review" icon={<Repeat width={22} height={22} />} label={t('review')}
             badge={dueCount > 0 ? t('dueCount', { n: dueCount }) : t('noneDue')} highlight={dueCount > 0} />
-          <div aria-disabled="true"
-            className="flex min-h-24 flex-col items-center justify-center gap-1 rounded-2xl border border-line bg-surface p-2 text-center text-sm font-bold text-muted">
-            <Timer width={22} height={22} />
-            <span className="leading-tight">{t('timeAttack')}</span>
-            <span className="rounded-full bg-surface-2 px-2 text-xs font-medium">{t('comingPhase')}</span>
-          </div>
+          <ModeLink to="/time-attack" icon={<Timer width={22} height={22} />} label={t('timeAttack')}
+            badge={timeAttackBest > 0 ? t('taBestShort', { n: timeAttackBest }) : null} highlight={false} />
         </nav>
 
         {ready && curriculum.levels.map((level, li) => <LevelSection key={level.id} level={level} levelIndex={li} pick={pick} />)}

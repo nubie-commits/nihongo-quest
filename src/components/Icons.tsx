@@ -52,3 +52,6 @@ export const Timer = (p: P) => (
 export const Download = (p: P) => (
   <svg {...base(p)}><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5M12 15V3" /></svg>
 )
+export const BarChart = (p: P) => (
+  <svg {...base(p)}><path d="M3 3v18h18" /><path d="M18 17V9" /><path d="M13 17V5" /><path d="M8 17v-3" /></svg>
+)

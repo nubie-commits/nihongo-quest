@@ -114,7 +114,7 @@
   { "id": "n5-07-q022", "type": "builder", "prompt": "Setiap hari saya belajar bahasa Jepang.", "promptEn": "I study Japanese every day.",
     "tiles": ["私[わたし]は", "毎日[まいにち]", "日本語[にほんご]を", "べんきょうします"], "answer": "私[わたし]は毎日[まいにち]日本語[にほんご]をべんきょうします",
     "explanation_id": "Topik, waktu, objek, kata kerja. Kata kerja selalu di akhir.", "explanation_en": "Topic, time, object, verb. The verb always goes last.",
-    "example": { "jp": "私[わたし]は 毎晩[まいばん] 本[ほん]を 読[よ]みます。", "id": "Saya membaca buku setiap malam.", "en": "I read every night." }, "tags": ["builder", "grammar:masu"] },
+    "example": { "jp": "私[わたし]は 毎晩[まいばん] 本[ほん]を 読[よ]みます。", "id": "Saya membaca buku setiap malam.", "en": "I read a book every night." }, "tags": ["builder", "grammar:masu"] },
   { "id": "n5-07-q023", "type": "builder", "prompt": "Kemarin kamu pergi ke mana?", "promptEn": "Where did you go yesterday?",
     "tiles": ["きのう", "どこへ", "行[い]きました", "か"], "answer": "きのうどこへ行[い]きましたか",
     "explanation_id": "Waktu + どこへ + 行きました + か.", "explanation_en": "Time + どこへ + 行きました + か.",

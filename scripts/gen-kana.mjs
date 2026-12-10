@@ -381,8 +381,8 @@ const boss = {
   level: 'kana',
   title: { id: 'Ujian Bos: Kana', en: 'Boss Test: Kana' },
   intro: {
-    id: '30 soal campuran hiragana dan katakana, tanpa nyawa. Nilai minimal 70% untuk membuka Level N5.',
-    en: '30 mixed hiragana and katakana questions, no hearts. Score at least 70% to unlock Level N5.',
+    id: 'Soal campuran hiragana dan katakana, tanpa nyawa. Nilai minimal 70% untuk membuka Level N5.',
+    en: 'Mixed hiragana and katakana questions, no hearts. Score at least 70% to unlock Level N5.',
   },
   passPercent: 70,
   sections: [

@@ -280,9 +280,95 @@
             "id": "あります & います",
             "en": "あります & います"
           }
+        },
+        {
+          "id": "n5-09",
+          "glyph": "て",
+          "title": {
+            "id": "Bentuk て & ～てください",
+            "en": "て-form & ～てください"
+          }
+        },
+        {
+          "id": "n5-10",
+          "glyph": "今",
+          "title": {
+            "id": "～ています",
+            "en": "～ています"
+          }
+        },
+        {
+          "id": "n5-11",
+          "glyph": "時",
+          "title": {
+            "id": "Jam, hari & tanggal",
+            "en": "Time, days & dates"
+          }
+        },
+        {
+          "id": "n5-12",
+          "glyph": "人",
+          "title": {
+            "id": "Kata bantu bilangan",
+            "en": "Counters"
+          }
+        },
+        {
+          "id": "n5-13",
+          "glyph": "たい",
+          "title": {
+            "id": "～たい & ほしい",
+            "en": "～たい & ほしい"
+          }
+        },
+        {
+          "id": "n5-14",
+          "glyph": "会",
+          "title": {
+            "id": "Mengajak: ～ませんか",
+            "en": "Invitations: ～ませんか"
+          }
+        },
+        {
+          "id": "n5-15",
+          "glyph": "より",
+          "title": {
+            "id": "Perbandingan",
+            "en": "Comparisons"
+          }
+        },
+        {
+          "id": "n5-16",
+          "glyph": "ない",
+          "title": {
+            "id": "Bentuk ない",
+            "en": "ない-form"
+          }
+        },
+        {
+          "id": "n5-17",
+          "glyph": "から",
+          "title": {
+            "id": "Kata sambung",
+            "en": "Linking words"
+          }
+        },
+        {
+          "id": "n5-18",
+          "glyph": "前",
+          "title": {
+            "id": "Sebelum & sesudah",
+            "en": "Before & after"
+          }
         }
       ],
-      "boss": null
+      "boss": {
+        "id": "n5-boss",
+        "title": {
+          "id": "Ujian Bos: N5",
+          "en": "Boss Test: N5"
+        }
+      }
     },
     {
       "id": "n4",
