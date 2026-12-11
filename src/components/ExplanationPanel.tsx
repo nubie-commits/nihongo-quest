@@ -4,6 +4,7 @@ import type { AnswerRecord } from '../engine/quizSession'
 import { useT } from '../i18n/useT'
 import { Check, X } from './Icons'
 import { JpText } from './JpText'
+import { Romaji } from './Romaji'
 import { SpeakButton } from './SpeakButton'
 import { hasJapanese } from './questions/types'
 import { completedSentence } from './questions/SentenceParts'
@@ -58,6 +59,7 @@ export function ExplanationPanel({ record, onNext, isLast }: { record: AnswerRec
             <div className="min-w-0 flex-1">
               <h3 className="text-sm font-bold uppercase tracking-wide text-muted">{t('fullSentence')}</h3>
               <p className="mt-1 text-xl font-bold leading-[2.2]"><JpText text={full} /></p>
+              <Romaji text={full.replace(/（[^）]*）/g, '')} level={q.level} />
               {q.promptTranslation && <p className="text-sm text-muted">{pick(q.promptTranslation)}</p>}
             </div>
             <SpeakButton text={full.replace(/（[^）]*）/g, '')} />
@@ -79,7 +81,7 @@ export function ExplanationPanel({ record, onNext, isLast }: { record: AnswerRec
             <div className="min-w-0 flex-1">
               <h3 className="text-sm font-bold uppercase tracking-wide text-muted">{t('example')}</h3>
               <p className="mt-1 text-2xl font-bold"><JpText text={q.example.jp} /></p>
-              {q.example.romaji && <p className="text-sm text-muted">{q.example.romaji}</p>}
+              <Romaji text={q.example.jp} level={q.level} given={q.example.romaji} />
               <p className="mt-1">{lang === 'en' ? q.example.en : q.example.id}</p>
             </div>
             <SpeakButton text={q.example.jp} />

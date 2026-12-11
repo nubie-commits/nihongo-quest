@@ -1,0 +1,13 @@
+{
+ "id": "n4-boss",
+ "level": "n4",
+ "title": { "id": "Ujian Bos: N4", "en": "Boss Test: N4" },
+ "intro": { "id": "Latihan ujian seperti JLPT N4 dengan soal dari semua tahap N4, dalam empat bagian — huruf & kosakata, tata bahasa, membaca, menyimak. Tanpa nyawa. Nilai minimal 70% untuk lulus Level N4.", "en": "JLPT N4-style practice with questions from every N4 stage, in four sections — script & vocabulary, grammar, reading, listening. No hearts. Score at least 70% to clear Level N4." },
+ "passPercent": 70,
+ "sections": [
+  { "key": "moji_goi", "title": { "id": "文字・語彙 Huruf & kosakata", "en": "文字・語彙 Script & vocabulary" }, "count": 12, "fromStages": [], "types": ["kanji_reading", "vocab_jp_id", "vocab_id_jp"] },
+  { "key": "bunpou", "title": { "id": "文法 Tata bahasa", "en": "文法 Grammar" }, "count": 12, "fromStages": [], "types": ["particle", "grammar", "builder", "translate"] },
+  { "key": "dokkai", "title": { "id": "読解 Membaca", "en": "読解 Reading" }, "count": 4, "fromStages": [], "types": ["reading"] },
+  { "key": "choukai", "title": { "id": "聴解 Menyimak", "en": "聴解 Listening" }, "count": 6, "fromStages": [], "types": ["listening"] }
+ ]
+}

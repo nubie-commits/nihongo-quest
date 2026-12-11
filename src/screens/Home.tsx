@@ -8,7 +8,7 @@ import { useInstallPrompt } from '../hooks/useInstallPrompt'
 import { useProgress } from '../hooks/useProgress'
 import { useSettings } from '../hooks/useSettings'
 import { useT } from '../i18n/useT'
-import { BarChart, Calendar, Crown, Download, Flame, Lock, Moon, Repeat, Sun, Timer } from '../components/Icons'
+import { BarChart, Calendar, Crown, Download, Flame, Lock, Moon, Repeat, Settings, Sun, Timer } from '../components/Icons'
 import { Stars } from '../components/Stars'
 
 // Horizontal offsets (px) that make the stage path zig-zag down the screen.
@@ -42,6 +42,9 @@ export function Home() {
               className="flex h-11 w-11 items-center justify-center rounded-xl text-muted hover:bg-surface-2">
               {settings.theme === 'dark' ? <Sun width={20} height={20} /> : <Moon width={20} height={20} />}
             </button>
+            <Link to="/settings" aria-label={t('settings')} className="flex h-11 w-11 items-center justify-center rounded-xl text-muted hover:bg-surface-2">
+              <Settings width={20} height={20} />
+            </Link>
           </div>
         </div>
         <div className="mt-1 flex items-center gap-3 text-sm">

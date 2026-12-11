@@ -380,9 +380,96 @@
         "id": "Bentuk kata kerja & percakapan sehari-hari",
         "en": "Verb forms & everyday conversation"
       },
-      "comingSoon": true,
-      "stages": [],
-      "boss": null
+      "comingSoon": false,
+      "stages": [
+        {
+          "id": "n4-01",
+          "title": {
+            "id": "Bentuk biasa & bahasa santai",
+            "en": "Plain form & casual speech"
+          },
+          "glyph": "普"
+        },
+        {
+          "id": "n4-02",
+          "title": {
+            "id": "Bentuk potensial (bisa ～)",
+            "en": "Potential form (can ～)"
+          },
+          "glyph": "可"
+        },
+        {
+          "id": "n4-03",
+          "title": {
+            "id": "Pengalaman ～たことがある & ～たり",
+            "en": "Experience ～たことがある & ～たり"
+          },
+          "glyph": "たり"
+        },
+        {
+          "id": "n4-04",
+          "title": {
+            "id": "Boleh, tidak boleh, harus",
+            "en": "May, must not, must"
+          },
+          "glyph": "ても"
+        },
+        {
+          "id": "n4-05",
+          "title": {
+            "id": "Memberi & menerima: あげる・くれる・もらう",
+            "en": "Giving & receiving: あげる・くれる・もらう"
+          },
+          "glyph": "あげ"
+        },
+        {
+          "id": "n4-06",
+          "title": {
+            "id": "Pengandaian: たら・ば・と・なら",
+            "en": "Conditionals: たら・ば・と・なら"
+          },
+          "glyph": "たら"
+        },
+        {
+          "id": "n4-07",
+          "title": {
+            "id": "Niat & rencana: ～よう・つもり・予定",
+            "en": "Intentions & plans: ～よう・つもり・予定"
+          },
+          "glyph": "思"
+        },
+        {
+          "id": "n4-08",
+          "title": {
+            "id": "Kelihatannya & katanya: そう・よう・みたい",
+            "en": "Looks like & I hear: そう・よう・みたい"
+          },
+          "glyph": "そう"
+        },
+        {
+          "id": "n4-09",
+          "title": {
+            "id": "Pasif & kausatif",
+            "en": "Passive & causative"
+          },
+          "glyph": "受"
+        },
+        {
+          "id": "n4-10",
+          "title": {
+            "id": "Keigo dasar: hormat & merendah",
+            "en": "Basic keigo: honorific & humble"
+          },
+          "glyph": "敬"
+        }
+      ],
+      "boss": {
+        "id": "n4-boss",
+        "title": {
+          "id": "Ujian Bos: N4",
+          "en": "Boss Test: N4"
+        }
+      }
     },
     {
       "id": "n3",

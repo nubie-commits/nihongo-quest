@@ -5,6 +5,7 @@ import { SettingsProvider } from './hooks/useSettings'
 import { useT } from './i18n/useT'
 import { Home } from './screens/Home'
 import { DailyRoute, PlayRoute, ReviewRoute, TimeAttackRoute } from './screens/Play'
+import { Settings } from './screens/Settings'
 import { Stats } from './screens/Stats'
 
 function SkipLink() {
@@ -30,6 +31,7 @@ export function App() {
             <Route path="/daily" element={<DailyRoute />} />
             <Route path="/time-attack" element={<TimeAttackRoute />} />
             <Route path="/stats" element={<Stats />} />
+            <Route path="/settings" element={<Settings />} />
             <Route path="*" element={<Home />} />
           </Routes>
           <UpdateToast />

@@ -9,9 +9,18 @@ export interface DrawOptions {
   rng?: Rng
 }
 
-/** Gives a question fresh option order without mutating the content object. */
+/**
+ * Gives a question fresh option order without mutating the content object. The English twins
+ * (optionsEn) move with their options, since they are matched by index.
+ */
 export function withShuffledOptions(q: Question, rng: Rng = Math.random): Question {
-  return q.options ? { ...q, options: shuffle(q.options, rng) } : q
+  if (!q.options) return q
+  const order = shuffle(q.options.map((_, i) => i), rng)
+  return {
+    ...q,
+    options: order.map((i) => q.options![i]),
+    ...(q.optionsEn ? { optionsEn: order.map((i) => q.optionsEn![i]) } : {}),
+  }
 }
 
 /**

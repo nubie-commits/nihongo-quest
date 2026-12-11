@@ -1,5 +1,6 @@
 import { useT } from '../../i18n/useT'
 import { JpText } from '../JpText'
+import { Romaji } from '../Romaji'
 import { SpeakButton } from '../SpeakButton'
 import { ChoiceOptions } from './ChoiceOptions'
 import { QuestionLayout } from './KanaChoice'
@@ -22,6 +23,7 @@ export function MeaningChoice({ question, answered, onAnswer }: QuestionProps) {
         jpPrompt ? (
           <>
             <p className={`font-bold ${long ? 'text-2xl leading-[2.2]' : 'text-5xl leading-[1.8]'}`}><JpText text={question.prompt} /></p>
+            <Romaji text={question.prompt} level={question.level} given={question.promptRomaji} className="mt-1 text-base text-muted" />
             {(answered || question.type === 'translate') && <SpeakButton text={question.audioText ?? question.prompt} className="mt-3" />}
           </>
         ) : (

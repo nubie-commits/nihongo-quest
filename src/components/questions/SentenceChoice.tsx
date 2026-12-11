@@ -1,4 +1,5 @@
 import { useT } from '../../i18n/useT'
+import { Romaji } from '../Romaji'
 import { SpeakButton } from '../SpeakButton'
 import { ChoiceOptions } from './ChoiceOptions'
 import { QuestionLayout } from './KanaChoice'
@@ -15,6 +16,7 @@ export function SentenceChoice({ question, answered, onAnswer }: QuestionProps) 
       prompt={
         <>
           <BlankSentence question={question} answered={answered} className="text-[1.7rem] font-bold" />
+          <Romaji text={question.prompt} level={question.level} given={question.promptRomaji} className="text-base text-muted" />
           {question.promptTranslation && <p className="mt-3 text-base text-muted">“{pick(question.promptTranslation)}”</p>}
           {answered && <SpeakButton text={completedSentence(question).replace(/（[^）]*）/g, '')} className="mt-3" />}
         </>

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Question } from '../content/schema'
-import { drawQuestions } from './draw'
+import { drawQuestions, withShuffledOptions } from './draw'
 import { seededRng } from './random'
 import { normalizeRomaji } from './romaji'
 import { createSession, isCorrect, sessionReducer } from './quizSession'
@@ -100,6 +100,13 @@ describe('draw', () => {
     const mixed = [...pool, ...pool.map((x) => ({ ...x, id: x.id + 'L', type: 'listening' as const, prompt: x.prompt + 'L' }))]
     const d = drawQuestions(mixed, 12, { excludeTypes: new Set(['listening']), rng: seededRng(3) })
     expect(d.some((x) => x.type === 'listening')).toBe(false)
+  })
+  it('keeps English option twins aligned when shuffling', () => {
+    const base = q('m', { options: ['satu', 'dua', 'tiga', 'empat'], optionsEn: ['one', 'two', 'three', 'four'] })
+    for (let seed = 1; seed < 20; seed++) {
+      const s = withShuffledOptions(base, seededRng(seed))
+      expect(s.options!.map((o) => s.optionsEn![s.options!.indexOf(o)])).toEqual(s.options!.map((o) => base.optionsEn![base.options!.indexOf(o)]))
+    }
   })
 })
 
