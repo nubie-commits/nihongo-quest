@@ -1534,10 +1534,10 @@
     }
    },
    "example": {
-    "jp": "いえ",
-    "romaji": "ie",
-    "id": "rumah",
-    "en": "house"
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
    },
    "tags": [
     "kana:hiragana",
@@ -1578,10 +1578,10 @@
     }
    },
    "example": {
-    "jp": "いえ",
-    "romaji": "ie",
-    "id": "rumah",
-    "en": "house"
+    "jp": "あい",
+    "romaji": "ai",
+    "id": "cinta",
+    "en": "love"
    },
    "tags": [
     "kana:hiragana",
@@ -1623,10 +1623,10 @@
     }
    },
    "example": {
-    "jp": "あい",
-    "romaji": "ai",
-    "id": "cinta",
-    "en": "love"
+    "jp": "いえ",
+    "romaji": "ie",
+    "id": "rumah",
+    "en": "house"
    },
    "tags": [
     "kana:hiragana",
@@ -1667,10 +1667,10 @@
     }
    },
    "example": {
-    "jp": "あい",
-    "romaji": "ai",
-    "id": "cinta",
-    "en": "love"
+    "jp": "いえ",
+    "romaji": "ie",
+    "id": "rumah",
+    "en": "house"
    },
    "tags": [
     "kana:hiragana",
@@ -1712,10 +1712,10 @@
     }
    },
    "example": {
-    "jp": "あい",
-    "romaji": "ai",
-    "id": "cinta",
-    "en": "love"
+    "jp": "うえ",
+    "romaji": "ue",
+    "id": "atas",
+    "en": "above"
    },
    "tags": [
     "kana:hiragana",
@@ -1756,10 +1756,10 @@
     }
    },
    "example": {
-    "jp": "あい",
-    "romaji": "ai",
-    "id": "cinta",
-    "en": "love"
+    "jp": "うえ",
+    "romaji": "ue",
+    "id": "atas",
+    "en": "above"
    },
    "tags": [
     "kana:hiragana",
@@ -1801,10 +1801,10 @@
     }
    },
    "example": {
-    "jp": "あい",
-    "romaji": "ai",
-    "id": "cinta",
-    "en": "love"
+    "jp": "あか",
+    "romaji": "aka",
+    "id": "merah",
+    "en": "red"
    },
    "tags": [
     "kana:hiragana",
@@ -1845,10 +1845,10 @@
     }
    },
    "example": {
-    "jp": "あい",
-    "romaji": "ai",
-    "id": "cinta",
-    "en": "love"
+    "jp": "あか",
+    "romaji": "aka",
+    "id": "merah",
+    "en": "red"
    },
    "tags": [
     "kana:hiragana",
@@ -1890,10 +1890,10 @@
     }
    },
    "example": {
-    "jp": "あい",
-    "romaji": "ai",
-    "id": "cinta",
-    "en": "love"
+    "jp": "かお",
+    "romaji": "kao",
+    "id": "wajah",
+    "en": "face"
    },
    "tags": [
     "kana:hiragana",
@@ -1934,10 +1934,10 @@
     }
    },
    "example": {
-    "jp": "あい",
-    "romaji": "ai",
-    "id": "cinta",
-    "en": "love"
+    "jp": "かお",
+    "romaji": "kao",
+    "id": "wajah",
+    "en": "face"
    },
    "tags": [
     "kana:hiragana",
@@ -1979,10 +1979,10 @@
     }
    },
    "example": {
-    "jp": "あい",
-    "romaji": "ai",
-    "id": "cinta",
-    "en": "love"
+    "jp": "えき",
+    "romaji": "eki",
+    "id": "stasiun",
+    "en": "station"
    },
    "tags": [
     "kana:hiragana",
@@ -2023,10 +2023,10 @@
     }
    },
    "example": {
-    "jp": "あい",
-    "romaji": "ai",
-    "id": "cinta",
-    "en": "love"
+    "jp": "えき",
+    "romaji": "eki",
+    "id": "stasiun",
+    "en": "station"
    },
    "tags": [
     "kana:hiragana",
@@ -2068,10 +2068,10 @@
     }
    },
    "example": {
-    "jp": "あい",
-    "romaji": "ai",
-    "id": "cinta",
-    "en": "love"
+    "jp": "いけ",
+    "romaji": "ike",
+    "id": "kolam",
+    "en": "pond"
    },
    "tags": [
     "kana:hiragana",
@@ -2112,10 +2112,10 @@
     }
    },
    "example": {
-    "jp": "あい",
-    "romaji": "ai",
-    "id": "cinta",
-    "en": "love"
+    "jp": "いけ",
+    "romaji": "ike",
+    "id": "kolam",
+    "en": "pond"
    },
    "tags": [
     "kana:hiragana",
@@ -2157,10 +2157,10 @@
     }
    },
    "example": {
-    "jp": "あい",
-    "romaji": "ai",
-    "id": "cinta",
-    "en": "love"
+    "jp": "あき",
+    "romaji": "aki",
+    "id": "musim gugur",
+    "en": "autumn"
    },
    "tags": [
     "kana:hiragana",
@@ -2201,10 +2201,10 @@
     }
    },
    "example": {
-    "jp": "あい",
-    "romaji": "ai",
-    "id": "cinta",
-    "en": "love"
+    "jp": "あき",
+    "romaji": "aki",
+    "id": "musim gugur",
+    "en": "autumn"
    },
    "tags": [
     "kana:hiragana",
@@ -2246,10 +2246,10 @@
     }
    },
    "example": {
-    "jp": "あい",
-    "romaji": "ai",
-    "id": "cinta",
-    "en": "love"
+    "jp": "ここ",
+    "romaji": "koko",
+    "id": "sini",
+    "en": "here"
    },
    "tags": [
     "kana:hiragana",
@@ -2290,10 +2290,10 @@
     }
    },
    "example": {
-    "jp": "あい",
-    "romaji": "ai",
-    "id": "cinta",
-    "en": "love"
+    "jp": "ここ",
+    "romaji": "koko",
+    "id": "sini",
+    "en": "here"
    },
    "tags": [
     "kana:hiragana",
@@ -2335,10 +2335,10 @@
     }
    },
    "example": {
-    "jp": "あい",
-    "romaji": "ai",
-    "id": "cinta",
-    "en": "love"
+    "jp": "いく",
+    "romaji": "iku",
+    "id": "pergi",
+    "en": "to go"
    },
    "tags": [
     "kana:hiragana",
@@ -2379,10 +2379,10 @@
     }
    },
    "example": {
-    "jp": "あい",
-    "romaji": "ai",
-    "id": "cinta",
-    "en": "love"
+    "jp": "いく",
+    "romaji": "iku",
+    "id": "pergi",
+    "en": "to go"
    },
    "tags": [
     "kana:hiragana",

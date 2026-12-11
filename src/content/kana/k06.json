@@ -3335,10 +3335,10 @@
     }
    },
    "example": {
-    "jp": "カカオ",
-    "romaji": "kakao",
-    "id": "kakao",
-    "en": "cacao"
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
    },
    "tags": [
     "kana:katakana",
@@ -3380,10 +3380,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "カカオ",
+    "romaji": "kakao",
+    "id": "kakao",
+    "en": "cacao"
    },
    "tags": [
     "kana:katakana",
@@ -3425,10 +3425,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "テスト",
+    "romaji": "tesuto",
+    "id": "ujian, tes",
+    "en": "test"
    },
    "tags": [
     "kana:katakana",
@@ -3470,10 +3470,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "タコス",
+    "romaji": "takosu",
+    "id": "taco",
+    "en": "tacos"
    },
    "tags": [
     "kana:katakana",
@@ -3515,10 +3515,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "アイス",
+    "romaji": "aisu",
+    "id": "es krim",
+    "en": "ice cream"
    },
    "tags": [
     "kana:katakana",
@@ -3560,10 +3560,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "ネクタイ",
+    "romaji": "nekutai",
+    "id": "dasi",
+    "en": "necktie"
    },
    "tags": [
     "kana:katakana",
@@ -3605,10 +3605,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "テニス",
+    "romaji": "tenisu",
+    "id": "tenis",
+    "en": "tennis"
    },
    "tags": [
     "kana:katakana",
@@ -3650,10 +3650,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "ナイフ",
+    "romaji": "naifu",
+    "id": "pisau",
+    "en": "knife"
    },
    "tags": [
     "kana:katakana",
@@ -3695,10 +3695,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "トマト",
+    "romaji": "tomato",
+    "id": "tomat",
+    "en": "tomato"
    },
    "tags": [
     "kana:katakana",
@@ -3740,10 +3740,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "マスク",
+    "romaji": "masuku",
+    "id": "masker",
+    "en": "mask"
    },
    "tags": [
     "kana:katakana",
@@ -3785,10 +3785,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "メモ",
+    "romaji": "memo",
+    "id": "catatan",
+    "en": "memo"
    },
    "tags": [
     "kana:katakana",
@@ -3830,10 +3830,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "ハム",
+    "romaji": "hamu",
+    "id": "ham (daging asap)",
+    "en": "ham"
    },
    "tags": [
     "kana:katakana",
@@ -3875,10 +3875,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "ミス",
+    "romaji": "misu",
+    "id": "kesalahan",
+    "en": "mistake"
    },
    "tags": [
     "kana:katakana",
@@ -3920,10 +3920,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "ホテル",
+    "romaji": "hoteru",
+    "id": "hotel",
+    "en": "hotel"
    },
    "tags": [
     "kana:katakana",
@@ -3965,10 +3965,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "レモン",
+    "romaji": "remon",
+    "id": "lemon",
+    "en": "lemon"
    },
    "tags": [
     "kana:katakana",
@@ -4010,10 +4010,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "ワイン",
+    "romaji": "wain",
+    "id": "anggur (minuman), wine",
+    "en": "wine"
    },
    "tags": [
     "kana:katakana",
@@ -4055,10 +4055,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "カメラ",
+    "romaji": "kamera",
+    "id": "kamera",
+    "en": "camera"
    },
    "tags": [
     "kana:katakana",
@@ -4100,10 +4100,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "メロン",
+    "romaji": "meron",
+    "id": "melon",
+    "en": "melon"
    },
    "tags": [
     "kana:katakana",
@@ -4145,10 +4145,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "トイレ",
+    "romaji": "toire",
+    "id": "toilet",
+    "en": "toilet"
    },
    "tags": [
     "kana:katakana",
@@ -4190,10 +4190,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "アニメ",
+    "romaji": "anime",
+    "id": "anime",
+    "en": "anime"
    },
    "tags": [
     "kana:katakana",
@@ -4235,10 +4235,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "ミルク",
+    "romaji": "miruku",
+    "id": "susu",
+    "en": "milk"
    },
    "tags": [
     "kana:katakana",
@@ -4280,10 +4280,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "レストラン",
+    "romaji": "resutoran",
+    "id": "restoran",
+    "en": "restaurant"
    },
    "tags": [
     "kana:katakana",
@@ -4325,10 +4325,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "インク",
+    "romaji": "inku",
+    "id": "tinta",
+    "en": "ink"
    },
    "tags": [
     "kana:katakana",

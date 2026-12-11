@@ -2861,10 +2861,10 @@
     }
    },
    "example": {
-    "jp": "ごはん",
-    "romaji": "gohan",
-    "id": "nasi, makanan",
-    "en": "rice, meal"
+    "jp": "かぞく",
+    "romaji": "kazoku",
+    "id": "keluarga",
+    "en": "family"
    },
    "tags": [
     "kana:hiragana",
@@ -2905,10 +2905,10 @@
     }
    },
    "example": {
-    "jp": "ごはん",
-    "romaji": "gohan",
-    "id": "nasi, makanan",
-    "en": "rice, meal"
+    "jp": "かぞく",
+    "romaji": "kazoku",
+    "id": "keluarga",
+    "en": "family"
    },
    "tags": [
     "kana:hiragana",
@@ -2950,10 +2950,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "ごはん",
+    "romaji": "gohan",
+    "id": "nasi, makanan",
+    "en": "rice, meal"
    },
    "tags": [
     "kana:hiragana",
@@ -2994,10 +2994,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "ごはん",
+    "romaji": "gohan",
+    "id": "nasi, makanan",
+    "en": "rice, meal"
    },
    "tags": [
     "kana:hiragana",
@@ -3039,10 +3039,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "でんわ",
+    "romaji": "denwa",
+    "id": "telepon",
+    "en": "telephone"
    },
    "tags": [
     "kana:hiragana",
@@ -3083,10 +3083,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "でんわ",
+    "romaji": "denwa",
+    "id": "telepon",
+    "en": "telephone"
    },
    "tags": [
     "kana:hiragana",
@@ -3128,10 +3128,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "かばん",
+    "romaji": "kaban",
+    "id": "tas",
+    "en": "bag"
    },
    "tags": [
     "kana:hiragana",
@@ -3172,10 +3172,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "かばん",
+    "romaji": "kaban",
+    "id": "tas",
+    "en": "bag"
    },
    "tags": [
     "kana:hiragana",
@@ -3217,10 +3217,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "がくせい",
+    "romaji": "gakusei",
+    "id": "pelajar, mahasiswa",
+    "en": "student"
    },
    "tags": [
     "kana:hiragana",
@@ -3261,10 +3261,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "がくせい",
+    "romaji": "gakusei",
+    "id": "pelajar, mahasiswa",
+    "en": "student"
    },
    "tags": [
     "kana:hiragana",
@@ -3306,10 +3306,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "ひだり",
+    "romaji": "hidari",
+    "id": "kiri",
+    "en": "left"
    },
    "tags": [
     "kana:hiragana",
@@ -3350,10 +3350,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "ひだり",
+    "romaji": "hidari",
+    "id": "kiri",
+    "en": "left"
    },
    "tags": [
     "kana:hiragana",
@@ -3395,10 +3395,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "ぶた",
+    "romaji": "buta",
+    "id": "babi",
+    "en": "pig"
    },
    "tags": [
     "kana:hiragana",
@@ -3439,10 +3439,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "ぶた",
+    "romaji": "buta",
+    "id": "babi",
+    "en": "pig"
    },
    "tags": [
     "kana:hiragana",
@@ -3484,10 +3484,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "みず",
+    "romaji": "mizu",
+    "id": "air",
+    "en": "water"
    },
    "tags": [
     "kana:hiragana",
@@ -3528,10 +3528,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "みず",
+    "romaji": "mizu",
+    "id": "air",
+    "en": "water"
    },
    "tags": [
     "kana:hiragana",
@@ -3573,10 +3573,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "かぜ",
+    "romaji": "kaze",
+    "id": "angin",
+    "en": "wind"
    },
    "tags": [
     "kana:hiragana",
@@ -3617,10 +3617,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "かぜ",
+    "romaji": "kaze",
+    "id": "angin",
+    "en": "wind"
    },
    "tags": [
     "kana:hiragana",
@@ -3662,10 +3662,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "でぐち",
+    "romaji": "deguchi",
+    "id": "pintu keluar",
+    "en": "exit"
    },
    "tags": [
     "kana:hiragana",
@@ -3706,10 +3706,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "でぐち",
+    "romaji": "deguchi",
+    "id": "pintu keluar",
+    "en": "exit"
    },
    "tags": [
     "kana:hiragana",
@@ -3751,10 +3751,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "りんご",
+    "romaji": "ringo",
+    "id": "apel",
+    "en": "apple"
    },
    "tags": [
     "kana:hiragana",
@@ -3795,10 +3795,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "りんご",
+    "romaji": "ringo",
+    "id": "apel",
+    "en": "apple"
    },
    "tags": [
     "kana:hiragana",
@@ -3840,10 +3840,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "どこ",
+    "romaji": "doko",
+    "id": "di mana",
+    "en": "where"
    },
    "tags": [
     "kana:hiragana",
@@ -3884,10 +3884,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "どこ",
+    "romaji": "doko",
+    "id": "di mana",
+    "en": "where"
    },
    "tags": [
     "kana:hiragana",
@@ -3929,10 +3929,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "だれ",
+    "romaji": "dare",
+    "id": "siapa",
+    "en": "who"
    },
    "tags": [
     "kana:hiragana",
@@ -3973,10 +3973,10 @@
     }
    },
    "example": {
-    "jp": "かぞく",
-    "romaji": "kazoku",
-    "id": "keluarga",
-    "en": "family"
+    "jp": "だれ",
+    "romaji": "dare",
+    "id": "siapa",
+    "en": "who"
    },
    "tags": [
     "kana:hiragana",

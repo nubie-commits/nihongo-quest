@@ -1534,10 +1534,10 @@
     }
    },
    "example": {
-    "jp": "カカオ",
-    "romaji": "kakao",
-    "id": "kakao",
-    "en": "cacao"
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
    },
    "tags": [
     "kana:katakana",
@@ -1578,10 +1578,10 @@
     }
    },
    "example": {
-    "jp": "カカオ",
-    "romaji": "kakao",
-    "id": "kakao",
-    "en": "cacao"
+    "jp": "ココア",
+    "romaji": "kokoa",
+    "id": "cokelat panas",
+    "en": "cocoa"
    },
    "tags": [
     "kana:katakana",
@@ -1623,10 +1623,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "カカオ",
+    "romaji": "kakao",
+    "id": "kakao",
+    "en": "cacao"
    },
    "tags": [
     "kana:katakana",
@@ -1667,10 +1667,10 @@
     }
    },
    "example": {
-    "jp": "ココア",
-    "romaji": "kokoa",
-    "id": "cokelat panas",
-    "en": "cocoa"
+    "jp": "カカオ",
+    "romaji": "kakao",
+    "id": "kakao",
+    "en": "cacao"
    },
    "tags": [
     "kana:katakana",

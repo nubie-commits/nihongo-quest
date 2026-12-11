@@ -1694,10 +1694,10 @@
     }
    },
    "example": {
-    "jp": "ジャズ",
-    "romaji": "jazu",
-    "id": "musik jazz",
-    "en": "jazz"
+    "jp": "ジャム",
+    "romaji": "jamu",
+    "id": "selai",
+    "en": "jam"
    },
    "tags": [
     "kana:katakana",
@@ -1739,10 +1739,10 @@
     }
    },
    "example": {
-    "jp": "ジャズ",
-    "romaji": "jazu",
-    "id": "musik jazz",
-    "en": "jazz"
+    "jp": "ジャム",
+    "romaji": "jamu",
+    "id": "selai",
+    "en": "jam"
    },
    "tags": [
     "kana:katakana",
@@ -1785,10 +1785,10 @@
     }
    },
    "example": {
-    "jp": "ジャム",
-    "romaji": "jamu",
-    "id": "selai",
-    "en": "jam"
+    "jp": "ジャズ",
+    "romaji": "jazu",
+    "id": "musik jazz",
+    "en": "jazz"
    },
    "tags": [
     "kana:katakana",
@@ -1830,10 +1830,10 @@
     }
    },
    "example": {
-    "jp": "ジャム",
-    "romaji": "jamu",
-    "id": "selai",
-    "en": "jam"
+    "jp": "ジャズ",
+    "romaji": "jazu",
+    "id": "musik jazz",
+    "en": "jazz"
    },
    "tags": [
     "kana:katakana",
@@ -1876,10 +1876,10 @@
     }
    },
    "example": {
-    "jp": "ジャム",
-    "romaji": "jamu",
-    "id": "selai",
-    "en": "jam"
+    "jp": "ジョギング",
+    "romaji": "jogingu",
+    "id": "joging",
+    "en": "jogging"
    },
    "tags": [
     "kana:katakana",
@@ -1921,10 +1921,10 @@
     }
    },
    "example": {
-    "jp": "ジャム",
-    "romaji": "jamu",
-    "id": "selai",
-    "en": "jam"
+    "jp": "ジョギング",
+    "romaji": "jogingu",
+    "id": "joging",
+    "en": "jogging"
    },
    "tags": [
     "kana:katakana",

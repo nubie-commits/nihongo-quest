@@ -44,10 +44,10 @@
     }
    },
    "example": {
-    "jp": "きいて",
-    "romaji": "kiite",
-    "id": "dengarkan",
-    "en": "listen"
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
    },
    "tags": [
     "kana:hiragana",
@@ -89,10 +89,10 @@
     }
    },
    "example": {
-    "jp": "きいて",
-    "romaji": "kiite",
-    "id": "dengarkan",
-    "en": "listen"
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
    },
    "tags": [
     "kana:hiragana",
@@ -131,10 +131,10 @@
     }
    },
    "example": {
-    "jp": "きいて",
-    "romaji": "kiite",
-    "id": "dengarkan",
-    "en": "listen"
+    "jp": "きって",
+    "romaji": "kitte",
+    "id": "perangko",
+    "en": "postage stamp"
    },
    "tags": [
     "kana:hiragana",
@@ -177,10 +177,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "きいて",
+    "romaji": "kiite",
+    "id": "dengarkan",
+    "en": "listen"
    },
    "tags": [
     "kana:hiragana",
@@ -222,10 +222,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "きいて",
+    "romaji": "kiite",
+    "id": "dengarkan",
+    "en": "listen"
    },
    "tags": [
     "kana:hiragana",
@@ -264,10 +264,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "きいて",
+    "romaji": "kiite",
+    "id": "dengarkan",
+    "en": "listen"
    },
    "tags": [
     "kana:hiragana",
@@ -310,10 +310,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おばあさん",
+    "romaji": "obaasan",
+    "id": "nenek",
+    "en": "grandmother"
    },
    "tags": [
     "kana:hiragana",
@@ -355,10 +355,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おばあさん",
+    "romaji": "obaasan",
+    "id": "nenek",
+    "en": "grandmother"
    },
    "tags": [
     "kana:hiragana",
@@ -397,10 +397,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おばあさん",
+    "romaji": "obaasan",
+    "id": "nenek",
+    "en": "grandmother"
    },
    "tags": [
     "kana:hiragana",
@@ -443,10 +443,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おばさん",
+    "romaji": "obasan",
+    "id": "bibi, tante",
+    "en": "aunt"
    },
    "tags": [
     "kana:hiragana",
@@ -488,10 +488,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おばさん",
+    "romaji": "obasan",
+    "id": "bibi, tante",
+    "en": "aunt"
    },
    "tags": [
     "kana:hiragana",
@@ -530,10 +530,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おばさん",
+    "romaji": "obasan",
+    "id": "bibi, tante",
+    "en": "aunt"
    },
    "tags": [
     "kana:hiragana",
@@ -576,10 +576,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おじいさん",
+    "romaji": "ojiisan",
+    "id": "kakek",
+    "en": "grandfather"
    },
    "tags": [
     "kana:hiragana",
@@ -621,10 +621,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おじいさん",
+    "romaji": "ojiisan",
+    "id": "kakek",
+    "en": "grandfather"
    },
    "tags": [
     "kana:hiragana",
@@ -663,10 +663,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おじいさん",
+    "romaji": "ojiisan",
+    "id": "kakek",
+    "en": "grandfather"
    },
    "tags": [
     "kana:hiragana",
@@ -709,10 +709,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おじさん",
+    "romaji": "ojisan",
+    "id": "paman, om",
+    "en": "uncle"
    },
    "tags": [
     "kana:hiragana",
@@ -754,10 +754,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おじさん",
+    "romaji": "ojisan",
+    "id": "paman, om",
+    "en": "uncle"
    },
    "tags": [
     "kana:hiragana",
@@ -796,10 +796,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おじさん",
+    "romaji": "ojisan",
+    "id": "paman, om",
+    "en": "uncle"
    },
    "tags": [
     "kana:hiragana",
@@ -842,10 +842,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おかあさん",
+    "romaji": "okaasan",
+    "id": "ibu",
+    "en": "mother"
    },
    "tags": [
     "kana:hiragana",
@@ -887,10 +887,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おかあさん",
+    "romaji": "okaasan",
+    "id": "ibu",
+    "en": "mother"
    },
    "tags": [
     "kana:hiragana",
@@ -929,10 +929,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おかあさん",
+    "romaji": "okaasan",
+    "id": "ibu",
+    "en": "mother"
    },
    "tags": [
     "kana:hiragana",
@@ -975,10 +975,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おとうさん",
+    "romaji": "otousan",
+    "id": "ayah",
+    "en": "father"
    },
    "tags": [
     "kana:hiragana",
@@ -1020,10 +1020,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おとうさん",
+    "romaji": "otousan",
+    "id": "ayah",
+    "en": "father"
    },
    "tags": [
     "kana:hiragana",
@@ -1062,10 +1062,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おとうさん",
+    "romaji": "otousan",
+    "id": "ayah",
+    "en": "father"
    },
    "tags": [
     "kana:hiragana",
@@ -1108,10 +1108,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おねえさん",
+    "romaji": "oneesan",
+    "id": "kakak perempuan",
+    "en": "older sister"
    },
    "tags": [
     "kana:hiragana",
@@ -1153,10 +1153,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おねえさん",
+    "romaji": "oneesan",
+    "id": "kakak perempuan",
+    "en": "older sister"
    },
    "tags": [
     "kana:hiragana",
@@ -1195,10 +1195,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "おねえさん",
+    "romaji": "oneesan",
+    "id": "kakak perempuan",
+    "en": "older sister"
    },
    "tags": [
     "kana:hiragana",
@@ -1241,10 +1241,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "がっこう",
+    "romaji": "gakkou",
+    "id": "sekolah",
+    "en": "school"
    },
    "tags": [
     "kana:hiragana",
@@ -1286,10 +1286,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "がっこう",
+    "romaji": "gakkou",
+    "id": "sekolah",
+    "en": "school"
    },
    "tags": [
     "kana:hiragana",
@@ -1328,10 +1328,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "がっこう",
+    "romaji": "gakkou",
+    "id": "sekolah",
+    "en": "school"
    },
    "tags": [
     "kana:hiragana",
@@ -1374,10 +1374,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "ざっし",
+    "romaji": "zasshi",
+    "id": "majalah",
+    "en": "magazine"
    },
    "tags": [
     "kana:hiragana",
@@ -1419,10 +1419,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "ざっし",
+    "romaji": "zasshi",
+    "id": "majalah",
+    "en": "magazine"
    },
    "tags": [
     "kana:hiragana",
@@ -1461,10 +1461,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "ざっし",
+    "romaji": "zasshi",
+    "id": "majalah",
+    "en": "magazine"
    },
    "tags": [
     "kana:hiragana",
@@ -1507,10 +1507,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "きっぷ",
+    "romaji": "kippu",
+    "id": "tiket",
+    "en": "ticket"
    },
    "tags": [
     "kana:hiragana",
@@ -1552,10 +1552,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "きっぷ",
+    "romaji": "kippu",
+    "id": "tiket",
+    "en": "ticket"
    },
    "tags": [
     "kana:hiragana",
@@ -1594,10 +1594,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "きっぷ",
+    "romaji": "kippu",
+    "id": "tiket",
+    "en": "ticket"
    },
    "tags": [
     "kana:hiragana",
@@ -1640,10 +1640,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "せんせい",
+    "romaji": "sensei",
+    "id": "guru",
+    "en": "teacher"
    },
    "tags": [
     "kana:hiragana",
@@ -1685,10 +1685,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "せんせい",
+    "romaji": "sensei",
+    "id": "guru",
+    "en": "teacher"
    },
    "tags": [
     "kana:hiragana",
@@ -1727,10 +1727,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "せんせい",
+    "romaji": "sensei",
+    "id": "guru",
+    "en": "teacher"
    },
    "tags": [
     "kana:hiragana",
@@ -1773,10 +1773,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "とけい",
+    "romaji": "tokei",
+    "id": "jam",
+    "en": "clock, watch"
    },
    "tags": [
     "kana:hiragana",
@@ -1818,10 +1818,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "とけい",
+    "romaji": "tokei",
+    "id": "jam",
+    "en": "clock, watch"
    },
    "tags": [
     "kana:hiragana",
@@ -1860,10 +1860,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "とけい",
+    "romaji": "tokei",
+    "id": "jam",
+    "en": "clock, watch"
    },
    "tags": [
     "kana:hiragana",
@@ -1906,10 +1906,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "えいが",
+    "romaji": "eiga",
+    "id": "film",
+    "en": "movie"
    },
    "tags": [
     "kana:hiragana",
@@ -1951,10 +1951,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "えいが",
+    "romaji": "eiga",
+    "id": "film",
+    "en": "movie"
    },
    "tags": [
     "kana:hiragana",
@@ -1993,10 +1993,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "えいが",
+    "romaji": "eiga",
+    "id": "film",
+    "en": "movie"
    },
    "tags": [
     "kana:hiragana",
@@ -2039,10 +2039,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "こうこう",
+    "romaji": "koukou",
+    "id": "SMA",
+    "en": "high school"
    },
    "tags": [
     "kana:hiragana",
@@ -2084,10 +2084,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "こうこう",
+    "romaji": "koukou",
+    "id": "SMA",
+    "en": "high school"
    },
    "tags": [
     "kana:hiragana",
@@ -2126,10 +2126,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "こうこう",
+    "romaji": "koukou",
+    "id": "SMA",
+    "en": "high school"
    },
    "tags": [
     "kana:hiragana",
@@ -2172,10 +2172,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "ちょっと",
+    "romaji": "chotto",
+    "id": "sebentar, sedikit",
+    "en": "a little"
    },
    "tags": [
     "kana:hiragana",
@@ -2217,10 +2217,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "ちょっと",
+    "romaji": "chotto",
+    "id": "sebentar, sedikit",
+    "en": "a little"
    },
    "tags": [
     "kana:hiragana",
@@ -2259,10 +2259,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "ちょっと",
+    "romaji": "chotto",
+    "id": "sebentar, sedikit",
+    "en": "a little"
    },
    "tags": [
     "kana:hiragana",
@@ -2305,10 +2305,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "いっしょ",
+    "romaji": "issho",
+    "id": "bersama",
+    "en": "together"
    },
    "tags": [
     "kana:hiragana",
@@ -2350,10 +2350,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "いっしょ",
+    "romaji": "issho",
+    "id": "bersama",
+    "en": "together"
    },
    "tags": [
     "kana:hiragana",
@@ -2392,10 +2392,10 @@
     }
    },
    "example": {
-    "jp": "きって",
-    "romaji": "kitte",
-    "id": "perangko",
-    "en": "postage stamp"
+    "jp": "いっしょ",
+    "romaji": "issho",
+    "id": "bersama",
+    "en": "together"
    },
    "tags": [
     "kana:hiragana",

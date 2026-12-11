@@ -44,10 +44,10 @@
     }
    },
    "example": {
-    "jp": "ケーキ",
-    "romaji": "keeki",
-    "id": "kue",
-    "en": "cake"
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
    },
    "tags": [
     "kana:katakana",
@@ -89,10 +89,10 @@
     }
    },
    "example": {
-    "jp": "ケーキ",
-    "romaji": "keeki",
-    "id": "kue",
-    "en": "cake"
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
    },
    "tags": [
     "kana:katakana",
@@ -131,10 +131,10 @@
     }
    },
    "example": {
-    "jp": "ケーキ",
-    "romaji": "keeki",
-    "id": "kue",
-    "en": "cake"
+    "jp": "コーヒー",
+    "romaji": "koohii",
+    "id": "kopi",
+    "en": "coffee"
    },
    "tags": [
     "kana:katakana",
@@ -177,10 +177,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ケーキ",
+    "romaji": "keeki",
+    "id": "kue",
+    "en": "cake"
    },
    "tags": [
     "kana:katakana",
@@ -222,10 +222,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ケーキ",
+    "romaji": "keeki",
+    "id": "kue",
+    "en": "cake"
    },
    "tags": [
     "kana:katakana",
@@ -264,10 +264,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ケーキ",
+    "romaji": "keeki",
+    "id": "kue",
+    "en": "cake"
    },
    "tags": [
     "kana:katakana",
@@ -310,10 +310,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ノート",
+    "romaji": "nooto",
+    "id": "buku tulis",
+    "en": "notebook"
    },
    "tags": [
     "kana:katakana",
@@ -355,10 +355,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ノート",
+    "romaji": "nooto",
+    "id": "buku tulis",
+    "en": "notebook"
    },
    "tags": [
     "kana:katakana",
@@ -397,10 +397,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ノート",
+    "romaji": "nooto",
+    "id": "buku tulis",
+    "en": "notebook"
    },
    "tags": [
     "kana:katakana",
@@ -443,10 +443,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "スーパー",
+    "romaji": "suupaa",
+    "id": "supermarket",
+    "en": "supermarket"
    },
    "tags": [
     "kana:katakana",
@@ -488,10 +488,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "スーパー",
+    "romaji": "suupaa",
+    "id": "supermarket",
+    "en": "supermarket"
    },
    "tags": [
     "kana:katakana",
@@ -530,10 +530,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "スーパー",
+    "romaji": "suupaa",
+    "id": "supermarket",
+    "en": "supermarket"
    },
    "tags": [
     "kana:katakana",
@@ -576,10 +576,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ベッド",
+    "romaji": "beddo",
+    "id": "tempat tidur",
+    "en": "bed"
    },
    "tags": [
     "kana:katakana",
@@ -621,10 +621,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ベッド",
+    "romaji": "beddo",
+    "id": "tempat tidur",
+    "en": "bed"
    },
    "tags": [
     "kana:katakana",
@@ -663,10 +663,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ベッド",
+    "romaji": "beddo",
+    "id": "tempat tidur",
+    "en": "bed"
    },
    "tags": [
     "kana:katakana",
@@ -709,10 +709,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "カップ",
+    "romaji": "kappu",
+    "id": "cangkir",
+    "en": "cup"
    },
    "tags": [
     "kana:katakana",
@@ -754,10 +754,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "カップ",
+    "romaji": "kappu",
+    "id": "cangkir",
+    "en": "cup"
    },
    "tags": [
     "kana:katakana",
@@ -796,10 +796,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "カップ",
+    "romaji": "kappu",
+    "id": "cangkir",
+    "en": "cup"
    },
    "tags": [
     "kana:katakana",
@@ -842,10 +842,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "サッカー",
+    "romaji": "sakkaa",
+    "id": "sepak bola",
+    "en": "football"
    },
    "tags": [
     "kana:katakana",
@@ -887,10 +887,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "サッカー",
+    "romaji": "sakkaa",
+    "id": "sepak bola",
+    "en": "football"
    },
    "tags": [
     "kana:katakana",
@@ -929,10 +929,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "サッカー",
+    "romaji": "sakkaa",
+    "id": "sepak bola",
+    "en": "football"
    },
    "tags": [
     "kana:katakana",
@@ -975,10 +975,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ネット",
+    "romaji": "netto",
+    "id": "internet",
+    "en": "the internet"
    },
    "tags": [
     "kana:katakana",
@@ -1020,10 +1020,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ネット",
+    "romaji": "netto",
+    "id": "internet",
+    "en": "the internet"
    },
    "tags": [
     "kana:katakana",
@@ -1062,10 +1062,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ネット",
+    "romaji": "netto",
+    "id": "internet",
+    "en": "the internet"
    },
    "tags": [
     "kana:katakana",
@@ -1108,10 +1108,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ラーメン",
+    "romaji": "raamen",
+    "id": "ramen",
+    "en": "ramen"
    },
    "tags": [
     "kana:katakana",
@@ -1153,10 +1153,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ラーメン",
+    "romaji": "raamen",
+    "id": "ramen",
+    "en": "ramen"
    },
    "tags": [
     "kana:katakana",
@@ -1195,10 +1195,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ラーメン",
+    "romaji": "raamen",
+    "id": "ramen",
+    "en": "ramen"
    },
    "tags": [
     "kana:katakana",
@@ -1241,10 +1241,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "タクシー",
+    "romaji": "takushii",
+    "id": "taksi",
+    "en": "taxi"
    },
    "tags": [
     "kana:katakana",
@@ -1286,10 +1286,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "タクシー",
+    "romaji": "takushii",
+    "id": "taksi",
+    "en": "taxi"
    },
    "tags": [
     "kana:katakana",
@@ -1328,10 +1328,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "タクシー",
+    "romaji": "takushii",
+    "id": "taksi",
+    "en": "taxi"
    },
    "tags": [
     "kana:katakana",
@@ -1374,10 +1374,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "チーズ",
+    "romaji": "chiizu",
+    "id": "keju",
+    "en": "cheese"
    },
    "tags": [
     "kana:katakana",
@@ -1419,10 +1419,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "チーズ",
+    "romaji": "chiizu",
+    "id": "keju",
+    "en": "cheese"
    },
    "tags": [
     "kana:katakana",
@@ -1461,10 +1461,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "チーズ",
+    "romaji": "chiizu",
+    "id": "keju",
+    "en": "cheese"
    },
    "tags": [
     "kana:katakana",
@@ -1507,10 +1507,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ゲーム",
+    "romaji": "geemu",
+    "id": "permainan, gim",
+    "en": "game"
    },
    "tags": [
     "kana:katakana",
@@ -1552,10 +1552,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ゲーム",
+    "romaji": "geemu",
+    "id": "permainan, gim",
+    "en": "game"
    },
    "tags": [
     "kana:katakana",
@@ -1594,10 +1594,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ゲーム",
+    "romaji": "geemu",
+    "id": "permainan, gim",
+    "en": "game"
    },
    "tags": [
     "kana:katakana",
@@ -1640,10 +1640,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ニュース",
+    "romaji": "nyuusu",
+    "id": "berita",
+    "en": "news"
    },
    "tags": [
     "kana:katakana",
@@ -1685,10 +1685,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ニュース",
+    "romaji": "nyuusu",
+    "id": "berita",
+    "en": "news"
    },
    "tags": [
     "kana:katakana",
@@ -1727,10 +1727,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ニュース",
+    "romaji": "nyuusu",
+    "id": "berita",
+    "en": "news"
    },
    "tags": [
     "kana:katakana",
@@ -1773,10 +1773,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ボール",
+    "romaji": "booru",
+    "id": "bola",
+    "en": "ball"
    },
    "tags": [
     "kana:katakana",
@@ -1818,10 +1818,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ボール",
+    "romaji": "booru",
+    "id": "bola",
+    "en": "ball"
    },
    "tags": [
     "kana:katakana",
@@ -1860,10 +1860,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ボール",
+    "romaji": "booru",
+    "id": "bola",
+    "en": "ball"
    },
    "tags": [
     "kana:katakana",
@@ -1906,10 +1906,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ロボット",
+    "romaji": "robotto",
+    "id": "robot",
+    "en": "robot"
    },
    "tags": [
     "kana:katakana",
@@ -1951,10 +1951,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ロボット",
+    "romaji": "robotto",
+    "id": "robot",
+    "en": "robot"
    },
    "tags": [
     "kana:katakana",
@@ -1993,10 +1993,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ロボット",
+    "romaji": "robotto",
+    "id": "robot",
+    "en": "robot"
    },
    "tags": [
     "kana:katakana",
@@ -2039,10 +2039,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ビール",
+    "romaji": "biiru",
+    "id": "bir",
+    "en": "beer"
    },
    "tags": [
     "kana:katakana",
@@ -2084,10 +2084,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ビール",
+    "romaji": "biiru",
+    "id": "bir",
+    "en": "beer"
    },
    "tags": [
     "kana:katakana",
@@ -2126,10 +2126,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ビール",
+    "romaji": "biiru",
+    "id": "bir",
+    "en": "beer"
    },
    "tags": [
     "kana:katakana",
@@ -2172,10 +2172,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ビル",
+    "romaji": "biru",
+    "id": "gedung",
+    "en": "building"
    },
    "tags": [
     "kana:katakana",
@@ -2217,10 +2217,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ビル",
+    "romaji": "biru",
+    "id": "gedung",
+    "en": "building"
    },
    "tags": [
     "kana:katakana",
@@ -2259,10 +2259,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "ビル",
+    "romaji": "biru",
+    "id": "gedung",
+    "en": "building"
    },
    "tags": [
     "kana:katakana",
@@ -2305,10 +2305,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "コンピューター",
+    "romaji": "konpyuutaa",
+    "id": "komputer",
+    "en": "computer"
    },
    "tags": [
     "kana:katakana",
@@ -2350,10 +2350,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "コンピューター",
+    "romaji": "konpyuutaa",
+    "id": "komputer",
+    "en": "computer"
    },
    "tags": [
     "kana:katakana",
@@ -2392,10 +2392,10 @@
     }
    },
    "example": {
-    "jp": "コーヒー",
-    "romaji": "koohii",
-    "id": "kopi",
-    "en": "coffee"
+    "jp": "コンピューター",
+    "romaji": "konpyuutaa",
+    "id": "komputer",
+    "en": "computer"
    },
    "tags": [
     "kana:katakana",

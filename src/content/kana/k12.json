@@ -1837,10 +1837,10 @@
     }
    },
    "example": {
-    "jp": "ディナー",
-    "romaji": "dinaa",
-    "id": "makan malam",
-    "en": "dinner"
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
    },
    "tags": [
     "kana:katakana",
@@ -1881,10 +1881,10 @@
     }
    },
    "example": {
-    "jp": "ディナー",
-    "romaji": "dinaa",
-    "id": "makan malam",
-    "en": "dinner"
+    "jp": "パーティー",
+    "romaji": "paatii",
+    "id": "pesta",
+    "en": "party"
    },
    "tags": [
     "kana:katakana",
@@ -1926,10 +1926,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "ディナー",
+    "romaji": "dinaa",
+    "id": "makan malam",
+    "en": "dinner"
    },
    "tags": [
     "kana:katakana",
@@ -1970,10 +1970,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "ディナー",
+    "romaji": "dinaa",
+    "id": "makan malam",
+    "en": "dinner"
    },
    "tags": [
     "kana:katakana",
@@ -2015,10 +2015,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "ファイル",
+    "romaji": "fairu",
+    "id": "map berkas, file",
+    "en": "file"
    },
    "tags": [
     "kana:katakana",
@@ -2059,10 +2059,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "ファイル",
+    "romaji": "fairu",
+    "id": "map berkas, file",
+    "en": "file"
    },
    "tags": [
     "kana:katakana",
@@ -2104,10 +2104,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "フィルム",
+    "romaji": "firumu",
+    "id": "film (rol)",
+    "en": "film (roll)"
    },
    "tags": [
     "kana:katakana",
@@ -2148,10 +2148,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "フィルム",
+    "romaji": "firumu",
+    "id": "film (rol)",
+    "en": "film (roll)"
    },
    "tags": [
     "kana:katakana",
@@ -2193,10 +2193,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "カフェ",
+    "romaji": "kafe",
+    "id": "kafe",
+    "en": "café"
    },
    "tags": [
     "kana:katakana",
@@ -2237,10 +2237,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "カフェ",
+    "romaji": "kafe",
+    "id": "kafe",
+    "en": "café"
    },
    "tags": [
     "kana:katakana",
@@ -2282,10 +2282,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "フォーク",
+    "romaji": "fooku",
+    "id": "garpu",
+    "en": "fork"
    },
    "tags": [
     "kana:katakana",
@@ -2326,10 +2326,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "フォーク",
+    "romaji": "fooku",
+    "id": "garpu",
+    "en": "fork"
    },
    "tags": [
     "kana:katakana",
@@ -2371,10 +2371,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "ウェブ",
+    "romaji": "webu",
+    "id": "web",
+    "en": "web"
    },
    "tags": [
     "kana:katakana",
@@ -2415,10 +2415,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "ウェブ",
+    "romaji": "webu",
+    "id": "web",
+    "en": "web"
    },
    "tags": [
     "kana:katakana",
@@ -2460,10 +2460,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "シェフ",
+    "romaji": "shefu",
+    "id": "koki",
+    "en": "chef"
    },
    "tags": [
     "kana:katakana",
@@ -2504,10 +2504,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "シェフ",
+    "romaji": "shefu",
+    "id": "koki",
+    "en": "chef"
    },
    "tags": [
     "kana:katakana",
@@ -2549,10 +2549,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "ジェット",
+    "romaji": "jetto",
+    "id": "jet",
+    "en": "jet"
    },
    "tags": [
     "kana:katakana",
@@ -2593,10 +2593,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "ジェット",
+    "romaji": "jetto",
+    "id": "jet",
+    "en": "jet"
    },
    "tags": [
     "kana:katakana",
@@ -2638,10 +2638,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "チェック",
+    "romaji": "chekku",
+    "id": "cek, pemeriksaan",
+    "en": "check"
    },
    "tags": [
     "kana:katakana",
@@ -2682,10 +2682,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "チェック",
+    "romaji": "chekku",
+    "id": "cek, pemeriksaan",
+    "en": "check"
    },
    "tags": [
     "kana:katakana",
@@ -2727,10 +2727,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "ソファ",
+    "romaji": "sofa",
+    "id": "sofa",
+    "en": "sofa"
    },
    "tags": [
     "kana:katakana",
@@ -2771,10 +2771,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "ソファ",
+    "romaji": "sofa",
+    "id": "sofa",
+    "en": "sofa"
    },
    "tags": [
     "kana:katakana",
@@ -2816,10 +2816,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "ウィーン",
+    "romaji": "wiin",
+    "id": "Wina (Austria)",
+    "en": "Vienna"
    },
    "tags": [
     "kana:katakana",
@@ -2860,10 +2860,10 @@
     }
    },
    "example": {
-    "jp": "パーティー",
-    "romaji": "paatii",
-    "id": "pesta",
-    "en": "party"
+    "jp": "ウィーン",
+    "romaji": "wiin",
+    "id": "Wina (Austria)",
+    "en": "Vienna"
    },
    "tags": [
     "kana:katakana",

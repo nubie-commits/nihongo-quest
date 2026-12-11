@@ -1155,10 +1155,10 @@
     }
    },
    "example": {
-    "jp": "ほん",
-    "romaji": "hon",
-    "id": "buku",
-    "en": "book"
+    "jp": "さくら",
+    "romaji": "sakura",
+    "id": "bunga sakura",
+    "en": "cherry blossom"
    },
    "tags": [
     "kana:hiragana",
@@ -1199,10 +1199,10 @@
     }
    },
    "example": {
-    "jp": "ほん",
-    "romaji": "hon",
-    "id": "buku",
-    "en": "book"
+    "jp": "さくら",
+    "romaji": "sakura",
+    "id": "bunga sakura",
+    "en": "cherry blossom"
    },
    "tags": [
     "kana:hiragana",
@@ -1244,10 +1244,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "ほん",
+    "romaji": "hon",
+    "id": "buku",
+    "en": "book"
    },
    "tags": [
     "kana:hiragana",
@@ -1288,10 +1288,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "ほん",
+    "romaji": "hon",
+    "id": "buku",
+    "en": "book"
    },
    "tags": [
     "kana:hiragana",
@@ -1333,10 +1333,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "わたし",
+    "romaji": "watashi",
+    "id": "saya",
+    "en": "I, me"
    },
    "tags": [
     "kana:hiragana",
@@ -1377,10 +1377,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "わたし",
+    "romaji": "watashi",
+    "id": "saya",
+    "en": "I, me"
    },
    "tags": [
     "kana:hiragana",
@@ -1422,10 +1422,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "くるま",
+    "romaji": "kuruma",
+    "id": "mobil",
+    "en": "car"
    },
    "tags": [
     "kana:hiragana",
@@ -1466,10 +1466,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "くるま",
+    "romaji": "kuruma",
+    "id": "mobil",
+    "en": "car"
    },
    "tags": [
     "kana:hiragana",
@@ -1511,10 +1511,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "みかん",
+    "romaji": "mikan",
+    "id": "jeruk mandarin",
+    "en": "mandarin orange"
    },
    "tags": [
     "kana:hiragana",
@@ -1555,10 +1555,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "みかん",
+    "romaji": "mikan",
+    "id": "jeruk mandarin",
+    "en": "mandarin orange"
    },
    "tags": [
     "kana:hiragana",
@@ -1600,10 +1600,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "よる",
+    "romaji": "yoru",
+    "id": "malam",
+    "en": "night"
    },
    "tags": [
     "kana:hiragana",
@@ -1644,10 +1644,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "よる",
+    "romaji": "yoru",
+    "id": "malam",
+    "en": "night"
    },
    "tags": [
     "kana:hiragana",
@@ -1689,10 +1689,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "はる",
+    "romaji": "haru",
+    "id": "musim semi",
+    "en": "spring"
    },
    "tags": [
     "kana:hiragana",
@@ -1733,10 +1733,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "はる",
+    "romaji": "haru",
+    "id": "musim semi",
+    "en": "spring"
    },
    "tags": [
     "kana:hiragana",
@@ -1778,10 +1778,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "かわ",
+    "romaji": "kawa",
+    "id": "sungai",
+    "en": "river"
    },
    "tags": [
     "kana:hiragana",
@@ -1822,10 +1822,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "かわ",
+    "romaji": "kawa",
+    "id": "sungai",
+    "en": "river"
    },
    "tags": [
     "kana:hiragana",
@@ -1867,10 +1867,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "しろ",
+    "romaji": "shiro",
+    "id": "putih",
+    "en": "white"
    },
    "tags": [
     "kana:hiragana",
@@ -1911,10 +1911,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "しろ",
+    "romaji": "shiro",
+    "id": "putih",
+    "en": "white"
    },
    "tags": [
     "kana:hiragana",
@@ -1956,10 +1956,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "くろ",
+    "romaji": "kuro",
+    "id": "hitam",
+    "en": "black"
    },
    "tags": [
     "kana:hiragana",
@@ -2000,10 +2000,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "くろ",
+    "romaji": "kuro",
+    "id": "hitam",
+    "en": "black"
    },
    "tags": [
     "kana:hiragana",
@@ -2045,10 +2045,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "ふるい",
+    "romaji": "furui",
+    "id": "lama, tua (benda)",
+    "en": "old (things)"
    },
    "tags": [
     "kana:hiragana",
@@ -2089,10 +2089,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "ふるい",
+    "romaji": "furui",
+    "id": "lama, tua (benda)",
+    "en": "old (things)"
    },
    "tags": [
     "kana:hiragana",
@@ -2134,10 +2134,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "にわ",
+    "romaji": "niwa",
+    "id": "taman, halaman",
+    "en": "garden"
    },
    "tags": [
     "kana:hiragana",
@@ -2178,10 +2178,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "にわ",
+    "romaji": "niwa",
+    "id": "taman, halaman",
+    "en": "garden"
    },
    "tags": [
     "kana:hiragana",
@@ -2223,10 +2223,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "てんき",
+    "romaji": "tenki",
+    "id": "cuaca",
+    "en": "weather"
    },
    "tags": [
     "kana:hiragana",
@@ -2267,10 +2267,10 @@
     }
    },
    "example": {
-    "jp": "さくら",
-    "romaji": "sakura",
-    "id": "bunga sakura",
-    "en": "cherry blossom"
+    "jp": "てんき",
+    "romaji": "tenki",
+    "id": "cuaca",
+    "en": "weather"
    },
    "tags": [
     "kana:hiragana",

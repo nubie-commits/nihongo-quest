@@ -2837,10 +2837,10 @@
     }
    },
    "example": {
-    "jp": "ラジオ",
-    "romaji": "rajio",
-    "id": "radio",
-    "en": "radio"
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
    },
    "tags": [
     "kana:katakana",
@@ -2881,10 +2881,10 @@
     }
    },
    "example": {
-    "jp": "ラジオ",
-    "romaji": "rajio",
-    "id": "radio",
-    "en": "radio"
+    "jp": "テレビ",
+    "romaji": "terebi",
+    "id": "televisi",
+    "en": "TV"
    },
    "tags": [
     "kana:katakana",
@@ -2926,10 +2926,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "ラジオ",
+    "romaji": "rajio",
+    "id": "radio",
+    "en": "radio"
    },
    "tags": [
     "kana:katakana",
@@ -2970,10 +2970,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "ラジオ",
+    "romaji": "rajio",
+    "id": "radio",
+    "en": "radio"
    },
    "tags": [
     "kana:katakana",
@@ -3015,10 +3015,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "バナナ",
+    "romaji": "banana",
+    "id": "pisang",
+    "en": "banana"
    },
    "tags": [
     "kana:katakana",
@@ -3059,10 +3059,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "バナナ",
+    "romaji": "banana",
+    "id": "pisang",
+    "en": "banana"
    },
    "tags": [
     "kana:katakana",
@@ -3104,10 +3104,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "ドア",
+    "romaji": "doa",
+    "id": "pintu",
+    "en": "door"
    },
    "tags": [
     "kana:katakana",
@@ -3148,10 +3148,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "ドア",
+    "romaji": "doa",
+    "id": "pintu",
+    "en": "door"
    },
    "tags": [
     "kana:katakana",
@@ -3193,10 +3193,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "ガム",
+    "romaji": "gamu",
+    "id": "permen karet",
+    "en": "chewing gum"
    },
    "tags": [
     "kana:katakana",
@@ -3237,10 +3237,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "ガム",
+    "romaji": "gamu",
+    "id": "permen karet",
+    "en": "chewing gum"
    },
    "tags": [
     "kana:katakana",
@@ -3282,10 +3282,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "ビル",
+    "romaji": "biru",
+    "id": "gedung",
+    "en": "building"
    },
    "tags": [
     "kana:katakana",
@@ -3326,10 +3326,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "ビル",
+    "romaji": "biru",
+    "id": "gedung",
+    "en": "building"
    },
    "tags": [
     "kana:katakana",
@@ -3371,10 +3371,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "ズボン",
+    "romaji": "zubon",
+    "id": "celana panjang",
+    "en": "trousers"
    },
    "tags": [
     "kana:katakana",
@@ -3415,10 +3415,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "ズボン",
+    "romaji": "zubon",
+    "id": "celana panjang",
+    "en": "trousers"
    },
    "tags": [
     "kana:katakana",
@@ -3460,10 +3460,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "デザイン",
+    "romaji": "dezain",
+    "id": "desain",
+    "en": "design"
    },
    "tags": [
     "kana:katakana",
@@ -3504,10 +3504,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "デザイン",
+    "romaji": "dezain",
+    "id": "desain",
+    "en": "design"
    },
    "tags": [
     "kana:katakana",
@@ -3549,10 +3549,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "バス",
+    "romaji": "basu",
+    "id": "bus",
+    "en": "bus"
    },
    "tags": [
     "kana:katakana",
@@ -3593,10 +3593,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "バス",
+    "romaji": "basu",
+    "id": "bus",
+    "en": "bus"
    },
    "tags": [
     "kana:katakana",
@@ -3638,10 +3638,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "ゴルフ",
+    "romaji": "gorufu",
+    "id": "golf",
+    "en": "golf"
    },
    "tags": [
     "kana:katakana",
@@ -3682,10 +3682,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "ゴルフ",
+    "romaji": "gorufu",
+    "id": "golf",
+    "en": "golf"
    },
    "tags": [
     "kana:katakana",
@@ -3727,10 +3727,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "オレンジ",
+    "romaji": "orenji",
+    "id": "jeruk, oranye",
+    "en": "orange"
    },
    "tags": [
     "kana:katakana",
@@ -3771,10 +3771,10 @@
     }
    },
    "example": {
-    "jp": "テレビ",
-    "romaji": "terebi",
-    "id": "televisi",
-    "en": "TV"
+    "jp": "オレンジ",
+    "romaji": "orenji",
+    "id": "jeruk, oranye",
+    "en": "orange"
    },
    "tags": [
     "kana:katakana",

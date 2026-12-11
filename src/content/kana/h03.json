@@ -1535,10 +1535,10 @@
     }
    },
    "example": {
-    "jp": "ねこ",
-    "romaji": "neko",
-    "id": "kucing",
-    "en": "cat"
+    "jp": "いぬ",
+    "romaji": "inu",
+    "id": "anjing",
+    "en": "dog"
    },
    "tags": [
     "kana:hiragana",
@@ -1579,10 +1579,10 @@
     }
    },
    "example": {
-    "jp": "ねこ",
-    "romaji": "neko",
-    "id": "kucing",
-    "en": "cat"
+    "jp": "いぬ",
+    "romaji": "inu",
+    "id": "anjing",
+    "en": "dog"
    },
    "tags": [
     "kana:hiragana",
@@ -1624,10 +1624,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "ねこ",
+    "romaji": "neko",
+    "id": "kucing",
+    "en": "cat"
    },
    "tags": [
     "kana:hiragana",
@@ -1668,10 +1668,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "ねこ",
+    "romaji": "neko",
+    "id": "kucing",
+    "en": "cat"
    },
    "tags": [
     "kana:hiragana",
@@ -1713,10 +1713,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "はな",
+    "romaji": "hana",
+    "id": "bunga",
+    "en": "flower"
    },
    "tags": [
     "kana:hiragana",
@@ -1757,10 +1757,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "はな",
+    "romaji": "hana",
+    "id": "bunga",
+    "en": "flower"
    },
    "tags": [
     "kana:hiragana",
@@ -1802,10 +1802,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "ひと",
+    "romaji": "hito",
+    "id": "orang",
+    "en": "person"
    },
    "tags": [
     "kana:hiragana",
@@ -1846,10 +1846,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "ひと",
+    "romaji": "hito",
+    "id": "orang",
+    "en": "person"
    },
    "tags": [
     "kana:hiragana",
@@ -1891,10 +1891,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "ふね",
+    "romaji": "fune",
+    "id": "kapal",
+    "en": "ship"
    },
    "tags": [
     "kana:hiragana",
@@ -1935,10 +1935,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "ふね",
+    "romaji": "fune",
+    "id": "kapal",
+    "en": "ship"
    },
    "tags": [
     "kana:hiragana",
@@ -1980,10 +1980,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "ほし",
+    "romaji": "hoshi",
+    "id": "bintang",
+    "en": "star"
    },
    "tags": [
     "kana:hiragana",
@@ -2024,10 +2024,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "ほし",
+    "romaji": "hoshi",
+    "id": "bintang",
+    "en": "star"
    },
    "tags": [
     "kana:hiragana",
@@ -2069,10 +2069,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "なつ",
+    "romaji": "natsu",
+    "id": "musim panas",
+    "en": "summer"
    },
    "tags": [
     "kana:hiragana",
@@ -2113,10 +2113,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "なつ",
+    "romaji": "natsu",
+    "id": "musim panas",
+    "en": "summer"
    },
    "tags": [
     "kana:hiragana",
@@ -2158,10 +2158,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "にく",
+    "romaji": "niku",
+    "id": "daging",
+    "en": "meat"
    },
    "tags": [
     "kana:hiragana",
@@ -2202,10 +2202,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "にく",
+    "romaji": "niku",
+    "id": "daging",
+    "en": "meat"
    },
    "tags": [
     "kana:hiragana",
@@ -2247,10 +2247,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "おかね",
+    "romaji": "okane",
+    "id": "uang",
+    "en": "money"
    },
    "tags": [
     "kana:hiragana",
@@ -2291,10 +2291,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "おかね",
+    "romaji": "okane",
+    "id": "uang",
+    "en": "money"
    },
    "tags": [
     "kana:hiragana",
@@ -2336,10 +2336,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "ふたつ",
+    "romaji": "futatsu",
+    "id": "dua (buah)",
+    "en": "two (things)"
    },
    "tags": [
     "kana:hiragana",
@@ -2380,10 +2380,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "ふたつ",
+    "romaji": "futatsu",
+    "id": "dua (buah)",
+    "en": "two (things)"
    },
    "tags": [
     "kana:hiragana",
@@ -2425,10 +2425,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "なに",
+    "romaji": "nani",
+    "id": "apa",
+    "en": "what"
    },
    "tags": [
     "kana:hiragana",
@@ -2469,10 +2469,10 @@
     }
    },
    "example": {
-    "jp": "いぬ",
-    "romaji": "inu",
-    "id": "anjing",
-    "en": "dog"
+    "jp": "なに",
+    "romaji": "nani",
+    "id": "apa",
+    "en": "what"
    },
    "tags": [
     "kana:hiragana",

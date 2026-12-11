@@ -1535,10 +1535,10 @@
     }
    },
    "example": {
-    "jp": "テニス",
-    "romaji": "tenisu",
-    "id": "tenis",
-    "en": "tennis"
+    "jp": "ネクタイ",
+    "romaji": "nekutai",
+    "id": "dasi",
+    "en": "necktie"
    },
    "tags": [
     "kana:katakana",
@@ -1579,10 +1579,10 @@
     }
    },
    "example": {
-    "jp": "テニス",
-    "romaji": "tenisu",
-    "id": "tenis",
-    "en": "tennis"
+    "jp": "ネクタイ",
+    "romaji": "nekutai",
+    "id": "dasi",
+    "en": "necktie"
    },
    "tags": [
     "kana:katakana",
@@ -1624,10 +1624,10 @@
     }
    },
    "example": {
-    "jp": "ネクタイ",
-    "romaji": "nekutai",
-    "id": "dasi",
-    "en": "necktie"
+    "jp": "テニス",
+    "romaji": "tenisu",
+    "id": "tenis",
+    "en": "tennis"
    },
    "tags": [
     "kana:katakana",
@@ -1668,10 +1668,10 @@
     }
    },
    "example": {
-    "jp": "ネクタイ",
-    "romaji": "nekutai",
-    "id": "dasi",
-    "en": "necktie"
+    "jp": "テニス",
+    "romaji": "tenisu",
+    "id": "tenis",
+    "en": "tennis"
    },
    "tags": [
     "kana:katakana",
@@ -1713,10 +1713,10 @@
     }
    },
    "example": {
-    "jp": "ネクタイ",
-    "romaji": "nekutai",
-    "id": "dasi",
-    "en": "necktie"
+    "jp": "ナイフ",
+    "romaji": "naifu",
+    "id": "pisau",
+    "en": "knife"
    },
    "tags": [
     "kana:katakana",
@@ -1757,10 +1757,10 @@
     }
    },
    "example": {
-    "jp": "ネクタイ",
-    "romaji": "nekutai",
-    "id": "dasi",
-    "en": "necktie"
+    "jp": "ナイフ",
+    "romaji": "naifu",
+    "id": "pisau",
+    "en": "knife"
    },
    "tags": [
     "kana:katakana",

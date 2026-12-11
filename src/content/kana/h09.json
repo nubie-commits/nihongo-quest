@@ -3134,10 +3134,10 @@
     }
    },
    "example": {
-    "jp": "おちゃ",
-    "romaji": "ocha",
-    "id": "teh",
-    "en": "tea"
+    "jp": "しゃしん",
+    "romaji": "shashin",
+    "id": "foto",
+    "en": "photo"
    },
    "tags": [
     "kana:hiragana",
@@ -3179,10 +3179,10 @@
     }
    },
    "example": {
-    "jp": "おちゃ",
-    "romaji": "ocha",
-    "id": "teh",
-    "en": "tea"
+    "jp": "しゃしん",
+    "romaji": "shashin",
+    "id": "foto",
+    "en": "photo"
    },
    "tags": [
     "kana:hiragana",
@@ -3225,10 +3225,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "おちゃ",
+    "romaji": "ocha",
+    "id": "teh",
+    "en": "tea"
    },
    "tags": [
     "kana:hiragana",
@@ -3270,10 +3270,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "おちゃ",
+    "romaji": "ocha",
+    "id": "teh",
+    "en": "tea"
    },
    "tags": [
     "kana:hiragana",
@@ -3316,10 +3316,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "ひゃく",
+    "romaji": "hyaku",
+    "id": "seratus",
+    "en": "one hundred"
    },
    "tags": [
     "kana:hiragana",
@@ -3361,10 +3361,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "ひゃく",
+    "romaji": "hyaku",
+    "id": "seratus",
+    "en": "one hundred"
    },
    "tags": [
     "kana:hiragana",
@@ -3407,10 +3407,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "しゅくだい",
+    "romaji": "shukudai",
+    "id": "PR (pekerjaan rumah)",
+    "en": "homework"
    },
    "tags": [
     "kana:hiragana",
@@ -3452,10 +3452,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "しゅくだい",
+    "romaji": "shukudai",
+    "id": "PR (pekerjaan rumah)",
+    "en": "homework"
    },
    "tags": [
     "kana:hiragana",
@@ -3498,10 +3498,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "りょこう",
+    "romaji": "ryokou",
+    "id": "perjalanan wisata",
+    "en": "trip"
    },
    "tags": [
     "kana:hiragana",
@@ -3543,10 +3543,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "りょこう",
+    "romaji": "ryokou",
+    "id": "perjalanan wisata",
+    "en": "trip"
    },
    "tags": [
     "kana:hiragana",
@@ -3589,10 +3589,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "きょねん",
+    "romaji": "kyonen",
+    "id": "tahun lalu",
+    "en": "last year"
    },
    "tags": [
     "kana:hiragana",
@@ -3634,10 +3634,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "きょねん",
+    "romaji": "kyonen",
+    "id": "tahun lalu",
+    "en": "last year"
    },
    "tags": [
     "kana:hiragana",
@@ -3680,10 +3680,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "きょう",
+    "romaji": "kyou",
+    "id": "hari ini",
+    "en": "today"
    },
    "tags": [
     "kana:hiragana",
@@ -3725,10 +3725,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "きょう",
+    "romaji": "kyou",
+    "id": "hari ini",
+    "en": "today"
    },
    "tags": [
     "kana:hiragana",
@@ -3771,10 +3771,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "ちょきん",
+    "romaji": "chokin",
+    "id": "tabungan",
+    "en": "savings"
    },
    "tags": [
     "kana:hiragana",
@@ -3816,10 +3816,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "ちょきん",
+    "romaji": "chokin",
+    "id": "tabungan",
+    "en": "savings"
    },
    "tags": [
     "kana:hiragana",
@@ -3862,10 +3862,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "みょうじ",
+    "romaji": "myouji",
+    "id": "nama keluarga",
+    "en": "surname"
    },
    "tags": [
     "kana:hiragana",
@@ -3907,10 +3907,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "みょうじ",
+    "romaji": "myouji",
+    "id": "nama keluarga",
+    "en": "surname"
    },
    "tags": [
     "kana:hiragana",
@@ -3953,10 +3953,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "かいしゃ",
+    "romaji": "kaisha",
+    "id": "perusahaan",
+    "en": "company"
    },
    "tags": [
     "kana:hiragana",
@@ -3998,10 +3998,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "かいしゃ",
+    "romaji": "kaisha",
+    "id": "perusahaan",
+    "en": "company"
    },
    "tags": [
     "kana:hiragana",
@@ -4044,10 +4044,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "でんしゃ",
+    "romaji": "densha",
+    "id": "kereta",
+    "en": "train"
    },
    "tags": [
     "kana:hiragana",
@@ -4089,10 +4089,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "でんしゃ",
+    "romaji": "densha",
+    "id": "kereta",
+    "en": "train"
    },
    "tags": [
     "kana:hiragana",
@@ -4135,10 +4135,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "としょかん",
+    "romaji": "toshokan",
+    "id": "perpustakaan",
+    "en": "library"
    },
    "tags": [
     "kana:hiragana",
@@ -4180,10 +4180,10 @@
     }
    },
    "example": {
-    "jp": "しゃしん",
-    "romaji": "shashin",
-    "id": "foto",
-    "en": "photo"
+    "jp": "としょかん",
+    "romaji": "toshokan",
+    "id": "perpustakaan",
+    "en": "library"
    },
    "tags": [
     "kana:hiragana",

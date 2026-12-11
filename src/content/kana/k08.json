@@ -1506,10 +1506,10 @@
     }
    },
    "example": {
-    "jp": "ペン",
-    "romaji": "pen",
-    "id": "pena",
-    "en": "pen"
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
    },
    "tags": [
     "kana:katakana",
@@ -1550,10 +1550,10 @@
     }
    },
    "example": {
-    "jp": "ペン",
-    "romaji": "pen",
-    "id": "pena",
-    "en": "pen"
+    "jp": "パン",
+    "romaji": "pan",
+    "id": "roti",
+    "en": "bread"
    },
    "tags": [
     "kana:katakana",
@@ -1595,10 +1595,10 @@
     }
    },
    "example": {
-    "jp": "パン",
-    "romaji": "pan",
-    "id": "roti",
-    "en": "bread"
+    "jp": "ペン",
+    "romaji": "pen",
+    "id": "pena",
+    "en": "pen"
    },
    "tags": [
     "kana:katakana",
@@ -1639,10 +1639,10 @@
     }
    },
    "example": {
-    "jp": "パン",
-    "romaji": "pan",
-    "id": "roti",
-    "en": "bread"
+    "jp": "ペン",
+    "romaji": "pen",
+    "id": "pena",
+    "en": "pen"
    },
    "tags": [
     "kana:katakana",
@@ -1684,10 +1684,10 @@
     }
    },
    "example": {
-    "jp": "パン",
-    "romaji": "pan",
-    "id": "roti",
-    "en": "bread"
+    "jp": "ピアノ",
+    "romaji": "piano",
+    "id": "piano",
+    "en": "piano"
    },
    "tags": [
     "kana:katakana",
@@ -1728,10 +1728,10 @@
     }
    },
    "example": {
-    "jp": "パン",
-    "romaji": "pan",
-    "id": "roti",
-    "en": "bread"
+    "jp": "ピアノ",
+    "romaji": "piano",
+    "id": "piano",
+    "en": "piano"
    },
    "tags": [
     "kana:katakana",
@@ -1773,10 +1773,10 @@
     }
    },
    "example": {
-    "jp": "パン",
-    "romaji": "pan",
-    "id": "roti",
-    "en": "bread"
+    "jp": "パソコン",
+    "romaji": "pasokon",
+    "id": "komputer pribadi (PC)",
+    "en": "personal computer"
    },
    "tags": [
     "kana:katakana",
@@ -1817,10 +1817,10 @@
     }
    },
    "example": {
-    "jp": "パン",
-    "romaji": "pan",
-    "id": "roti",
-    "en": "bread"
+    "jp": "パソコン",
+    "romaji": "pasokon",
+    "id": "komputer pribadi (PC)",
+    "en": "personal computer"
    },
    "tags": [
     "kana:katakana",
@@ -1862,10 +1862,10 @@
     }
    },
    "example": {
-    "jp": "パン",
-    "romaji": "pan",
-    "id": "roti",
-    "en": "bread"
+    "jp": "プリン",
+    "romaji": "purin",
+    "id": "puding",
+    "en": "pudding"
    },
    "tags": [
     "kana:katakana",
@@ -1906,10 +1906,10 @@
     }
    },
    "example": {
-    "jp": "パン",
-    "romaji": "pan",
-    "id": "roti",
-    "en": "bread"
+    "jp": "プリン",
+    "romaji": "purin",
+    "id": "puding",
+    "en": "pudding"
    },
    "tags": [
     "kana:katakana",
@@ -1951,10 +1951,10 @@
     }
    },
    "example": {
-    "jp": "パン",
-    "romaji": "pan",
-    "id": "roti",
-    "en": "bread"
+    "jp": "ポスト",
+    "romaji": "posuto",
+    "id": "kotak pos",
+    "en": "postbox"
    },
    "tags": [
     "kana:katakana",
@@ -1995,10 +1995,10 @@
     }
    },
    "example": {
-    "jp": "パン",
-    "romaji": "pan",
-    "id": "roti",
-    "en": "bread"
+    "jp": "ポスト",
+    "romaji": "posuto",
+    "id": "kotak pos",
+    "en": "postbox"
    },
    "tags": [
     "kana:katakana",
@@ -2040,10 +2040,10 @@
     }
    },
    "example": {
-    "jp": "パン",
-    "romaji": "pan",
-    "id": "roti",
-    "en": "bread"
+    "jp": "ピザ",
+    "romaji": "piza",
+    "id": "pizza",
+    "en": "pizza"
    },
    "tags": [
     "kana:katakana",
@@ -2084,10 +2084,10 @@
     }
    },
    "example": {
-    "jp": "パン",
-    "romaji": "pan",
-    "id": "roti",
-    "en": "bread"
+    "jp": "ピザ",
+    "romaji": "piza",
+    "id": "pizza",
+    "en": "pizza"
    },
    "tags": [
     "kana:katakana",

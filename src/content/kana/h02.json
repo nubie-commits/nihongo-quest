@@ -1537,10 +1537,10 @@
     }
    },
    "example": {
-    "jp": "すし",
-    "romaji": "sushi",
-    "id": "sushi",
-    "en": "sushi"
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
    },
    "tags": [
     "kana:hiragana",
@@ -1581,10 +1581,10 @@
     }
    },
    "example": {
-    "jp": "すし",
-    "romaji": "sushi",
-    "id": "sushi",
-    "en": "sushi"
+    "jp": "さけ",
+    "romaji": "sake",
+    "id": "sake, minuman beralkohol",
+    "en": "sake, alcohol"
    },
    "tags": [
     "kana:hiragana",
@@ -1626,10 +1626,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "すし",
+    "romaji": "sushi",
+    "id": "sushi",
+    "en": "sushi"
    },
    "tags": [
     "kana:hiragana",
@@ -1670,10 +1670,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "すし",
+    "romaji": "sushi",
+    "id": "sushi",
+    "en": "sushi"
    },
    "tags": [
     "kana:hiragana",
@@ -1715,10 +1715,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "あさ",
+    "romaji": "asa",
+    "id": "pagi",
+    "en": "morning"
    },
    "tags": [
     "kana:hiragana",
@@ -1759,10 +1759,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "あさ",
+    "romaji": "asa",
+    "id": "pagi",
+    "en": "morning"
    },
    "tags": [
     "kana:hiragana",
@@ -1804,10 +1804,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "かさ",
+    "romaji": "kasa",
+    "id": "payung",
+    "en": "umbrella"
    },
    "tags": [
     "kana:hiragana",
@@ -1848,10 +1848,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "かさ",
+    "romaji": "kasa",
+    "id": "payung",
+    "en": "umbrella"
    },
    "tags": [
     "kana:hiragana",
@@ -1893,10 +1893,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "いす",
+    "romaji": "isu",
+    "id": "kursi",
+    "en": "chair"
    },
    "tags": [
     "kana:hiragana",
@@ -1937,10 +1937,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "いす",
+    "romaji": "isu",
+    "id": "kursi",
+    "en": "chair"
    },
    "tags": [
     "kana:hiragana",
@@ -1982,10 +1982,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "あし",
+    "romaji": "ashi",
+    "id": "kaki",
+    "en": "leg, foot"
    },
    "tags": [
     "kana:hiragana",
@@ -2026,10 +2026,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "あし",
+    "romaji": "ashi",
+    "id": "kaki",
+    "en": "leg, foot"
    },
    "tags": [
     "kana:hiragana",
@@ -2071,10 +2071,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "たこ",
+    "romaji": "tako",
+    "id": "gurita",
+    "en": "octopus"
    },
    "tags": [
     "kana:hiragana",
@@ -2115,10 +2115,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "たこ",
+    "romaji": "tako",
+    "id": "gurita",
+    "en": "octopus"
    },
    "tags": [
     "kana:hiragana",
@@ -2160,10 +2160,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "くつ",
+    "romaji": "kutsu",
+    "id": "sepatu",
+    "en": "shoes"
    },
    "tags": [
     "kana:hiragana",
@@ -2204,10 +2204,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "くつ",
+    "romaji": "kutsu",
+    "id": "sepatu",
+    "en": "shoes"
    },
    "tags": [
     "kana:hiragana",
@@ -2249,10 +2249,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "そと",
+    "romaji": "soto",
+    "id": "luar",
+    "en": "outside"
    },
    "tags": [
     "kana:hiragana",
@@ -2293,10 +2293,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "そと",
+    "romaji": "soto",
+    "id": "luar",
+    "en": "outside"
    },
    "tags": [
     "kana:hiragana",
@@ -2338,10 +2338,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "した",
+    "romaji": "shita",
+    "id": "bawah",
+    "en": "below"
    },
    "tags": [
     "kana:hiragana",
@@ -2382,10 +2382,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "した",
+    "romaji": "shita",
+    "id": "bawah",
+    "en": "below"
    },
    "tags": [
     "kana:hiragana",
@@ -2427,10 +2427,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "つくえ",
+    "romaji": "tsukue",
+    "id": "meja",
+    "en": "desk"
    },
    "tags": [
     "kana:hiragana",
@@ -2471,10 +2471,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "つくえ",
+    "romaji": "tsukue",
+    "id": "meja",
+    "en": "desk"
    },
    "tags": [
     "kana:hiragana",
@@ -2516,10 +2516,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "あつい",
+    "romaji": "atsui",
+    "id": "panas",
+    "en": "hot"
    },
    "tags": [
     "kana:hiragana",
@@ -2560,10 +2560,10 @@
     }
    },
    "example": {
-    "jp": "さけ",
-    "romaji": "sake",
-    "id": "sake, minuman beralkohol",
-    "en": "sake, alcohol"
+    "jp": "あつい",
+    "romaji": "atsui",
+    "id": "panas",
+    "en": "hot"
    },
    "tags": [
     "kana:hiragana",

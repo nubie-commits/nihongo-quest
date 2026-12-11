@@ -257,7 +257,7 @@ function charQuestions(k, types, pool, ctx) {
   return qs.map((q) => ({ ...q, level: 'kana', stage: ctx.stage }))
 }
 
-function wordQuestions(w, types, learned, ctx, wordIndex, focus, otherWords) {
+function wordQuestions(w, types, learned, ctx, wordIndex, focus) {
   const [word, romaji, mId, mEn] = w
   const toks = tokenize(word)
   const script = /[ァ-ヶ]/.test(word) ? 'katakana' : 'hiragana'
@@ -266,8 +266,8 @@ function wordQuestions(w, types, learned, ctx, wordIndex, focus, otherWords) {
   for (const t of toks) if (!learned.includes(t)) throw new Error(`${ctx.stage}: word ${word} uses ${t}, not taught yet`)
   const muts = mutations(word, learned, focus).slice(0, 3)
   if (muts.length < 3) throw new Error(`${ctx.stage}: not enough near-miss spellings for ${word}`)
-  const other = otherWords.find((o) => o[0] !== word) ?? otherWords[0]
-  const example = { jp: other[0], romaji: other[1], id: other[2], en: other[3] }
+  // The example card repeats the asked word with its reading and meaning (and 🔊), so it always matches the question.
+  const example = { jp: word, romaji, id: mId, en: mEn }
   const tags = [`kana:${script}`, 'word', ...(focus ? [`focus:${focus}`] : [])]
   const qs = []
   for (const type of types) {
@@ -367,7 +367,7 @@ for (const st of STAGES) {
   }
   const words = st.words ? st.words.flatMap((s) => WORDS[s]) : (WORDS[st.id] ?? [])
   const wordTypes = st.wordTypes ?? (st.words ? ['kana_to_romaji'] : ['kana_to_romaji', 'romaji_to_kana'])
-  for (const w of words) qs.push(...wordQuestions(w, wordTypes, learned, ctx, wordIndex, st.focus, words.length > 1 ? words : Object.values(WORDS).flat()))
+  for (const w of words) qs.push(...wordQuestions(w, wordTypes, learned, ctx, wordIndex, st.focus))
 
   qs = qs.map((q, i) => ({ id: `${st.id}-q${String(i + 1).padStart(3, '0')}`, ...q }))
   const file = { id: st.id, level: 'kana', title: st.title, intro: st.intro, drawCount: 12, questions: qs }

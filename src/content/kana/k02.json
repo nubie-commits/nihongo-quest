@@ -1537,10 +1537,10 @@
     }
    },
    "example": {
-    "jp": "タコス",
-    "romaji": "takosu",
-    "id": "taco",
-    "en": "tacos"
+    "jp": "テスト",
+    "romaji": "tesuto",
+    "id": "ujian, tes",
+    "en": "test"
    },
    "tags": [
     "kana:katakana",
@@ -1581,10 +1581,10 @@
     }
    },
    "example": {
-    "jp": "タコス",
-    "romaji": "takosu",
-    "id": "taco",
-    "en": "tacos"
+    "jp": "テスト",
+    "romaji": "tesuto",
+    "id": "ujian, tes",
+    "en": "test"
    },
    "tags": [
     "kana:katakana",
@@ -1626,10 +1626,10 @@
     }
    },
    "example": {
-    "jp": "テスト",
-    "romaji": "tesuto",
-    "id": "ujian, tes",
-    "en": "test"
+    "jp": "タコス",
+    "romaji": "takosu",
+    "id": "taco",
+    "en": "tacos"
    },
    "tags": [
     "kana:katakana",
@@ -1670,10 +1670,10 @@
     }
    },
    "example": {
-    "jp": "テスト",
-    "romaji": "tesuto",
-    "id": "ujian, tes",
-    "en": "test"
+    "jp": "タコス",
+    "romaji": "takosu",
+    "id": "taco",
+    "en": "tacos"
    },
    "tags": [
     "kana:katakana",
@@ -1715,10 +1715,10 @@
     }
    },
    "example": {
-    "jp": "テスト",
-    "romaji": "tesuto",
-    "id": "ujian, tes",
-    "en": "test"
+    "jp": "アイス",
+    "romaji": "aisu",
+    "id": "es krim",
+    "en": "ice cream"
    },
    "tags": [
     "kana:katakana",
@@ -1759,10 +1759,10 @@
     }
    },
    "example": {
-    "jp": "テスト",
-    "romaji": "tesuto",
-    "id": "ujian, tes",
-    "en": "test"
+    "jp": "アイス",
+    "romaji": "aisu",
+    "id": "es krim",
+    "en": "ice cream"
    },
    "tags": [
     "kana:katakana",
