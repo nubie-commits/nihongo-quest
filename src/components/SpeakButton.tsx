@@ -10,7 +10,8 @@ export function SpeakButton({ text, slow, size = 'md', className = '' }: { text:
   const [missing, setMissing] = useState(false)
   const dim = size === 'lg' ? 'h-16 w-16' : 'h-11 w-11'
   const play = (rate: number) => {
-    if (!speak(plainJp(text), rate)) setMissing(true)
+    setMissing(false)
+    if (!speak(plainJp(text), rate, () => setMissing(true))) setMissing(true)
   }
   return (
     <span className={`inline-flex flex-col items-center gap-2 ${className}`}>

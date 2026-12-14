@@ -15,6 +15,7 @@ export function Settings() {
   const navigate = useNavigate()
   const { settings, update } = useSettings()
   const [voice, setVoice] = useState<boolean | null>(null)
+  const [voiceFailed, setVoiceFailed] = useState(false)
   const [status, setStatus] = useState<{ ok: boolean; text: string } | null>(null)
   const file = useRef<HTMLInputElement>(null)
   const canVibrate = typeof navigator !== 'undefined' && 'vibrate' in navigator
@@ -94,8 +95,14 @@ export function Settings() {
             <Switch label={t('setVibration')} checked={settings.vibration && canVibrate} disabled={!canVibrate}
               onChange={(v) => { update({ vibration: v }); if (v) navigator.vibrate?.(60) }} />
           </Row>
-          <Row label={t('setVoice')} hint={voice === null ? '…' : voice ? t('setVoiceOk') : t('setVoiceMissing')}>
-            <button type="button" disabled={!voice} onClick={() => speak('こんにちは。にほんご クエスト です。')}
+          <Row label={t('setVoice')} hint={voiceFailed ? t('setVoiceFailed') : voice === null ? '…' : voice ? t('setVoiceOk') : t('setVoiceMissing')}>
+            <button type="button"
+              onClick={() => {
+                setVoiceFailed(false)
+                // Try even when no voice was detected: Android often lists none but can still speak.
+                if (!speak('こんにちは。にほんご クエスト です。', 0.9, () => setVoiceFailed(true))) setVoiceFailed(true)
+                hasJapaneseVoice().then(setVoice)
+              }}
               className="flex min-h-11 items-center gap-1.5 rounded-xl border-2 border-line px-3 text-sm font-bold disabled:opacity-50">
               <Volume width={18} height={18} /> {t('setVoiceTest')}
             </button>
