@@ -163,16 +163,42 @@ export function romajiToKana(input: string): string | null {
 // ---------- search ----------
 const JP_RE = /[ぁ-ゖァ-ヺー㐀-鿿豈-﫿々]/
 
-function glossScore(text: string, q: string): number {
-  const t = text.toLowerCase()
-  if (t === q || t === 'to ' + q) return 90
-  if (t.startsWith(q + ' ') || t.startsWith('to ' + q + ' ') || t.startsWith(q + ',')) return 60
-  const at = t.search(new RegExp(`(^|[^a-z])${q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^a-z])`))
-  return at >= 0 ? 35 : 0
+/** Meaning text without notes in brackets: "cold (e.g. weather)" → "cold". */
+const cleanMeaning = (s: string) => s.toLowerCase().replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim()
+
+/** How well one English or Indonesian meaning matches the query (0 = not at all). */
+export function meaningScore(text: string, q: string): number {
+  const t = cleanMeaning(text)
+  if (!t) return 0
+  // A meaning that matches only once its note is removed is slightly less central.
+  const noted = t !== text.toLowerCase().trim() ? 3 : 0
+  if (t === q || t === 'to ' + q) return 90 - noted
+  if (t.startsWith(q + ' ') || t.startsWith('to ' + q + ' ')) return 60
+  const esc = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+  if (new RegExp(`(^|[^a-z])${esc}($|[^a-z])`).test(t)) return 35
+  // Start of a word, for queries typed halfway ("mak" → makan).
+  if (q.length >= 3 && new RegExp(`(^|[^a-z])${esc}`).test(t)) return 20
+  return 0
+}
+
+/** Best meaning match of a word: the first meaning of the first sense counts most. */
+function meaningMatch(w: Word, q: string, lang: 'id' | 'en'): number {
+  let best = 0
+  w.s.forEach((s, si) =>
+    s.g.forEach((g, gi) => {
+      const m = meaningScore(g, q)
+      if (m) best = Math.max(best, m + (m >= 87 && si === 0 && gi === 0 ? 15 : 0) - si * 8 - (gi ? 2 : 0) + (lang === 'en' ? 3 : 0))
+    }),
+  )
+  ;(w.id ?? '').split(/[;,]\s*/).forEach((part, pi) => {
+    const m = meaningScore(part, q)
+    if (m) best = Math.max(best, m + (m >= 87 && pi === 0 ? 15 : 0) - (pi ? 2 : 0) + (lang === 'id' ? 3 : 0))
+  })
+  return best
 }
 
 /** Ranked words for a query in kanji, kana, romaji, English or Indonesian. */
-export function searchWords(d: Dict, query: string, limit = 60): Word[] {
+export function searchWords(d: Dict, query: string, limit = 60, lang: 'id' | 'en' = 'id'): Word[] {
   const q = query.normalize('NFKC').trim().toLowerCase()
   if (!q) return []
   const scored: [Word, number][] = []
@@ -199,10 +225,7 @@ export function searchWords(d: Dict, query: string, limit = 60): Word[] {
         if (k.romaji[r] === plain || (kana && k.kana[r] === kana)) best = Math.max(best, 100)
         else if (plain.length >= 2 && (k.romaji[r].startsWith(plain) || (kana && k.kana[r].startsWith(kana)))) best = Math.max(best, 55 - (k.romaji[r].length - plain.length))
       }
-      if (q.length >= 2) {
-        w.s.forEach((s, si) => s.g.forEach((g) => { const g2 = glossScore(g, q); if (g2) best = Math.max(best, g2 - si * 4) }))
-        for (const m of (w.id ?? '').split(/[;,/]\s*/)) { const g2 = glossScore(m.trim(), q); if (g2) best = Math.max(best, g2 + 2) }
-      }
+      if (q.length >= 2) best = Math.max(best, meaningMatch(w, q, lang))
       if (best) scored.push([w, best])
     }
   }

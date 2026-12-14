@@ -135,6 +135,23 @@ describe('search', () => {
     expect(top('eat')).toContain('食べる')
     expect(top('dokter')).toContain('医者')
   })
+  it('puts the main English meaning first, ahead of romaji look-alikes and later senses', () => {
+    const en = (q: string) => searchWords(dict, q, 3, 'en').map((w) => w.k[0] ?? w.r[0])
+    expect(en('go')[0]).toBe('行く')
+    expect(en('cold')).toEqual(expect.arrayContaining(['寒い', '冷たい']))
+    expect(en('book')[0]).toBe('本')
+    expect(en('to drink')[0]).toBe('飲む')
+  })
+  it('finds every word by its Indonesian meaning', () => {
+    const id = (q: string) => searchWords(dict, q, 3, 'id').map((w) => w.k[0] ?? w.r[0])
+    expect(id('makan')[0]).toBe('食べる')
+    expect(id('minum')[0]).toBe('飲む')
+    expect(id('pergi')[0]).toBe('行く')
+    expect(id('buku')[0]).toBe('本')
+    expect(id('kereta bawah tanah')[0]).toBe('地下鉄')
+    expect(id('mak')).toContain('食べる')
+    expect(dict.words.every((w) => !!w.id)).toBe(true)
+  })
   it('lists kanji typed in the query or matching an English meaning', () => {
     expect(searchKanji(dict, '日本').map((k) => k.c)).toEqual(['日', '本'])
     expect(searchKanji(dict, 'water').map((k) => k.c)).toContain('水')

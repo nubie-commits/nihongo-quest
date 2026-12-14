@@ -11,7 +11,7 @@ const PAGE = 80
 
 /** /dict — search box, level filters and "My words". The query lives in the URL so Back keeps it. */
 export function DictSearch() {
-  const { t } = useT()
+  const { t, lang } = useT()
   const { dict, error } = useDict()
   const { ids } = useMyWords()
   const [params, setParams] = useSearchParams()
@@ -33,12 +33,12 @@ export function DictSearch() {
     if (!dict) return { words: [] as Word[], kanji: [] }
     const inFilter = (w: Word) => filter === 'all' || (filter === 'n5' && w.l === 5) || (filter === 'n4' && w.l === 4) || (filter === 'mine' && starred.has(w.i))
     if (deferred.trim()) {
-      return { words: searchWords(dict, deferred, 200).filter(inFilter), kanji: filter === 'all' ? searchKanji(dict, deferred) : [] }
+      return { words: searchWords(dict, deferred, 200, lang).filter(inFilter), kanji: filter === 'all' ? searchKanji(dict, deferred) : [] }
     }
     if (filter === 'mine') return { words: (ids ?? []).map((i) => dict.byId.get(i)).filter((w): w is Word => !!w), kanji: [] }
     if (filter === 'n5' || filter === 'n4') return { words: dict.words.filter(inFilter), kanji: [] }
     return { words: [], kanji: [] }
-  }, [dict, deferred, filter, starred, ids])
+  }, [dict, deferred, filter, starred, ids, lang])
 
   const counts = useMemo(() => ({ n5: dict?.words.filter((w) => w.l === 5).length ?? 0, n4: dict?.words.filter((w) => w.l === 4).length ?? 0 }), [dict])
   const filters: { key: Filter; label: string }[] = [

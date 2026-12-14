@@ -46,7 +46,7 @@ function parseCsv(text) {
       else cur += ch
     }
     cells.push(cur)
-    rows.push({ expression: cells[0], reading: cells[1] })
+    rows.push({ expression: cells[0], reading: cells[1], meaning: cells[2] ?? '' })
   }
   return rows
 }
@@ -58,7 +58,7 @@ function tidyRows(rows) {
     if (KANJI_RE.test(reading) && !KANJI_RE.test(expression)) [expression, reading] = [reading, expression]
     const e = expression.split('、')
     const r = reading.split('、')
-    return e.length > 1 && e.length === r.length ? e.map((x, i) => ({ expression: x, reading: r[i] })) : [{ expression, reading }]
+    return e.length > 1 && e.length === r.length ? e.map((x, i) => ({ expression: x, reading: r[i], meaning: row.meaning })) : [{ expression, reading, meaning: row.meaning }]
   })
 }
 const lists = [
@@ -114,7 +114,17 @@ function senses(b, head) {
   return { senses: out, example }
 }
 
-function findEntry(forms, readings) {
+// Content words of the list's English meaning, used to pick the right homonym (よく "well" vs 欲 "greed").
+const STOP = new Set(['the', 'and', 'for', 'with', 'one', 'someone', 'something', 'thing', 'etc', 'used', 'polite', 'form', 'counter'])
+const meaningWords = (m) => [...new Set(m.toLowerCase().split(/[^a-z]+/).filter((w) => w.length > 2 && !STOP.has(w)).map((w) => (w.length > 4 ? w.replace(/s$/, '') : w)))]
+const entryText = new Map()
+function glossText(e) {
+  if (!entryText.has(e.seq)) entryText.set(e.seq, ' ' + all(e.body, 'gloss').join(' ').toLowerCase().replace(/[^a-z]+/g, ' ') + ' ')
+  return entryText.get(e.seq)
+}
+
+function findEntry(forms, readings, meaning = '') {
+  const want = meaningWords(meaning)
   const scored = new Map()
   for (const f of forms) {
     for (const i of byForm.get(f) ?? []) {
@@ -127,6 +137,10 @@ function findEntry(forms, readings) {
       else if (isK && e.k.some((k) => k.t === f && !k.rare)) score += 6
       if (!isK && e.r[0]?.t === f) score += 4
       if (e.k.some((k) => k.pri) || e.r.some((r) => r.pri)) score += 5
+      if (want.length) {
+        const text = glossText(e)
+        score += (16 * want.filter((w) => text.includes(' ' + w)).length) / want.length
+      }
       if (!isK && e.k.length === 0) score += 1
       scored.set(i, Math.max(scored.get(i) ?? 0, score - i / 1e7))
     }
@@ -134,6 +148,9 @@ function findEntry(forms, readings) {
   const best = [...scored.entries()].sort((a, b) => b[1] - a[1])[0]
   return best ? entries[best[0]] : null
 }
+
+// Rows whose best automatic match is the wrong homonym or a rare spelling.
+const OVERRIDE = { コート: 1049000, 'そうして; そして': 1006730, そう: 2137720 }
 
 const words = new Map() // seq -> word
 const unmatched = []
@@ -151,9 +168,9 @@ for (const { level, rows } of lists) {
     }
     let forms = variants(row.expression)
     let readings = variants(row.reading)
-    let e = findEntry(forms, readings) ?? findEntry(forms, [])
+    let e = OVERRIDE[row.expression] ? entries.find((x) => x.seq === OVERRIDE[row.expression]) : findEntry(forms, readings, row.meaning) ?? findEntry(forms, [], row.meaning)
     // One row has expression and reading swapped (あいさつする / 挨拶).
-    if (!e) { e = findEntry(readings, forms); if (e) [forms, readings] = [readings, forms] }
+    if (!e) { e = findEntry(readings, forms, row.meaning); if (e) [forms, readings] = [readings, forms] }
     if (!e) { unmatched.push(`N${level} ${row.expression} ${row.reading}`); continue }
     if (words.has(e.seq)) continue // already listed (N5 wins over N4)
     const head = forms.find((f) => e.k.some((k) => k.t === f) || e.r.some((r) => r.t === f)) ?? forms[0]
@@ -197,7 +214,11 @@ for (const dir of ['kana', 'n5', 'n4']) {
     }
   }
 }
+// Indonesian meanings written for the dictionary (scripts/dict-id/*.json, keyed by JMdict entry number).
+const authored = {}
+for (const f of readdirSync(join(ROOT, 'scripts/dict-id')).filter((x) => x.endsWith('.json'))) Object.assign(authored, JSON.parse(readFileSync(join(ROOT, 'scripts/dict-id', f), 'utf8')))
 let withId = 0
+let fromAuthored = 0
 for (const w of words.values()) {
   const keys = w.k.length ? w.k.flatMap((k) => w.r.map((r) => `${k}|${r}`)) : w.r
   const found = new Set()
@@ -205,8 +226,11 @@ for (const w of words.values()) {
   // Kana-only questions about a kanji word (e.g. prompt すき for 好き).
   if (!found.size && w.k.length) for (const m of idByForm.get(w.r[0]) ?? []) found.add(m)
   if (found.size) { w.id = [...found].slice(0, 3).join('; '); withId++ }
+  else if (authored[w.i]) { w.id = authored[w.i]; fromAuthored++ }
 }
-console.log(`  ${withId} words with Indonesian meanings`)
+console.log(`  ${withId} Indonesian meanings from lessons, ${fromAuthored} written for the dictionary, ${words.size - withId - fromAuthored} missing`)
+const missingId = [...words.values()].filter((w) => !w.id).map((w) => `${w.i} ${w.k[0] ?? w.r[0]}`)
+if (missingId.length) console.log('  no Indonesian: ' + missingId.join(' | '))
 
 // ---------- KANJIDIC2 ----------
 console.log('Parsing KANJIDIC2…')
