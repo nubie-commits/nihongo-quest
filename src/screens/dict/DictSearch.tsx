@@ -1,8 +1,8 @@
 import { useDeferredValue, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { Search, X } from '../../components/Icons'
+import { ChevronRight, Search, X } from '../../components/Icons'
 import { searchKanji, searchWords, type Word } from '../../dict/dict'
-import { DictHeader, StatusText, WordRow } from '../../dict/ui'
+import { DictHeader, QuizLink, StatusText, WordRow } from '../../dict/ui'
 import { useDict, useMyWords } from '../../dict/useDict'
 import { useT } from '../../i18n/useT'
 
@@ -50,7 +50,10 @@ export function DictSearch() {
 
   return (
     <div className="mx-auto min-h-dvh max-w-xl pb-[max(2rem,env(safe-area-inset-bottom))]">
-      <DictHeader title={t('dict')} />
+      <DictHeader title={t('dict')} right={
+        filter === 'n5' || filter === 'n4' ? <QuizLink slug={`vocabulary-${filter}`} />
+        : filter === 'mine' && (ids?.length ?? 0) > 0 ? <QuizLink slug="my-words" /> : undefined
+      } />
       <main id="main" tabIndex={-1} className="px-4 outline-none">
         <form role="search" onSubmit={(e) => { e.preventDefault(); (document.activeElement as HTMLElement | null)?.blur() }} className="mt-3">
           <label htmlFor="dict-q" className="sr-only">{t('dictSearch')}</label>
@@ -106,6 +109,13 @@ export function DictSearch() {
                 <span className="text-sm font-bold">{t('dictWords', { n: counts[lv] })}</span>
               </button>
             ))}
+            <Link to="/dict/lists" className="col-span-2 flex min-h-16 items-center gap-3 rounded-2xl border-2 border-line bg-surface px-4 py-3 hover:border-brand">
+              <span className="min-w-0 flex-1">
+                <span className="block font-extrabold">{t('dictLists')}</span>
+                <span className="block text-sm text-muted">{t('dictListsHint')}</span>
+              </span>
+              <ChevronRight className="shrink-0 text-muted" width={18} height={18} />
+            </Link>
           </div>
         )}
 

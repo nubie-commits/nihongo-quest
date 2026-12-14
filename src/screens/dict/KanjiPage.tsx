@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { Play } from '../../components/Icons'
+import { RADICALS } from '../../content/lists/radicals'
 import { loadStrokes, wordsWithKanji, type Kanji } from '../../dict/dict'
 import { DictHeader, JlptBadge, Section, StatusText, WordRow } from '../../dict/ui'
 import { useDict, useMyWords } from '../../dict/useDict'
@@ -32,7 +33,7 @@ function KunReading({ r }: { r: string }) {
 }
 
 function KanjiView({ k }: { k: Kanji }) {
-  const { t } = useT()
+  const { t, pick } = useT()
   const { dict } = useDict()
   const { ids } = useMyWords()
   const [paths, setPaths] = useState<string[] | null>(null)
@@ -43,6 +44,7 @@ function KanjiView({ k }: { k: Kanji }) {
   }, [k.c])
   const words = useMemo(() => (dict ? wordsWithKanji(dict, k.c) : []), [dict, k.c])
   const starred = new Set(ids ?? [])
+  const rad = k.r ? RADICALS[k.r - 1] : undefined
 
   return (
     <>
@@ -54,6 +56,11 @@ function KanjiView({ k }: { k: Kanji }) {
             <JlptBadge level={k.l} />
             <span>{t('dictStrokes', { n: k.s })}</span>
             {k.g > 0 && k.g <= 6 && <span>{t('dictGrade', { n: k.g })}</span>}
+            {rad && (
+              <Link to={`/dict/lists/radicals?r=${rad.n}`} className="inline-flex min-h-11 items-center gap-1 underline underline-offset-4">
+                {t('dictRadical')} <span lang="ja" className="text-base text-ink">{rad.c}</span> {pick(rad)}
+              </Link>
+            )}
           </div>
         </div>
       </div>

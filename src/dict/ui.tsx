@@ -1,7 +1,7 @@
 // Small building blocks shared by the dictionary screens.
 import type { ReactNode } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { ChevronLeft, ChevronRight } from '../components/Icons'
+import { ChevronLeft, ChevronRight, Play } from '../components/Icons'
 import { JpText } from '../components/JpText'
 import { useT } from '../i18n/useT'
 import { headword, shortGloss, showsKanji, toFurigana, type Word } from './dict'
@@ -21,6 +21,17 @@ export function DictHeader({ title, fallback = '/', right }: { title: ReactNode;
         {right}
       </div>
     </header>
+  )
+}
+
+/** Header button that starts a quiz on a study list (or on My words). */
+export function QuizLink({ slug }: { slug: string }) {
+  const { t } = useT()
+  return (
+    <Link to={`/dict/quiz/${slug}`} aria-label={t('dictQuizStart')} title={t('dictQuizStart')}
+      className="inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-full bg-brand px-4 font-bold text-white shadow-[0_3px_0_var(--nq-brand-strong)] active:translate-y-[2px] active:shadow-none">
+      <Play width={16} height={16} /> {t('dictQuiz')}
+    </Link>
   )
 }
 

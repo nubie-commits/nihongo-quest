@@ -7,7 +7,7 @@ import type { AnswerRecord } from '../engine/quizSession'
 import { FIRST_CLEAR_BONUS } from '../engine/scoring'
 import { nextSrs } from '../engine/srs'
 
-export type PlayMode = 'stage' | 'boss' | 'review' | 'daily' | 'timeattack'
+export type PlayMode = 'stage' | 'boss' | 'review' | 'daily' | 'timeattack' | 'list'
 
 export interface AttemptResult {
   mode: PlayMode

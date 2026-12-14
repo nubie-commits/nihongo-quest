@@ -83,7 +83,15 @@ export function dictQuestion(d: Dict, w: Word, box: number, rand: () => number =
 
   // Indonesian options only when every option has an Indonesian meaning; otherwise all English.
   const useId = !!w.id
-  const others = pickDistractors(d, w, (o) => (useId ? !!o.id && o.id !== w.id : true) && meaningEn(o) !== meaningEn(w), 3, rand)
+  const label = (o: Word) => (useId ? o.id! : meaningEn(o))
+  // Two words can share a meaning (工業 and 産業 are both "industri"): keep each option text once.
+  const seen = new Set([label(w), meaningEn(w)])
+  const others: Word[] = []
+  for (const o of pickDistractors(d, w, (o) => (useId ? !!o.id : true), 30, rand)) {
+    if (others.length === 3 || seen.has(label(o)) || seen.has(meaningEn(o))) continue
+    seen.add(label(o)).add(meaningEn(o))
+    others.push(o)
+  }
   const opts = [w, ...others]
   return {
     ...base,

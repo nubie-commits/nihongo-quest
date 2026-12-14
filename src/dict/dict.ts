@@ -44,6 +44,8 @@ export interface Kanji {
   l: number
   /** School grade, 0 when none. */
   g: number
+  /** Classical (Kangxi) radical number, 1–214. */
+  r?: number
 }
 
 export interface Dict {

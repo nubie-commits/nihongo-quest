@@ -4,12 +4,13 @@ import { ProgressProvider } from './hooks/useProgress'
 import { SettingsProvider } from './hooks/useSettings'
 import { useT } from './i18n/useT'
 import { Home } from './screens/Home'
-import { DailyRoute, PlayRoute, ReviewRoute, TimeAttackRoute } from './screens/Play'
+import { DailyRoute, ListQuizRoute, PlayRoute, ReviewRoute, TimeAttackRoute } from './screens/Play'
 import { Settings } from './screens/Settings'
 import { Stats } from './screens/Stats'
 import { Credits } from './screens/Credits'
 import { DictSearch } from './screens/dict/DictSearch'
 import { KanjiPage } from './screens/dict/KanjiPage'
+import { ListPage, ListsIndex } from './screens/dict/Lists'
 import { WordPage } from './screens/dict/WordPage'
 
 function SkipLink() {
@@ -39,6 +40,9 @@ export function App() {
             <Route path="/dict" element={<DictSearch />} />
             <Route path="/dict/w/:id" element={<WordPage />} />
             <Route path="/dict/k/:c" element={<KanjiPage />} />
+            <Route path="/dict/lists" element={<ListsIndex />} />
+            <Route path="/dict/lists/:slug" element={<ListPage />} />
+            <Route path="/dict/quiz/:slug" element={<ListQuizRoute />} />
             <Route path="/credits" element={<Credits />} />
             <Route path="*" element={<Home />} />
           </Routes>

@@ -250,6 +250,8 @@ for (const m of kd.matchAll(/<character>([\s\S]*?)<\/character>/g)) {
     // Old 4-level JLPT field: 4 ≈ N5, 3 ≈ N4.
     l: jlpt === 4 ? 5 : jlpt === 3 ? 4 : 0,
     g: Number(one(b, 'grade') ?? 0),
+    // Classical (Kangxi) radical number, 1–214.
+    r: Number(b.match(/<rad_value rad_type="classical">(\d+)</)?.[1] ?? 0),
   })
 }
 const wanted = new Set()

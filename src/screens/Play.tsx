@@ -11,7 +11,9 @@ import { correctCount, createSession, isCorrect, sessionReducer, type SessionSta
 import { LIVES_PER_ATTEMPT, rankFor, scorePercent, STAGE_PASS_PERCENT, starsFor, FIRST_CLEAR_BONUS } from '../engine/scoring'
 import { REVIEW_SESSION_SIZE } from '../engine/srs'
 import { loadDict } from '../dict/dict'
-import { DICT_STAGE, dictQuestion, wordIdOf } from '../dict/myWords'
+import { DICT_STAGE, dictQuestion, myWordIds, wordIdOf } from '../dict/myWords'
+import { drawListQuiz, LIST_STAGE_PREFIX, listQuestionById, MY_WORDS_SLUG, quizSize } from '../dict/listQuiz'
+import { findList } from '../dict/lists'
 import { drawTimeAttack, TIME_ATTACK_PENALTY, TIME_ATTACK_SECONDS, timeLeft } from '../engine/timeAttack'
 import { shuffle } from '../engine/random'
 import { useProgress, type AttemptOutcome, type PlayMode } from '../hooks/useProgress'
@@ -38,6 +40,8 @@ interface Source {
   lives: number | null
   count: number
   draw: (excludeTypes: Set<QuestionType>, recent: Set<string>) => Question[]
+  /** Where closing the session goes (default: home). */
+  exit?: string
 }
 
 /** /play/:id — remounts per stage so moving on starts clean. Locked stages go back to the map. */
@@ -57,6 +61,13 @@ export function ReviewRoute() {
 export function DailyRoute() {
   const { ready } = useProgress()
   return ready ? <Play mode="daily" id={null} /> : null
+}
+
+/** /dict/quiz/:slug — a quiz on one dictionary study list, or on My words. */
+export function ListQuizRoute() {
+  const { slug = '' } = useParams()
+  const { ready } = useProgress()
+  return ready ? <Play key={slug} mode="list" id={slug} /> : null
 }
 
 export function TimeAttackRoute() {
@@ -83,15 +94,30 @@ async function loadSource(mode: PlayMode, id: string | null, unlocked: string[])
       draw: (excludeTypes, recent) => drawQuestions(stage.questions, stage.drawCount, { excludeTypes, recent }),
     }
   }
+  if (mode === 'list' && id) {
+    const [dict, mine] = await Promise.all([loadDict(), myWordIds()])
+    const info = findList(id)
+    const name = id === MY_WORDS_SLUG ? { id: 'Kata saya', en: 'My words' } : info?.title ?? { id, en: id }
+    return {
+      mode, id: null, title: { id: `Kuis · ${name.id}`, en: `Quiz · ${name.en}` },
+      intro: { id: 'Soal acak dari daftar ini, dengan penjelasan setelah setiap jawaban. Jawaban yang salah akan muncul lagi di Ulangan.', en: 'Random questions from this list, with an explanation after every answer. Wrong answers come back in Review.' },
+      boss: null, passPercent: null, lives: null,
+      count: quizSize(dict, id, mine),
+      draw: (excludeTypes) => drawListQuiz(dict, id, mine, excludeTypes).map((q) => withShuffledOptions(q)),
+      exit: id === MY_WORDS_SLUG ? '/dict?f=mine' : info?.kind === 'words' ? `/dict?f=n${info.level}` : `/dict/lists/${id}`,
+    }
+  }
   if (mode === 'review') {
     // Oldest-due first; questions whose stage file no longer has them are skipped.
     const due = await db.srs.where('due').belowOrEqual(localDay()).sortBy('due')
-    const stageIds = [...new Set(due.map((d) => d.stageId))].filter((s) => s !== DICT_STAGE)
+    const fromDict = (s: string) => s === DICT_STAGE || s.startsWith(LIST_STAGE_PREFIX)
+    const stageIds = [...new Set(due.map((d) => d.stageId))].filter((s) => !fromDict(s))
     const files = new Map((await Promise.all(stageIds.map((s) => loadStage(s).catch(() => null)))).filter(Boolean).map((f) => [f!.id, f!]))
     // Starred dictionary words become questions built from the dictionary data.
-    const dict = due.some((d) => d.stageId === DICT_STAGE) ? await loadDict() : null
+    const dict = due.some((d) => fromDict(d.stageId)) ? await loadDict() : null
     const pool = due
       .map((d) => {
+        if (d.stageId.startsWith(LIST_STAGE_PREFIX)) return dict ? listQuestionById(dict, d.questionId) ?? undefined : undefined
         if (d.stageId !== DICT_STAGE) return files.get(d.stageId)?.questions.find((q) => q.id === d.questionId)
         const w = dict?.byId.get(wordIdOf(d.questionId))
         return w && dict ? dictQuestion(dict, w, d.box) : undefined
@@ -211,7 +237,7 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
   }
 
   const quit = () => {
-    if (!started || session.phase === 'finished' || window.confirm(t('quitConfirm'))) navigate('/')
+    if (!started || session.phase === 'finished' || window.confirm(t('quitConfirm'))) navigate(source?.exit ?? '/')
   }
 
   if (error) return <Centered><p>{t('loadError')}</p><Link className="mt-4 underline" to="/">{t('home')}</Link></Centered>
@@ -229,6 +255,7 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
       : source.mode === 'stage' ? t('rulesStage', { n: source.count, p: source.passPercent ?? 0 })
       : source.mode === 'daily' ? t('rulesDaily', { n: source.count, b: DAILY_BONUS_XP })
       : source.mode === 'timeattack' ? t('rulesTimeAttack', { s: TIME_ATTACK_SECONDS, p: TIME_ATTACK_PENALTY })
+      : source.mode === 'list' ? t('rulesList', { n: source.count })
       : t('rulesReview', { n: source.count })
     const intro =
       source.mode === 'review' ? t('reviewIntro') : source.mode === 'daily' ? t('dailyIntro') : source.mode === 'timeattack' ? t('timeAttackIntro')
@@ -236,7 +263,7 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
     const today = progress.daily?.day === localDay() ? progress.daily : null
     return (
       <div className="mx-auto flex min-h-dvh max-w-xl flex-col px-5 pt-[max(1rem,env(safe-area-inset-top))] pb-[max(1.25rem,env(safe-area-inset-bottom))]">
-        <TopClose onClick={() => navigate('/')} label={t('back')} />
+        <TopClose onClick={() => navigate(source.exit ?? '/')} label={t('back')} />
         <main id="main" className="flex flex-1 flex-col items-center justify-center text-center">
           {source.mode === 'boss' && <Crown width={56} height={56} className="mb-3 text-gold" />}
           {source.mode === 'review' && <Repeat width={48} height={48} className="mb-3 text-brand-strong" />}
@@ -254,7 +281,7 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
           {source.mode === 'daily' && today && <p className="mt-4 text-sm font-bold text-ok">{t('dailyDoneToday')} · {t('dailyBest', { n: today.percent })}</p>}
           {noVoice && !empty && source.mode !== 'timeattack' && <p role="status" className="mt-6 max-w-md rounded-2xl bg-surface-2 p-3 text-sm text-muted">{t('noVoice')}</p>}
         </main>
-        {empty ? <PrimaryButton onClick={() => navigate('/')}>{t('home')}</PrimaryButton> : <PrimaryButton onClick={start}>{t('start')}</PrimaryButton>}
+        {empty ? <PrimaryButton onClick={() => navigate(source.exit ?? '/')}>{t('home')}</PrimaryButton> : <PrimaryButton onClick={start}>{t('start')}</PrimaryButton>}
       </div>
     )
   }
@@ -333,6 +360,7 @@ function Result({ source, session, outcome, onRetry, onReload }: { source: Sourc
   const title =
     source.mode === 'review' ? t('resultReviewDone')
     : source.mode === 'daily' ? t('resultDailyDone')
+    : source.mode === 'list' ? t('resultListDone')
     : isTA ? t('resultTimeUp')
     : source.mode === 'boss' ? (passed ? t('resultBossPassed') : t('resultBossFailed'))
     : passed ? t('resultPassed') : session.endReason === 'out_of_lives' ? t('resultOutOfLives') : t('resultFailed')
@@ -395,6 +423,7 @@ function Result({ source, session, outcome, onRetry, onReload }: { source: Sourc
         ) : (
           <PrimaryButton onClick={onRetry}>{t('retry')}</PrimaryButton>
         )}
+        {source.mode === 'list' && <SecondaryButton onClick={() => navigate(source.exit ?? '/')}>{t('dictBackToList')}</SecondaryButton>}
         {(source.mode === 'stage' || source.mode === 'boss' || isTA || (source.mode === 'review' && dueCount > 0)) && (
           <div className="grid grid-cols-2 gap-3">
             {canContinue && <SecondaryButton onClick={onRetry}>{t('retry')}</SecondaryButton>}

@@ -68,6 +68,8 @@
 }
 
 html, body, #root { min-height: 100%; }
+/* Keep keyboard-focused elements clear of the sticky headers. */
+html { scroll-padding-top: 5rem; }
 body {
   background: var(--nq-bg);
   color: var(--nq-ink);
