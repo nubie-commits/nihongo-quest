@@ -142,6 +142,13 @@ describe('search', () => {
     expect(en('book')[0]).toBe('本')
     expect(en('to drink')[0]).toBe('飲む')
   })
+  it('finds one-letter English words by exact meaning only', () => {
+    const en = searchWords(dict, 'I', 10, 'en').map((w) => w.k[0] ?? w.r[0])
+    expect(en.slice(0, 2)).toEqual(expect.arrayContaining(['私']))
+    expect(en).toContain('僕')
+    // Not every gloss that merely contains the letter.
+    expect(en.length).toBeLessThan(10)
+  })
   it('finds every word by its Indonesian meaning', () => {
     const id = (q: string) => searchWords(dict, q, 3, 'id').map((w) => w.k[0] ?? w.r[0])
     expect(id('makan')[0]).toBe('食べる')

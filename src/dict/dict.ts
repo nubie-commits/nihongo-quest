@@ -225,7 +225,9 @@ export function searchWords(d: Dict, query: string, limit = 60, lang: 'id' | 'en
         if (k.romaji[r] === plain || (kana && k.kana[r] === kana)) best = Math.max(best, 100)
         else if (plain.length >= 2 && (k.romaji[r].startsWith(plain) || (kana && k.kana[r].startsWith(kana)))) best = Math.max(best, 55 - (k.romaji[r].length - plain.length))
       }
-      if (q.length >= 2) best = Math.max(best, meaningMatch(w, q, lang))
+      // One-letter queries ("I") match only a whole meaning, not every gloss containing the letter.
+      const m = meaningMatch(w, q, lang)
+      if (q.length >= 2 || m >= 85) best = Math.max(best, m)
       if (best) scored.push([w, best])
     }
   }
