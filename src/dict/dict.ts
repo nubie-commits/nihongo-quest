@@ -174,11 +174,23 @@ export function meaningScore(text: string, q: string): number {
   const noted = t !== text.toLowerCase().trim() ? 3 : 0
   if (t === q || t === 'to ' + q) return 90 - noted
   if (t.startsWith(q + ' ') || t.startsWith('to ' + q + ' ')) return 60
-  const esc = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-  if (new RegExp(`(^|[^a-z])${esc}($|[^a-z])`).test(t)) return 35
+  const { word, start } = queryRegexes(q)
+  if (word.test(t)) return 35
   // Start of a word, for queries typed halfway ("mak" → makan).
-  if (q.length >= 3 && new RegExp(`(^|[^a-z])${esc}`).test(t)) return 20
+  if (q.length >= 3 && start.test(t)) return 20
   return 0
+}
+
+// Regexes for the current query, built once per search instead of once per meaning.
+let cachedQuery = ''
+let cachedRegexes = { word: /$^/, start: /$^/ }
+function queryRegexes(q: string) {
+  if (q !== cachedQuery) {
+    const esc = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+    cachedQuery = q
+    cachedRegexes = { word: new RegExp(`(^|[^a-z])${esc}($|[^a-z])`), start: new RegExp(`(^|[^a-z])${esc}`) }
+  }
+  return cachedRegexes
 }
 
 /** Best meaning match of a word: the first meaning of the first sense counts most. */
