@@ -36,6 +36,8 @@ const Srs = z.object({
   updatedAt: z.number(),
 })
 const Kv = z.object({ key: z.string(), value: z.unknown() })
+/** Starred dictionary words; older backups have none. */
+const MyWord = z.object({ id: z.number().int(), addedAt: z.number() })
 
 export const Backup = z.object({
   app: z.literal(BACKUP_APP),
@@ -46,18 +48,19 @@ export const Backup = z.object({
   answers: z.array(Answer),
   kv: z.array(Kv),
   srs: z.array(Srs),
+  words: z.array(MyWord).default([]),
 })
 export type Backup = z.infer<typeof Backup>
 
 export async function createBackup(): Promise<Backup> {
-  const [stages, answers, kv, srs] = await Promise.all([db.stages.toArray(), db.answers.toArray(), db.kv.toArray(), db.srs.toArray()])
+  const [stages, answers, kv, srs, words] = await Promise.all([db.stages.toArray(), db.answers.toArray(), db.kv.toArray(), db.srs.toArray(), db.words.toArray()])
   let settings: Record<string, unknown> | null = null
   try {
     settings = JSON.parse(localStorage.getItem(SETTINGS_KEY) ?? 'null')
   } catch {
     settings = null
   }
-  return { app: BACKUP_APP, version: BACKUP_VERSION, exportedAt: new Date().toISOString(), settings, stages, answers, kv, srs }
+  return { app: BACKUP_APP, version: BACKUP_VERSION, exportedAt: new Date().toISOString(), settings, stages, answers, kv, srs, words }
 }
 
 export function backupFileName(d = new Date()): string {
@@ -93,12 +96,13 @@ export function parseBackup(text: string): Backup {
 
 /** Replaces all progress with the backup's, in one transaction: on failure nothing changes. */
 export async function restoreBackup(b: Backup): Promise<void> {
-  await db.transaction('rw', [db.stages, db.answers, db.kv, db.srs], async () => {
-    await Promise.all([db.stages.clear(), db.answers.clear(), db.kv.clear(), db.srs.clear()])
+  await db.transaction('rw', [db.stages, db.answers, db.kv, db.srs, db.words], async () => {
+    await Promise.all([db.stages.clear(), db.answers.clear(), db.kv.clear(), db.srs.clear(), db.words.clear()])
     await db.stages.bulkPut(b.stages)
     await db.answers.bulkPut(b.answers)
     await db.kv.bulkPut(b.kv)
     await db.srs.bulkPut(b.srs)
+    await db.words.bulkPut(b.words)
   })
   if (b.settings) localStorage.setItem(SETTINGS_KEY, JSON.stringify(b.settings))
 }

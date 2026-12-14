@@ -18,6 +18,11 @@ describe('backup', () => {
     expect(b.stages).toHaveLength(1)
     expect(b.kv[0].key).toBe('profile')
   })
+  it('keeps starred dictionary words, and reads older backups without them', () => {
+    expect(parseBackup(JSON.stringify(valid)).words).toEqual([])
+    const b = parseBackup(JSON.stringify({ ...valid, words: [{ id: 1358280, addedAt: 5 }] }))
+    expect(b.words).toEqual([{ id: 1358280, addedAt: 5 }])
+  })
   it('rejects text that is not JSON', () => {
     expect(() => parseBackup('hello')).toThrow('not-json')
   })

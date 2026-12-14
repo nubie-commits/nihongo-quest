@@ -10,6 +10,8 @@ import { drawBoss, drawQuestions, withShuffledOptions, type BossQuestion } from 
 import { correctCount, createSession, isCorrect, sessionReducer, type SessionState } from '../engine/quizSession'
 import { LIVES_PER_ATTEMPT, rankFor, scorePercent, STAGE_PASS_PERCENT, starsFor, FIRST_CLEAR_BONUS } from '../engine/scoring'
 import { REVIEW_SESSION_SIZE } from '../engine/srs'
+import { loadDict } from '../dict/dict'
+import { DICT_STAGE, dictQuestion, wordIdOf } from '../dict/myWords'
 import { drawTimeAttack, TIME_ATTACK_PENALTY, TIME_ATTACK_SECONDS, timeLeft } from '../engine/timeAttack'
 import { shuffle } from '../engine/random'
 import { useProgress, type AttemptOutcome, type PlayMode } from '../hooks/useProgress'
@@ -84,11 +86,19 @@ async function loadSource(mode: PlayMode, id: string | null, unlocked: string[])
   if (mode === 'review') {
     // Oldest-due first; questions whose stage file no longer has them are skipped.
     const due = await db.srs.where('due').belowOrEqual(localDay()).sortBy('due')
-    const stageIds = [...new Set(due.map((d) => d.stageId))]
+    const stageIds = [...new Set(due.map((d) => d.stageId))].filter((s) => s !== DICT_STAGE)
     const files = new Map((await Promise.all(stageIds.map((s) => loadStage(s).catch(() => null)))).filter(Boolean).map((f) => [f!.id, f!]))
-    const pool = due.map((d) => files.get(d.stageId)?.questions.find((q) => q.id === d.questionId)).filter((q): q is Question => !!q)
+    // Starred dictionary words become questions built from the dictionary data.
+    const dict = due.some((d) => d.stageId === DICT_STAGE) ? await loadDict() : null
+    const pool = due
+      .map((d) => {
+        if (d.stageId !== DICT_STAGE) return files.get(d.stageId)?.questions.find((q) => q.id === d.questionId)
+        const w = dict?.byId.get(wordIdOf(d.questionId))
+        return w && dict ? dictQuestion(dict, w, d.box) : undefined
+      })
+      .filter((q): q is Question => !!q)
     return {
-      mode, id: null, title: { id: 'Ulangan kesalahan', en: 'Mistake review' }, boss: null, passPercent: null, lives: null,
+      mode, id: null, title: { id: 'Ulangan', en: 'Review' }, boss: null, passPercent: null, lives: null,
       count: Math.min(pool.length, REVIEW_SESSION_SIZE),
       draw: (excludeTypes) => shuffle(pool.filter((q) => !excludeTypes.has(q.type)).slice(0, REVIEW_SESSION_SIZE)).map((q) => withShuffledOptions(q)),
     }

@@ -23,7 +23,8 @@ const PUNCT: Record<string, string> = { '。': '.', '、': ',', '？': '?', '！
 const toHiragana = (s: string) => s.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60))
 const KANJI = /[㐀-鿿豈-﫿々〆ヶ]/
 
-function romanizeChunk(chunk: string): string {
+/** Romaji for a kana string (no particle handling). */
+export function romanizeChunk(chunk: string): string {
   const h = toHiragana(chunk)
   let out = ''
   for (let i = 0; i < h.length; i++) {

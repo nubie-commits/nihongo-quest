@@ -7,6 +7,10 @@ import { Home } from './screens/Home'
 import { DailyRoute, PlayRoute, ReviewRoute, TimeAttackRoute } from './screens/Play'
 import { Settings } from './screens/Settings'
 import { Stats } from './screens/Stats'
+import { Credits } from './screens/Credits'
+import { DictSearch } from './screens/dict/DictSearch'
+import { KanjiPage } from './screens/dict/KanjiPage'
+import { WordPage } from './screens/dict/WordPage'
 
 function SkipLink() {
   const { t } = useT()
@@ -32,6 +36,10 @@ export function App() {
             <Route path="/time-attack" element={<TimeAttackRoute />} />
             <Route path="/stats" element={<Stats />} />
             <Route path="/settings" element={<Settings />} />
+            <Route path="/dict" element={<DictSearch />} />
+            <Route path="/dict/w/:id" element={<WordPage />} />
+            <Route path="/dict/k/:c" element={<KanjiPage />} />
+            <Route path="/credits" element={<Credits />} />
             <Route path="*" element={<Home />} />
           </Routes>
           <UpdateToast />

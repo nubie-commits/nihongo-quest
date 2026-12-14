@@ -61,3 +61,18 @@ export const Settings = (p: P) => (
 export const Upload = (p: P) => (
   <svg {...base(p)}><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m17 8-5-5-5 5M12 3v12" /></svg>
 )
+export const Search = (p: P) => (
+  <svg {...base(p)}><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
+)
+export const Book = (p: P) => (
+  <svg {...base(p)}><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" /></svg>
+)
+export const ChevronLeft = (p: P) => (
+  <svg {...base(p)}><path d="m15 18-6-6 6-6" /></svg>
+)
+export const ChevronRight = (p: P) => (
+  <svg {...base(p)}><path d="m9 18 6-6-6-6" /></svg>
+)
+export const Play = (p: P) => (
+  <svg {...base(p)}><path d="m6 3 14 9-14 9V3z" /></svg>
+)

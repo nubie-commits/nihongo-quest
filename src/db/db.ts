@@ -33,6 +33,13 @@ export interface Profile {
   bestCombo: number
 }
 
+/** A dictionary word the learner starred ("My words"). */
+export interface MyWord {
+  /** JMdict entry number. */
+  id: number
+  addedAt: number
+}
+
 interface KV {
   key: string
   value: unknown
@@ -43,6 +50,7 @@ class NihongoDB extends Dexie {
   answers!: Table<AnswerLog, number>
   kv!: Table<KV, string>
   srs!: Table<SrsItem, string>
+  words!: Table<MyWord, number>
 
   constructor() {
     super('nihongo-quest')
@@ -53,6 +61,8 @@ class NihongoDB extends Dexie {
     })
     // v2: mistake review queue.
     this.version(2).stores({ srs: 'questionId, due, stageId' })
+    // v3: starred dictionary words.
+    this.version(3).stores({ words: 'id, addedAt' })
   }
 }
 

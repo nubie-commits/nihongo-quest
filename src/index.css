@@ -87,3 +87,7 @@ ruby rt { font-size: 0.5em; color: var(--nq-muted); }
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
+
+/* Kanji stroke order: each path is drawn with pathLength="1". */
+@keyframes nq-draw { 0% { stroke-dashoffset: 1; opacity: 0 } 1% { opacity: 1 } 100% { stroke-dashoffset: 0; opacity: 1 } }
+.nq-stroke-anim { stroke-dasharray: 1; stroke-dashoffset: 1; animation: nq-draw 0.55s ease-in-out both; }

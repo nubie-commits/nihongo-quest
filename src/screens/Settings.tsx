@@ -1,5 +1,5 @@
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { hasJapaneseVoice, speak } from '../audio/tts'
 import { Download, Upload, Volume, X } from '../components/Icons'
 import { JpText } from '../components/JpText'
@@ -120,6 +120,10 @@ export function Settings() {
             <p role="status" className={`rounded-xl px-3 py-2 text-sm font-medium ${status.ok ? 'bg-ok-soft text-ok' : 'bg-bad-soft text-bad'}`}>{status.text}</p>
           )}
         </Group>
+
+        <p className="mt-8 text-center text-sm">
+          <Link to="/credits" className="inline-flex min-h-11 items-center text-muted underline">{t('setAbout')}</Link>
+        </p>
       </main>
     </div>
   )

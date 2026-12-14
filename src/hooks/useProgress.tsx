@@ -49,6 +49,8 @@ interface ProgressCtx {
   isLevelUnlocked: (levelIndex: number) => boolean
   /** Every stage id the learner can currently open, in map order (no bosses). */
   unlockedStageIds: () => string[]
+  /** Re-reads the review due count (after starring a dictionary word). */
+  refreshDue: () => Promise<void>
 }
 
 const Ctx = createContext<ProgressCtx | null>(null)
@@ -73,6 +75,8 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
       setReady(true)
     })
   }, [])
+
+  const refreshDue = useCallback(async () => setDueCount(await countDue()), [])
 
   const isPassed = useCallback((id: string) => !!stages[id]?.passed, [stages])
 
@@ -183,7 +187,7 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
   }, [])
 
   return (
-    <Ctx.Provider value={{ ready, stages, profile, daily, dueCount, timeAttackBest, recordAttempt, isPassed, isUnlocked, isLevelUnlocked, unlockedStageIds }}>
+    <Ctx.Provider value={{ ready, stages, profile, daily, dueCount, timeAttackBest, recordAttempt, isPassed, isUnlocked, isLevelUnlocked, unlockedStageIds, refreshDue }}>
       {children}
     </Ctx.Provider>
   )
