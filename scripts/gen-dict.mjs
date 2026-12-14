@@ -15,6 +15,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
 import { join, resolve, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import kuromoji from 'kuromoji'
 
 const SRC = process.argv[2]
 if (!SRC) {
@@ -270,6 +271,51 @@ for (const m of kvg.matchAll(/<kanji id="kvg:kanji_([0-9a-f]{5})">([\s\S]*?)<\/k
 }
 const missingStrokes = kanji.filter((k) => !strokes[k.c]).map((k) => k.c)
 console.log(`  ${Object.keys(strokes).length} stroke diagrams${missingStrokes.length ? `, missing: ${missingStrokes.join('')}` : ''}`)
+
+// ---------- Example sentence readings (for romaji) ----------
+// kuromoji (IPADIC) splits each sentence into words with readings. We store the reading as kana words
+// separated by spaces, with the particles は/へ written as they sound (わ/え); the app turns it into romaji.
+console.log('Reading example sentences…')
+const tokenizer = await new Promise((res, rej) =>
+  kuromoji.builder({ dicPath: join(ROOT, 'node_modules/kuromoji/dict') }).build((err, t) => (err ? rej(err) : res(t))),
+)
+const katakanaToHiragana = (s) => s.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60))
+const PUNCT_JA = new Set(['。', '、', '？', '！', '「', '」', '?', '!', '…', '・'])
+function exampleReading(sentence) {
+  const words = []
+  let open = '' // an opening quote waits for the word it belongs to
+  for (const t of tokenizer.tokenize(sentence.normalize('NFKC').replace(/[?]/g, '？').replace(/[!]/g, '！'))) {
+    const surface = t.surface_form
+    if (t.pos === '記号' || PUNCT_JA.has(surface)) {
+      if (surface === '「') open += surface
+      else if (PUNCT_JA.has(surface) && words.length) words[words.length - 1] += surface
+      continue
+    }
+    let kana = t.reading && t.reading !== '*' ? katakanaToHiragana(t.reading) : surface
+    // Digits + counters (６月 → ろくがつ) are read wrongly by the tokenizer: no romaji for those sentences.
+    if (/[0-9]/.test(surface)) return null
+    if (KANJI_RE.test(kana)) return null // a word without a reading: better no romaji than a wrong one
+    if (t.pos === '助詞' && surface === 'は') kana = 'わ'
+    if (t.pos === '助詞' && surface === 'へ') kana = 'え'
+    // Endings stay on their word (食べ+て, 行き+ます); です/だ and helper verbs (いる, しまう) are words of their own.
+    const copula = t.pos === '助動詞' && /^(で|だ)/.test(surface)
+    const attach =
+      words.length > 0 &&
+      ((t.pos === '助動詞' && !copula) || t.pos_detail_1 === '接尾' || (t.pos === '助詞' && t.pos_detail_1 === '接続助詞' && /^(て|で|ば)$/.test(surface)))
+    if (attach && !open) words[words.length - 1] += kana
+    else words.push(open + kana)
+    open = ''
+  }
+  return words.join(' ')
+}
+let readOk = 0
+let readFail = 0
+for (const w of words.values()) {
+  if (!w.x) continue
+  const k = exampleReading(w.x.j)
+  if (k) { w.x.k = k; readOk++ } else readFail++
+}
+console.log(`  ${readOk} example readings, ${readFail} skipped (number, or a word without a reading)`)
 
 // ---------- Write ----------
 mkdirSync(OUT, { recursive: true })

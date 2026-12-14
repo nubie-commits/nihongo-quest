@@ -3,7 +3,7 @@ import wordsJson from '../content/dict/words.json'
 import kanjiJson from '../content/dict/kanji.json'
 import strokesJson from '../content/dict/strokes.json'
 import { conjClass, conjugate, type FormKey } from './conjugate'
-import { buildDict, headword, kanjiOf, romajiToKana, searchKanji, searchWords, toFurigana, type Kanji, type Word } from './dict'
+import { buildDict, exampleRomaji, headword, kanjiOf, romajiToKana, searchKanji, searchWords, toFurigana, type Kanji, type Word } from './dict'
 import { dictQuestion } from './myWords'
 import { seededRng } from '../engine/random'
 import { answersOf } from '../content/schema'
@@ -50,6 +50,25 @@ describe('dictionary data', () => {
     const aru = dict.words.find((w) => w.r[0] === 'ある')!
     expect(aru.k[0]).toBe('在る')
     expect(headword(aru)).toBe('ある')
+  })
+})
+
+describe('example sentence romaji', () => {
+  it('reads particles as spoken and keeps endings on their word', () => {
+    expect(exampleRomaji(word('会う'))).toBe('kare wa tokidoki watashi no musuko ni ai ni kuru.')
+    const w = dict.words.find((x) => x.x?.j === 'あなたの手紙を間違ってあけてしまってすいませんでした。')
+    if (w) expect(exampleRomaji(w)).toBe('anata no tegami o machigatte akete shimatte suimasen deshita.')
+  })
+  it('gives no romaji for sentences with numbers', () => {
+    const withDigits = dict.words.filter((w) => w.x && /[0-9０-９]/.test(w.x.j))
+    expect(withDigits.length).toBeGreaterThan(0)
+    for (const w of withDigits) expect(exampleRomaji(w)).toBeNull()
+  })
+  it('has romaji for most example sentences, all in plain Latin letters', () => {
+    const withX = dict.words.filter((w) => w.x)
+    const withRomaji = withX.map(exampleRomaji).filter((r): r is string => !!r)
+    expect(withRomaji.length / withX.length).toBeGreaterThan(0.85)
+    for (const r of withRomaji) expect(r, r).toMatch(/^[A-Za-z' .,?!"…~+-]+$/)
   })
 })
 

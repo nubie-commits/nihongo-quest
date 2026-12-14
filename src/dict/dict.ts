@@ -26,8 +26,11 @@ export interface Word {
   s: Sense[]
   /** Indonesian meaning, where the word appears in the app's lessons. */
   id?: string
-  /** One example sentence (Tatoeba) with its English translation. */
-  x?: { j: string; e: string }
+  /**
+   * One example sentence (Tatoeba) with its English translation, and `k`: its reading as kana words
+   * separated by spaces (particles は/へ written わ/え), generated with a tokenizer. Absent when unsure.
+   */
+  x?: { j: string; e: string; k?: string }
 }
 
 export interface Kanji {
@@ -262,6 +265,12 @@ export function searchKanji(d: Dict, query: string): Kanji[] {
 /** Words that use a kanji, N5 first. */
 export function wordsWithKanji(d: Dict, c: string): Word[] {
   return d.words.filter((w) => w.k.some((k) => k.includes(c)) || w.ak?.some((k) => k.includes(c)))
+}
+
+/** Romaji for a word's example sentence, or null when its reading is not available. */
+export function exampleRomaji(w: Word): string | null {
+  const k = w.x?.k
+  return k ? k.split(' ').map((word) => romanizeChunk(toHiragana(word))).join(' ') : null
 }
 
 /** Short English meaning: the first glosses of the first sense. */

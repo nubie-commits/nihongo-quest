@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router-dom'
 import { Star } from '../../components/Icons'
 import { SpeakButton } from '../../components/SpeakButton'
 import { conjClass, conjugate } from '../../dict/conjugate'
-import { headword, KANJI_RE, kanjiOf, toFurigana, toHiragana, type Word } from '../../dict/dict'
+import { exampleRomaji, headword, KANJI_RE, kanjiOf, toFurigana, toHiragana, type Word } from '../../dict/dict'
 import { FORM_LABELS, miscLabel, posLabel } from '../../dict/labels'
 import { DictHeader, Headword, JlptBadge, Section, StatusText } from '../../dict/ui'
 import { useDict, useMyWords } from '../../dict/useDict'
@@ -111,7 +111,10 @@ function WordView({ w }: { w: Word }) {
         <Section id="ex" title={t('dictExample')}>
           <div className="rounded-2xl bg-surface p-4 ring-1 ring-line">
             <div className="flex items-start gap-2">
-              <p lang="ja" className="min-w-0 flex-1 text-lg">{w.x.j}</p>
+              <div className="min-w-0 flex-1">
+                <p lang="ja" className="text-lg">{w.x.j}</p>
+                {exampleRomaji(w) && <p lang="ja-Latn" className="mt-0.5 text-sm text-muted">{exampleRomaji(w)}</p>}
+              </div>
               <SpeakButton text={w.x.j} />
             </div>
             <p lang="en" className="mt-1 text-muted">{w.x.e}</p>
