@@ -4,7 +4,8 @@ import { ProgressProvider } from './hooks/useProgress'
 import { SettingsProvider } from './hooks/useSettings'
 import { useT } from './i18n/useT'
 import { Home } from './screens/Home'
-import { DailyRoute, ListQuizRoute, PlayRoute, ReviewRoute, TimeAttackRoute } from './screens/Play'
+import { DailyRoute, GrammarChallengeRoute, GrammarDailyRoute, GrammarQuizRoute, ListQuizRoute, PlayRoute, ReviewRoute, TimeAttackRoute } from './screens/Play'
+import { GrammarIndex, GrammarPage } from './screens/grammar/Grammar'
 import { Settings } from './screens/Settings'
 import { Stats } from './screens/Stats'
 import { Credits } from './screens/Credits'
@@ -43,6 +44,11 @@ export function App() {
             <Route path="/dict/lists" element={<ListsIndex />} />
             <Route path="/dict/lists/:slug" element={<ListPage />} />
             <Route path="/dict/quiz/:slug" element={<ListQuizRoute />} />
+            <Route path="/grammar" element={<GrammarIndex />} />
+            <Route path="/grammar/daily" element={<GrammarDailyRoute />} />
+            <Route path="/grammar/challenge/:level" element={<GrammarChallengeRoute />} />
+            <Route path="/grammar/quiz/:id" element={<GrammarQuizRoute />} />
+            <Route path="/grammar/:id" element={<GrammarPage />} />
             <Route path="/credits" element={<Credits />} />
             <Route path="*" element={<Home />} />
           </Routes>

@@ -1,10 +1,12 @@
-import { useDeferredValue, useMemo, useState } from 'react'
+import { useDeferredValue, useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { ChevronRight, Search, X } from '../../components/Icons'
 import { searchKanji, searchWords, type Word } from '../../dict/dict'
 import { DictHeader, QuizLink, StatusText, WordRow } from '../../dict/ui'
 import { useDict, useMyWords } from '../../dict/useDict'
 import { useT } from '../../i18n/useT'
+import { loadGrammar, searchGrammar, type GrammarPoint } from '../../grammar/grammar'
+import { GrammarRow } from '../grammar/Grammar'
 
 type Filter = 'all' | 'n5' | 'n4' | 'mine'
 const PAGE = 80
@@ -39,6 +41,14 @@ export function DictSearch() {
     if (filter === 'n5' || filter === 'n4') return { words: dict.words.filter(inFilter), kanji: [] }
     return { words: [], kanji: [] }
   }, [dict, deferred, filter, starred, ids, lang])
+
+  // Grammar points matching the search; the grammar data loads on the first search.
+  const [grammar, setGrammar] = useState<GrammarPoint[] | null>(null)
+  const searching = !!deferred.trim() && filter === 'all'
+  useEffect(() => {
+    if (searching && !grammar) loadGrammar().then(setGrammar, () => {})
+  }, [searching, grammar])
+  const grammarFound = useMemo(() => (grammar && searching ? searchGrammar(grammar, deferred) : []), [grammar, searching, deferred])
 
   const counts = useMemo(() => ({ n5: dict?.words.filter((w) => w.l === 5).length ?? 0, n4: dict?.words.filter((w) => w.l === 4).length ?? 0 }), [dict])
   const filters: { key: Filter; label: string }[] = [
@@ -109,6 +119,13 @@ export function DictSearch() {
                 <span className="text-sm font-bold">{t('dictWords', { n: counts[lv] })}</span>
               </button>
             ))}
+            <Link to="/grammar" className="col-span-2 flex min-h-16 items-center gap-3 rounded-2xl border-2 border-line bg-surface px-4 py-3 hover:border-brand">
+              <span className="min-w-0 flex-1">
+                <span className="block font-extrabold">{t('grammar')}</span>
+                <span className="block text-sm text-muted">{t('grammarHint')}</span>
+              </span>
+              <ChevronRight className="shrink-0 text-muted" width={18} height={18} />
+            </Link>
             <Link to="/dict/lists" className="col-span-2 flex min-h-16 items-center gap-3 rounded-2xl border-2 border-line bg-surface px-4 py-3 hover:border-brand">
               <span className="min-w-0 flex-1">
                 <span className="block font-extrabold">{t('dictLists')}</span>
@@ -120,7 +137,16 @@ export function DictSearch() {
         )}
 
         {dict && filter === 'mine' && !query.trim() && words.length === 0 && <StatusText>{t('dictEmptyMine')}</StatusText>}
-        {dict && query.trim() && words.length === 0 && kanji.length === 0 && <StatusText>{t('dictNoResults', { q: query.trim() })}</StatusText>}
+        {grammarFound.length > 0 && (
+          <section aria-labelledby="g-res" className="mt-4">
+            <h2 id="g-res" className="mb-2 text-sm font-bold uppercase tracking-wide text-muted">{t('grammarResults')}</h2>
+            <ul className="divide-y divide-line overflow-hidden rounded-2xl border-2 border-line bg-surface">
+              {grammarFound.slice(0, 5).map((g) => <GrammarRow key={g.id} g={g} />)}
+            </ul>
+          </section>
+        )}
+
+        {dict && query.trim() && words.length === 0 && kanji.length === 0 && grammarFound.length === 0 && <StatusText>{t('dictNoResults', { q: query.trim() })}</StatusText>}
 
         {words.length > 0 && (
           <section aria-labelledby="w-res" className="mt-4">

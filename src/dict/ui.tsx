@@ -24,11 +24,11 @@ export function DictHeader({ title, fallback = '/', right }: { title: ReactNode;
   )
 }
 
-/** Header button that starts a quiz on a study list (or on My words). */
-export function QuizLink({ slug }: { slug: string }) {
+/** Header button that starts a quiz on a study list (or on My words), or on another target via `to`. */
+export function QuizLink({ slug, to }: { slug?: string; to?: string }) {
   const { t } = useT()
   return (
-    <Link to={`/dict/quiz/${slug}`} aria-label={t('dictQuizStart')} title={t('dictQuizStart')}
+    <Link to={to ?? `/dict/quiz/${slug}`} aria-label={t('dictQuizStart')} title={t('dictQuizStart')}
       className="inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-full bg-brand px-4 font-bold text-white shadow-[0_3px_0_var(--nq-brand-strong)] active:translate-y-[2px] active:shadow-none">
       <Play width={16} height={16} /> {t('dictQuiz')}
     </Link>

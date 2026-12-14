@@ -1,0 +1,721 @@
+[
+  {
+    "id": "n5-kore",
+    "name": "これ・それ・あれ・どれ",
+    "title": { "id": "ini, itu, yang mana", "en": "this, that, which one" },
+    "meaning": {
+      "id": "Kata tunjuk benda: これ (dekat pembicara), それ (dekat lawan bicara), あれ (jauh dari keduanya), どれ (yang mana, dari tiga atau lebih). Berdiri sendiri tanpa kata benda.",
+      "en": "Pronouns for things: これ (near the speaker), それ (near the listener), あれ (far from both), どれ (which one, of three or more). They stand alone, without a noun."
+    },
+    "form": [{ "id": "これ/それ/あれ/どれ + は/が …", "en": "これ/それ/あれ/どれ + は/が …" }],
+    "ex": [
+      { "jp": "これは 日本[にほん]の お菓子[かし]です。", "id": "Ini kue Jepang.", "en": "This is a Japanese sweet." },
+      { "jp": "あれは 何[なん]ですか。", "id": "Itu (yang di sana) apa?", "en": "What is that over there?" }
+    ],
+    "see": ["n5-kono", "n5-koko"],
+    "stages": ["n5-05"],
+    "q": [
+      {
+        "p": "（相手[あいて]が 持[も]って いる 物[もの]を 見[み]て）＿は 何[なん]ですか。",
+        "o": ["それ", "これ", "あれ", "どれ"],
+        "a": "それ",
+        "t": { "id": "Itu (yang kamu pegang) apa?", "en": "What's that (you're holding)?" },
+        "w": { "id": "Benda di dekat lawan bicara = それ.", "en": "A thing near the listener = それ." }
+      },
+      {
+        "p": "（遠[とお]くの 山[やま]を 見[み]て）＿は 富士山[ふじさん]です。",
+        "o": ["あれ", "これ", "それ", "どれ"],
+        "a": "あれ",
+        "t": { "id": "Itu (yang jauh di sana) Gunung Fuji.", "en": "That (far over there) is Mount Fuji." },
+        "w": { "id": "Jauh dari keduanya = あれ.", "en": "Far from both = あれ." }
+      },
+      {
+        "p": "あなたの かさは ＿ですか。",
+        "o": ["どれ", "これ", "それ", "あれ"],
+        "a": "どれ",
+        "t": { "id": "Payungmu yang mana?", "en": "Which one is your umbrella?" },
+        "w": { "id": "Bertanya \"yang mana\" = どれ.", "en": "Asking \"which one\" = どれ." }
+      },
+      {
+        "p": "（自分[じぶん]の 本[ほん]を 見[み]せて）＿は 私[わたし]の 本[ほん]です。",
+        "o": ["これ", "それ", "あれ", "どれ"],
+        "a": "これ",
+        "t": { "id": "Ini (yang saya pegang) buku saya.", "en": "This (in my hand) is my book." },
+        "w": { "id": "Benda di dekat pembicara = これ.", "en": "A thing near the speaker = これ." }
+      }
+    ]
+  },
+  {
+    "id": "n5-kono",
+    "name": "この・その・あの・どの",
+    "title": { "id": "… ini, … itu, … yang mana", "en": "this …, that …, which …" },
+    "meaning": {
+      "id": "Seperti これ・それ・あれ・どれ, tetapi selalu diikuti kata benda: この 本[ほん] (buku ini).",
+      "en": "Like これ・それ・あれ・どれ, but always followed by a noun: この 本[ほん] (this book)."
+    },
+    "form": [{ "id": "この/その/あの/どの + KB", "en": "この/その/あの/どの + noun" }],
+    "ex": [
+      { "jp": "この 靴[くつ]は いくらですか。", "id": "Sepatu ini berapa?", "en": "How much are these shoes?" },
+      { "jp": "あの 人[ひと]は だれですか。", "id": "Orang itu (di sana) siapa?", "en": "Who is that person over there?" }
+    ],
+    "see": ["n5-kore", "n5-no"],
+    "stages": ["n5-05"],
+    "q": [
+      {
+        "p": "＿ 本[ほん]は 私[わたし]のです。",
+        "o": ["この", "これ", "ここ", "こちら"],
+        "a": "この",
+        "t": { "id": "Buku ini (yang saya pegang) milik saya.", "en": "This book (in my hand) is mine." },
+        "w": { "id": "Diikuti kata benda (本[ほん]) = この.", "en": "Followed by a noun (本[ほん]) = この." },
+        "x": { "これ": { "id": "これ berdiri sendiri, tidak diikuti kata benda.", "en": "これ stands alone; it is not followed by a noun." } }
+      },
+      {
+        "p": "＿ 人[ひと]は だれですか。",
+        "o": ["あの", "あれ", "あそこ", "あちら"],
+        "a": "あの",
+        "t": { "id": "Orang itu (yang jauh di sana) siapa?", "en": "Who is that person over there?" },
+        "w": { "id": "Jauh + kata benda = あの.", "en": "Far away + noun = あの." }
+      },
+      {
+        "p": "＿ 電車[でんしゃ]が 東京[とうきょう]へ 行[い]きますか。",
+        "o": ["どの", "どれ", "どこ", "どちら"],
+        "a": "どの",
+        "t": { "id": "Kereta yang mana yang ke Tokyo?", "en": "Which train goes to Tokyo?" },
+        "w": { "id": "\"Yang mana\" + kata benda = どの.", "en": "\"Which\" + noun = どの." }
+      },
+      {
+        "p": "＿ かばん、すてきですね。",
+        "o": ["その", "それ", "そこ", "そちら"],
+        "a": "その",
+        "t": { "id": "Tas (yang kamu bawa) itu bagus, ya.", "en": "That bag (you're carrying) is lovely." },
+        "w": { "id": "Dekat lawan bicara + kata benda = その.", "en": "Near the listener + noun = その." }
+      }
+    ]
+  },
+  {
+    "id": "n5-koko",
+    "name": "ここ・そこ・あそこ・どこ",
+    "title": { "id": "di sini, di situ, di sana, di mana", "en": "here, there, over there, where" },
+    "meaning": {
+      "id": "Kata tunjuk tempat: ここ (dekat pembicara), そこ (dekat lawan bicara), あそこ (jauh dari keduanya), どこ (di mana).",
+      "en": "Words for places: ここ (near the speaker), そこ (near the listener), あそこ (far from both), どこ (where)."
+    },
+    "form": [{ "id": "ここ/そこ/あそこ/どこ + は/に/で …", "en": "ここ/そこ/あそこ/どこ + は/に/で …" }],
+    "notes": [
+      {
+        "id": "こちら・そちら・あちら・どちら adalah bentuk yang lebih sopan.",
+        "en": "こちら・そちら・あちら・どちら are the more polite forms."
+      }
+    ],
+    "ex": [
+      { "jp": "ここは 図書館[としょかん]です。", "id": "Di sini perpustakaan.", "en": "This is the library." },
+      { "jp": "駅[えき]は どこですか。", "id": "Stasiunnya di mana?", "en": "Where is the station?" }
+    ],
+    "see": ["n5-kore", "n5-kono"],
+    "stages": ["n5-05"],
+    "q": [
+      {
+        "p": "すみません、トイレは ＿ですか。",
+        "o": ["どこ", "どれ", "どの", "だれ"],
+        "a": "どこ",
+        "t": { "id": "Permisi, toiletnya di mana?", "en": "Excuse me, where is the toilet?" },
+        "w": { "id": "Bertanya tempat = どこ.", "en": "Asking about a place = どこ." }
+      },
+      {
+        "p": "＿は 私[わたし]の 学校[がっこう]です。",
+        "o": ["ここ", "この", "どこ", "あの"],
+        "a": "ここ",
+        "t": { "id": "Di sini sekolah saya. (tempat kita berada)", "en": "This (place where we are) is my school." },
+        "w": { "id": "Tempat pembicara berada = ここ.", "en": "The place where the speaker is = ここ." }
+      },
+      {
+        "p": "銀行[ぎんこう]は ＿です。",
+        "o": ["あそこ", "あの", "どこ", "ここ"],
+        "a": "あそこ",
+        "t": { "id": "Banknya di sana (jauh dari kita berdua).", "en": "The bank is over there (far from us both)." },
+        "w": { "id": "Tempat jauh dari keduanya = あそこ.", "en": "A place far from both = あそこ." }
+      },
+      {
+        "p": "A：私[わたし]の かぎは どこですか。 B：＿に ありますよ。",
+        "o": ["そこ", "それ", "その", "どこ"],
+        "a": "そこ",
+        "t": { "id": "A: Kunci saya di mana? B: Ada di situ (dekat kamu).", "en": "A: Where are my keys? B: They're right there (by you)." },
+        "w": { "id": "Tempat dekat lawan bicara = そこ.", "en": "A place near the listener = そこ." }
+      }
+    ]
+  },
+  {
+    "id": "n5-nanika",
+    "name": "何か・だれか・どこか",
+    "title": { "id": "sesuatu, seseorang, suatu tempat", "en": "something, someone, somewhere" },
+    "meaning": {
+      "id": "Kata tanya + か = sesuatu yang tidak tentu: 何[なに]か (sesuatu), だれか (seseorang), どこか (suatu tempat), いつか (suatu saat).",
+      "en": "Question word + か = something unspecified: 何[なに]か (something), だれか (someone), どこか (somewhere), いつか (some day)."
+    },
+    "form": [{ "id": "Kata tanya + か", "en": "Question word + か" }],
+    "ex": [
+      { "jp": "何[なに]か 食[た]べたいです。", "id": "Saya ingin makan sesuatu.", "en": "I want to eat something." },
+      { "jp": "だれか 来[き]ましたか。", "id": "Ada orang yang datang?", "en": "Did someone come?" }
+    ],
+    "see": ["n5-nanimo"],
+    "stages": ["n5-17"],
+    "q": [
+      {
+        "p": "＿か 飲[の]みますか。",
+        "o": ["何[なに]", "だれ", "どこ", "いつ"],
+        "a": "何[なに]",
+        "t": { "id": "Mau minum sesuatu?", "en": "Would you like something to drink?" },
+        "w": { "id": "Sesuatu = 何[なに]か.", "en": "Something = 何[なに]か." }
+      },
+      {
+        "p": "＿か 来[き]ましたよ。",
+        "o": ["だれ", "何[なに]", "どこ", "いつ"],
+        "a": "だれ",
+        "t": { "id": "Ada seseorang yang datang, lho.", "en": "Someone has come." },
+        "w": { "id": "Seseorang = だれか.", "en": "Someone = だれか." }
+      },
+      {
+        "p": "夏休[なつやす]みに ＿か 行[い]きましたか。",
+        "o": ["どこ", "だれ", "何[なに]", "いつ"],
+        "a": "どこ",
+        "t": { "id": "Liburan musim panas, kamu pergi ke suatu tempat?", "en": "Did you go anywhere in the summer holidays?" },
+        "w": { "id": "Suatu tempat = どこか.", "en": "Somewhere = どこか." }
+      },
+      {
+        "p": "＿か また 会[あ]いましょう。",
+        "o": ["いつ", "どこ", "だれ", "何[なに]"],
+        "a": "いつ",
+        "t": { "id": "Kapan-kapan kita bertemu lagi.", "en": "Let's meet again some time." },
+        "w": { "id": "Suatu saat = いつか.", "en": "Some time = いつか." }
+      }
+    ]
+  },
+  {
+    "id": "n5-nanimo",
+    "name": "何も・だれも・どこにも + ない",
+    "title": { "id": "tidak apa pun, tidak seorang pun", "en": "nothing, nobody, nowhere" },
+    "meaning": {
+      "id": "Kata tanya + も + negatif = sama sekali tidak: 何[なに]も (tidak apa pun), だれも (tidak seorang pun), どこにも/どこへも (tidak ke mana pun).",
+      "en": "Question word + も + negative = none at all: 何[なに]も (nothing), だれも (nobody), どこにも/どこへも (nowhere)."
+    },
+    "form": [{ "id": "Kata tanya + も + kata kerja negatif", "en": "Question word + も + negative verb" }],
+    "ex": [
+      { "jp": "何[なに]も 買[か]いませんでした。", "id": "Saya tidak membeli apa pun.", "en": "I didn't buy anything." },
+      { "jp": "部屋[へや]に だれも いません。", "id": "Tidak ada siapa pun di kamar.", "en": "There's nobody in the room." }
+    ],
+    "see": ["n5-nanika", "n5-mo"],
+    "stages": ["n5-17"],
+    "q": [
+      {
+        "p": "けさは ＿も 食[た]べませんでした。",
+        "o": ["何[なに]", "だれ", "どこ", "いつ"],
+        "a": "何[なに]",
+        "t": { "id": "Tadi pagi saya tidak makan apa pun.", "en": "I didn't eat anything this morning." },
+        "w": { "id": "Tidak apa pun = 何[なに]も + negatif.", "en": "Nothing = 何[なに]も + negative." }
+      },
+      {
+        "p": "教室[きょうしつ]には ＿も いません。",
+        "o": ["だれ", "何[なに]", "どこ", "いつ"],
+        "a": "だれ",
+        "t": { "id": "Tidak ada siapa pun di kelas.", "en": "There's nobody in the classroom." },
+        "w": { "id": "Tidak seorang pun = だれも + negatif.", "en": "Nobody = だれも + negative." }
+      },
+      {
+        "p": "日曜日[にちようび]は どこ＿ 行[い]きませんでした。",
+        "o": ["にも", "にか", "では", "から"],
+        "a": "にも",
+        "t": { "id": "Hari Minggu saya tidak pergi ke mana pun.", "en": "I didn't go anywhere on Sunday." },
+        "w": { "id": "Tidak ke mana pun = どこにも (atau どこへも) + negatif.", "en": "Nowhere = どこにも (or どこへも) + negative." }
+      },
+      {
+        "p": "冷蔵庫[れいぞうこ]に 何[なに]も ＿。",
+        "o": ["ありません", "あります", "います", "いません"],
+        "a": "ありません",
+        "t": { "id": "Di kulkas tidak ada apa-apa.", "en": "There's nothing in the fridge." },
+        "w": { "id": "何[なに]も selalu dengan negatif; benda = ありません.", "en": "何[なに]も always takes a negative; things = ありません." }
+      }
+    ]
+  },
+  {
+    "id": "n5-yori",
+    "name": "～より・～のほうが",
+    "title": { "id": "lebih … daripada", "en": "more … than" },
+    "meaning": {
+      "id": "A は B より … = A lebih … daripada B. Bertanya: A と B と どちらが …? Menjawab: A の ほうが ….",
+      "en": "A は B より … = A is more … than B. To ask: A と B と どちらが …? To answer: A の ほうが …."
+    },
+    "form": [
+      { "id": "A は B より + kata sifat", "en": "A は B より + adjective" },
+      { "id": "A の ほうが (B より) + kata sifat", "en": "A の ほうが (B より) + adjective" }
+    ],
+    "ex": [
+      { "jp": "電車[でんしゃ]は バスより 速[はや]いです。", "id": "Kereta lebih cepat daripada bus.", "en": "The train is faster than the bus." },
+      { "jp": "夏[なつ]より 冬[ふゆ]の ほうが 好[す]きです。", "id": "Saya lebih suka musim dingin daripada musim panas.", "en": "I prefer winter to summer." }
+    ],
+    "see": ["n5-ichiban"],
+    "stages": ["n5-15"],
+    "q": [
+      {
+        "p": "東京[とうきょう]は 大阪[おおさか]＿ 大[おお]きいです。",
+        "o": ["より", "ほう", "から", "まで"],
+        "a": "より",
+        "t": { "id": "Tokyo lebih besar daripada Osaka.", "en": "Tokyo is bigger than Osaka." },
+        "w": { "id": "\"Daripada B\" = B より.", "en": "\"Than B\" = B より." }
+      },
+      {
+        "p": "肉[にく]より 魚[さかな]の ＿が 好[す]きです。",
+        "o": ["ほう", "より", "から", "もの"],
+        "a": "ほう",
+        "t": { "id": "Saya lebih suka ikan daripada daging.", "en": "I prefer fish to meat." },
+        "w": { "id": "Yang dipilih = A の ほうが.", "en": "The one preferred = A の ほうが." }
+      },
+      {
+        "p": "電車[でんしゃ]と バスと ＿が 速[はや]いですか。",
+        "o": ["どちら", "どれ", "どこ", "だれ"],
+        "a": "どちら",
+        "t": { "id": "Kereta dan bus, mana yang lebih cepat?", "en": "Which is faster, the train or the bus?" },
+        "w": { "id": "Membandingkan dua hal: どちら.", "en": "Comparing two things: どちら." },
+        "x": { "どれ": { "id": "どれ untuk tiga hal atau lebih.", "en": "どれ is for three or more things." } }
+      },
+      {
+        "p": "今日[きょう]は きのう＿ 暑[あつ]いです。",
+        "o": ["より", "ほう", "ので", "まで"],
+        "a": "より",
+        "t": { "id": "Hari ini lebih panas daripada kemarin.", "en": "Today is hotter than yesterday." },
+        "w": { "id": "きのうより = daripada kemarin.", "en": "きのうより = than yesterday." }
+      }
+    ]
+  },
+  {
+    "id": "n5-ichiban",
+    "name": "～の中で～が一番",
+    "title": { "id": "paling …", "en": "the most …" },
+    "meaning": {
+      "id": "一番[いちばん] = paling. Kelompoknya ditandai の中[なか]で (di antara …) atau で (di …).",
+      "en": "一番[いちばん] = the most. The group is marked with の中[なか]で (among …) or で (in …)."
+    },
+    "form": [{ "id": "Kelompok + の中[なか]で + A + が + 一番[いちばん] + kata sifat", "en": "Group + の中[なか]で + A + が + 一番[いちばん] + adjective" }],
+    "ex": [
+      { "jp": "季節[きせつ]の 中[なか]で 春[はる]が 一番[いちばん] 好[す]きです。", "id": "Di antara musim, saya paling suka musim semi.", "en": "Of all the seasons, I like spring best." },
+      { "jp": "クラスで だれが 一番[いちばん] 背[せ]が 高[たか]いですか。", "id": "Di kelas, siapa yang paling tinggi?", "en": "Who is the tallest in the class?" }
+    ],
+    "see": ["n5-yori"],
+    "stages": ["n5-15"],
+    "q": [
+      {
+        "p": "果物[くだもの]の 中[なか]で りんごが ＿ 好[す]きです。",
+        "o": ["一番[いちばん]", "より", "ほう", "もっと"],
+        "a": "一番[いちばん]",
+        "t": { "id": "Di antara buah-buahan, saya paling suka apel.", "en": "Of all fruit, I like apples best." },
+        "w": { "id": "Paling = 一番[いちばん].", "en": "Most = 一番[いちばん]." }
+      },
+      {
+        "p": "家族[かぞく]の ＿で 父[ちち]が 一番[いちばん] 背[せ]が 高[たか]いです。",
+        "o": ["中[なか]", "前[まえ]", "上[うえ]", "後[あと]"],
+        "a": "中[なか]",
+        "t": { "id": "Di keluarga, ayah yang paling tinggi.", "en": "In my family, my father is the tallest." },
+        "w": { "id": "Di antara … = の中[なか]で.", "en": "Among … = の中[なか]で." }
+      },
+      {
+        "p": "スポーツの 中[なか]で ＿が 一番[いちばん] 好[す]きですか。",
+        "o": ["何[なに]", "どこ", "だれ", "いつ"],
+        "a": "何[なに]",
+        "t": { "id": "Di antara olahraga, kamu paling suka apa?", "en": "Which sport do you like best?" },
+        "w": { "id": "Bertanya benda/hal yang paling … = 何[なに]が 一番[いちばん].", "en": "Asking which thing is the most … = 何[なに]が 一番[いちばん]." }
+      },
+      {
+        "p": "クラスで ＿が 一番[いちばん] 日本語[にほんご]が 上手[じょうず]ですか。",
+        "o": ["だれ", "何[なに]", "どこ", "いつ"],
+        "a": "だれ",
+        "t": { "id": "Di kelas, siapa yang paling pandai bahasa Jepang?", "en": "Who is best at Japanese in the class?" },
+        "w": { "id": "Bertanya orang = だれが 一番[いちばん].", "en": "Asking about a person = だれが 一番[いちばん]." }
+      }
+    ]
+  },
+  {
+    "id": "n5-kara-reason",
+    "name": "～から（理由）",
+    "title": { "id": "karena", "en": "because" },
+    "meaning": {
+      "id": "Kalimat A + から, kalimat B = karena A, (maka) B. Alasan di depan, akibat di belakang.",
+      "en": "Sentence A + から, sentence B = because A, B. The reason comes first, the result after."
+    },
+    "form": [
+      { "id": "Kalimat (sopan atau biasa) + から", "en": "Sentence (polite or plain) + から" },
+      { "id": "B のは A からです = B karena A", "en": "B のは A からです = B is because of A" }
+    ],
+    "ex": [
+      { "jp": "暑[あつ]いですから、窓[まど]を 開[あ]けましょう。", "id": "Karena panas, ayo buka jendela.", "en": "It's hot, so let's open the window." },
+      { "jp": "時間[じかん]が ないから、タクシーで 行[い]く。", "id": "Karena tidak ada waktu, saya naik taksi.", "en": "There's no time, so I'll take a taxi." }
+    ],
+    "see": ["n5-kara-made", "n4-node"],
+    "stages": ["n5-17"],
+    "q": [
+      {
+        "p": "暑[あつ]い＿、窓[まど]を 開[あ]けました。",
+        "o": ["から", "まで", "けど", "ても"],
+        "a": "から",
+        "t": { "id": "Karena panas, saya membuka jendela.", "en": "It was hot, so I opened the window." },
+        "w": { "id": "Alasan + から = karena.", "en": "Reason + から = because." }
+      },
+      {
+        "p": "時間[じかん]が ありません＿、タクシーで 行[い]きましょう。",
+        "o": ["から", "まで", "が", "と"],
+        "a": "から",
+        "t": { "id": "Karena tidak ada waktu, ayo naik taksi.", "en": "We don't have time, so let's take a taxi." },
+        "w": { "id": "から boleh setelah bentuk sopan: ありませんから.", "en": "から can follow the polite form: ありませんから." }
+      },
+      {
+        "p": "A：どうして 遅[おく]れましたか。 B：電車[でんしゃ]が 遅[おく]れた＿です。",
+        "o": ["から", "まで", "ので", "ね"],
+        "a": "から",
+        "t": { "id": "A: Kenapa terlambat? B: Karena keretanya terlambat.", "en": "A: Why were you late? B: Because the train was late." },
+        "w": { "id": "Menjawab どうして: … からです.", "en": "Answering どうして: … からです." },
+        "x": { "ので": { "id": "ので tidak bisa diikuti です di akhir jawaban.", "en": "ので can't be followed by です at the end of an answer." } }
+      },
+      {
+        "p": "あしたは 休[やす]みです＿、ゆっくり 寝[ね]ます。",
+        "o": ["から", "まで", "が", "を"],
+        "a": "から",
+        "t": { "id": "Besok libur, jadi saya akan tidur lama.", "en": "Tomorrow is a day off, so I'll sleep in." },
+        "w": { "id": "Karena besok libur → から.", "en": "Because tomorrow is off → から." }
+      }
+    ]
+  },
+  {
+    "id": "n5-ga-but",
+    "name": "～が（逆接）",
+    "title": { "id": "tetapi", "en": "but" },
+    "meaning": {
+      "id": "Kalimat A + が, kalimat B = A, tetapi B. Juga dipakai untuk membuka percakapan dengan halus: すみませんが、….",
+      "en": "Sentence A + が, sentence B = A, but B. Also used to open politely: すみませんが、…."
+    },
+    "form": [{ "id": "Kalimat A + が、kalimat B", "en": "Sentence A + が、sentence B" }],
+    "ex": [
+      { "jp": "この 店[みせ]は 安[やす]いですが、遠[とお]いです。", "id": "Toko ini murah, tetapi jauh.", "en": "This shop is cheap, but it's far." },
+      { "jp": "すみませんが、ちょっと 手伝[てつだ]って ください。", "id": "Maaf, tolong bantu sebentar.", "en": "Sorry, could you help me a moment?" }
+    ],
+    "see": ["n5-demo", "n4-noni"],
+    "stages": ["n5-17"],
+    "q": [
+      {
+        "p": "この 店[みせ]は 安[やす]いです＿、おいしくないです。",
+        "o": ["が", "から", "と", "や"],
+        "a": "が",
+        "t": { "id": "Toko ini murah, tapi tidak enak.", "en": "This place is cheap, but the food isn't good." },
+        "w": { "id": "Dua hal yang bertentangan disambung が.", "en": "Two contrasting facts are joined with が." }
+      },
+      {
+        "p": "日本語[にほんご]は 難[むずか]しいです＿、おもしろいです。",
+        "o": ["が", "から", "ので", "と"],
+        "a": "が",
+        "t": { "id": "Bahasa Jepang sulit, tapi menarik.", "en": "Japanese is hard, but interesting." },
+        "w": { "id": "\"Tapi\" di tengah kalimat = が.", "en": "\"But\" mid-sentence = が." }
+      },
+      {
+        "p": "すみません＿、駅[えき]は どこですか。",
+        "o": ["が", "から", "と", "も"],
+        "a": "が",
+        "t": { "id": "Maaf, stasiun di mana?", "en": "Excuse me, where is the station?" },
+        "w": { "id": "が juga melunakkan pembuka: すみませんが.", "en": "が also softens an opener: すみませんが." }
+      },
+      {
+        "p": "行[い]きたいです＿、時間[じかん]が ありません。",
+        "o": ["が", "から", "と", "や"],
+        "a": "が",
+        "t": { "id": "Saya ingin pergi, tapi tidak ada waktu.", "en": "I want to go, but I don't have time." },
+        "w": { "id": "Keinginan vs kenyataan: が = tapi.", "en": "Wish versus reality: が = but." }
+      }
+    ]
+  },
+  {
+    "id": "n5-demo",
+    "name": "でも・しかし",
+    "title": { "id": "tetapi (di awal kalimat)", "en": "but, however (starting a sentence)" },
+    "meaning": {
+      "id": "でも dan しかし berarti \"tetapi\" di awal kalimat baru. しかし lebih formal (tulisan); でも untuk percakapan.",
+      "en": "でも and しかし mean \"but/however\" at the start of a new sentence. しかし is more formal (writing); でも is conversational."
+    },
+    "form": [{ "id": "Kalimat A。でも／しかし、kalimat B。", "en": "Sentence A。でも／しかし、sentence B。" }],
+    "ex": [
+      { "jp": "この 服[ふく]は すてきです。でも、高[たか]いです。", "id": "Baju ini bagus. Tapi mahal.", "en": "These clothes are lovely. But they're expensive." },
+      { "jp": "頑張[がんば]りました。しかし、だめでした。", "id": "Saya sudah berusaha. Namun, gagal.", "en": "I did my best. However, it didn't work." }
+    ],
+    "see": ["n5-ga-but", "n5-soshite"],
+    "stages": ["n5-17"],
+    "q": [
+      {
+        "p": "日本語[にほんご]は 難[むずか]しいです。＿、楽[たの]しいです。",
+        "o": ["でも", "だから", "そして", "それから"],
+        "a": "でも",
+        "t": { "id": "Bahasa Jepang sulit. Tapi menyenangkan.", "en": "Japanese is hard. But it's fun." },
+        "w": { "id": "Kalimat kedua bertentangan = でも.", "en": "The second sentence contrasts = でも." }
+      },
+      {
+        "p": "たくさん 勉強[べんきょう]しました。＿、試験[しけん]に 落[お]ちました。",
+        "o": ["しかし", "だから", "そして", "それから"],
+        "a": "しかし",
+        "t": { "id": "Saya belajar banyak. Namun, saya gagal ujian.", "en": "I studied a lot. However, I failed the exam." },
+        "w": { "id": "Hasil di luar harapan = しかし (formal).", "en": "An unexpected result = しかし (formal)." }
+      },
+      {
+        "p": "雨[あめ]が 降[ふ]って います。＿、出[で]かけます。",
+        "o": ["でも", "だから", "それから", "そして"],
+        "a": "でも",
+        "t": { "id": "Sedang hujan. Tapi saya tetap pergi.", "en": "It's raining. But I'm going out anyway." },
+        "w": { "id": "Tetap melakukan meski ada halangan = でも.", "en": "Doing it despite an obstacle = でも." }
+      },
+      {
+        "p": "この 車[くるま]は 古[ふる]いです。＿、よく 走[はし]ります。",
+        "o": ["でも", "だから", "それから", "そして"],
+        "a": "でも",
+        "t": { "id": "Mobil ini tua. Tapi masih jalan dengan baik.", "en": "This car is old. But it runs well." },
+        "w": { "id": "Tua vs masih bagus: でも.", "en": "Old versus still good: でも." }
+      }
+    ]
+  },
+  {
+    "id": "n5-soshite",
+    "name": "そして・それから",
+    "title": { "id": "dan, lalu", "en": "and, and then" },
+    "meaning": {
+      "id": "そして = dan (menambah informasi). それから = lalu, sesudah itu (urutan kejadian). Keduanya di awal kalimat.",
+      "en": "そして = and (adds information). それから = and then, after that (order of events). Both start a sentence."
+    },
+    "form": [{ "id": "Kalimat A。そして／それから、kalimat B。", "en": "Sentence A。そして／それから、sentence B。" }],
+    "ex": [
+      { "jp": "スーパーへ 行[い]きました。それから、銀行[ぎんこう]へ 行[い]きました。", "id": "Saya pergi ke supermarket. Lalu saya pergi ke bank.", "en": "I went to the supermarket. Then I went to the bank." },
+      { "jp": "この 部屋[へや]は 広[ひろ]いです。そして、静[しず]かです。", "id": "Kamar ini luas. Dan juga tenang.", "en": "This room is spacious. And it's quiet." }
+    ],
+    "see": ["n5-demo", "n5-tekara"],
+    "stages": ["n5-17"],
+    "q": [
+      {
+        "p": "朝[あさ] 起[お]きて、顔[かお]を 洗[あら]います。＿、朝[あさ]ご飯[はん]を 食[た]べます。",
+        "o": ["それから", "でも", "しかし", "だから"],
+        "a": "それから",
+        "t": { "id": "Pagi saya bangun dan cuci muka. Lalu saya sarapan.", "en": "I get up and wash my face. Then I have breakfast." },
+        "w": { "id": "Urutan kegiatan = それから.", "en": "The order of actions = それから." }
+      },
+      {
+        "p": "この 部屋[へや]は 広[ひろ]いです。＿、明[あか]るいです。",
+        "o": ["そして", "でも", "しかし", "だから"],
+        "a": "そして",
+        "t": { "id": "Kamar ini luas. Dan juga terang.", "en": "This room is spacious. And it's bright." },
+        "w": { "id": "Menambah sifat lain = そして.", "en": "Adding another quality = そして." }
+      },
+      {
+        "p": "銀行[ぎんこう]へ 行[い]きました。＿、郵便局[ゆうびんきょく]へ 行[い]きました。",
+        "o": ["それから", "でも", "しかし", "だから"],
+        "a": "それから",
+        "t": { "id": "Saya pergi ke bank. Sesudah itu, ke kantor pos.", "en": "I went to the bank. After that, I went to the post office." },
+        "w": { "id": "Sesudah itu = それから.", "en": "After that = それから." }
+      },
+      {
+        "p": "田中[たなか]さんは 親切[しんせつ]です。＿、おもしろい 人[ひと]です。",
+        "o": ["そして", "でも", "しかし", "だから"],
+        "a": "そして",
+        "t": { "id": "Tanaka-san baik hati. Dan dia orang yang lucu.", "en": "Mr Tanaka is kind. And he's a fun person." },
+        "w": { "id": "Dua hal positif digabung = そして.", "en": "Two positive points joined = そして." }
+      }
+    ]
+  },
+  {
+    "id": "n5-nai",
+    "name": "～ない",
+    "title": { "id": "tidak (bentuk biasa)", "en": "not (plain negative)" },
+    "meaning": {
+      "id": "Bentuk ない adalah negatif biasa (santai) dari kata kerja. Juga dasar untuk ～ないでください dan ～なければならない.",
+      "en": "The ない-form is the plain (casual) negative of a verb. It is also the base for ～ないでください and ～なければならない."
+    },
+    "form": [
+      { "id": "Kata kerja う: bunyi u → a + ない (書[か]く → 書[か]かない; う → わない)", "en": "う-verbs: u-sound → a + ない (書[か]く → 書[か]かない; う → わない)" },
+      { "id": "Kata kerja る: buang る + ない (食[た]べる → 食[た]べない)", "en": "る-verbs: drop る + ない (食[た]べる → 食[た]べない)" },
+      { "id": "する → しない, 来[く]る → 来[こ]ない, ある → ない", "en": "する → しない, 来[く]る → 来[こ]ない, ある → ない" }
+    ],
+    "ex": [
+      { "jp": "今日[きょう]は 学校[がっこう]へ 行[い]かない。", "id": "Hari ini saya tidak pergi ke sekolah.", "en": "I'm not going to school today." },
+      { "jp": "肉[にく]は 食[た]べない。", "id": "Saya tidak makan daging.", "en": "I don't eat meat." }
+    ],
+    "see": ["n5-naidekudasai", "n4-plain", "n4-nakereba"],
+    "stages": ["n5-16"],
+    "q": [
+      {
+        "p": "私[わたし]は たばこを 吸[す]＿。",
+        "o": ["わない", "いない", "うない", "あない"],
+        "a": "わない",
+        "t": { "id": "Saya tidak merokok. (santai)", "en": "I don't smoke. (casual)" },
+        "w": { "id": "Akhiran う menjadi わ: 吸[す]う → 吸[す]わない.", "en": "A final う becomes わ: 吸[す]う → 吸[す]わない." }
+      },
+      {
+        "p": "あした 学校[がっこう]へ ＿。",
+        "o": ["行[い]かない", "行[い]きない", "行[い]くない", "行[い]かなく"],
+        "a": "行[い]かない",
+        "t": { "id": "Besok saya tidak pergi ke sekolah. (santai)", "en": "I'm not going to school tomorrow. (casual)" },
+        "w": { "id": "く → か + ない: 行[い]く → 行[い]かない.", "en": "く → か + ない: 行[い]く → 行[い]かない." }
+      },
+      {
+        "p": "週末[しゅうまつ]は 何[なに]も ＿。",
+        "o": ["しない", "すない", "さない", "せない"],
+        "a": "しない",
+        "t": { "id": "Akhir pekan saya tidak melakukan apa-apa. (santai)", "en": "I don't do anything at the weekend. (casual)" },
+        "w": { "id": "する tidak beraturan: しない.", "en": "する is irregular: しない." }
+      },
+      {
+        "p": "あしたは だれも ＿。",
+        "o": ["来[こ]ない", "来[き]ない", "来[く]ない", "来[く]らない"],
+        "a": "来[こ]ない",
+        "t": { "id": "Besok tidak ada yang datang. (santai)", "en": "Nobody is coming tomorrow. (casual)" },
+        "w": { "id": "来[く]る tidak beraturan: 来[こ]ない (dibaca こない).", "en": "来[く]る is irregular: 来[こ]ない (read こない)." }
+      }
+    ]
+  },
+  {
+    "id": "n5-suki",
+    "name": "～が好き・～が上手",
+    "title": { "id": "suka, pandai", "en": "like, be good at" },
+    "meaning": {
+      "id": "好[す]き (suka), 嫌[きら]い (tidak suka), 上手[じょうず] (pandai), 下手[へた] (tidak pandai), わかる (mengerti) memakai が untuk objeknya.",
+      "en": "好[す]き (like), 嫌[きら]い (dislike), 上手[じょうず] (good at), 下手[へた] (bad at) and わかる (understand) take が for their object."
+    },
+    "form": [{ "id": "Orang + は + hal + が + 好[す]き／上手[じょうず]／わかる", "en": "Person + は + thing + が + 好[す]き／上手[じょうず]／わかる" }],
+    "notes": [
+      {
+        "id": "上手[じょうず] tidak dipakai untuk diri sendiri (terdengar sombong); pakai 得意[とくい].",
+        "en": "上手[じょうず] isn't used about yourself (it sounds boastful); use 得意[とくい]."
+      }
+    ],
+    "ex": [
+      { "jp": "私[わたし]は 猫[ねこ]が 好[す]きです。", "id": "Saya suka kucing.", "en": "I like cats." },
+      { "jp": "母[はは]は 料理[りょうり]が 上手[じょうず]です。", "id": "Ibu saya pandai memasak.", "en": "My mother is a good cook." }
+    ],
+    "see": ["n5-ga", "n5-na-adj"],
+    "stages": ["n5-06"],
+    "q": [
+      {
+        "p": "姉[あね]は 料理[りょうり]が ＿です。",
+        "o": ["上手[じょうず]", "好[す]き", "下手[へた]", "嫌[きら]い"],
+        "a": "上手[じょうず]",
+        "t": { "id": "Kakak perempuan saya pandai memasak.", "en": "My older sister is good at cooking." },
+        "w": { "id": "Pandai = 上手[じょうず].", "en": "Good at = 上手[じょうず]." }
+      },
+      {
+        "p": "私[わたし]は 野菜[やさい]が ＿です。",
+        "o": ["嫌[きら]い", "好[す]き", "上手[じょうず]", "下手[へた]"],
+        "a": "嫌[きら]い",
+        "t": { "id": "Saya tidak suka sayur.", "en": "I don't like vegetables." },
+        "w": { "id": "Tidak suka = 嫌[きら]い (kata sifat な).", "en": "Dislike = 嫌[きら]い (a な-adjective)." }
+      },
+      {
+        "p": "山田[やまだ]さんは 英語[えいご]＿ わかります。",
+        "o": ["が", "を", "で", "に"],
+        "a": "が",
+        "t": { "id": "Yamada-san mengerti bahasa Inggris.", "en": "Ms Yamada understands English." },
+        "w": { "id": "わかる memakai が untuk hal yang dimengerti.", "en": "わかる takes が for what is understood." }
+      },
+      {
+        "p": "どんな 音楽[おんがく]＿ 好[す]きですか。",
+        "o": ["が", "を", "で", "に"],
+        "a": "が",
+        "t": { "id": "Kamu suka musik apa?", "en": "What kind of music do you like?" },
+        "w": { "id": "好[す]き memakai が.", "en": "好[す]き takes が." }
+      }
+    ]
+  },
+  {
+    "id": "n5-mou-mada",
+    "name": "もう・まだ",
+    "title": { "id": "sudah, masih/belum", "en": "already, still/not yet" },
+    "meaning": {
+      "id": "もう = sudah. まだ = masih (dengan kalimat positif) atau belum (dengan negatif). Jawaban \"belum\" yang umum: まだです.",
+      "en": "もう = already. まだ = still (with a positive) or not yet (with a negative). A common \"not yet\" answer: まだです."
+    },
+    "form": [
+      { "id": "もう + kata kerja ～ました", "en": "もう + verb ～ました" },
+      { "id": "まだ + ～て います / まだ + negatif", "en": "まだ + ～て います / まだ + negative" }
+    ],
+    "ex": [
+      { "jp": "もう 宿題[しゅくだい]を しました。", "id": "Saya sudah mengerjakan PR.", "en": "I've already done my homework." },
+      { "jp": "まだ 雨[あめ]が 降[ふ]って います。", "id": "Masih hujan.", "en": "It's still raining." }
+    ],
+    "see": ["n5-teiru"],
+    "stages": ["n5-10"],
+    "q": [
+      {
+        "p": "A：もう 昼[ひる]ご飯[はん]を 食[た]べましたか。 B：いいえ、＿です。",
+        "o": ["まだ", "もう", "すぐ", "また"],
+        "a": "まだ",
+        "t": { "id": "A: Sudah makan siang? B: Belum.", "en": "A: Have you had lunch yet? B: Not yet." },
+        "w": { "id": "\"Belum\" = まだです.", "en": "\"Not yet\" = まだです." }
+      },
+      {
+        "p": "＿ レポートを 出[だ]しました。",
+        "o": ["もう", "まだ", "あまり", "ぜんぜん"],
+        "a": "もう",
+        "t": { "id": "Saya sudah menyerahkan laporan.", "en": "I've already handed in the report." },
+        "w": { "id": "Sudah = もう + ～ました.", "en": "Already = もう + ～ました." }
+      },
+      {
+        "p": "弟[おとうと]は ＿ 寝[ね]て います。",
+        "o": ["まだ", "もう", "あまり", "ぜんぜん"],
+        "a": "まだ",
+        "t": { "id": "Adik laki-laki saya masih tidur.", "en": "My younger brother is still asleep." },
+        "w": { "id": "Masih = まだ + ～て います.", "en": "Still = まだ + ～て います." }
+      },
+      {
+        "p": "＿ 十時[じゅうじ]ですね。帰[かえ]りましょう。",
+        "o": ["もう", "まだ", "あまり", "ぜんぜん"],
+        "a": "もう",
+        "t": { "id": "Sudah jam sepuluh, ya. Ayo pulang.", "en": "It's already ten. Let's go home." },
+        "w": { "id": "Sudah (lebih dari yang dikira) = もう.", "en": "Already (later than expected) = もう." }
+      }
+    ]
+  },
+  {
+    "id": "n5-deshou",
+    "name": "～でしょう",
+    "title": { "id": "mungkin, kira-kira", "en": "probably" },
+    "meaning": {
+      "id": "～でしょう = mungkin, kira-kira (dugaan). Juga meminta persetujuan: \"…, kan?\". Bentuk santainya ～だろう.",
+      "en": "～でしょう = probably (a guess). It also asks for agreement: \"…, right?\". The casual form is ～だろう."
+    },
+    "form": [{ "id": "Kata kerja/kata sifat い (biasa), KB/kata sifat な + でしょう", "en": "Verb/い-adjective (plain), noun/な-adjective + でしょう" }],
+    "ex": [
+      { "jp": "あしたは 晴[は]れるでしょう。", "id": "Besok mungkin cerah.", "en": "It will probably be sunny tomorrow." },
+      { "jp": "この 問題[もんだい]、難[むずか]しいでしょう？", "id": "Soal ini sulit, kan?", "en": "This question is hard, isn't it?" }
+    ],
+    "see": ["n4-kamoshirenai"],
+    "stages": ["n4-01"],
+    "q": [
+      {
+        "p": "あしたは 雨[あめ]＿。",
+        "o": ["でしょう", "ましょう", "でした", "ません"],
+        "a": "でしょう",
+        "t": { "id": "Besok mungkin hujan.", "en": "It'll probably rain tomorrow." },
+        "w": { "id": "Dugaan = でしょう.", "en": "A guess = でしょう." },
+        "x": { "ましょう": { "id": "ましょう berarti \"ayo\", bukan \"mungkin\".", "en": "ましょう means \"let's\", not \"probably\"." } }
+      },
+      {
+        "p": "田中[たなか]さんは もう 帰[かえ]った＿。",
+        "o": ["でしょう", "ましょう", "ます", "です"],
+        "a": "でしょう",
+        "t": { "id": "Tanaka-san mungkin sudah pulang.", "en": "Mr Tanaka has probably gone home." },
+        "w": { "id": "Bentuk biasa (帰[かえ]った) + でしょう.", "en": "Plain form (帰[かえ]った) + でしょう." }
+      },
+      {
+        "p": "この 問題[もんだい]は 難[むずか]しい＿か。",
+        "o": ["でしょう", "ましょう", "でした", "ません"],
+        "a": "でしょう",
+        "t": { "id": "Kira-kira soal ini sulit, ya?", "en": "I wonder if this question is hard." },
+        "w": { "id": "でしょうか = bertanya dengan halus, \"kira-kira …?\".", "en": "でしょうか = a soft question, \"I wonder …?\"." }
+      },
+      {
+        "p": "明日[あした]は 晴[は]れる＿。",
+        "o": ["でしょう", "ましょう", "でした", "です"],
+        "a": "でしょう",
+        "t": { "id": "Besok mungkin cerah.", "en": "It'll probably be sunny tomorrow." },
+        "w": { "id": "Ramalan cuaca: bentuk kamus + でしょう.", "en": "Weather forecasts: dictionary form + でしょう." }
+      }
+    ]
+  }
+]

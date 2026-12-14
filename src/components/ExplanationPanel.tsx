@@ -67,12 +67,12 @@ export function ExplanationPanel({ record, onNext, isLast }: { record: AnswerRec
         )}
 
         <h3 className="mt-4 text-sm font-bold uppercase tracking-wide text-muted">{t('why')}</h3>
-        <p className="mt-1 leading-relaxed">{why}</p>
+        <p className="mt-1 leading-relaxed"><JpText text={why} /></p>
 
         {note && (
           <>
             <h3 className="mt-4 text-sm font-bold uppercase tracking-wide text-muted">{t('whyWrong')}</h3>
-            <p className="mt-1 leading-relaxed">{pick(note)}</p>
+            <p className="mt-1 leading-relaxed"><JpText text={pick(note)} /></p>
           </>
         )}
 

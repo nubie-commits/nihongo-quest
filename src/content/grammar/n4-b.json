@@ -1,0 +1,2007 @@
+[
+  {
+    "id": "n4-volitional",
+    "name": "意向形（～よう）",
+    "title": {
+      "id": "ayo …, mari … (bentuk santai)",
+      "en": "let's … (volitional form)"
+    },
+    "meaning": {
+      "id": "Bentuk ajakan santai, sama dengan ～ましょう. Juga dipakai di ～ようと 思[おも]う (berniat).",
+      "en": "The casual \"let's\" form, same as ～ましょう. Also used in ～ようと 思[おも]う (intend to)."
+    },
+    "form": [
+      {
+        "id": "Kata kerja う: bunyi u → o + う (行[い]く → 行[い]こう)",
+        "en": "う-verbs: u-sound → o + う (行[い]く → 行[い]こう)"
+      },
+      {
+        "id": "Kata kerja る: る → よう (食[た]べる → 食[た]べよう)",
+        "en": "る-verbs: る → よう (食[た]べる → 食[た]べよう)"
+      },
+      {
+        "id": "する → しよう, 来[く]る → 来[こ]よう",
+        "en": "する → しよう, 来[く]る → 来[こ]よう"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "一緒[いっしょ]に 帰[かえ]ろう。",
+        "id": "Ayo pulang bareng.",
+        "en": "Let's go home together."
+      },
+      {
+        "jp": "ちょっと 休[やす]もうか。",
+        "id": "Istirahat sebentar, yuk?",
+        "en": "Shall we take a short break?"
+      }
+    ],
+    "see": [
+      "n5-mashou",
+      "n4-you-to-omou"
+    ],
+    "stages": [
+      "n4-07"
+    ],
+    "q": [
+      {
+        "p": "疲[つか]れたね。ちょっと ＿か。",
+        "o": [
+          "休[やす]もう",
+          "休[やす]む",
+          "休[やす]め",
+          "休[やす]まない"
+        ],
+        "a": "休[やす]もう",
+        "t": {
+          "id": "Capek, ya. Istirahat sebentar, yuk?",
+          "en": "I'm tired. Shall we rest a bit?"
+        },
+        "w": {
+          "id": "Ajakan santai: 休[やす]む → 休[やす]もう.",
+          "en": "Casual \"let's\": 休[やす]む → 休[やす]もう."
+        }
+      },
+      {
+        "p": "晩[ばん]ご飯[はん]、何[なに]を ＿か。",
+        "o": [
+          "食[た]べよう",
+          "食[た]べろう",
+          "食[た]べこう",
+          "食[た]べる"
+        ],
+        "a": "食[た]べよう",
+        "t": {
+          "id": "Makan malam, kita makan apa?",
+          "en": "What shall we have for dinner?"
+        },
+        "w": {
+          "id": "Kata kerja る: る → よう.",
+          "en": "る-verb: る → よう."
+        }
+      },
+      {
+        "p": "週末[しゅうまつ]、テニスを ＿よ。",
+        "o": [
+          "しよう",
+          "すろう",
+          "さよう",
+          "しろう"
+        ],
+        "a": "しよう",
+        "t": {
+          "id": "Akhir pekan, ayo main tenis.",
+          "en": "Let's play tennis at the weekend."
+        },
+        "w": {
+          "id": "する → しよう.",
+          "en": "する → しよう."
+        }
+      },
+      {
+        "p": "もう 遅[おそ]いから、＿。",
+        "o": [
+          "帰[かえ]ろう",
+          "帰[かえ]よう",
+          "帰[かえ]りよう",
+          "帰[かえ]るう"
+        ],
+        "a": "帰[かえ]ろう",
+        "t": {
+          "id": "Sudah malam, ayo pulang.",
+          "en": "It's late, let's go home."
+        },
+        "w": {
+          "id": "帰[かえ]る adalah kata kerja う: る → ろう.",
+          "en": "帰[かえ]る is a う-verb: る → ろう."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-you-to-omou",
+    "name": "～ようと思う",
+    "title": {
+      "id": "berpikir untuk, berniat",
+      "en": "I think I'll, intend to"
+    },
+    "meaning": {
+      "id": "Bentuk ajakan + と 思[おも]う = berniat melakukan (keputusan yang baru muncul). ～ようと 思[おも]って います = sudah lama berniat.",
+      "en": "Volitional + と 思[おも]う = I think I'll do (a fresh decision). ～ようと 思[おも]って います = have been thinking of doing."
+    },
+    "form": [
+      {
+        "id": "Bentuk ajakan + と + 思[おも]う",
+        "en": "Volitional form + と + 思[おも]う"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "来年[らいねん] 日本[にほん]へ 留学[りゅうがく]しようと 思[おも]って います。",
+        "id": "Saya berniat kuliah di Jepang tahun depan.",
+        "en": "I'm thinking of studying in Japan next year."
+      },
+      {
+        "jp": "今夜[こんや]は 早[はや]く 寝[ね]ようと 思[おも]います。",
+        "id": "Malam ini saya mau tidur cepat.",
+        "en": "I think I'll go to bed early tonight."
+      }
+    ],
+    "see": [
+      "n4-volitional",
+      "n4-tsumori",
+      "n4-yotei"
+    ],
+    "stages": [
+      "n4-07"
+    ],
+    "q": [
+      {
+        "p": "夏休[なつやす]みに 国[くに]へ 帰[かえ]ろう＿ 思[おも]って います。",
+        "o": [
+          "と",
+          "を",
+          "に",
+          "が"
+        ],
+        "a": "と",
+        "t": {
+          "id": "Saya berniat pulang kampung saat liburan musim panas.",
+          "en": "I'm thinking of going home during the summer holidays."
+        },
+        "w": {
+          "id": "Isi pikiran ditandai と: ～ようと 思[おも]う.",
+          "en": "What you think takes と: ～ようと 思[おも]う."
+        }
+      },
+      {
+        "p": "あしたから ジョギングを ＿と 思[おも]います。",
+        "o": [
+          "始[はじ]めよう",
+          "始[はじ]める",
+          "始[はじ]めて",
+          "始[はじ]めた"
+        ],
+        "a": "始[はじ]めよう",
+        "t": {
+          "id": "Saya berniat mulai jogging besok.",
+          "en": "I think I'll start jogging from tomorrow."
+        },
+        "w": {
+          "id": "Niat = bentuk ajakan + と 思[おも]う.",
+          "en": "Intention = volitional + と 思[おも]う."
+        },
+        "x": {
+          "始[はじ]める": {
+            "id": "始[はじ]めると 思[おも]う = saya kira (hal itu) akan mulai, bukan niat.",
+            "en": "始[はじ]めると 思[おも]う = I think it will start, not an intention."
+          }
+        }
+      },
+      {
+        "p": "車[くるま]を ＿と 思[おも]って います。",
+        "o": [
+          "買[か]おう",
+          "買[か]いよう",
+          "買[か]うよう",
+          "買[か]えよう"
+        ],
+        "a": "買[か]おう",
+        "t": {
+          "id": "Saya berniat membeli mobil.",
+          "en": "I'm thinking of buying a car."
+        },
+        "w": {
+          "id": "買[か]う → 買[か]おう.",
+          "en": "買[か]う → 買[か]おう."
+        }
+      },
+      {
+        "p": "仕事[しごと]を やめようと 思[おも]って ＿。",
+        "o": [
+          "います",
+          "あります",
+          "おきます",
+          "しまいます"
+        ],
+        "a": "います",
+        "t": {
+          "id": "Saya sedang berpikir untuk berhenti kerja.",
+          "en": "I've been thinking of quitting my job."
+        },
+        "w": {
+          "id": "Niat yang sudah lama: ～と 思[おも]って います.",
+          "en": "A longer-held intention: ～と 思[おも]って います."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-tsumori",
+    "name": "～つもり",
+    "title": {
+      "id": "berniat, bermaksud",
+      "en": "intend to, plan to"
+    },
+    "meaning": {
+      "id": "Bentuk kamus + つもりです = berniat (rencana yang sudah diputuskan). Negatif: ～ない つもりです (berniat tidak).",
+      "en": "Dictionary form + つもりです = intend to (a decided plan). Negative: ～ない つもりです (intend not to)."
+    },
+    "form": [
+      {
+        "id": "Bentuk kamus / ない + つもり + です",
+        "en": "Dictionary / ない form + つもり + です"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "大学[だいがく]を 出[で]たら、銀行[ぎんこう]で 働[はたら]く つもりです。",
+        "id": "Setelah lulus kuliah, saya berniat bekerja di bank.",
+        "en": "After university I plan to work at a bank."
+      },
+      {
+        "jp": "もう たばこは 吸[す]わない つもりです。",
+        "id": "Saya berniat tidak merokok lagi.",
+        "en": "I intend not to smoke any more."
+      }
+    ],
+    "see": [
+      "n4-you-to-omou",
+      "n4-yotei"
+    ],
+    "stages": [
+      "n4-07"
+    ],
+    "q": [
+      {
+        "p": "来年[らいねん] 結婚[けっこん]する ＿です。",
+        "o": [
+          "つもり",
+          "ため",
+          "もの",
+          "ながら"
+        ],
+        "a": "つもり",
+        "t": {
+          "id": "Saya berniat menikah tahun depan.",
+          "en": "I plan to get married next year."
+        },
+        "w": {
+          "id": "Niat diri sendiri = ～つもりです.",
+          "en": "Your own intention = ～つもりです."
+        }
+      },
+      {
+        "p": "週末[しゅうまつ]は どこへも ＿ つもりです。",
+        "o": [
+          "行[い]かない",
+          "行[い]かなく",
+          "行[い]かず",
+          "行[い]かなくて"
+        ],
+        "a": "行[い]かない",
+        "t": {
+          "id": "Akhir pekan saya berniat tidak pergi ke mana-mana.",
+          "en": "I don't plan to go anywhere this weekend."
+        },
+        "w": {
+          "id": "Niat tidak = bentuk ない + つもり.",
+          "en": "Intend not to = ない-form + つもり."
+        }
+      },
+      {
+        "p": "夏休[なつやす]みは 何[なに]を する ＿ですか。",
+        "o": [
+          "つもり",
+          "こと",
+          "ところ",
+          "もの"
+        ],
+        "a": "つもり",
+        "t": {
+          "id": "Liburan musim panas kamu berniat melakukan apa?",
+          "en": "What do you plan to do in the summer holidays?"
+        },
+        "w": {
+          "id": "Bertanya rencana: ～つもりですか.",
+          "en": "Asking about plans: ～つもりですか."
+        }
+      },
+      {
+        "p": "大学[だいがく]で 経済[けいざい]を ＿ つもりです。",
+        "o": [
+          "勉強[べんきょう]する",
+          "勉強[べんきょう]して",
+          "勉強[べんきょう]しよう",
+          "勉強[べんきょう]した"
+        ],
+        "a": "勉強[べんきょう]する",
+        "t": {
+          "id": "Saya berniat belajar ekonomi di universitas.",
+          "en": "I plan to study economics at university."
+        },
+        "w": {
+          "id": "Di depan つもり: bentuk kamus.",
+          "en": "Before つもり: dictionary form."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-yotei",
+    "name": "～予定",
+    "title": {
+      "id": "rencananya, dijadwalkan",
+      "en": "be scheduled to"
+    },
+    "meaning": {
+      "id": "Bentuk kamus / KB + の + 予定[よてい]です = sudah dijadwalkan. Lebih resmi dan pasti daripada つもり.",
+      "en": "Dictionary form / noun + の + 予定[よてい]です = is scheduled to. More official and fixed than つもり."
+    },
+    "form": [
+      {
+        "id": "Bentuk kamus / KB + の + 予定[よてい]です",
+        "en": "Dictionary form / noun + の + 予定[よてい]です"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "会議[かいぎ]は 三時[さんじ]に 始[はじ]まる 予定[よてい]です。",
+        "id": "Rapat dijadwalkan mulai jam tiga.",
+        "en": "The meeting is scheduled to start at three."
+      },
+      {
+        "jp": "来週[らいしゅう] 大阪[おおさか]へ 出張[しゅっちょう]の 予定[よてい]です。",
+        "id": "Minggu depan saya dijadwalkan dinas ke Osaka.",
+        "en": "I'm due to go on a business trip to Osaka next week."
+      }
+    ],
+    "see": [
+      "n4-tsumori"
+    ],
+    "stages": [
+      "n4-07"
+    ],
+    "q": [
+      {
+        "p": "飛行機[ひこうき]は 五時[ごじ]に 着[つ]く ＿です。",
+        "o": [
+          "予定[よてい]",
+          "つもり",
+          "ため",
+          "ながら"
+        ],
+        "a": "予定[よてい]",
+        "t": {
+          "id": "Pesawat dijadwalkan tiba jam lima.",
+          "en": "The plane is scheduled to arrive at five."
+        },
+        "w": {
+          "id": "Jadwal resmi = ～予定[よてい]です. つもり hanya untuk niat orang.",
+          "en": "An official schedule = ～予定[よてい]です. つもり is only a person's intention."
+        }
+      },
+      {
+        "p": "来月[らいげつ] 引[ひ]っ越[こ]し＿ 予定[よてい]です。",
+        "o": [
+          "の",
+          "を",
+          "が",
+          "に"
+        ],
+        "a": "の",
+        "t": {
+          "id": "Bulan depan saya dijadwalkan pindah rumah.",
+          "en": "I'm due to move next month."
+        },
+        "w": {
+          "id": "KB + の + 予定[よてい].",
+          "en": "Noun + の + 予定[よてい]."
+        }
+      },
+      {
+        "p": "旅行[りょこう]は 三日間[みっかかん]の ＿です。",
+        "o": [
+          "予定[よてい]",
+          "ながら",
+          "そう",
+          "まま"
+        ],
+        "a": "予定[よてい]",
+        "t": {
+          "id": "Perjalanannya direncanakan tiga hari.",
+          "en": "The trip is planned for three days."
+        },
+        "w": {
+          "id": "Jadwal perjalanan = 予定[よてい].",
+          "en": "A trip schedule = 予定[よてい]."
+        }
+      },
+      {
+        "p": "あしたの ＿は どうですか。",
+        "o": [
+          "予定[よてい]",
+          "つもり",
+          "はず",
+          "ため"
+        ],
+        "a": "予定[よてい]",
+        "t": {
+          "id": "Bagaimana jadwalmu besok?",
+          "en": "What are your plans for tomorrow?"
+        },
+        "w": {
+          "id": "予定[よてい] juga KB biasa: jadwal, rencana.",
+          "en": "予定[よてい] is also a normal noun: schedule, plans."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-sou-looks",
+    "name": "～そう（様態）",
+    "title": {
+      "id": "kelihatannya",
+      "en": "looks like, seems"
+    },
+    "meaning": {
+      "id": "Menyatakan kesan dari apa yang dilihat: \"kelihatannya …\" atau \"sepertinya akan …\". Kata sifat い: buang い + そう; kata kerja: bentuk ます tanpa ます + そう.",
+      "en": "Gives an impression from what you see: \"looks …\" or \"looks like it's about to …\". い-adjective: drop い + そう; verb: ます-stem + そう."
+    },
+    "form": [
+      {
+        "id": "Kata sifat い (buang い) + そう: おいしそう",
+        "en": "い-adjective (drop い) + そう: おいしそう"
+      },
+      {
+        "id": "Kata sifat な + そう: 元気[げんき]そう",
+        "en": "な-adjective + そう: 元気[げんき]そう"
+      },
+      {
+        "id": "Batang ます + そう: 降[ふ]りそう",
+        "en": "ます-stem + そう: 降[ふ]りそう"
+      },
+      {
+        "id": "Kecuali: いい → よさそう, ない → なさそう",
+        "en": "Exceptions: いい → よさそう, ない → なさそう"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "この ケーキ、おいしそうですね。",
+        "id": "Kue ini kelihatannya enak, ya.",
+        "en": "This cake looks delicious."
+      },
+      {
+        "jp": "雨[あめ]が 降[ふ]りそうです。",
+        "id": "Sepertinya akan hujan.",
+        "en": "It looks like it's going to rain."
+      }
+    ],
+    "see": [
+      "n4-sou-hearsay",
+      "n4-you",
+      "n4-mitai"
+    ],
+    "stages": [
+      "n4-08"
+    ],
+    "q": [
+      {
+        "p": "この ラーメン、おいし＿ですね。",
+        "o": [
+          "そう",
+          "いそう",
+          "よう",
+          "らしい"
+        ],
+        "a": "そう",
+        "t": {
+          "id": "Ramen ini kelihatannya enak, ya.",
+          "en": "This ramen looks tasty."
+        },
+        "w": {
+          "id": "おいしい → buang い → おいしそう.",
+          "en": "おいしい → drop い → おいしそう."
+        }
+      },
+      {
+        "p": "空[そら]が 暗[くら]いですね。雨[あめ]が ＿そうです。",
+        "o": [
+          "降[ふ]り",
+          "降[ふ]る",
+          "降[ふ]った",
+          "降[ふ]って"
+        ],
+        "a": "降[ふ]り",
+        "t": {
+          "id": "Langitnya gelap. Sepertinya akan hujan.",
+          "en": "The sky is dark. It looks like rain."
+        },
+        "w": {
+          "id": "Kesan visual: batang ます + そう.",
+          "en": "Visual impression: ます-stem + そう."
+        },
+        "x": {
+          "降[ふ]る": {
+            "id": "降[ふ]るそうです = katanya akan hujan (kabar), bukan kesan visual.",
+            "en": "降[ふ]るそうです = I hear it will rain (hearsay), not how it looks."
+          }
+        }
+      },
+      {
+        "p": "田中[たなか]さんは 元気[げんき]＿ですね。",
+        "o": [
+          "そう",
+          "なそう",
+          "だそう",
+          "いそう"
+        ],
+        "a": "そう",
+        "t": {
+          "id": "Tanaka-san kelihatannya sehat, ya.",
+          "en": "Mr Tanaka looks well."
+        },
+        "w": {
+          "id": "Kata sifat な + そう langsung: 元気[げんき]そう.",
+          "en": "な-adjective + そう directly: 元気[げんき]そう."
+        }
+      },
+      {
+        "p": "この 映画[えいが]は ＿そうですね。",
+        "o": [
+          "よさ",
+          "いい",
+          "よ",
+          "いさ"
+        ],
+        "a": "よさ",
+        "t": {
+          "id": "Film ini kelihatannya bagus, ya.",
+          "en": "This film looks good."
+        },
+        "w": {
+          "id": "Pengecualian: いい → よさそう.",
+          "en": "Exception: いい → よさそう."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-sou-hearsay",
+    "name": "～そうだ（伝聞）",
+    "title": {
+      "id": "katanya, kabarnya",
+      "en": "I hear that"
+    },
+    "meaning": {
+      "id": "Bentuk biasa + そうです = katanya, kabarnya (informasi dari orang atau sumber lain). Sumber ditandai ～に よると.",
+      "en": "Plain form + そうです = I hear that, apparently (information from someone else). The source takes ～に よると."
+    },
+    "form": [
+      {
+        "id": "Bentuk biasa + そうです (KB/kata sifat な + だそうです)",
+        "en": "Plain form + そうです (noun/な-adjective + だそうです)"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "天気予報[てんきよほう]に よると、あしたは 雪[ゆき]だそうです。",
+        "id": "Menurut ramalan cuaca, besok katanya bersalju.",
+        "en": "According to the forecast, it'll snow tomorrow."
+      },
+      {
+        "jp": "山田[やまだ]さんは 結婚[けっこん]したそうです。",
+        "id": "Katanya Yamada-san sudah menikah.",
+        "en": "I hear Ms Yamada got married."
+      }
+    ],
+    "see": [
+      "n4-sou-looks",
+      "n4-rashii"
+    ],
+    "stages": [
+      "n4-08"
+    ],
+    "q": [
+      {
+        "p": "ニュースに よると、あした 台風[たいふう]が ＿そうです。",
+        "o": [
+          "来[く]る",
+          "来[き]",
+          "来[き]て",
+          "来[こ]よう"
+        ],
+        "a": "来[く]る",
+        "t": {
+          "id": "Menurut berita, katanya besok topan datang.",
+          "en": "According to the news, a typhoon is coming tomorrow."
+        },
+        "w": {
+          "id": "Kabar = bentuk biasa + そうです.",
+          "en": "Hearsay = plain form + そうです."
+        },
+        "x": {
+          "来[き]": {
+            "id": "来[き]そう = kelihatannya akan datang (kesan), bukan kabar.",
+            "en": "来[き]そう = looks like it's coming (impression), not hearsay."
+          }
+        }
+      },
+      {
+        "p": "あの 店[みせ]の ケーキは おいしい＿です。",
+        "o": [
+          "そう",
+          "らしく",
+          "ような",
+          "そうな"
+        ],
+        "a": "そう",
+        "t": {
+          "id": "Katanya kue di toko itu enak.",
+          "en": "I hear the cakes at that shop are good."
+        },
+        "w": {
+          "id": "おいしい (lengkap) + そう = katanya enak.",
+          "en": "おいしい (whole) + そう = I hear it's good."
+        }
+      },
+      {
+        "p": "天気予報[てんきよほう]＿ よると、あしたは 晴[は]れだそうです。",
+        "o": [
+          "に",
+          "で",
+          "を",
+          "が"
+        ],
+        "a": "に",
+        "t": {
+          "id": "Menurut ramalan cuaca, besok katanya cerah.",
+          "en": "According to the forecast, it'll be sunny tomorrow."
+        },
+        "w": {
+          "id": "Sumber kabar: ～に よると.",
+          "en": "The source: ～に よると."
+        }
+      },
+      {
+        "p": "鈴木[すずき]さんの お父[とう]さんは 医者[いしゃ]＿そうです。",
+        "o": [
+          "だ",
+          "な",
+          "の",
+          "で"
+        ],
+        "a": "だ",
+        "t": {
+          "id": "Katanya ayah Suzuki-san dokter.",
+          "en": "I hear Mr Suzuki's father is a doctor."
+        },
+        "w": {
+          "id": "KB + だ + そうです.",
+          "en": "Noun + だ + そうです."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-you",
+    "name": "～ようだ",
+    "title": {
+      "id": "tampaknya, seperti",
+      "en": "it seems, like"
+    },
+    "meaning": {
+      "id": "～ようです = tampaknya (dugaan dari bukti yang dirasakan). KB + の + ようだ = seperti (perumpamaan).",
+      "en": "～ようです = it seems (a guess from evidence you sense). Noun + の + ようだ = like (a comparison)."
+    },
+    "form": [
+      {
+        "id": "Bentuk biasa + ようです; KB + の + ようです; kata sifat な + な + ようです",
+        "en": "Plain form + ようです; noun + の + ようです; な-adjective + な + ようです"
+      },
+      {
+        "id": "KB + の + ような + KB: seperti …",
+        "en": "Noun + の + ような + noun: … like"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "だれか 来[き]た ようです。",
+        "id": "Tampaknya ada yang datang.",
+        "en": "It seems someone has come."
+      },
+      {
+        "jp": "雪[ゆき]の ように 白[しろ]い。",
+        "id": "Putih seperti salju.",
+        "en": "White as snow."
+      }
+    ],
+    "see": [
+      "n4-mitai",
+      "n4-rashii",
+      "n4-sou-looks",
+      "n4-youni"
+    ],
+    "stages": [
+      "n4-08"
+    ],
+    "q": [
+      {
+        "p": "電気[でんき]が 消[き]えて います。だれも いない ＿です。",
+        "o": [
+          "よう",
+          "ため",
+          "つもり",
+          "こと"
+        ],
+        "a": "よう",
+        "t": {
+          "id": "Lampunya mati. Tampaknya tidak ada orang.",
+          "en": "The lights are off. It seems nobody's in."
+        },
+        "w": {
+          "id": "Dugaan dari bukti = ～ようです.",
+          "en": "A guess from evidence = ～ようです."
+        }
+      },
+      {
+        "p": "この 部屋[へや]は 静[しず]か＿ ようです。",
+        "o": [
+          "な",
+          "の",
+          "だ",
+          "に"
+        ],
+        "a": "な",
+        "t": {
+          "id": "Kamar ini tampaknya tenang.",
+          "en": "This room seems quiet."
+        },
+        "w": {
+          "id": "Kata sifat な + な + ようです.",
+          "en": "な-adjective + な + ようです."
+        }
+      },
+      {
+        "p": "かぜ＿ ようです。のどが 痛[いた]いです。",
+        "o": [
+          "の",
+          "な",
+          "だ",
+          "に"
+        ],
+        "a": "の",
+        "t": {
+          "id": "Sepertinya saya masuk angin. Tenggorokan saya sakit.",
+          "en": "I think I've caught a cold. My throat hurts."
+        },
+        "w": {
+          "id": "KB + の + ようです.",
+          "en": "Noun + の + ようです."
+        }
+      },
+      {
+        "p": "彼女[かのじょ]は 花[はな]の ＿ きれいです。",
+        "o": [
+          "ように",
+          "ような",
+          "ようだ",
+          "ようで"
+        ],
+        "a": "ように",
+        "t": {
+          "id": "Dia cantik seperti bunga.",
+          "en": "She is as lovely as a flower."
+        },
+        "w": {
+          "id": "Menerangkan kata sifat: ～のように.",
+          "en": "Describing an adjective: ～のように."
+        },
+        "x": {
+          "ような": {
+            "id": "ような harus diikuti KB.",
+            "en": "ような must be followed by a noun."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-mitai",
+    "name": "～みたい",
+    "title": {
+      "id": "sepertinya, kayak (santai)",
+      "en": "seems, like (casual)"
+    },
+    "meaning": {
+      "id": "～みたいだ adalah versi santai ～ようだ. Langsung menempel pada KB dan kata sifat な (tanpa の/な).",
+      "en": "～みたいだ is the casual version of ～ようだ. It attaches directly to nouns and な-adjectives (no の/な)."
+    },
+    "form": [
+      {
+        "id": "Bentuk biasa / KB / kata sifat な + みたい(だ/です)",
+        "en": "Plain form / noun / な-adjective + みたい(だ/です)"
+      },
+      {
+        "id": "～みたいな + KB, ～みたいに + kata kerja",
+        "en": "～みたいな + noun, ～みたいに + verb"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "あの 人[ひと]、先生[せんせい]みたいだね。",
+        "id": "Orang itu kayak guru, ya.",
+        "en": "That person seems like a teacher."
+      },
+      {
+        "jp": "夢[ゆめ]みたい！",
+        "id": "Seperti mimpi!",
+        "en": "It's like a dream!"
+      }
+    ],
+    "see": [
+      "n4-you",
+      "n4-rashii"
+    ],
+    "stages": [
+      "n4-08"
+    ],
+    "q": [
+      {
+        "p": "外[そと]は 寒[さむ]い＿だね。",
+        "o": [
+          "みたい",
+          "らしく",
+          "ような",
+          "みたいな"
+        ],
+        "a": "みたい",
+        "t": {
+          "id": "Di luar sepertinya dingin, ya.",
+          "en": "It seems cold outside."
+        },
+        "w": {
+          "id": "Dugaan santai: bentuk biasa + みたい.",
+          "en": "A casual guess: plain form + みたい."
+        }
+      },
+      {
+        "p": "この 部屋[へや]、ホテル＿ きれいだね。",
+        "o": [
+          "みたいに",
+          "みたいな",
+          "みたいだ",
+          "みたいで"
+        ],
+        "a": "みたいに",
+        "t": {
+          "id": "Kamar ini bersih kayak hotel, ya.",
+          "en": "This room is as clean as a hotel."
+        },
+        "w": {
+          "id": "Menerangkan kata sifat: ～みたいに.",
+          "en": "Describing an adjective: ～みたいに."
+        }
+      },
+      {
+        "p": "あの 子[こ]は 元気[げんき]＿だね。",
+        "o": [
+          "みたい",
+          "なみたい",
+          "のみたい",
+          "だみたい"
+        ],
+        "a": "みたい",
+        "t": {
+          "id": "Anak itu sepertinya sehat, ya.",
+          "en": "That kid seems well."
+        },
+        "w": {
+          "id": "Kata sifat な + みたい langsung, tanpa な.",
+          "en": "な-adjective + みたい directly, without な."
+        }
+      },
+      {
+        "p": "宝[たから]くじに 当[あ]たった！ 夢[ゆめ]＿！",
+        "o": [
+          "みたい",
+          "みたいな",
+          "そう",
+          "のよう"
+        ],
+        "a": "みたい",
+        "t": {
+          "id": "Menang lotre! Kayak mimpi!",
+          "en": "I won the lottery! It's like a dream!"
+        },
+        "w": {
+          "id": "Perumpamaan santai: KB + みたい.",
+          "en": "A casual comparison: noun + みたい."
+        },
+        "x": {
+          "のよう": {
+            "id": "のよう harus ditutup だ/です: 夢[ゆめ]のようだ.",
+            "en": "のよう needs だ/です: 夢[ゆめ]のようだ."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-rashii",
+    "name": "～らしい",
+    "title": {
+      "id": "kabarnya, khas",
+      "en": "apparently; typical of"
+    },
+    "meaning": {
+      "id": "Bentuk biasa + らしい = kabarnya, rupanya (dari info yang didengar). KB + らしい = khas, layaknya (男[おとこ]らしい = jantan).",
+      "en": "Plain form + らしい = apparently (from what you've heard). Noun + らしい = typical of, befitting (男[おとこ]らしい = manly)."
+    },
+    "form": [
+      {
+        "id": "Bentuk biasa / KB / kata sifat な + らしい",
+        "en": "Plain form / noun / な-adjective + らしい"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "あの 店[みせ]は 来月[らいげつ] 閉[し]まるらしいです。",
+        "id": "Rupanya toko itu tutup bulan depan.",
+        "en": "Apparently that shop is closing next month."
+      },
+      {
+        "jp": "今日[きょう]は 春[はる]らしい 天気[てんき]ですね。",
+        "id": "Hari ini cuacanya khas musim semi, ya.",
+        "en": "It's real spring weather today."
+      }
+    ],
+    "see": [
+      "n4-sou-hearsay",
+      "n4-you",
+      "n4-mitai"
+    ],
+    "stages": [
+      "n4-08"
+    ],
+    "q": [
+      {
+        "p": "田中[たなか]さんは 会社[かいしゃ]を やめた＿です。",
+        "o": [
+          "らしい",
+          "そうな",
+          "ような",
+          "みたいな"
+        ],
+        "a": "らしい",
+        "t": {
+          "id": "Rupanya Tanaka-san keluar dari perusahaan.",
+          "en": "Apparently Mr Tanaka quit his company."
+        },
+        "w": {
+          "id": "Kabar yang didengar: bentuk biasa + らしい.",
+          "en": "Something you heard: plain form + らしい."
+        }
+      },
+      {
+        "p": "今日[きょう]は 夏[なつ]＿ 暑[あつ]い 日[ひ]ですね。",
+        "o": [
+          "らしい",
+          "そうな",
+          "みたいに",
+          "ように"
+        ],
+        "a": "らしい",
+        "t": {
+          "id": "Hari ini panas, khas musim panas, ya.",
+          "en": "It's a typically hot summer day."
+        },
+        "w": {
+          "id": "KB + らしい = khas.",
+          "en": "Noun + らしい = typical of."
+        }
+      },
+      {
+        "p": "うわさに よると、あの 二人[ふたり]は 結婚[けっこん]する＿。",
+        "o": [
+          "らしい",
+          "らしく",
+          "そうに",
+          "ような"
+        ],
+        "a": "らしい",
+        "t": {
+          "id": "Menurut gosip, rupanya mereka berdua akan menikah.",
+          "en": "Rumour has it those two are getting married."
+        },
+        "w": {
+          "id": "Dari gosip = らしい.",
+          "en": "From a rumour = らしい."
+        }
+      },
+      {
+        "p": "遊[あそ]んで ばかりで、学生[がくせい]＿ ないね。",
+        "o": [
+          "らしく",
+          "らしい",
+          "そうに",
+          "ように"
+        ],
+        "a": "らしく",
+        "t": {
+          "id": "Main terus, tidak seperti pelajar, ya.",
+          "en": "Always playing, you don't act like a student."
+        },
+        "w": {
+          "id": "らしい berubah seperti kata sifat い: らしく ない.",
+          "en": "らしい conjugates like an い-adjective: らしく ない."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-passive",
+    "name": "受身形",
+    "title": {
+      "id": "bentuk pasif (di-)",
+      "en": "passive form"
+    },
+    "meaning": {
+      "id": "Bentuk pasif: \"di-\". Pelaku ditandai に. Juga untuk hal yang merugikan (pasif penderitaan): 雨[あめ]に 降[ふ]られた = kehujanan.",
+      "en": "Passive form: \"be …-ed\". The doer takes に. Also for things that cause trouble (suffering passive): 雨[あめ]に 降[ふ]られた = got rained on."
+    },
+    "form": [
+      {
+        "id": "Kata kerja う: bunyi u → a + れる (書[か]く → 書[か]かれる)",
+        "en": "う-verbs: u-sound → a + れる (書[か]く → 書[か]かれる)"
+      },
+      {
+        "id": "Kata kerja る: る → られる (見[み]る → 見[み]られる)",
+        "en": "る-verbs: る → られる (見[み]る → 見[み]られる)"
+      },
+      {
+        "id": "する → される, 来[く]る → 来[こ]られる",
+        "en": "する → される, 来[く]る → 来[こ]られる"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "先生[せんせい]に ほめられました。",
+        "id": "Saya dipuji guru.",
+        "en": "I was praised by my teacher."
+      },
+      {
+        "jp": "電車[でんしゃ]で 足[あし]を 踏[ふ]まれました。",
+        "id": "Kaki saya diinjak di kereta.",
+        "en": "Someone stepped on my foot on the train."
+      }
+    ],
+    "see": [
+      "n4-causative",
+      "n4-potential"
+    ],
+    "stages": [
+      "n4-09"
+    ],
+    "q": [
+      {
+        "p": "母[はは]＿ しかられました。",
+        "o": [
+          "に",
+          "を",
+          "で",
+          "へ"
+        ],
+        "a": "に",
+        "t": {
+          "id": "Saya dimarahi ibu.",
+          "en": "I was scolded by my mother."
+        },
+        "w": {
+          "id": "Pelaku pada kalimat pasif ditandai に.",
+          "en": "The doer in a passive sentence takes に."
+        }
+      },
+      {
+        "p": "電車[でんしゃ]で 財布[さいふ]を ＿。",
+        "o": [
+          "盗[ぬす]まれました",
+          "盗[ぬす]みました",
+          "盗[ぬす]ませました",
+          "盗[ぬす]めました"
+        ],
+        "a": "盗[ぬす]まれました",
+        "t": {
+          "id": "Dompet saya dicuri di kereta.",
+          "en": "My wallet was stolen on the train."
+        },
+        "w": {
+          "id": "盗[ぬす]む → 盗[ぬす]まれる (pasif).",
+          "en": "盗[ぬす]む → 盗[ぬす]まれる (passive)."
+        }
+      },
+      {
+        "p": "この 寺[てら]は 八百年前[はっぴゃくねんまえ]に ＿。",
+        "o": [
+          "建[た]てられました",
+          "建[た]てました",
+          "建[た]てさせました",
+          "建[た]ちました"
+        ],
+        "a": "建[た]てられました",
+        "t": {
+          "id": "Kuil ini dibangun 800 tahun yang lalu.",
+          "en": "This temple was built 800 years ago."
+        },
+        "w": {
+          "id": "建[た]てる → 建[た]てられる (pasif).",
+          "en": "建[た]てる → 建[た]てられる (passive)."
+        }
+      },
+      {
+        "p": "帰[かえ]りに 雨[あめ]に ＿、ぬれて しまいました。",
+        "o": [
+          "降[ふ]られて",
+          "降[ふ]って",
+          "降[ふ]らせて",
+          "降[ふ]れて"
+        ],
+        "a": "降[ふ]られて",
+        "t": {
+          "id": "Waktu pulang saya kehujanan dan jadi basah.",
+          "en": "I got caught in the rain on the way home and got wet."
+        },
+        "w": {
+          "id": "Pasif penderitaan: 雨[あめ]に 降[ふ]られる = kehujanan.",
+          "en": "Suffering passive: 雨[あめ]に 降[ふ]られる = get rained on."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-causative",
+    "name": "使役形",
+    "title": {
+      "id": "bentuk kausatif (menyuruh, membiarkan)",
+      "en": "causative (make, let)"
+    },
+    "meaning": {
+      "id": "Bentuk kausatif: menyuruh atau membiarkan seseorang melakukan. ～させて ください = izinkan saya ….",
+      "en": "Causative form: make or let someone do something. ～させて ください = please let me …."
+    },
+    "form": [
+      {
+        "id": "Kata kerja う: bunyi u → a + せる (行[い]く → 行[い]かせる)",
+        "en": "う-verbs: u-sound → a + せる (行[い]く → 行[い]かせる)"
+      },
+      {
+        "id": "Kata kerja る: る → させる (食[た]べる → 食[た]べさせる)",
+        "en": "る-verbs: る → させる (食[た]べる → 食[た]べさせる)"
+      },
+      {
+        "id": "する → させる, 来[く]る → 来[こ]させる",
+        "en": "する → させる, 来[く]る → 来[こ]させる"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "母[はは]は 弟[おとうと]に 野菜[やさい]を 食[た]べさせました。",
+        "id": "Ibu menyuruh adik laki-laki makan sayur.",
+        "en": "My mother made my brother eat vegetables."
+      },
+      {
+        "jp": "少[すこ]し 考[かんが]えさせて ください。",
+        "id": "Izinkan saya berpikir sebentar.",
+        "en": "Please let me think about it a little."
+      }
+    ],
+    "see": [
+      "n4-passive"
+    ],
+    "stages": [
+      "n4-09"
+    ],
+    "q": [
+      {
+        "p": "先生[せんせい]は 学生[がくせい]に 作文[さくぶん]を ＿。",
+        "o": [
+          "書[か]かせました",
+          "書[か]かれました",
+          "書[か]けました",
+          "書[か]きました"
+        ],
+        "a": "書[か]かせました",
+        "t": {
+          "id": "Guru menyuruh murid menulis karangan.",
+          "en": "The teacher had the students write an essay."
+        },
+        "w": {
+          "id": "Menyuruh = kausatif: 書[か]く → 書[か]かせる.",
+          "en": "Make someone do = causative: 書[か]く → 書[か]かせる."
+        }
+      },
+      {
+        "p": "すみません、ここで 写真[しゃしん]を 撮[と]ら＿ ください。",
+        "o": [
+          "せて",
+          "れて",
+          "て",
+          "なくて"
+        ],
+        "a": "せて",
+        "t": {
+          "id": "Maaf, izinkan saya memotret di sini.",
+          "en": "Excuse me, please let me take photos here."
+        },
+        "w": {
+          "id": "Minta izin: kausatif て + ください.",
+          "en": "Asking to be allowed: causative て + ください."
+        }
+      },
+      {
+        "p": "子[こ]どもに 部屋[へや]を 掃除[そうじ]＿。",
+        "o": [
+          "させました",
+          "されました",
+          "できました",
+          "しました"
+        ],
+        "a": "させました",
+        "t": {
+          "id": "Saya menyuruh anak membersihkan kamar.",
+          "en": "I made my child clean the room."
+        },
+        "w": {
+          "id": "する → させる.",
+          "en": "する → させる."
+        }
+      },
+      {
+        "p": "母[はは]は 私[わたし]を 一人[ひとり]で 旅行[りょこう]に 行[い]か＿。",
+        "o": [
+          "せて くれました",
+          "れて くれました",
+          "せられました",
+          "れました"
+        ],
+        "a": "せて くれました",
+        "t": {
+          "id": "Ibu mengizinkan saya pergi jalan-jalan sendirian.",
+          "en": "My mother let me go travelling alone."
+        },
+        "w": {
+          "id": "Membiarkan (dengan baik hati) = ～させて くれる.",
+          "en": "Kindly letting someone = ～させて くれる."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-sonkeigo",
+    "name": "尊敬語",
+    "title": {
+      "id": "bahasa hormat",
+      "en": "honorific language"
+    },
+    "meaning": {
+      "id": "Meninggikan perbuatan orang lain (atasan, tamu). Ada kata khusus (いらっしゃる, 召[め]し上[あ]がる, おっしゃる, なさる) dan pola お + batang ます + に なる.",
+      "en": "Raises another person's actions (superiors, customers). There are special verbs (いらっしゃる, 召[め]し上[あ]がる, おっしゃる, なさる) and the pattern お + ます-stem + に なる."
+    },
+    "form": [
+      {
+        "id": "行[い]く・来[く]る・いる → いらっしゃる; 食[た]べる → 召[め]し上[あ]がる; 言[い]う → おっしゃる; する → なさる",
+        "en": "行[い]く・来[く]る・いる → いらっしゃる; 食[た]べる → 召[め]し上[あ]がる; 言[い]う → おっしゃる; する → なさる"
+      },
+      {
+        "id": "お + batang ます + に なります",
+        "en": "お + ます-stem + に なります"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "社長[しゃちょう]は 何時[なんじ]に いらっしゃいますか。",
+        "id": "Pukul berapa direktur datang?",
+        "en": "What time will the president arrive?"
+      },
+      {
+        "jp": "先生[せんせい]は もう お帰[かえ]りに なりました。",
+        "id": "Guru sudah pulang.",
+        "en": "The teacher has already gone home."
+      }
+    ],
+    "see": [
+      "n4-kenjougo"
+    ],
+    "stages": [
+      "n4-10"
+    ],
+    "q": [
+      {
+        "p": "どうぞ、たくさん ＿ください。",
+        "o": [
+          "召[め]し上[あ]がって",
+          "いただいて",
+          "参[まい]って",
+          "申[もう]して"
+        ],
+        "a": "召[め]し上[あ]がって",
+        "t": {
+          "id": "Silakan makan yang banyak.",
+          "en": "Please help yourself."
+        },
+        "w": {
+          "id": "Tamu makan = 召[め]し上[あ]がる (hormat).",
+          "en": "A guest eating = 召[め]し上[あ]がる (honorific)."
+        },
+        "x": {
+          "いただいて": {
+            "id": "いただく merendah, untuk diri sendiri.",
+            "en": "いただく is humble, for yourself."
+          }
+        }
+      },
+      {
+        "p": "先生[せんせい]が そう ＿。",
+        "o": [
+          "おっしゃいました",
+          "申[もう]しました",
+          "言[い]いました",
+          "参[まい]りました"
+        ],
+        "a": "おっしゃいました",
+        "t": {
+          "id": "Guru berkata begitu. (hormat)",
+          "en": "The teacher said so. (honorific)"
+        },
+        "w": {
+          "id": "Atasan berkata = おっしゃる.",
+          "en": "A superior says = おっしゃる."
+        }
+      },
+      {
+        "p": "社長[しゃちょう]は 会議室[かいぎしつ]に ＿。",
+        "o": [
+          "いらっしゃいます",
+          "おります",
+          "参[まい]ります",
+          "ございます"
+        ],
+        "a": "いらっしゃいます",
+        "t": {
+          "id": "Direktur ada di ruang rapat.",
+          "en": "The president is in the meeting room."
+        },
+        "w": {
+          "id": "Atasan ada = いらっしゃる.",
+          "en": "A superior is (somewhere) = いらっしゃる."
+        },
+        "x": {
+          "おります": {
+            "id": "おる merendah, untuk diri sendiri.",
+            "en": "おる is humble, for yourself."
+          }
+        }
+      },
+      {
+        "p": "部長[ぶちょう]は もう お帰[かえ]り＿ なりました。",
+        "o": [
+          "に",
+          "を",
+          "が",
+          "で"
+        ],
+        "a": "に",
+        "t": {
+          "id": "Manajer sudah pulang.",
+          "en": "The manager has already left."
+        },
+        "w": {
+          "id": "Pola hormat: お + batang ます + に なる.",
+          "en": "Honorific pattern: お + ます-stem + に なる."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-kenjougo",
+    "name": "謙譲語",
+    "title": {
+      "id": "bahasa merendah",
+      "en": "humble language"
+    },
+    "meaning": {
+      "id": "Merendahkan perbuatan diri sendiri untuk menghormati lawan bicara. Kata khusus (参[まい]る, いただく, 申[もう]す, いたす, おる) dan pola お + batang ます + する.",
+      "en": "Lowers your own actions to show respect to the listener. Special verbs (参[まい]る, いただく, 申[もう]す, いたす, おる) and the pattern お + ます-stem + する."
+    },
+    "form": [
+      {
+        "id": "行[い]く・来[く]る → 参[まい]る; 食[た]べる・もらう → いただく; 言[い]う → 申[もう]す; する → いたす; いる → おる",
+        "en": "行[い]く・来[く]る → 参[まい]る; 食[た]べる・もらう → いただく; 言[い]う → 申[もう]す; する → いたす; いる → おる"
+      },
+      {
+        "id": "お + batang ます + します",
+        "en": "お + ます-stem + します"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "はじめまして。田中[たなか]と 申[もう]します。",
+        "id": "Salam kenal. Nama saya Tanaka.",
+        "en": "How do you do. My name is Tanaka."
+      },
+      {
+        "jp": "お荷物[にもつ]を お持[も]ちします。",
+        "id": "Saya bawakan barang Anda.",
+        "en": "Let me carry your bags."
+      }
+    ],
+    "see": [
+      "n4-sonkeigo"
+    ],
+    "stages": [
+      "n4-10"
+    ],
+    "q": [
+      {
+        "p": "はじめまして。リナと ＿。",
+        "o": [
+          "申[もう]します",
+          "おっしゃいます",
+          "なさいます",
+          "いらっしゃいます"
+        ],
+        "a": "申[もう]します",
+        "t": {
+          "id": "Salam kenal. Nama saya Rina.",
+          "en": "How do you do. My name is Rina."
+        },
+        "w": {
+          "id": "Memperkenalkan diri: ～と 申[もう]します (merendah).",
+          "en": "Introducing yourself: ～と 申[もう]します (humble)."
+        }
+      },
+      {
+        "p": "あした 三時[さんじ]に そちらへ ＿。",
+        "o": [
+          "参[まい]ります",
+          "いらっしゃいます",
+          "召[め]し上[あ]がります",
+          "おっしゃいます"
+        ],
+        "a": "参[まい]ります",
+        "t": {
+          "id": "Besok jam tiga saya ke sana.",
+          "en": "I'll come to you at three tomorrow."
+        },
+        "w": {
+          "id": "Saya pergi/datang = 参[まい]る (merendah).",
+          "en": "I go/come = 参[まい]る (humble)."
+        }
+      },
+      {
+        "p": "重[おも]そうですね。お＿ しましょうか。",
+        "o": [
+          "持[も]ち",
+          "持[も]って",
+          "持[も]つ",
+          "持[も]た"
+        ],
+        "a": "持[も]ち",
+        "t": {
+          "id": "Kelihatannya berat. Boleh saya bawakan?",
+          "en": "That looks heavy. Shall I carry it for you?"
+        },
+        "w": {
+          "id": "Pola merendah: お + batang ます + する.",
+          "en": "Humble pattern: お + ます-stem + する."
+        }
+      },
+      {
+        "p": "では、＿。",
+        "o": [
+          "いただきます",
+          "召[め]し上[あ]がります",
+          "くださいます",
+          "なさいます"
+        ],
+        "a": "いただきます",
+        "t": {
+          "id": "Baiklah, saya makan. (sebelum makan)",
+          "en": "Well then, I'll have some. (before eating)"
+        },
+        "w": {
+          "id": "Saya makan/menerima = いただく.",
+          "en": "I eat/receive = いただく."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-node",
+    "name": "～ので",
+    "title": {
+      "id": "karena (sopan)",
+      "en": "because, since (soft)"
+    },
+    "meaning": {
+      "id": "～ので = karena. Lebih halus dan objektif daripada から, cocok untuk alasan saat meminta izin atau minta maaf.",
+      "en": "～ので = because. Softer and more objective than から, good for giving reasons when asking or apologising."
+    },
+    "form": [
+      {
+        "id": "Bentuk biasa + ので",
+        "en": "Plain form + ので"
+      },
+      {
+        "id": "KB / kata sifat な + な + ので",
+        "en": "Noun / な-adjective + な + ので"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "頭[あたま]が 痛[いた]いので、早[はや]く 帰[かえ]っても いいですか。",
+        "id": "Karena kepala saya sakit, boleh saya pulang lebih awal?",
+        "en": "I have a headache, so may I go home early?"
+      },
+      {
+        "jp": "雨[あめ]なので、試合[しあい]は 中止[ちゅうし]です。",
+        "id": "Karena hujan, pertandingan dibatalkan.",
+        "en": "Because of the rain, the match is cancelled."
+      }
+    ],
+    "see": [
+      "n5-kara-reason",
+      "n4-noni"
+    ],
+    "stages": [
+      "n4-01"
+    ],
+    "q": [
+      {
+        "p": "熱[ねつ]が ある＿、今日[きょう]は 休[やす]ませて ください。",
+        "o": [
+          "ので",
+          "のに",
+          "ても",
+          "けど"
+        ],
+        "a": "ので",
+        "t": {
+          "id": "Karena saya demam, izinkan saya libur hari ini.",
+          "en": "I have a fever, so please let me take today off."
+        },
+        "w": {
+          "id": "Alasan sopan saat minta izin = ～ので.",
+          "en": "A polite reason when asking = ～ので."
+        }
+      },
+      {
+        "p": "あしたは 休[やす]み＿ので、ゆっくり 寝[ね]ます。",
+        "o": [
+          "な",
+          "だ",
+          "の",
+          "で"
+        ],
+        "a": "な",
+        "t": {
+          "id": "Karena besok libur, saya akan tidur puas.",
+          "en": "Tomorrow's a day off, so I'll sleep in."
+        },
+        "w": {
+          "id": "KB + な + ので.",
+          "en": "Noun + な + ので."
+        }
+      },
+      {
+        "p": "道[みち]が 込[こ]んで いた＿、遅[おく]れて しまいました。",
+        "o": [
+          "ので",
+          "のに",
+          "ても",
+          "と"
+        ],
+        "a": "ので",
+        "t": {
+          "id": "Karena jalannya macet, saya terlambat.",
+          "en": "The roads were busy, so I was late."
+        },
+        "w": {
+          "id": "Sebab akibat = ～ので.",
+          "en": "Cause and effect = ～ので."
+        },
+        "x": {
+          "のに": {
+            "id": "のに = padahal (berlawanan), bukan karena.",
+            "en": "のに = even though (contrast), not because."
+          }
+        }
+      },
+      {
+        "p": "この 辺[へん]は 静[しず]か＿ので、よく 眠[ねむ]れます。",
+        "o": [
+          "な",
+          "だ",
+          "の",
+          "に"
+        ],
+        "a": "な",
+        "t": {
+          "id": "Daerah sini tenang, jadi saya bisa tidur nyenyak.",
+          "en": "It's quiet around here, so I sleep well."
+        },
+        "w": {
+          "id": "Kata sifat な + な + ので.",
+          "en": "な-adjective + な + ので."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-noni",
+    "name": "～のに",
+    "title": {
+      "id": "padahal",
+      "en": "even though, despite"
+    },
+    "meaning": {
+      "id": "～のに = padahal. Hasilnya berlawanan dengan harapan; sering mengandung rasa kecewa atau heran.",
+      "en": "～のに = even though. The result goes against expectations; it often carries disappointment or surprise."
+    },
+    "form": [
+      {
+        "id": "Bentuk biasa + のに",
+        "en": "Plain form + のに"
+      },
+      {
+        "id": "KB / kata sifat な + な + のに",
+        "en": "Noun / な-adjective + な + のに"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "たくさん 勉強[べんきょう]したのに、試験[しけん]に 落[お]ちました。",
+        "id": "Padahal sudah banyak belajar, saya gagal ujian.",
+        "en": "Even though I studied a lot, I failed the exam."
+      },
+      {
+        "jp": "日曜日[にちようび]なのに、仕事[しごと]です。",
+        "id": "Padahal hari Minggu, saya kerja.",
+        "en": "It's Sunday, but I have to work."
+      }
+    ],
+    "see": [
+      "n4-node",
+      "n5-ga-but"
+    ],
+    "stages": [
+      "n4-01"
+    ],
+    "q": [
+      {
+        "p": "約束[やくそく]した＿、彼[かれ]は 来[き]ませんでした。",
+        "o": [
+          "のに",
+          "ので",
+          "から",
+          "たら"
+        ],
+        "a": "のに",
+        "t": {
+          "id": "Padahal sudah janji, dia tidak datang.",
+          "en": "Even though he promised, he didn't come."
+        },
+        "w": {
+          "id": "Berlawanan dengan harapan = ～のに.",
+          "en": "Against expectations = ～のに."
+        }
+      },
+      {
+        "p": "まだ 四月[しがつ]＿のに、暑[あつ]いですね。",
+        "o": [
+          "な",
+          "だ",
+          "の",
+          "で"
+        ],
+        "a": "な",
+        "t": {
+          "id": "Padahal masih April, panas ya.",
+          "en": "It's only April, but it's hot."
+        },
+        "w": {
+          "id": "KB + な + のに.",
+          "en": "Noun + な + のに."
+        }
+      },
+      {
+        "p": "高[たか]い＿、すぐ 壊[こわ]れました。",
+        "o": [
+          "のに",
+          "ので",
+          "から",
+          "と"
+        ],
+        "a": "のに",
+        "t": {
+          "id": "Padahal mahal, langsung rusak.",
+          "en": "Even though it was expensive, it broke straight away."
+        },
+        "w": {
+          "id": "Mahal tetapi cepat rusak (tidak sesuai harapan) = のに.",
+          "en": "Expensive yet broke quickly (unexpected) = のに."
+        }
+      },
+      {
+        "p": "せっかく 作[つく]った＿、だれも 食[た]べませんでした。",
+        "o": [
+          "のに",
+          "ので",
+          "から",
+          "ば"
+        ],
+        "a": "のに",
+        "t": {
+          "id": "Padahal sudah susah payah dibuat, tidak ada yang makan.",
+          "en": "I went to the trouble of making it, but nobody ate it."
+        },
+        "w": {
+          "id": "Rasa kecewa = ～のに.",
+          "en": "Disappointment = ～のに."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-toki",
+    "name": "～とき",
+    "title": {
+      "id": "ketika, saat",
+      "en": "when, at the time"
+    },
+    "meaning": {
+      "id": "～とき = ketika. Bentuk kamus + とき: saat sebelum/sedang terjadi; bentuk た + とき: setelah terjadi.",
+      "en": "～とき = when. Dictionary form + とき: before or while it happens; た-form + とき: after it has happened."
+    },
+    "form": [
+      {
+        "id": "Bentuk biasa + とき",
+        "en": "Plain form + とき"
+      },
+      {
+        "id": "KB + の + とき; kata sifat な + な + とき",
+        "en": "Noun + の + とき; な-adjective + な + とき"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "子[こ]どもの とき、よく 川[かわ]で 遊[あそ]びました。",
+        "id": "Waktu kecil, saya sering main di sungai.",
+        "en": "When I was a child, I often played in the river."
+      },
+      {
+        "jp": "日本[にほん]へ 行[い]く とき、カメラを 買[か]いました。",
+        "id": "Saat akan pergi ke Jepang, saya membeli kamera.",
+        "en": "I bought a camera when I was going to Japan."
+      }
+    ],
+    "see": [
+      "n5-mae-ni",
+      "n4-nagara"
+    ],
+    "stages": [
+      "n4-01"
+    ],
+    "q": [
+      {
+        "p": "子[こ]ども＿ とき、犬[いぬ]を 飼[か]って いました。",
+        "o": [
+          "の",
+          "な",
+          "だ",
+          "に"
+        ],
+        "a": "の",
+        "t": {
+          "id": "Waktu kecil, saya memelihara anjing.",
+          "en": "When I was a child, I had a dog."
+        },
+        "w": {
+          "id": "KB + の + とき.",
+          "en": "Noun + の + とき."
+        }
+      },
+      {
+        "p": "寝[ね]る ＿、電気[でんき]を 消[け]して ください。",
+        "o": [
+          "とき",
+          "まで",
+          "あと",
+          "ながら"
+        ],
+        "a": "とき",
+        "t": {
+          "id": "Saat mau tidur, tolong matikan lampu.",
+          "en": "Please turn off the light when you go to bed."
+        },
+        "w": {
+          "id": "Saat (melakukan sesuatu) = ～とき.",
+          "en": "At the time (you do it) = ～とき."
+        }
+      },
+      {
+        "p": "家[いえ]に ＿ とき、「ただいま」と 言[い]います。",
+        "o": [
+          "帰[かえ]った",
+          "帰[かえ]る",
+          "帰[かえ]って",
+          "帰[かえ]り"
+        ],
+        "a": "帰[かえ]った",
+        "t": {
+          "id": "Waktu sudah sampai di rumah, kita bilang \"tadaima\".",
+          "en": "When you get home, you say \"tadaima\"."
+        },
+        "w": {
+          "id": "Setelah tiba di rumah = bentuk た + とき.",
+          "en": "After arriving home = た-form + とき."
+        },
+        "x": {
+          "帰[かえ]る": {
+            "id": "帰[かえ]る とき = saat akan pulang (belum sampai).",
+            "en": "帰[かえ]る とき = when leaving for home (not there yet)."
+          }
+        }
+      },
+      {
+        "p": "暇[ひま]＿ とき、何[なに]を しますか。",
+        "o": [
+          "な",
+          "の",
+          "だ",
+          "に"
+        ],
+        "a": "な",
+        "t": {
+          "id": "Saat senggang, kamu melakukan apa?",
+          "en": "What do you do when you're free?"
+        },
+        "w": {
+          "id": "Kata sifat な + な + とき.",
+          "en": "な-adjective + な + とき."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-nagara",
+    "name": "～ながら",
+    "title": {
+      "id": "sambil",
+      "en": "while (doing)"
+    },
+    "meaning": {
+      "id": "Batang ます + ながら = sambil. Dua kegiatan oleh orang yang sama pada waktu yang sama; kegiatan utama ada di belakang.",
+      "en": "ます-stem + ながら = while doing. Two actions by the same person at the same time; the main action comes last."
+    },
+    "form": [
+      {
+        "id": "Batang ます + ながら",
+        "en": "ます-stem + ながら"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "音楽[おんがく]を 聞[き]きながら 勉強[べんきょう]します。",
+        "id": "Saya belajar sambil mendengarkan musik.",
+        "en": "I study while listening to music."
+      },
+      {
+        "jp": "歩[ある]きながら 携帯[けいたい]を 見[み]ないで ください。",
+        "id": "Jangan melihat HP sambil berjalan.",
+        "en": "Please don't look at your phone while walking."
+      }
+    ],
+    "see": [
+      "n4-toki"
+    ],
+    "stages": [
+      "n4-01"
+    ],
+    "q": [
+      {
+        "p": "テレビを 見[み]＿ ご飯[はん]を 食[た]べます。",
+        "o": [
+          "ながら",
+          "たり",
+          "てから",
+          "たら"
+        ],
+        "a": "ながら",
+        "t": {
+          "id": "Saya makan sambil menonton TV.",
+          "en": "I eat while watching TV."
+        },
+        "w": {
+          "id": "Dua kegiatan bersamaan = batang ます + ながら.",
+          "en": "Two actions at once = ます-stem + ながら."
+        }
+      },
+      {
+        "p": "コーヒーを ＿ながら 話[はな]しましょう。",
+        "o": [
+          "飲[の]み",
+          "飲[の]む",
+          "飲[の]んで",
+          "飲[の]んだ"
+        ],
+        "a": "飲[の]み",
+        "t": {
+          "id": "Mari bicara sambil minum kopi.",
+          "en": "Let's talk over coffee."
+        },
+        "w": {
+          "id": "ながら menempel pada batang ます: 飲[の]み.",
+          "en": "ながら attaches to the ます-stem: 飲[の]み."
+        }
+      },
+      {
+        "p": "アルバイトを ＿ながら 大学[だいがく]に 通[かよ]って います。",
+        "o": [
+          "し",
+          "する",
+          "して",
+          "した"
+        ],
+        "a": "し",
+        "t": {
+          "id": "Saya kuliah sambil kerja sambilan.",
+          "en": "I go to university while working part-time."
+        },
+        "w": {
+          "id": "する → batang し + ながら.",
+          "en": "する → stem し + ながら."
+        }
+      },
+      {
+        "p": "歌[うた]を ＿ながら シャワーを 浴[あ]びます。",
+        "o": [
+          "歌[うた]い",
+          "歌[うた]う",
+          "歌[うた]って",
+          "歌[うた]った"
+        ],
+        "a": "歌[うた]い",
+        "t": {
+          "id": "Saya mandi sambil bernyanyi.",
+          "en": "I sing while I shower."
+        },
+        "w": {
+          "id": "歌[うた]う → batang 歌[うた]い + ながら.",
+          "en": "歌[うた]う → stem 歌[うた]い + ながら."
+        }
+      }
+    ]
+  }
+]

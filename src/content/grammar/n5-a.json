@@ -1,0 +1,849 @@
+[
+  {
+    "id": "n5-wa",
+    "name": "は",
+    "type": "particle",
+    "title": { "id": "penanda topik", "en": "topic marker" },
+    "meaning": {
+      "id": "は (dibaca \"wa\") menandai topik kalimat: hal yang sedang dibicarakan. Bagian setelah は menjelaskan topik itu.",
+      "en": "は (read \"wa\") marks the topic of the sentence: what you are talking about. What follows は says something about it."
+    },
+    "form": [{ "id": "Kata benda + は + keterangan", "en": "Noun + は + comment" }],
+    "notes": [
+      {
+        "id": "Sebagai partikel, は selalu dibaca \"wa\", bukan \"ha\".",
+        "en": "As a particle, は is always read \"wa\", not \"ha\"."
+      },
+      {
+        "id": "は juga dipakai untuk kontras: 肉[にく]は 食[た]べますが、魚[さかな]は 食[た]べません (daging saya makan, tapi ikan tidak).",
+        "en": "は is also used for contrast: 肉[にく]は 食[た]べますが、魚[さかな]は 食[た]べません (meat I eat, but fish I don't)."
+      }
+    ],
+    "ex": [
+      { "jp": "私[わたし]は インドネシア人[じん]です。", "id": "Saya orang Indonesia.", "en": "I am Indonesian." },
+      { "jp": "東京[とうきょう]は 大[おお]きい 町[まち]です。", "id": "Tokyo adalah kota yang besar.", "en": "Tokyo is a big city." }
+    ],
+    "see": ["n5-ga", "n5-mo"],
+    "stages": ["n5-03"],
+    "q": [
+      {
+        "p": "私[わたし]＿ 学生[がくせい]です。",
+        "o": ["は", "を", "で", "へ"],
+        "a": "は",
+        "t": { "id": "Saya pelajar.", "en": "I am a student." },
+        "w": { "id": "は menandai topik: \"tentang saya\", lalu dijelaskan \"pelajar\".", "en": "は marks the topic, \"as for me\", then \"a student\" describes it." }
+      },
+      {
+        "p": "これ＿ 私[わたし]の 本[ほん]です。",
+        "o": ["は", "を", "に", "で"],
+        "a": "は",
+        "t": { "id": "Ini buku saya.", "en": "This is my book." },
+        "w": { "id": "これ adalah topiknya; は menghubungkannya dengan keterangan \"buku saya\".", "en": "これ is the topic; は links it to the comment \"my book\"." }
+      },
+      {
+        "p": "田中[たなか]さん＿ 先生[せんせい]じゃありません。",
+        "o": ["は", "を", "へ", "で"],
+        "a": "は",
+        "t": { "id": "Tanaka-san bukan guru.", "en": "Mr Tanaka is not a teacher." },
+        "w": { "id": "Kalimat A は B じゃありません: topik A, lalu \"bukan B\".", "en": "A は B じゃありません: topic A, then \"is not B\"." }
+      },
+      {
+        "p": "今日[きょう]＿ 日曜日[にちようび]です。",
+        "o": ["は", "を", "で", "へ"],
+        "a": "は",
+        "t": { "id": "Hari ini hari Minggu.", "en": "Today is Sunday." },
+        "w": { "id": "今日 (hari ini) adalah topik yang dijelaskan: \"hari Minggu\".", "en": "今日 (today) is the topic being described: \"Sunday\"." }
+      }
+    ]
+  },
+  {
+    "id": "n5-ga",
+    "name": "が",
+    "type": "particle",
+    "title": { "id": "penanda subjek", "en": "subject marker" },
+    "meaning": {
+      "id": "が menandai subjek: siapa atau apa yang melakukan atau yang ada. Dipakai untuk informasi baru, setelah kata tanya, dan dengan ある・いる・好[す]き・わかる.",
+      "en": "が marks the subject: who or what does something or exists. It is used for new information, after question words, and with ある・いる・好[す]き・わかる."
+    },
+    "form": [{ "id": "Kata benda + が + kata kerja/sifat", "en": "Noun + が + verb/adjective" }],
+    "notes": [
+      {
+        "id": "Kata tanya sebagai subjek (だれ, 何[なに], どれ) selalu memakai が, tidak pernah は.",
+        "en": "A question word as subject (だれ, 何[なに], どれ) always takes が, never は."
+      }
+    ],
+    "ex": [
+      { "jp": "部屋[へや]に 犬[いぬ]が います。", "id": "Ada anjing di kamar.", "en": "There is a dog in the room." },
+      { "jp": "だれが 作[つく]りましたか。", "id": "Siapa yang membuatnya?", "en": "Who made it?" }
+    ],
+    "see": ["n5-wa", "n5-aru-iru", "n5-suki"],
+    "stages": ["n5-03", "n5-08"],
+    "q": [
+      {
+        "p": "だれ＿ 来[き]ましたか。",
+        "o": ["が", "は", "を", "で"],
+        "a": "が",
+        "t": { "id": "Siapa yang datang?", "en": "Who came?" },
+        "w": { "id": "Kata tanya sebagai subjek memakai が: だれが.", "en": "A question word as subject takes が: だれが." },
+        "x": { "は": { "id": "だれは tidak dipakai: kata tanya tidak bisa jadi topik.", "en": "だれは is not used: a question word can't be the topic." } }
+      },
+      {
+        "p": "あそこに 猫[ねこ]＿ います。",
+        "o": ["が", "を", "で", "へ"],
+        "a": "が",
+        "t": { "id": "Ada kucing di sana.", "en": "There is a cat over there." },
+        "w": { "id": "Yang ada (subjek いる) ditandai が.", "en": "What exists (the subject of いる) is marked with が." }
+      },
+      {
+        "p": "私[わたし]は 音楽[おんがく]＿ 好[す]きです。",
+        "o": ["が", "を", "で", "へ"],
+        "a": "が",
+        "t": { "id": "Saya suka musik.", "en": "I like music." },
+        "w": { "id": "好[す]き memakai が untuk hal yang disukai.", "en": "好[す]き takes が for the thing you like." },
+        "x": { "を": { "id": "好[す]き adalah kata sifat, jadi tidak memakai を.", "en": "好[す]き is an adjective, so it doesn't take を." } }
+      },
+      {
+        "p": "どれ＿ あなたの かさですか。",
+        "o": ["が", "は", "を", "に"],
+        "a": "が",
+        "t": { "id": "Yang mana payungmu?", "en": "Which one is your umbrella?" },
+        "w": { "id": "どれ adalah kata tanya sebagai subjek, jadi memakai が.", "en": "どれ is a question word as subject, so it takes が." }
+      }
+    ]
+  },
+  {
+    "id": "n5-wo",
+    "name": "を",
+    "type": "particle",
+    "title": { "id": "penanda objek", "en": "object marker" },
+    "meaning": {
+      "id": "を (dibaca \"o\") menandai objek langsung: benda yang dikenai perbuatan. Juga tempat yang dilalui atau ditinggalkan.",
+      "en": "を (read \"o\") marks the direct object: the thing the action is done to. It also marks a place you move through or leave."
+    },
+    "form": [{ "id": "Kata benda + を + kata kerja", "en": "Noun + を + verb" }],
+    "ex": [
+      { "jp": "毎晩[まいばん] 本[ほん]を 読[よ]みます。", "id": "Saya membaca buku setiap malam.", "en": "I read a book every night." },
+      { "jp": "道[みち]を わたります。", "id": "Saya menyeberang jalan.", "en": "I cross the road." }
+    ],
+    "see": ["n5-ga", "n5-ni"],
+    "stages": ["n5-04"],
+    "q": [
+      {
+        "p": "毎朝[まいあさ] パン＿ 食[た]べます。",
+        "o": ["を", "が", "に", "へ"],
+        "a": "を",
+        "t": { "id": "Setiap pagi saya makan roti.", "en": "I eat bread every morning." },
+        "w": { "id": "Yang dimakan (objek) ditandai を.", "en": "What is eaten (the object) is marked with を." }
+      },
+      {
+        "p": "夜[よる] テレビ＿ 見[み]ます。",
+        "o": ["を", "に", "で", "へ"],
+        "a": "を",
+        "t": { "id": "Malam hari saya menonton TV.", "en": "I watch TV at night." },
+        "w": { "id": "Yang ditonton adalah objek: テレビを.", "en": "What you watch is the object: テレビを." }
+      },
+      {
+        "p": "公園[こうえん]＿ 散歩[さんぽ]します。",
+        "o": ["を", "が", "へ", "と"],
+        "a": "を",
+        "t": { "id": "Saya berjalan-jalan melewati taman.", "en": "I take a walk through the park." },
+        "w": { "id": "を menandai tempat yang dilalui saat bergerak (jalan-jalan, menyeberang).", "en": "を marks a place you move through (walking, crossing)." }
+      },
+      {
+        "p": "日本語[にほんご]＿ 勉強[べんきょう]します。",
+        "o": ["を", "に", "へ", "の"],
+        "a": "を",
+        "t": { "id": "Saya belajar bahasa Jepang.", "en": "I study Japanese." },
+        "w": { "id": "Yang dipelajari adalah objek: 日本語[にほんご]を.", "en": "What you study is the object: 日本語[にほんご]を." }
+      }
+    ]
+  },
+  {
+    "id": "n5-ni",
+    "name": "に",
+    "type": "particle",
+    "title": { "id": "waktu, tujuan, tempat keberadaan", "en": "time, destination, location" },
+    "meaning": {
+      "id": "に menandai waktu tertentu (jam, hari), tujuan gerak, tempat sesuatu berada (dengan ある・いる), dan penerima (memberi kepada, menulis kepada).",
+      "en": "に marks a specific time (clock time, day), a destination, where something is (with ある・いる), and a recipient (give to, write to)."
+    },
+    "form": [
+      { "id": "Waktu + に + kata kerja", "en": "Time + に + verb" },
+      { "id": "Tempat + に + あります/います/行[い]きます", "en": "Place + に + あります/います/行[い]きます" }
+    ],
+    "notes": [
+      {
+        "id": "Kata waktu relatif seperti 今日[きょう], あした, 毎日[まいにち] tidak memakai に.",
+        "en": "Relative time words such as 今日[きょう], あした, 毎日[まいにち] don't take に."
+      }
+    ],
+    "ex": [
+      { "jp": "六時[ろくじ]に 起[お]きます。", "id": "Saya bangun jam enam.", "en": "I get up at six." },
+      { "jp": "かばんの 中[なか]に さいふが あります。", "id": "Di dalam tas ada dompet.", "en": "There is a wallet in the bag." }
+    ],
+    "see": ["n5-de", "n5-he", "n5-aru-iru"],
+    "stages": ["n5-04", "n5-08", "n5-11"],
+    "q": [
+      {
+        "p": "七時[しちじ]＿ 起[お]きます。",
+        "o": ["に", "で", "を", "が"],
+        "a": "に",
+        "t": { "id": "Saya bangun jam tujuh.", "en": "I get up at seven." },
+        "w": { "id": "Jam tertentu memakai に: 七時[しちじ]に.", "en": "A clock time takes に: 七時[しちじ]に." }
+      },
+      {
+        "p": "友[とも]だち＿ 手紙[てがみ]を 書[か]きます。",
+        "o": ["に", "で", "を", "が"],
+        "a": "に",
+        "t": { "id": "Saya menulis surat kepada teman.", "en": "I write a letter to a friend." },
+        "w": { "id": "Penerima (kepada siapa) ditandai に.", "en": "The recipient (to whom) is marked with に." }
+      },
+      {
+        "p": "机[つくえ]の 上[うえ]＿ 本[ほん]が あります。",
+        "o": ["に", "で", "を", "へ"],
+        "a": "に",
+        "t": { "id": "Ada buku di atas meja.", "en": "There is a book on the desk." },
+        "w": { "id": "Tempat keberadaan dengan あります memakai に.", "en": "Where something is, with あります, takes に." },
+        "x": { "で": { "id": "で untuk tempat kegiatan, bukan tempat benda berada.", "en": "で is for where an action happens, not where something is." } }
+      },
+      {
+        "p": "来年[らいねん] 日本[にほん]＿ 行[い]きます。",
+        "o": ["に", "で", "を", "が"],
+        "a": "に",
+        "t": { "id": "Tahun depan saya pergi ke Jepang.", "en": "I'm going to Japan next year." },
+        "w": { "id": "Tujuan gerak memakai に (atau へ).", "en": "A destination takes に (or へ)." }
+      }
+    ]
+  },
+  {
+    "id": "n5-de",
+    "name": "で",
+    "type": "particle",
+    "title": { "id": "tempat kegiatan, alat", "en": "place of action, means" },
+    "meaning": {
+      "id": "で menandai tempat terjadinya kegiatan, dan alat atau cara (dengan bus, dengan pena, dalam bahasa Jepang).",
+      "en": "で marks where an action happens, and the means or tool (by bus, with a pen, in Japanese)."
+    },
+    "form": [
+      { "id": "Tempat + で + kata kerja kegiatan", "en": "Place + で + action verb" },
+      { "id": "Alat/cara + で + kata kerja", "en": "Tool/means + で + verb" }
+    ],
+    "ex": [
+      { "jp": "図書館[としょかん]で 勉強[べんきょう]します。", "id": "Saya belajar di perpustakaan.", "en": "I study at the library." },
+      { "jp": "電車[でんしゃ]で 会社[かいしゃ]へ 行[い]きます。", "id": "Saya pergi ke kantor naik kereta.", "en": "I go to work by train." }
+    ],
+    "see": ["n5-ni", "n5-wo"],
+    "stages": ["n5-04"],
+    "q": [
+      {
+        "p": "図書館[としょかん]＿ 本[ほん]を 読[よ]みます。",
+        "o": ["で", "に", "を", "へ"],
+        "a": "で",
+        "t": { "id": "Saya membaca buku di perpustakaan.", "en": "I read books at the library." },
+        "w": { "id": "Tempat kegiatan (membaca) memakai で.", "en": "Where an action (reading) happens takes で." },
+        "x": { "に": { "id": "に untuk tempat benda berada atau tujuan, bukan tempat kegiatan.", "en": "に is for where something is or a destination, not where an action happens." } }
+      },
+      {
+        "p": "バス＿ 学校[がっこう]へ 行[い]きます。",
+        "o": ["で", "に", "を", "が"],
+        "a": "で",
+        "t": { "id": "Saya pergi ke sekolah naik bus.", "en": "I go to school by bus." },
+        "w": { "id": "Alat transportasi memakai で.", "en": "A means of transport takes で." }
+      },
+      {
+        "p": "はし＿ ご飯[はん]を 食[た]べます。",
+        "o": ["で", "を", "に", "へ"],
+        "a": "で",
+        "t": { "id": "Saya makan nasi dengan sumpit.", "en": "I eat rice with chopsticks." },
+        "w": { "id": "Alat yang dipakai memakai で.", "en": "The tool you use takes で." }
+      },
+      {
+        "p": "ペン＿ 名前[なまえ]を 書[か]きます。",
+        "o": ["で", "を", "に", "が"],
+        "a": "で",
+        "t": { "id": "Saya menulis nama dengan pena.", "en": "I write my name with a pen." },
+        "w": { "id": "Alat menulis memakai で; objeknya (nama) sudah memakai を.", "en": "The writing tool takes で; the object (name) already has を." }
+      }
+    ]
+  },
+  {
+    "id": "n5-he",
+    "name": "へ",
+    "type": "particle",
+    "title": { "id": "arah", "en": "direction" },
+    "meaning": {
+      "id": "へ (dibaca \"e\") menandai arah atau tujuan gerak: ke. Sering bisa diganti に.",
+      "en": "へ (read \"e\") marks the direction or destination of movement: to, towards. It can often be replaced by に."
+    },
+    "form": [{ "id": "Tempat + へ + 行[い]く/来[く]る/帰[かえ]る", "en": "Place + へ + 行[い]く/来[く]る/帰[かえ]る" }],
+    "notes": [
+      {
+        "id": "への di depan kata benda berarti \"untuk/kepada\": 母[はは]への 手紙[てがみ] (surat untuk ibu).",
+        "en": "への before a noun means \"for/to\": 母[はは]への 手紙[てがみ] (a letter to mother)."
+      }
+    ],
+    "ex": [
+      { "jp": "あした 京都[きょうと]へ 行[い]きます。", "id": "Besok saya pergi ke Kyoto.", "en": "Tomorrow I'm going to Kyoto." },
+      { "jp": "八時[はちじ]に 家[いえ]へ 帰[かえ]りました。", "id": "Saya pulang ke rumah jam delapan.", "en": "I went home at eight." }
+    ],
+    "see": ["n5-ni"],
+    "stages": ["n5-04"],
+    "q": [
+      {
+        "p": "学校[がっこう]＿ 行[い]きます。",
+        "o": ["へ", "を", "で", "が"],
+        "a": "へ",
+        "t": { "id": "Saya pergi ke sekolah.", "en": "I go to school." },
+        "w": { "id": "Arah gerak (ke sekolah) memakai へ.", "en": "The direction of movement (to school) takes へ." }
+      },
+      {
+        "p": "来月[らいげつ] 国[くに]＿ 帰[かえ]ります。",
+        "o": ["へ", "を", "で", "と"],
+        "a": "へ",
+        "t": { "id": "Bulan depan saya pulang ke negara saya.", "en": "Next month I'm going back to my country." },
+        "w": { "id": "帰[かえ]る (pulang) memakai へ untuk tujuannya.", "en": "帰[かえ]る (go home) takes へ for where you go." }
+      },
+      {
+        "p": "どこ＿ 行[い]きますか。",
+        "o": ["へ", "を", "で", "が"],
+        "a": "へ",
+        "t": { "id": "Mau pergi ke mana?", "en": "Where are you going?" },
+        "w": { "id": "Kata tanya tempat tujuan juga memakai へ (atau に).", "en": "A question about the destination also takes へ (or に)." }
+      },
+      {
+        "p": "これは 母[はは]＿の 手紙[てがみ]です。",
+        "o": ["へ", "を", "で", "が"],
+        "a": "へ",
+        "t": { "id": "Ini surat untuk ibu.", "en": "This is a letter to my mother." },
+        "w": { "id": "への di depan kata benda: \"untuk/kepada\".", "en": "への before a noun: \"to/for\"." }
+      }
+    ]
+  },
+  {
+    "id": "n5-to",
+    "name": "と",
+    "type": "particle",
+    "title": { "id": "dan, bersama", "en": "and, with" },
+    "meaning": {
+      "id": "と menggabungkan kata benda secara lengkap (A dan B), dan menandai orang yang bersama kita melakukan sesuatu.",
+      "en": "と joins nouns in a complete list (A and B), and marks the person you do something with."
+    },
+    "form": [
+      { "id": "KB1 + と + KB2", "en": "Noun 1 + と + Noun 2" },
+      { "id": "Orang + と + kata kerja", "en": "Person + と + verb" }
+    ],
+    "notes": [
+      {
+        "id": "と hanya untuk kata benda, tidak untuk menyambung kalimat.",
+        "en": "と only joins nouns, not sentences."
+      }
+    ],
+    "ex": [
+      { "jp": "パンと たまごを 食[た]べました。", "id": "Saya makan roti dan telur.", "en": "I ate bread and eggs." },
+      { "jp": "家族[かぞく]と 旅行[りょこう]します。", "id": "Saya bepergian bersama keluarga.", "en": "I travel with my family." }
+    ],
+    "see": ["n5-ya"],
+    "stages": ["n5-04"],
+    "q": [
+      {
+        "p": "友[とも]だち＿ 映画[えいが]を 見[み]ます。",
+        "o": ["と", "を", "で", "へ"],
+        "a": "と",
+        "t": { "id": "Saya menonton film bersama teman.", "en": "I watch a film with a friend." },
+        "w": { "id": "Orang yang bersama kita memakai と.", "en": "The person you're with takes と." }
+      },
+      {
+        "p": "パン＿ 牛乳[ぎゅうにゅう]を 買[か]いました。",
+        "o": ["と", "を", "で", "へ"],
+        "a": "と",
+        "t": { "id": "Saya membeli roti dan susu.", "en": "I bought bread and milk." },
+        "w": { "id": "と menggabungkan dua kata benda: roti dan susu.", "en": "と joins two nouns: bread and milk." }
+      },
+      {
+        "p": "だれ＿ 行[い]きましたか。",
+        "o": ["と", "を", "で", "へ"],
+        "a": "と",
+        "t": { "id": "Kamu pergi dengan siapa?", "en": "Who did you go with?" },
+        "w": { "id": "\"Dengan siapa\" memakai と: だれと.", "en": "\"With whom\" takes と: だれと." }
+      },
+      {
+        "p": "母[はは]＿ 電話[でんわ]で 話[はな]しました。",
+        "o": ["と", "を", "へ", "で"],
+        "a": "と",
+        "t": { "id": "Saya bicara dengan ibu lewat telepon.", "en": "I talked with my mother on the phone." },
+        "w": { "id": "Lawan bicara memakai と; alatnya (telepon) memakai で.", "en": "The person you talk with takes と; the means (phone) takes で." }
+      }
+    ]
+  },
+  {
+    "id": "n5-mo",
+    "name": "も",
+    "type": "particle",
+    "title": { "id": "juga", "en": "also, too" },
+    "meaning": {
+      "id": "も berarti \"juga\". Menggantikan は, が atau を. Dengan kalimat negatif: \"juga tidak\". AもBも = baik A maupun B.",
+      "en": "も means \"also, too\". It replaces は, が or を. With a negative: \"not … either\". AもBも = both A and B."
+    },
+    "form": [{ "id": "Kata benda + も", "en": "Noun + も" }],
+    "ex": [
+      { "jp": "私[わたし]も 行[い]きます。", "id": "Saya juga pergi.", "en": "I'm going too." },
+      { "jp": "姉[あね]も 妹[いもうと]も 学生[がくせい]です。", "id": "Kakak dan adik perempuan saya sama-sama pelajar.", "en": "Both my older and younger sister are students." }
+    ],
+    "see": ["n5-wa", "n5-nanimo"],
+    "stages": ["n5-03"],
+    "q": [
+      {
+        "p": "私[わたし]＿ 学生[がくせい]です。",
+        "o": ["も", "を", "で", "へ"],
+        "a": "も",
+        "t": { "id": "Saya juga pelajar.", "en": "I'm a student too." },
+        "w": { "id": "\"Juga\" = も, menggantikan は.", "en": "\"Too\" = も, replacing は." }
+      },
+      {
+        "p": "これ＿ それも 安[やす]いです。",
+        "o": ["も", "を", "で", "へ"],
+        "a": "も",
+        "t": { "id": "Ini dan itu sama-sama murah.", "en": "Both this and that are cheap." },
+        "w": { "id": "AもBも = baik A maupun B.", "en": "AもBも = both A and B." }
+      },
+      {
+        "p": "田中[たなか]さんは 肉[にく]＿ 魚[さかな]も 食[た]べません。",
+        "o": ["も", "を", "が", "へ"],
+        "a": "も",
+        "t": { "id": "Tanaka-san tidak makan daging maupun ikan.", "en": "Mr Tanaka eats neither meat nor fish." },
+        "w": { "id": "AもBも dengan kalimat negatif: tidak A maupun B.", "en": "AもBも with a negative: neither A nor B." }
+      },
+      {
+        "p": "あした＿ 雨[あめ]ですか。",
+        "o": ["も", "を", "で", "へ"],
+        "a": "も",
+        "t": { "id": "Besok juga hujan?", "en": "Will it rain tomorrow too?" },
+        "w": { "id": "\"Besok juga\" = あしたも.", "en": "\"Tomorrow too\" = あしたも." }
+      }
+    ]
+  },
+  {
+    "id": "n5-no",
+    "name": "の",
+    "type": "particle",
+    "title": { "id": "milik, penjelas kata benda", "en": "possession, noun modifier" },
+    "meaning": {
+      "id": "の menghubungkan dua kata benda: A の B = B milik A, atau B yang berhubungan dengan A. Urutannya terbalik dari bahasa Indonesia.",
+      "en": "の links two nouns: A の B = A's B, or a B related to A. The word order is the opposite of Indonesian."
+    },
+    "form": [{ "id": "KB1 + の + KB2 (KB2 milik/tentang KB1)", "en": "Noun 1 + の + Noun 2 (Noun 1's Noun 2)" }],
+    "notes": [
+      {
+        "id": "Kata benda kedua bisa dihilangkan: これは 私[わたし]のです (ini punya saya).",
+        "en": "The second noun can be dropped: これは 私[わたし]のです (this is mine)."
+      }
+    ],
+    "ex": [
+      { "jp": "これは 私[わたし]の 車[くるま]です。", "id": "Ini mobil saya.", "en": "This is my car." },
+      { "jp": "日本語[にほんご]の 本[ほん]を 買[か]いました。", "id": "Saya membeli buku bahasa Jepang.", "en": "I bought a Japanese book." }
+    ],
+    "see": ["n5-kono"],
+    "stages": ["n5-03"],
+    "q": [
+      {
+        "p": "これは 私[わたし]＿ かばんです。",
+        "o": ["の", "を", "で", "へ"],
+        "a": "の",
+        "t": { "id": "Ini tas saya.", "en": "This is my bag." },
+        "w": { "id": "Milik: 私[わたし]の かばん = tas saya.", "en": "Possession: 私[わたし]の かばん = my bag." }
+      },
+      {
+        "p": "田中[たなか]さんは 日本語[にほんご]＿ 先生[せんせい]です。",
+        "o": ["の", "を", "で", "に"],
+        "a": "の",
+        "t": { "id": "Tanaka-san guru bahasa Jepang.", "en": "Mr Tanaka is a Japanese teacher." },
+        "w": { "id": "日本語[にほんご]の 先生[せんせい]: guru (dari bidang) bahasa Jepang.", "en": "日本語[にほんご]の 先生[せんせい]: a teacher of Japanese." }
+      },
+      {
+        "p": "その かさは だれ＿ですか。",
+        "o": ["の", "を", "が", "へ"],
+        "a": "の",
+        "t": { "id": "Payung itu punya siapa?", "en": "Whose umbrella is that?" },
+        "w": { "id": "だれの = punya siapa; kata bendanya (かさ) tidak diulang.", "en": "だれの = whose; the noun (かさ) is not repeated." }
+      },
+      {
+        "p": "机[つくえ]＿ 上[うえ]に ペンが あります。",
+        "o": ["の", "を", "で", "が"],
+        "a": "の",
+        "t": { "id": "Ada pena di atas meja.", "en": "There is a pen on the desk." },
+        "w": { "id": "Posisi: 机[つくえ]の 上[うえ] = bagian atas meja.", "en": "Position: 机[つくえ]の 上[うえ] = the top of the desk." }
+      }
+    ]
+  },
+  {
+    "id": "n5-kara-made",
+    "name": "から・まで",
+    "type": "particle",
+    "title": { "id": "dari … sampai …", "en": "from … until …" },
+    "meaning": {
+      "id": "から = dari (waktu atau tempat mulai). まで = sampai (waktu atau tempat akhir). Bisa dipakai sendiri atau berpasangan.",
+      "en": "から = from (starting time or place). まで = until, as far as (end time or place). Used alone or as a pair."
+    },
+    "form": [{ "id": "A + から + B + まで", "en": "A + から + B + まで" }],
+    "ex": [
+      { "jp": "授業[じゅぎょう]は 九時[くじ]から 十二時[じゅうにじ]までです。", "id": "Pelajarannya dari jam sembilan sampai jam dua belas.", "en": "Class is from nine to twelve." },
+      { "jp": "駅[えき]まで 歩[ある]きます。", "id": "Saya berjalan kaki sampai stasiun.", "en": "I walk to the station." }
+    ],
+    "see": ["n5-kara-reason"],
+    "stages": ["n5-11"],
+    "q": [
+      {
+        "p": "銀行[ぎんこう]は 九時[くじ]＿ 三時[さんじ]までです。",
+        "o": ["から", "まで", "で", "を"],
+        "a": "から",
+        "t": { "id": "Bank buka dari jam sembilan sampai jam tiga.", "en": "The bank is open from nine to three." },
+        "w": { "id": "Waktu mulai = から.", "en": "The start time = から." }
+      },
+      {
+        "p": "家[いえ]から 駅[えき]＿ 歩[ある]きます。",
+        "o": ["まで", "から", "を", "が"],
+        "a": "まで",
+        "t": { "id": "Saya berjalan kaki dari rumah sampai stasiun.", "en": "I walk from home to the station." },
+        "w": { "id": "Tempat akhir = まで.", "en": "The end point = まで." }
+      },
+      {
+        "p": "東京[とうきょう]＿ 大阪[おおさか]まで 新幹線[しんかんせん]で 行[い]きます。",
+        "o": ["から", "まで", "を", "が"],
+        "a": "から",
+        "t": { "id": "Dari Tokyo sampai Osaka saya naik Shinkansen.", "en": "I go from Tokyo to Osaka by Shinkansen." },
+        "w": { "id": "Tempat berangkat = から.", "en": "The starting place = から." }
+      },
+      {
+        "p": "月曜日[げつようび]から 金曜日[きんようび]＿ 働[はたら]きます。",
+        "o": ["まで", "から", "に", "を"],
+        "a": "まで",
+        "t": { "id": "Saya bekerja dari hari Senin sampai Jumat.", "en": "I work from Monday to Friday." },
+        "w": { "id": "Batas akhir waktu = まで.", "en": "The end of the time span = まで." }
+      }
+    ]
+  },
+  {
+    "id": "n5-ya",
+    "name": "や",
+    "type": "particle",
+    "title": { "id": "dan (antara lain)", "en": "and (among others)" },
+    "meaning": {
+      "id": "や menggabungkan kata benda sebagai contoh dari daftar yang tidak lengkap: A, B, dan lain-lain. Sering berpasangan dengan など.",
+      "en": "や joins nouns as examples from an incomplete list: A, B and so on. It often pairs with など."
+    },
+    "form": [{ "id": "KB1 + や + KB2 (+ など)", "en": "Noun 1 + や + Noun 2 (+ など)" }],
+    "notes": [
+      {
+        "id": "と = daftar lengkap; や = hanya beberapa contoh.",
+        "en": "と = a complete list; や = just some examples."
+      }
+    ],
+    "ex": [
+      { "jp": "かばんに 本[ほん]や ノートが あります。", "id": "Di tas ada buku, buku catatan, dan lain-lain.", "en": "There are books, notebooks and so on in the bag." },
+      { "jp": "りんごや みかんなどを 買[か]いました。", "id": "Saya membeli apel, jeruk, dan sebagainya.", "en": "I bought apples, mandarins and so on." }
+    ],
+    "see": ["n5-to"],
+    "stages": ["n5-17"],
+    "q": [
+      {
+        "p": "かばんの 中[なか]に 本[ほん]＿ ノートなどが あります。",
+        "o": ["や", "を", "で", "が"],
+        "a": "や",
+        "t": { "id": "Di dalam tas ada buku, buku catatan, dan lain-lain.", "en": "In the bag there are books, notebooks and so on." },
+        "w": { "id": "Daftar contoh dengan など memakai や.", "en": "A list of examples with など uses や." }
+      },
+      {
+        "p": "りんご＿ バナナを 買[か]いました。",
+        "o": ["や", "を", "で", "に"],
+        "a": "や",
+        "t": { "id": "Saya membeli apel, pisang, dan lain-lain.", "en": "I bought apples, bananas and other things." },
+        "w": { "id": "\"Dan lain-lain\" (daftar tidak lengkap) = や.", "en": "\"And other things\" (an incomplete list) = や." }
+      },
+      {
+        "p": "週末[しゅうまつ]は 掃除[そうじ]＿ 洗濯[せんたく]を します。",
+        "o": ["や", "を", "で", "が"],
+        "a": "や",
+        "t": { "id": "Akhir pekan saya bersih-bersih, mencuci, dan lain-lain.", "en": "At the weekend I do cleaning, laundry and so on." },
+        "w": { "id": "Beberapa contoh kegiatan digabung dengan や.", "en": "Some example activities are joined with や." }
+      },
+      {
+        "p": "コーヒー＿ 紅茶[こうちゃ]などを 飲[の]みます。",
+        "o": ["や", "を", "が", "に"],
+        "a": "や",
+        "t": { "id": "Saya minum kopi, teh, dan sebagainya.", "en": "I drink coffee, tea and the like." },
+        "w": { "id": "や … など = contoh dari daftar yang lebih panjang.", "en": "や … など = examples from a longer list." }
+      }
+    ]
+  },
+  {
+    "id": "n5-ka",
+    "name": "か",
+    "type": "particle",
+    "title": { "id": "penanda tanya; atau", "en": "question marker; or" },
+    "meaning": {
+      "id": "か di akhir kalimat sopan mengubahnya menjadi pertanyaan. Di antara dua kata benda, か berarti \"atau\".",
+      "en": "か at the end of a polite sentence turns it into a question. Between two nouns, か means \"or\"."
+    },
+    "form": [
+      { "id": "Kalimat sopan + か", "en": "Polite sentence + か" },
+      { "id": "KB1 + か + KB2", "en": "Noun 1 + か + Noun 2" }
+    ],
+    "notes": [
+      {
+        "id": "Pertanyaan dengan か ditulis dengan 。 biasa, tidak perlu ？.",
+        "en": "A question with か ends with a normal 。; no ？ is needed."
+      }
+    ],
+    "ex": [
+      { "jp": "トイレは どこですか。", "id": "Toiletnya di mana?", "en": "Where is the toilet?" },
+      { "jp": "お茶[ちゃ]か コーヒーを 飲[の]みますか。", "id": "Mau minum teh atau kopi?", "en": "Would you like tea or coffee?" }
+    ],
+    "see": ["n5-ne-yo", "n5-masenka"],
+    "stages": ["n5-02"],
+    "q": [
+      {
+        "p": "これは 何[なん]です＿。",
+        "o": ["か", "ね", "を", "よ"],
+        "a": "か",
+        "t": { "id": "Ini apa?", "en": "What is this?" },
+        "w": { "id": "Kalimat tanya sopan diakhiri か.", "en": "A polite question ends with か." }
+      },
+      {
+        "p": "あなたは 学生[がくせい]です＿。",
+        "o": ["か", "を", "に", "で"],
+        "a": "か",
+        "t": { "id": "Apakah kamu pelajar?", "en": "Are you a student?" },
+        "w": { "id": "です + か = pertanyaan ya/tidak.", "en": "です + か = a yes/no question." }
+      },
+      {
+        "p": "コーヒー＿ 紅茶[こうちゃ]を 飲[の]みます。",
+        "o": ["か", "を", "で", "が"],
+        "a": "か",
+        "t": { "id": "Saya minum kopi atau teh.", "en": "I drink coffee or tea." },
+        "w": { "id": "Di antara dua kata benda, か = \"atau\".", "en": "Between two nouns, か = \"or\"." }
+      },
+      {
+        "p": "いっしょに 行[い]きません＿。",
+        "o": ["か", "を", "に", "が"],
+        "a": "か",
+        "t": { "id": "Mau pergi bersama?", "en": "Won't you come along?" },
+        "w": { "id": "～ませんか adalah ajakan sopan, diakhiri か.", "en": "～ませんか is a polite invitation, ending in か." }
+      }
+    ]
+  },
+  {
+    "id": "n5-ne-yo",
+    "name": "ね・よ",
+    "type": "particle",
+    "title": { "id": "ya / lho (akhir kalimat)", "en": "isn't it / you know (sentence end)" },
+    "meaning": {
+      "id": "ね mencari persetujuan atau berbagi perasaan: \"…, ya\". よ memberi tahu hal yang mungkin belum diketahui pendengar: \"…, lho\".",
+      "en": "ね seeks agreement or shares a feeling: \"…, isn't it\". よ tells the listener something they may not know: \"…, you know\"."
+    },
+    "form": [{ "id": "Kalimat + ね / よ", "en": "Sentence + ね / よ" }],
+    "notes": [
+      {
+        "id": "よね = memberi tahu sambil meminta konfirmasi: \"…, kan?\".",
+        "en": "よね = telling while checking: \"…, right?\"."
+      }
+    ],
+    "ex": [
+      { "jp": "いい 天気[てんき]ですね。", "id": "Cuacanya bagus, ya.", "en": "Nice weather, isn't it?" },
+      { "jp": "この ケーキ、おいしいですよ。", "id": "Kue ini enak, lho.", "en": "This cake is good, you know." }
+    ],
+    "see": ["n5-ka"],
+    "stages": ["n5-01"],
+    "q": [
+      {
+        "p": "今日[きょう]は 暑[あつ]いです＿。",
+        "o": ["ね", "よ", "か", "を"],
+        "a": "ね",
+        "t": { "id": "Hari ini panas, ya. (mengajak setuju)", "en": "It's hot today, isn't it? (inviting agreement)" },
+        "w": { "id": "Mengajak lawan bicara setuju = ね.", "en": "Inviting the listener to agree = ね." },
+        "x": { "よ": { "id": "よ memberi tahu hal baru, bukan meminta persetujuan.", "en": "よ tells something new; it doesn't ask for agreement." } }
+      },
+      {
+        "p": "あの 店[みせ]は 安[やす]いです＿。",
+        "o": ["よ", "ね", "か", "を"],
+        "a": "よ",
+        "t": { "id": "Toko itu murah, lho! (memberi tahu)", "en": "That shop is cheap, you know! (telling)" },
+        "w": { "id": "Memberi informasi yang belum diketahui pendengar = よ.", "en": "Giving information the listener doesn't have = よ." }
+      },
+      {
+        "p": "きれいな 花[はな]です＿。",
+        "o": ["ね", "よ", "か", "を"],
+        "a": "ね",
+        "t": { "id": "Bunganya cantik, ya. (sama-sama melihat)", "en": "What a pretty flower, isn't it? (both looking at it)" },
+        "w": { "id": "Berbagi perasaan tentang hal yang sama-sama dilihat = ね.", "en": "Sharing a feeling about something you both see = ね." }
+      },
+      {
+        "p": "あした テストが あります＿。",
+        "o": ["よ", "ね", "を", "に"],
+        "a": "よ",
+        "t": { "id": "Besok ada ujian, lho! (dia belum tahu)", "en": "There's a test tomorrow, you know! (they didn't know)" },
+        "w": { "id": "Mengingatkan hal yang tidak diketahui pendengar = よ.", "en": "Telling the listener something they didn't know = よ." }
+      }
+    ]
+  },
+  {
+    "id": "n5-desu",
+    "name": "です・だ",
+    "title": { "id": "adalah (kopula)", "en": "to be (copula)" },
+    "meaning": {
+      "id": "です menutup kalimat kata benda atau kata sifat dengan sopan: \"adalah\". だ adalah bentuk santainya (tidak dipakai setelah kata sifat い).",
+      "en": "です ends a noun or adjective sentence politely: \"is/am/are\". だ is the casual form (not used after い-adjectives)."
+    },
+    "form": [
+      { "id": "KB / kata sifat + です", "en": "Noun / adjective + です" },
+      { "id": "KB / kata sifat な + だ (santai)", "en": "Noun / な-adjective + だ (casual)" }
+    ],
+    "ex": [
+      { "jp": "私[わたし]の 父[ちち]は 会社員[かいしゃいん]です。", "id": "Ayah saya karyawan kantor.", "en": "My father is an office worker." },
+      { "jp": "今日[きょう]は 日曜日[にちようび]だ。", "id": "Hari ini hari Minggu. (santai)", "en": "Today is Sunday. (casual)" }
+    ],
+    "see": ["n5-janai", "n5-deshita", "n4-plain"],
+    "stages": ["n5-02", "n4-01"],
+    "q": [
+      {
+        "p": "私[わたし]は 医者[いしゃ]＿。",
+        "o": ["です", "ます", "を", "が"],
+        "a": "です",
+        "t": { "id": "Saya dokter.", "en": "I am a doctor." },
+        "w": { "id": "Kalimat kata benda ditutup です.", "en": "A noun sentence ends with です." },
+        "x": { "ます": { "id": "ます hanya menempel pada kata kerja.", "en": "ます only attaches to verbs." } }
+      },
+      {
+        "p": "田中[たなか]さんは 二十歳[はたち]＿。",
+        "o": ["です", "ます", "います", "あります"],
+        "a": "です",
+        "t": { "id": "Tanaka-san berumur dua puluh tahun.", "en": "Mr Tanaka is twenty." },
+        "w": { "id": "Umur adalah kata benda: 二十歳[はたち]です.", "en": "An age is a noun: 二十歳[はたち]です." }
+      },
+      {
+        "p": "あしたは 休[やす]み＿。",
+        "o": ["だ", "い", "ます", "を"],
+        "a": "だ",
+        "t": { "id": "Besok libur. (gaya santai)", "en": "Tomorrow is a day off. (casual)" },
+        "w": { "id": "Bentuk santai です adalah だ.", "en": "The casual form of です is だ." }
+      },
+      {
+        "p": "それは ペン＿か。",
+        "o": ["です", "ます", "を", "で"],
+        "a": "です",
+        "t": { "id": "Apakah itu pena?", "en": "Is that a pen?" },
+        "w": { "id": "Pertanyaan kata benda: KB + ですか.", "en": "A noun question: noun + ですか." }
+      }
+    ]
+  },
+  {
+    "id": "n5-janai",
+    "name": "じゃありません・じゃないです",
+    "title": { "id": "bukan", "en": "is not" },
+    "meaning": {
+      "id": "Bentuk negatif です untuk kata benda dan kata sifat な: \"bukan\" / \"tidak\". では lebih formal daripada じゃ.",
+      "en": "The negative of です for nouns and な-adjectives: \"is not\". では is more formal than じゃ."
+    },
+    "form": [
+      { "id": "KB / kata sifat な + じゃありません", "en": "Noun / な-adjective + じゃありません" },
+      { "id": "KB / kata sifat な + じゃないです", "en": "Noun / な-adjective + じゃないです" }
+    ],
+    "notes": [
+      {
+        "id": "Kata sifat い punya bentuk negatif sendiri: 高[たか]くないです.",
+        "en": "い-adjectives have their own negative: 高[たか]くないです."
+      }
+    ],
+    "ex": [
+      { "jp": "私[わたし]は 日本人[にほんじん]じゃありません。", "id": "Saya bukan orang Jepang.", "en": "I am not Japanese." },
+      { "jp": "この 町[まち]は 静[しず]かじゃないです。", "id": "Kota ini tidak tenang.", "en": "This town is not quiet." }
+    ],
+    "see": ["n5-desu", "n5-na-adj"],
+    "stages": ["n5-02"],
+    "q": [
+      {
+        "p": "私[わたし]は 先生[せんせい]＿。",
+        "o": ["じゃありません", "くないです", "ません", "ないます"],
+        "a": "じゃありません",
+        "t": { "id": "Saya bukan guru.", "en": "I am not a teacher." },
+        "w": { "id": "Negatif kata benda: KB + じゃありません.", "en": "Noun negative: noun + じゃありません." },
+        "x": { "くないです": { "id": "くないです untuk kata sifat い, bukan kata benda.", "en": "くないです is for い-adjectives, not nouns." } }
+      },
+      {
+        "p": "これは 私[わたし]の かさ＿。",
+        "o": ["じゃないです", "くないです", "ないです", "ません"],
+        "a": "じゃないです",
+        "t": { "id": "Ini bukan payung saya.", "en": "This is not my umbrella." },
+        "w": { "id": "KB + じゃないです = bukan.", "en": "Noun + じゃないです = is not." }
+      },
+      {
+        "p": "あしたは 休[やす]み＿。",
+        "o": ["ではありません", "くありません", "ません", "ないです"],
+        "a": "ではありません",
+        "t": { "id": "Besok bukan hari libur.", "en": "Tomorrow is not a day off." },
+        "w": { "id": "では + ありません: bentuk negatif yang lebih formal.", "en": "では + ありません: the more formal negative." }
+      },
+      {
+        "p": "この 部屋[へや]は 静[しず]か＿。",
+        "o": ["じゃないです", "くないです", "ないです", "ません"],
+        "a": "じゃないです",
+        "t": { "id": "Kamar ini tidak tenang.", "en": "This room is not quiet." },
+        "w": { "id": "静[しず]か adalah kata sifat な: negatifnya じゃないです.", "en": "静[しず]か is a な-adjective: its negative is じゃないです." }
+      }
+    ]
+  },
+  {
+    "id": "n5-deshita",
+    "name": "でした",
+    "title": { "id": "adalah (lampau)", "en": "was, were" },
+    "meaning": {
+      "id": "でした adalah bentuk lampau です untuk kata benda dan kata sifat な. Negatifnya: じゃありませんでした.",
+      "en": "でした is the past of です for nouns and な-adjectives. Its negative: じゃありませんでした."
+    },
+    "form": [
+      { "id": "KB / kata sifat な + でした", "en": "Noun / な-adjective + でした" },
+      { "id": "KB / kata sifat な + じゃありませんでした", "en": "Noun / な-adjective + じゃありませんでした" }
+    ],
+    "notes": [
+      {
+        "id": "Kata sifat い tidak memakai でした: 高[たか]かったです, bukan 高[たか]いでした.",
+        "en": "い-adjectives don't use でした: 高[たか]かったです, not 高[たか]いでした."
+      }
+    ],
+    "ex": [
+      { "jp": "きのうは 雨[あめ]でした。", "id": "Kemarin hujan.", "en": "It rained yesterday." },
+      { "jp": "パーティーは にぎやかでした。", "id": "Pestanya ramai.", "en": "The party was lively." }
+    ],
+    "see": ["n5-desu", "n5-i-adj"],
+    "stages": ["n5-02", "n5-06"],
+    "q": [
+      {
+        "p": "きのうは 雨[あめ]＿。",
+        "o": ["でした", "です", "ました", "かった"],
+        "a": "でした",
+        "t": { "id": "Kemarin hujan.", "en": "Yesterday it was rainy." },
+        "w": { "id": "Lampau kata benda: KB + でした.", "en": "Noun past: noun + でした." }
+      },
+      {
+        "p": "先週[せんしゅう]は 休[やす]みじゃ＿。",
+        "o": ["ありませんでした", "ありません", "ないでした", "でした"],
+        "a": "ありませんでした",
+        "t": { "id": "Minggu lalu bukan hari libur.", "en": "Last week was not a holiday." },
+        "w": { "id": "Negatif lampau: じゃ + ありませんでした.", "en": "Past negative: じゃ + ありませんでした." }
+      },
+      {
+        "p": "きのうの テストは 簡単[かんたん]＿。",
+        "o": ["でした", "かったです", "です", "ました"],
+        "a": "でした",
+        "t": { "id": "Ujian kemarin mudah.", "en": "Yesterday's test was easy." },
+        "w": { "id": "簡単[かんたん] adalah kata sifat な: lampaunya でした.", "en": "簡単[かんたん] is a な-adjective: its past is でした." }
+      },
+      {
+        "p": "子[こ]どもの とき、私[わたし]は 元気[げんき]な 子[こ]＿。",
+        "o": ["でした", "です", "ました", "かった"],
+        "a": "でした",
+        "t": { "id": "Waktu kecil, saya anak yang ceria.", "en": "As a child, I was a lively kid." },
+        "w": { "id": "Masa lalu, kalimat kata benda: でした.", "en": "Past, noun sentence: でした." }
+      }
+    ]
+  }
+]

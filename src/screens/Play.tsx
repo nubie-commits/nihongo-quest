@@ -14,6 +14,7 @@ import { loadDict } from '../dict/dict'
 import { DICT_STAGE, dictQuestion, myWordIds, wordIdOf } from '../dict/myWords'
 import { drawListQuiz, LIST_STAGE_PREFIX, listQuestionById, MY_WORDS_SLUG, quizSize } from '../dict/listQuiz'
 import { findList } from '../dict/lists'
+import { CHALLENGE_PASS, CHALLENGE_SIZE, drawChallenge, drawGrammarDaily, drawPointQuiz, GRAMMAR_DAILY_SIZE, GRAMMAR_STAGE, grammarQuestionById, loadGrammar, POINT_QUIZ_SIZE } from '../grammar/grammar'
 import { drawTimeAttack, TIME_ATTACK_PENALTY, TIME_ATTACK_SECONDS, timeLeft } from '../engine/timeAttack'
 import { shuffle } from '../engine/random'
 import { useProgress, type AttemptOutcome, type PlayMode } from '../hooks/useProgress'
@@ -70,6 +71,26 @@ export function ListQuizRoute() {
   return ready ? <Play key={slug} mode="list" id={slug} /> : null
 }
 
+/** /grammar/quiz/:id — a short quiz on one grammar point. */
+export function GrammarQuizRoute() {
+  const { id = '' } = useParams()
+  const { ready } = useProgress()
+  return ready ? <Play key={id} mode="grammar" id={id} /> : null
+}
+
+/** /grammar/challenge/:level — graded challenge over one level's grammar. */
+export function GrammarChallengeRoute() {
+  const { level = '' } = useParams()
+  const { ready } = useProgress()
+  if (level !== 'n5' && level !== 'n4') return <Navigate to="/grammar" replace />
+  return ready ? <Play key={level} mode="grammar-challenge" id={level} /> : null
+}
+
+export function GrammarDailyRoute() {
+  const { ready } = useProgress()
+  return ready ? <Play mode="grammar-daily" id={null} /> : null
+}
+
 export function TimeAttackRoute() {
   const { ready } = useProgress()
   return ready ? <Play mode="timeattack" id={null} /> : null
@@ -107,16 +128,60 @@ async function loadSource(mode: PlayMode, id: string | null, unlocked: string[])
       exit: id === MY_WORDS_SLUG ? '/dict?f=mine' : info?.kind === 'words' ? `/dict?f=n${info.level}` : `/dict/lists/${id}`,
     }
   }
+  if (mode === 'grammar' && id) {
+    const g = (await loadGrammar()).find((p) => p.id === id)
+    if (!g) throw new Error(`grammar point ${id} not found`)
+    return {
+      mode, id: null, level: g.level, title: { id: `Kuis · ${g.name}`, en: `Quiz · ${g.name}` },
+      intro: { id: g.title.id, en: g.title.en }, boss: null, passPercent: null, lives: null,
+      count: POINT_QUIZ_SIZE,
+      draw: () => drawPointQuiz(g).map((q) => withShuffledOptions(q)),
+      exit: `/grammar/${id}`,
+    }
+  }
+  if (mode === 'grammar-challenge' && (id === 'n5' || id === 'n4')) {
+    const points = await loadGrammar()
+    const L = id.toUpperCase()
+    return {
+      mode, id, level: id, title: { id: `Ujian tata bahasa ${L}`, en: `${L} grammar challenge` },
+      intro: {
+        id: `Satu soal dari ${CHALLENGE_SIZE} pola ${L} yang dipilih acak. Dapatkan ${CHALLENGE_PASS}% untuk lulus dan meraih bintang.`,
+        en: `One question from each of ${CHALLENGE_SIZE} random ${L} patterns. Score ${CHALLENGE_PASS}% to pass and earn stars.`,
+      },
+      boss: null, passPercent: CHALLENGE_PASS, lives: null,
+      count: CHALLENGE_SIZE,
+      draw: () => drawChallenge(points, id).map((q) => withShuffledOptions(q)),
+      exit: '/grammar',
+    }
+  }
+  if (mode === 'grammar-daily') {
+    const points = await loadGrammar()
+    // N4 grammar joins once the learner has reached the N4 level.
+    const levels: ('n5' | 'n4')[] = unlocked.some((s) => s.startsWith('n4-')) ? ['n5', 'n4'] : ['n5']
+    return {
+      mode, id: null, title: { id: 'Tantangan tata bahasa harian', en: 'Daily grammar challenge' },
+      intro: {
+        id: 'Soal tata bahasa pilihan hari ini, sama untuk semua orang. Main setiap hari untuk menjaga rentetan harimu.',
+        en: 'Today’s grammar questions, the same for everyone. Play every day to keep your streak.',
+      },
+      boss: null, passPercent: null, lives: null,
+      count: GRAMMAR_DAILY_SIZE,
+      draw: () => drawGrammarDaily(points, localDay(), levels).map((q) => withShuffledOptions(q)),
+      exit: '/grammar',
+    }
+  }
   if (mode === 'review') {
     // Oldest-due first; questions whose stage file no longer has them are skipped.
     const due = await db.srs.where('due').belowOrEqual(localDay()).sortBy('due')
     const fromDict = (s: string) => s === DICT_STAGE || s.startsWith(LIST_STAGE_PREFIX)
-    const stageIds = [...new Set(due.map((d) => d.stageId))].filter((s) => !fromDict(s))
+    const stageIds = [...new Set(due.map((d) => d.stageId))].filter((s) => !fromDict(s) && s !== GRAMMAR_STAGE)
     const files = new Map((await Promise.all(stageIds.map((s) => loadStage(s).catch(() => null)))).filter(Boolean).map((f) => [f!.id, f!]))
     // Starred dictionary words become questions built from the dictionary data.
     const dict = due.some((d) => fromDict(d.stageId)) ? await loadDict() : null
+    const grammar = due.some((d) => d.stageId === GRAMMAR_STAGE) ? await loadGrammar() : null
     const pool = due
       .map((d) => {
+        if (d.stageId === GRAMMAR_STAGE) return grammar ? grammarQuestionById(grammar, d.questionId) ?? undefined : undefined
         if (d.stageId.startsWith(LIST_STAGE_PREFIX)) return dict ? listQuestionById(dict, d.questionId) ?? undefined : undefined
         if (d.stageId !== DICT_STAGE) return files.get(d.stageId)?.questions.find((q) => q.id === d.questionId)
         const w = dict?.byId.get(wordIdOf(d.questionId))
@@ -255,19 +320,24 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
       : source.mode === 'stage' ? t('rulesStage', { n: source.count, p: source.passPercent ?? 0 })
       : source.mode === 'daily' ? t('rulesDaily', { n: source.count, b: DAILY_BONUS_XP })
       : source.mode === 'timeattack' ? t('rulesTimeAttack', { s: TIME_ATTACK_SECONDS, p: TIME_ATTACK_PENALTY })
-      : source.mode === 'list' ? t('rulesList', { n: source.count })
+      : source.mode === 'list' || source.mode === 'grammar' ? t('rulesList', { n: source.count })
+      : source.mode === 'grammar-challenge' ? t('rulesChallenge', { n: source.count, p: source.passPercent ?? 0 })
+      : source.mode === 'grammar-daily' ? t('rulesDaily', { n: source.count, b: DAILY_BONUS_XP })
       : t('rulesReview', { n: source.count })
     const intro =
       source.mode === 'review' ? t('reviewIntro') : source.mode === 'daily' ? t('dailyIntro') : source.mode === 'timeattack' ? t('timeAttackIntro')
       : source.intro ? pick(source.intro) : null
-    const today = progress.daily?.day === localDay() ? progress.daily : null
+    const today = source.mode === 'grammar-daily'
+      ? (progress.grammarDaily?.day === localDay() ? progress.grammarDaily : null)
+      : (progress.daily?.day === localDay() ? progress.daily : null)
+    const gBest = source.mode === 'grammar-challenge' && (source.id === 'n5' || source.id === 'n4') ? progress.grammarBests[source.id] : undefined
     return (
       <div className="mx-auto flex min-h-dvh max-w-xl flex-col px-5 pt-[max(1rem,env(safe-area-inset-top))] pb-[max(1.25rem,env(safe-area-inset-bottom))]">
         <TopClose onClick={() => navigate(source.exit ?? '/')} label={t('back')} />
         <main id="main" className="flex flex-1 flex-col items-center justify-center text-center">
-          {source.mode === 'boss' && <Crown width={56} height={56} className="mb-3 text-gold" />}
+          {(source.mode === 'boss' || source.mode === 'grammar-challenge') && <Crown width={56} height={56} className="mb-3 text-gold" />}
           {source.mode === 'review' && <Repeat width={48} height={48} className="mb-3 text-brand-strong" />}
-          {source.mode === 'daily' && <Calendar width={48} height={48} className="mb-3 text-brand-strong" />}
+          {(source.mode === 'daily' || source.mode === 'grammar-daily') && <Calendar width={48} height={48} className="mb-3 text-brand-strong" />}
           {source.mode === 'timeattack' && <Timer width={48} height={48} className="mb-3 text-brand-strong" />}
           <h1 className="text-3xl font-extrabold"><JpText text={pick(source.title)} /></h1>
           {intro && <p className="mt-4 max-w-md text-lg leading-relaxed">{empty && source.mode === 'review' ? t('reviewEmpty') : intro}</p>}
@@ -277,8 +347,13 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
               <Stars n={best.stars} /> {t('bestScore', { n: best.bestScore })}
             </div>
           )}
+          {gBest && (
+            <div className="mt-4 flex items-center gap-2 text-sm text-muted">
+              <Stars n={gBest.stars} /> {t('bestScore', { n: gBest.best })}
+            </div>
+          )}
           {source.mode === 'timeattack' && progress.timeAttackBest > 0 && <p className="mt-4 text-sm font-bold text-muted">{t('taBest', { n: progress.timeAttackBest })}</p>}
-          {source.mode === 'daily' && today && <p className="mt-4 text-sm font-bold text-ok">{t('dailyDoneToday')} · {t('dailyBest', { n: today.percent })}</p>}
+          {(source.mode === 'daily' || source.mode === 'grammar-daily') && today && <p className="mt-4 text-sm font-bold text-ok">{t('dailyDoneToday')} · {t('dailyBest', { n: today.percent })}</p>}
           {noVoice && !empty && source.mode !== 'timeattack' && <p role="status" className="mt-6 max-w-md rounded-2xl bg-surface-2 p-3 text-sm text-muted">{t('noVoice')}</p>}
         </main>
         {empty ? <PrimaryButton onClick={() => navigate(source.exit ?? '/')}>{t('home')}</PrimaryButton> : <PrimaryButton onClick={start}>{t('start')}</PrimaryButton>}
@@ -359,8 +434,9 @@ function Result({ source, session, outcome, onRetry, onReload }: { source: Sourc
 
   const title =
     source.mode === 'review' ? t('resultReviewDone')
-    : source.mode === 'daily' ? t('resultDailyDone')
-    : source.mode === 'list' ? t('resultListDone')
+    : source.mode === 'daily' || source.mode === 'grammar-daily' ? t('resultDailyDone')
+    : source.mode === 'list' || source.mode === 'grammar' ? t('resultListDone')
+    : source.mode === 'grammar-challenge' ? (passed ? t('resultChallengePassed') : t('resultFailed'))
     : isTA ? t('resultTimeUp')
     : source.mode === 'boss' ? (passed ? t('resultBossPassed') : t('resultBossFailed'))
     : passed ? t('resultPassed') : session.endReason === 'out_of_lives' ? t('resultOutOfLives') : t('resultFailed')
@@ -420,10 +496,16 @@ function Result({ source, session, outcome, onRetry, onReload }: { source: Sourc
           <PrimaryButton onClick={onRetry}>{t('retry')}</PrimaryButton>
         ) : source.mode === 'daily' ? (
           <PrimaryButton onClick={() => navigate('/')}>{t('home')}</PrimaryButton>
+        ) : source.mode === 'grammar-daily' ? (
+          <PrimaryButton onClick={() => navigate(source.exit ?? '/grammar')}>{t('grammarBack')}</PrimaryButton>
         ) : (
           <PrimaryButton onClick={onRetry}>{t('retry')}</PrimaryButton>
         )}
-        {source.mode === 'list' && <SecondaryButton onClick={() => navigate(source.exit ?? '/')}>{t('dictBackToList')}</SecondaryButton>}
+        {(source.mode === 'list' || source.mode === 'grammar' || source.mode === 'grammar-challenge') && (
+          <SecondaryButton onClick={() => navigate(source.exit ?? '/')}>
+            {t(source.mode === 'list' ? 'dictBackToList' : source.mode === 'grammar' ? 'grammarBackPoint' : 'grammarBack')}
+          </SecondaryButton>
+        )}
         {(source.mode === 'stage' || source.mode === 'boss' || isTA || (source.mode === 'review' && dueCount > 0)) && (
           <div className="grid grid-cols-2 gap-3">
             {canContinue && <SecondaryButton onClick={onRetry}>{t('retry')}</SecondaryButton>}

@@ -1,0 +1,1832 @@
+[
+  {
+    "id": "n4-sugiru",
+    "name": "～すぎる",
+    "title": {
+      "id": "terlalu",
+      "en": "too much"
+    },
+    "meaning": {
+      "id": "～すぎる = terlalu (melewati batas). Menempel pada batang ます atau kata sifat tanpa い / な.",
+      "en": "～すぎる = too, too much (beyond the limit). Attaches to the ます-stem or an adjective without い / な."
+    },
+    "form": [
+      {
+        "id": "Batang ます + すぎる: 食[た]べすぎる",
+        "en": "ます-stem + すぎる: 食[た]べすぎる"
+      },
+      {
+        "id": "Kata sifat い (buang い) + すぎる: 高[たか]すぎる",
+        "en": "い-adjective (drop い) + すぎる: 高[たか]すぎる"
+      },
+      {
+        "id": "Kata sifat な + すぎる: 静[しず]かすぎる",
+        "en": "な-adjective + すぎる: 静[しず]かすぎる"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "きのう 飲[の]みすぎて、頭[あたま]が 痛[いた]いです。",
+        "id": "Kemarin saya minum terlalu banyak, kepala saya sakit.",
+        "en": "I drank too much yesterday and have a headache."
+      },
+      {
+        "jp": "この 靴[くつ]は 大[おお]きすぎます。",
+        "id": "Sepatu ini terlalu besar.",
+        "en": "These shoes are too big."
+      }
+    ],
+    "see": [
+      "n4-yasui-nikui",
+      "n5-i-adj"
+    ],
+    "stages": [
+      "n4-01"
+    ],
+    "q": [
+      {
+        "p": "この かばんは 高[たか]＿ます。",
+        "o": [
+          "すぎ",
+          "いすぎ",
+          "くすぎ",
+          "さすぎ"
+        ],
+        "a": "すぎ",
+        "t": {
+          "id": "Tas ini terlalu mahal.",
+          "en": "This bag is too expensive."
+        },
+        "w": {
+          "id": "高[たか]い → buang い → 高[たか]すぎる.",
+          "en": "高[たか]い → drop い → 高[たか]すぎる."
+        }
+      },
+      {
+        "p": "ゆうべ ＿すぎて、おなかが 痛[いた]いです。",
+        "o": [
+          "食[た]べ",
+          "食[た]べる",
+          "食[た]べて",
+          "食[た]べた"
+        ],
+        "a": "食[た]べ",
+        "t": {
+          "id": "Semalam saya makan terlalu banyak, perut saya sakit.",
+          "en": "I ate too much last night and my stomach hurts."
+        },
+        "w": {
+          "id": "Kata kerja: batang ます + すぎる.",
+          "en": "Verbs: ます-stem + すぎる."
+        }
+      },
+      {
+        "p": "この 部屋[へや]は 静[しず]か＿て、ちょっと こわいです。",
+        "o": [
+          "すぎ",
+          "なすぎ",
+          "にすぎ",
+          "ですぎ"
+        ],
+        "a": "すぎ",
+        "t": {
+          "id": "Kamar ini terlalu sepi, agak menakutkan.",
+          "en": "This room is too quiet; it's a bit scary."
+        },
+        "w": {
+          "id": "Kata sifat な + すぎる langsung.",
+          "en": "な-adjective + すぎる directly."
+        }
+      },
+      {
+        "p": "仕事[しごと]を ＿すぎて、疲[つか]れました。",
+        "o": [
+          "し",
+          "する",
+          "して",
+          "さ"
+        ],
+        "a": "し",
+        "t": {
+          "id": "Saya terlalu banyak bekerja, jadi capek.",
+          "en": "I worked too much and got tired."
+        },
+        "w": {
+          "id": "する → batang し + すぎる.",
+          "en": "する → stem し + すぎる."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-kata",
+    "name": "～方",
+    "title": {
+      "id": "cara …",
+      "en": "how to, way of"
+    },
+    "meaning": {
+      "id": "Batang ます + 方[かた] = cara melakukan. Hasilnya KB, jadi objeknya memakai の, bukan を.",
+      "en": "ます-stem + 方[かた] = the way of doing, how to. The result is a noun, so its object takes の, not を."
+    },
+    "form": [
+      {
+        "id": "Batang ます + 方[かた]",
+        "en": "ます-stem + 方[かた]"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "この 漢字[かんじ]の 読[よ]み方[かた]を 教[おし]えて ください。",
+        "id": "Tolong ajari cara membaca kanji ini.",
+        "en": "Please tell me how to read this kanji."
+      },
+      {
+        "jp": "はしの 使[つか]い方[かた]が 上手[じょうず]ですね。",
+        "id": "Cara kamu memakai sumpit bagus, ya.",
+        "en": "You're good with chopsticks."
+      }
+    ],
+    "see": [
+      "n4-sugiru"
+    ],
+    "stages": [
+      "n4-01"
+    ],
+    "q": [
+      {
+        "p": "この 機械[きかい]の ＿方[かた]が わかりません。",
+        "o": [
+          "使[つか]い",
+          "使[つか]う",
+          "使[つか]って",
+          "使[つか]った"
+        ],
+        "a": "使[つか]い",
+        "t": {
+          "id": "Saya tidak tahu cara memakai mesin ini.",
+          "en": "I don't know how to use this machine."
+        },
+        "w": {
+          "id": "Batang ます + 方[かた]: 使[つか]い方[かた].",
+          "en": "ます-stem + 方[かた]: 使[つか]い方[かた]."
+        }
+      },
+      {
+        "p": "すみません、駅[えき]＿ 行[い]き方[かた]を 教[おし]えて ください。",
+        "o": [
+          "への",
+          "へを",
+          "にを",
+          "がの"
+        ],
+        "a": "への",
+        "t": {
+          "id": "Maaf, tolong beri tahu cara ke stasiun.",
+          "en": "Excuse me, could you tell me how to get to the station?"
+        },
+        "w": {
+          "id": "行[い]き方[かた] adalah KB, jadi へ menjadi への.",
+          "en": "行[い]き方[かた] is a noun, so へ becomes への."
+        }
+      },
+      {
+        "p": "母[はは]に カレー＿ 作[つく]り方[かた]を 習[なら]いました。",
+        "o": [
+          "の",
+          "を",
+          "が",
+          "に"
+        ],
+        "a": "の",
+        "t": {
+          "id": "Saya belajar cara membuat kari dari ibu.",
+          "en": "I learned how to make curry from my mother."
+        },
+        "w": {
+          "id": "Objek di depan ～方[かた] memakai の.",
+          "en": "The object before ～方[かた] takes の."
+        },
+        "x": {
+          "を": {
+            "id": "Setelah menjadi KB (作[つく]り方[かた]), を diganti の.",
+            "en": "Once it's a noun (作[つく]り方[かた]), を becomes の."
+          }
+        }
+      },
+      {
+        "p": "この 言葉[ことば]の ＿方[かた]が わかりません。",
+        "o": [
+          "書[か]き",
+          "書[か]く",
+          "書[か]いて",
+          "書[か]け"
+        ],
+        "a": "書[か]き",
+        "t": {
+          "id": "Saya tidak tahu cara menulis kata ini.",
+          "en": "I don't know how to write this word."
+        },
+        "w": {
+          "id": "書[か]く → 書[か]き方[かた].",
+          "en": "書[か]く → 書[か]き方[かた]."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-yasui-nikui",
+    "name": "～やすい・～にくい",
+    "title": {
+      "id": "mudah / sulit untuk",
+      "en": "easy / hard to"
+    },
+    "meaning": {
+      "id": "Batang ます + やすい = mudah di-…; + にくい = sulit di-…. Berubah seperti kata sifat い.",
+      "en": "ます-stem + やすい = easy to …; + にくい = hard to …. They conjugate like い-adjectives."
+    },
+    "form": [
+      {
+        "id": "Batang ます + やすい / にくい",
+        "en": "ます-stem + やすい / にくい"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "この ペンは 書[か]きやすいです。",
+        "id": "Pulpen ini enak dipakai menulis.",
+        "en": "This pen is easy to write with."
+      },
+      {
+        "jp": "先生[せんせい]の 字[じ]は 読[よ]みにくいです。",
+        "id": "Tulisan guru sulit dibaca.",
+        "en": "The teacher's handwriting is hard to read."
+      }
+    ],
+    "see": [
+      "n4-sugiru",
+      "n4-kata"
+    ],
+    "stages": [
+      "n4-01"
+    ],
+    "q": [
+      {
+        "p": "この 本[ほん]は 字[じ]が 大[おお]きくて、読[よ]み＿です。",
+        "o": [
+          "やすい",
+          "にくい",
+          "すぎ",
+          "かた"
+        ],
+        "a": "やすい",
+        "t": {
+          "id": "Buku ini hurufnya besar, jadi mudah dibaca.",
+          "en": "This book has big print, so it's easy to read."
+        },
+        "w": {
+          "id": "Mudah dibaca = 読[よ]みやすい.",
+          "en": "Easy to read = 読[よ]みやすい."
+        }
+      },
+      {
+        "p": "この 薬[くすり]は 苦[にが]くて、飲[の]み＿です。",
+        "o": [
+          "にくい",
+          "やすい",
+          "たい",
+          "そう"
+        ],
+        "a": "にくい",
+        "t": {
+          "id": "Obat ini pahit, jadi sulit diminum.",
+          "en": "This medicine is bitter, so it's hard to take."
+        },
+        "w": {
+          "id": "Sulit diminum = 飲[の]みにくい.",
+          "en": "Hard to take = 飲[の]みにくい."
+        }
+      },
+      {
+        "p": "この 靴[くつ]は ＿やすいです。",
+        "o": [
+          "歩[ある]き",
+          "歩[ある]く",
+          "歩[ある]いて",
+          "歩[ある]か"
+        ],
+        "a": "歩[ある]き",
+        "t": {
+          "id": "Sepatu ini nyaman untuk berjalan.",
+          "en": "These shoes are easy to walk in."
+        },
+        "w": {
+          "id": "Batang ます + やすい.",
+          "en": "ます-stem + やすい."
+        }
+      },
+      {
+        "p": "冬[ふゆ]は かぜを ひき＿です。",
+        "o": [
+          "やすい",
+          "にくい",
+          "すぎ",
+          "ながら"
+        ],
+        "a": "やすい",
+        "t": {
+          "id": "Di musim dingin mudah masuk angin.",
+          "en": "It's easy to catch a cold in winter."
+        },
+        "w": {
+          "id": "やすい juga berarti \"mudah terjadi\".",
+          "en": "やすい also means \"tends to happen\"."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-hajimeru",
+    "name": "～はじめる・～おわる・～つづける",
+    "title": {
+      "id": "mulai / selesai / terus …",
+      "en": "start / finish / keep …ing"
+    },
+    "meaning": {
+      "id": "Batang ます + 始[はじ]める (mulai), 終[お]わる (selesai), 続[つづ]ける (terus).",
+      "en": "ます-stem + 始[はじ]める (start), 終[お]わる (finish), 続[つづ]ける (keep on)."
+    },
+    "form": [
+      {
+        "id": "Batang ます + 始[はじ]める / 終[お]わる / 続[つづ]ける",
+        "en": "ます-stem + 始[はじ]める / 終[お]わる / 続[つづ]ける"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "去年[きょねん]から 日本語[にほんご]を 習[なら]い始[はじ]めました。",
+        "id": "Saya mulai belajar bahasa Jepang sejak tahun lalu.",
+        "en": "I started learning Japanese last year."
+      },
+      {
+        "jp": "この 本[ほん]を 読[よ]み終[お]わったら、貸[か]して あげます。",
+        "id": "Kalau sudah selesai membaca buku ini, saya pinjamkan.",
+        "en": "When I finish reading this book, I'll lend it to you."
+      }
+    ],
+    "see": [
+      "n4-sugiru",
+      "n4-kata"
+    ],
+    "stages": [
+      "n4-01"
+    ],
+    "q": [
+      {
+        "p": "急[きゅう]に 雨[あめ]が 降[ふ]り＿ました。",
+        "o": [
+          "始[はじ]め",
+          "終[お]わり",
+          "続[つづ]け",
+          "出[だ]し方[かた]"
+        ],
+        "a": "始[はじ]め",
+        "t": {
+          "id": "Tiba-tiba hujan mulai turun.",
+          "en": "Suddenly it started to rain."
+        },
+        "w": {
+          "id": "Mulai = batang ます + 始[はじ]める.",
+          "en": "Start = ます-stem + 始[はじ]める."
+        }
+      },
+      {
+        "p": "レポートを 書[か]き＿ら、メールで 送[おく]って ください。",
+        "o": [
+          "終[お]わった",
+          "始[はじ]めた",
+          "続[つづ]けた",
+          "すぎた"
+        ],
+        "a": "終[お]わった",
+        "t": {
+          "id": "Kalau sudah selesai menulis laporan, kirim lewat email.",
+          "en": "When you've finished writing the report, send it by email."
+        },
+        "w": {
+          "id": "Selesai = batang ます + 終[お]わる.",
+          "en": "Finish = ます-stem + 終[お]わる."
+        }
+      },
+      {
+        "p": "彼[かれ]は 三時間[さんじかん] 走[はし]り＿ました。",
+        "o": [
+          "続[つづ]け",
+          "始[はじ]め",
+          "終[お]わり",
+          "やすく"
+        ],
+        "a": "続[つづ]け",
+        "t": {
+          "id": "Dia terus berlari selama tiga jam.",
+          "en": "He kept running for three hours."
+        },
+        "w": {
+          "id": "Terus-menerus = batang ます + 続[つづ]ける.",
+          "en": "Keep on = ます-stem + 続[つづ]ける."
+        }
+      },
+      {
+        "p": "子[こ]どもが ＿始[はじ]めました。",
+        "o": [
+          "泣[な]き",
+          "泣[な]く",
+          "泣[な]いて",
+          "泣[な]いた"
+        ],
+        "a": "泣[な]き",
+        "t": {
+          "id": "Anak itu mulai menangis.",
+          "en": "The child began to cry."
+        },
+        "w": {
+          "id": "泣[な]く → batang 泣[な]き + 始[はじ]める.",
+          "en": "泣[な]く → stem 泣[な]き + 始[はじ]める."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-tearu",
+    "name": "～てある",
+    "title": {
+      "id": "sudah di- (hasil tindakan)",
+      "en": "has been done (resulting state)"
+    },
+    "meaning": {
+      "id": "Kata kerja transitif bentuk て + ある = sudah di-… (dan keadaannya masih begitu), biasanya dengan sengaja. Bendanya ditandai が.",
+      "en": "Transitive verb て-form + ある = has been done (and stays that way), usually on purpose. The thing takes が."
+    },
+    "form": [
+      {
+        "id": "KB + が + kata kerja transitif bentuk て + あります",
+        "en": "Noun + が + transitive verb て-form + あります"
+      }
+    ],
+    "notes": [
+      {
+        "id": "Bandingkan: 窓[まど]が 開[あ]いて います (terbuka, tidak tahu kenapa) dan 窓[まど]が 開[あ]けて あります (sudah dibuka seseorang).",
+        "en": "Compare: 窓[まど]が 開[あ]いて います (is open, no reason given) and 窓[まど]が 開[あ]けて あります (has been opened by someone)."
+      }
+    ],
+    "ex": [
+      {
+        "jp": "壁[かべ]に 地図[ちず]が はって あります。",
+        "id": "Di dinding sudah ditempel peta.",
+        "en": "A map has been put up on the wall."
+      },
+      {
+        "jp": "ビールは もう 冷[ひ]やして あります。",
+        "id": "Birnya sudah didinginkan.",
+        "en": "The beer has already been chilled."
+      }
+    ],
+    "see": [
+      "n5-teiru",
+      "n4-teoku"
+    ],
+    "stages": [
+      "n4-07"
+    ],
+    "q": [
+      {
+        "p": "黒板[こくばん]に 名前[なまえ]が 書[か]いて ＿。",
+        "o": [
+          "あります",
+          "います",
+          "おきます",
+          "みます"
+        ],
+        "a": "あります",
+        "t": {
+          "id": "Di papan tulis sudah tertulis nama.",
+          "en": "A name has been written on the blackboard."
+        },
+        "w": {
+          "id": "Hasil tindakan (sengaja) = transitif て + ある.",
+          "en": "A resulting state (on purpose) = transitive て + ある."
+        }
+      },
+      {
+        "p": "テーブルに 花[はな]＿ 飾[かざ]って あります。",
+        "o": [
+          "が",
+          "を",
+          "で",
+          "へ"
+        ],
+        "a": "が",
+        "t": {
+          "id": "Di meja sudah dihias bunga.",
+          "en": "Flowers have been arranged on the table."
+        },
+        "w": {
+          "id": "Pada ～てある, bendanya ditandai が.",
+          "en": "With ～てある, the thing takes が."
+        }
+      },
+      {
+        "p": "部屋[へや]が 暑[あつ]いので、窓[まど]が ＿あります。",
+        "o": [
+          "開[あ]けて",
+          "開[あ]いて",
+          "開[あ]けた",
+          "開[あ]く"
+        ],
+        "a": "開[あ]けて",
+        "t": {
+          "id": "Karena kamarnya panas, jendela sudah dibuka.",
+          "en": "The room's hot, so the window has been opened."
+        },
+        "w": {
+          "id": "～てある memakai kata kerja transitif: 開[あ]ける.",
+          "en": "～てある uses a transitive verb: 開[あ]ける."
+        },
+        "x": {
+          "開[あ]いて": {
+            "id": "開[あ]く intransitif; pakai 開[あ]いて います.",
+            "en": "開[あ]く is intransitive; use 開[あ]いて います."
+          }
+        }
+      },
+      {
+        "p": "パーティーの 料理[りょうり]は もう 作[つく]って ＿。",
+        "o": [
+          "あります",
+          "なります",
+          "できます",
+          "ございます"
+        ],
+        "a": "あります",
+        "t": {
+          "id": "Masakan untuk pesta sudah dibuat.",
+          "en": "The food for the party has already been made."
+        },
+        "w": {
+          "id": "Persiapan sudah selesai = ～て あります.",
+          "en": "Preparation done = ～て あります."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-teoku",
+    "name": "～ておく",
+    "title": {
+      "id": "melakukan lebih dulu (persiapan)",
+      "en": "do in advance"
+    },
+    "meaning": {
+      "id": "Bentuk て + おく = melakukan sebelumnya untuk persiapan, atau membiarkan seperti itu. Santai: ～とく.",
+      "en": "て-form + おく = do something in advance to prepare, or leave it as it is. Casual: ～とく."
+    },
+    "form": [
+      {
+        "id": "Bentuk て + おく",
+        "en": "て-form + おく"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "旅行[りょこう]の 前[まえ]に ホテルを 予約[よやく]して おきます。",
+        "id": "Sebelum perjalanan, saya pesan hotel dulu.",
+        "en": "I'll book a hotel before the trip."
+      },
+      {
+        "jp": "窓[まど]は 開[あ]けて おいて ください。",
+        "id": "Tolong biarkan jendela terbuka.",
+        "en": "Please leave the window open."
+      }
+    ],
+    "see": [
+      "n4-tearu",
+      "n4-teshimau"
+    ],
+    "stages": [
+      "n4-07"
+    ],
+    "q": [
+      {
+        "p": "お客[きゃく]さんが 来[く]るので、部屋[へや]を 掃除[そうじ]して ＿。",
+        "o": [
+          "おきます",
+          "あります",
+          "しまいます",
+          "います"
+        ],
+        "a": "おきます",
+        "t": {
+          "id": "Karena tamu akan datang, saya bersihkan kamar dulu.",
+          "en": "Guests are coming, so I'll clean the room beforehand."
+        },
+        "w": {
+          "id": "Persiapan sebelumnya = ～て おく.",
+          "en": "Preparing in advance = ～て おく."
+        }
+      },
+      {
+        "p": "使[つか]った あとで、はさみは 元[もと]の 所[ところ]に 戻[もど]して ＿ ください。",
+        "o": [
+          "おいて",
+          "あって",
+          "なって",
+          "ある"
+        ],
+        "a": "おいて",
+        "t": {
+          "id": "Setelah dipakai, tolong kembalikan gunting ke tempatnya.",
+          "en": "After use, please put the scissors back where they were."
+        },
+        "w": {
+          "id": "～て おいて ください = tolong (lakukan dan) biarkan begitu.",
+          "en": "～て おいて ください = please do it (and leave it so)."
+        }
+      },
+      {
+        "p": "試験[しけん]の 前[まえ]に、よく 復習[ふくしゅう]＿ おきましょう。",
+        "o": [
+          "して",
+          "する",
+          "した",
+          "し"
+        ],
+        "a": "して",
+        "t": {
+          "id": "Sebelum ujian, mari mengulang pelajaran dulu dengan baik.",
+          "en": "Let's review well before the exam."
+        },
+        "w": {
+          "id": "おく menempel pada bentuk て.",
+          "en": "おく attaches to the て-form."
+        }
+      },
+      {
+        "p": "A：窓[まど]を 閉[し]めましょうか。 B：暑[あつ]いので、開[あ]けて ＿ ください。",
+        "o": [
+          "おいて",
+          "しまって",
+          "みて",
+          "あげて"
+        ],
+        "a": "おいて",
+        "t": {
+          "id": "A: Saya tutup jendelanya? B: Panas, biarkan saja terbuka.",
+          "en": "A: Shall I close the window? B: It's hot, please leave it open."
+        },
+        "w": {
+          "id": "Membiarkan seperti itu = ～て おく.",
+          "en": "Leave it as it is = ～て おく."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-teshimau",
+    "name": "～てしまう",
+    "title": {
+      "id": "terlanjur, sampai habis",
+      "en": "end up doing; finish completely"
+    },
+    "meaning": {
+      "id": "Bentuk て + しまう = (1) selesai sampai habis, (2) terlanjur/tidak sengaja (menyesal). Santai: ～ちゃう / ～じゃう.",
+      "en": "て-form + しまう = (1) finish completely, (2) end up doing / do by accident (with regret). Casual: ～ちゃう / ～じゃう."
+    },
+    "form": [
+      {
+        "id": "Bentuk て + しまう",
+        "en": "て-form + しまう"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "電車[でんしゃ]に 傘[かさ]を 忘[わす]れて しまいました。",
+        "id": "Saya terlanjur lupa payung di kereta.",
+        "en": "I left my umbrella on the train."
+      },
+      {
+        "jp": "宿題[しゅくだい]は もう やって しまいました。",
+        "id": "PR sudah saya selesaikan semua.",
+        "en": "I've already finished all my homework."
+      }
+    ],
+    "see": [
+      "n4-teoku"
+    ],
+    "stages": [
+      "n4-03"
+    ],
+    "q": [
+      {
+        "p": "大切[たいせつ]な コップを 割[わ]って ＿。",
+        "o": [
+          "しまいました",
+          "おきました",
+          "ありました",
+          "みました"
+        ],
+        "a": "しまいました",
+        "t": {
+          "id": "Saya tidak sengaja memecahkan gelas yang berharga.",
+          "en": "I accidentally broke a precious glass."
+        },
+        "w": {
+          "id": "Tidak sengaja dan menyesal = ～て しまう.",
+          "en": "By accident, with regret = ～て しまう."
+        }
+      },
+      {
+        "p": "ケーキを 全部[ぜんぶ] 食[た]べて ＿。",
+        "o": [
+          "しまいました",
+          "ありました",
+          "おきました",
+          "いきました"
+        ],
+        "a": "しまいました",
+        "t": {
+          "id": "Saya sudah menghabiskan semua kuenya.",
+          "en": "I ate the whole cake."
+        },
+        "w": {
+          "id": "Habis sampai selesai = ～て しまう.",
+          "en": "Completely done = ～て しまう."
+        }
+      },
+      {
+        "p": "寝坊[ねぼう]して、バスに 遅[おく]れ＿。",
+        "o": [
+          "ちゃった",
+          "ておいた",
+          "てあった",
+          "てみた"
+        ],
+        "a": "ちゃった",
+        "t": {
+          "id": "Aku kesiangan, jadi ketinggalan bus.",
+          "en": "I overslept and missed the bus."
+        },
+        "w": {
+          "id": "Santai: ～て しまった → ～ちゃった.",
+          "en": "Casual: ～て しまった → ～ちゃった."
+        }
+      },
+      {
+        "p": "財布[さいふ]を なくして ＿んです。",
+        "o": [
+          "しまった",
+          "おいた",
+          "あった",
+          "みた"
+        ],
+        "a": "しまった",
+        "t": {
+          "id": "Dompet saya hilang.",
+          "en": "I've lost my wallet."
+        },
+        "w": {
+          "id": "Kejadian yang disesali = ～て しまった.",
+          "en": "Something regrettable = ～て しまった."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-temiru",
+    "name": "～てみる",
+    "title": {
+      "id": "mencoba",
+      "en": "try doing"
+    },
+    "meaning": {
+      "id": "Bentuk て + みる = mencoba melakukan (untuk melihat bagaimana hasilnya).",
+      "en": "て-form + みる = try doing something (to see what it's like)."
+    },
+    "form": [
+      {
+        "id": "Bentuk て + みる",
+        "en": "て-form + みる"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "この 服[ふく]を 着[き]て みても いいですか。",
+        "id": "Boleh saya coba pakai baju ini?",
+        "en": "May I try this on?"
+      },
+      {
+        "jp": "一度[いちど] 富士山[ふじさん]に 登[のぼ]って みたいです。",
+        "id": "Saya ingin mencoba mendaki Gunung Fuji sekali.",
+        "en": "I'd like to try climbing Mount Fuji once."
+      }
+    ],
+    "see": [
+      "n4-ta-koto-ga-aru"
+    ],
+    "stages": [
+      "n4-03"
+    ],
+    "q": [
+      {
+        "p": "おいしいですよ。食[た]べて ＿ ください。",
+        "o": [
+          "みて",
+          "おいて",
+          "しまって",
+          "あって"
+        ],
+        "a": "みて",
+        "t": {
+          "id": "Enak, lho. Coba dimakan.",
+          "en": "It's delicious. Try some."
+        },
+        "w": {
+          "id": "Mencoba = ～て みる.",
+          "en": "Try = ～て みる."
+        }
+      },
+      {
+        "p": "新[あたら]しい レストランに 行[い]って ＿ました。",
+        "o": [
+          "み",
+          "おき",
+          "あり",
+          "い"
+        ],
+        "a": "み",
+        "t": {
+          "id": "Saya mencoba pergi ke restoran baru.",
+          "en": "I tried the new restaurant."
+        },
+        "w": {
+          "id": "行[い]って みる = mencoba pergi.",
+          "en": "行[い]って みる = go and see, try going."
+        }
+      },
+      {
+        "p": "日本[にほん]の 着物[きもの]を 着[き]て みた＿です。",
+        "o": [
+          "い",
+          "く",
+          "な",
+          "り"
+        ],
+        "a": "い",
+        "t": {
+          "id": "Saya ingin mencoba memakai kimono Jepang.",
+          "en": "I'd like to try wearing a Japanese kimono."
+        },
+        "w": {
+          "id": "Ingin mencoba = ～て みたい.",
+          "en": "Want to try = ～て みたい."
+        }
+      },
+      {
+        "p": "わからない 言葉[ことば]は 辞書[じしょ]で 調[しら]べて ＿ましょう。",
+        "o": [
+          "み",
+          "あり",
+          "い",
+          "くれ"
+        ],
+        "a": "み",
+        "t": {
+          "id": "Kata yang tidak dimengerti, mari coba cari di kamus.",
+          "en": "Let's try looking up unknown words in the dictionary."
+        },
+        "w": {
+          "id": "Mencoba mencari = 調[しら]べて みる.",
+          "en": "Try looking up = 調[しら]べて みる."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-ndesu",
+    "name": "～んです",
+    "title": {
+      "id": "soalnya, ternyata (penjelasan)",
+      "en": "explanatory のです"
+    },
+    "meaning": {
+      "id": "Bentuk biasa + んです = memberi atau meminta penjelasan (soalnya …, kenapa …?). Membuat kalimat terasa lebih hidup dan pribadi.",
+      "en": "Plain form + んです = giving or asking for an explanation (you see …, how come …?). It makes the sentence feel personal and engaged."
+    },
+    "form": [
+      {
+        "id": "Bentuk biasa + んです",
+        "en": "Plain form + んです"
+      },
+      {
+        "id": "KB / kata sifat な + な + んです",
+        "en": "Noun / な-adjective + な + んです"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "どうしたんですか。",
+        "id": "Ada apa?",
+        "en": "What's the matter?"
+      },
+      {
+        "jp": "おなかが 痛[いた]いんです。",
+        "id": "Soalnya perut saya sakit.",
+        "en": "My stomach hurts, you see."
+      }
+    ],
+    "see": [
+      "n4-plain",
+      "n4-node"
+    ],
+    "stages": [
+      "n4-01"
+    ],
+    "q": [
+      {
+        "p": "A：どうして 遅[おく]れたんですか。 B：電車[でんしゃ]が 止[と]まった＿です。",
+        "o": [
+          "ん",
+          "な",
+          "だ",
+          "で"
+        ],
+        "a": "ん",
+        "t": {
+          "id": "A: Kenapa terlambat? B: Soalnya keretanya berhenti.",
+          "en": "A: Why were you late? B: The train stopped, you see."
+        },
+        "w": {
+          "id": "Memberi alasan = ～んです.",
+          "en": "Giving a reason = ～んです."
+        }
+      },
+      {
+        "p": "あしたは 休[やす]み＿んです。",
+        "o": [
+          "な",
+          "だ",
+          "の",
+          "に"
+        ],
+        "a": "な",
+        "t": {
+          "id": "Soalnya besok libur.",
+          "en": "Tomorrow's my day off, you see."
+        },
+        "w": {
+          "id": "KB + な + んです.",
+          "en": "Noun + な + んです."
+        }
+      },
+      {
+        "p": "元気[げんき]が ないですね。どう ＿んですか。",
+        "o": [
+          "した",
+          "します",
+          "して",
+          "しよう"
+        ],
+        "a": "した",
+        "t": {
+          "id": "Kamu kelihatan lesu. Ada apa?",
+          "en": "You look down. What's wrong?"
+        },
+        "w": {
+          "id": "Bentuk biasa + んですか: どうしたんですか.",
+          "en": "Plain form + んですか: どうしたんですか."
+        }
+      },
+      {
+        "p": "この 漢字[かんじ]の 読[よ]み方[かた]が わからない＿が、教[おし]えて いただけませんか。",
+        "o": [
+          "んです",
+          "ます",
+          "ません",
+          "でした"
+        ],
+        "a": "んです",
+        "t": {
+          "id": "Saya tidak tahu cara membaca kanji ini; bisakah Anda mengajari saya?",
+          "en": "I don't know how to read this kanji; could you tell me?"
+        },
+        "w": {
+          "id": "Pengantar permintaan: ～んですが、～.",
+          "en": "Lead-in to a request: ～んですが、～."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-kamoshirenai",
+    "name": "～かもしれない",
+    "title": {
+      "id": "mungkin",
+      "en": "might, maybe"
+    },
+    "meaning": {
+      "id": "～かもしれない = mungkin (kemungkinan sekitar 50% atau kurang). Lebih tidak pasti daripada でしょう.",
+      "en": "～かもしれない = might, maybe (about 50% or less). Less certain than でしょう."
+    },
+    "form": [
+      {
+        "id": "Bentuk biasa (KB / kata sifat な tanpa だ) + かもしれません",
+        "en": "Plain form (noun / な-adjective without だ) + かもしれません"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "午後[ごご]から 雨[あめ]が 降[ふ]るかもしれません。",
+        "id": "Mungkin hujan mulai siang.",
+        "en": "It might rain from this afternoon."
+      },
+      {
+        "jp": "あの 人[ひと]は 学生[がくせい]かもしれない。",
+        "id": "Orang itu mungkin pelajar.",
+        "en": "That person might be a student."
+      }
+    ],
+    "see": [
+      "n5-deshou",
+      "n4-hazu"
+    ],
+    "stages": [
+      "n4-08"
+    ],
+    "q": [
+      {
+        "p": "道[みち]が 込[こ]んで いるので、遅[おく]れる＿ しれません。",
+        "o": [
+          "かも",
+          "でも",
+          "しか",
+          "とか"
+        ],
+        "a": "かも",
+        "t": {
+          "id": "Jalannya macet, jadi mungkin saya terlambat.",
+          "en": "The roads are busy, so I might be late."
+        },
+        "w": {
+          "id": "Mungkin = ～かもしれません.",
+          "en": "Might = ～かもしれません."
+        }
+      },
+      {
+        "p": "あの 人[ひと]は 先生[せんせい]＿ しれません。",
+        "o": [
+          "かも",
+          "だかも",
+          "なかも",
+          "でも"
+        ],
+        "a": "かも",
+        "t": {
+          "id": "Orang itu mungkin guru.",
+          "en": "That person might be a teacher."
+        },
+        "w": {
+          "id": "KB langsung + かもしれません, tanpa だ.",
+          "en": "A noun goes straight to かもしれません, without だ."
+        }
+      },
+      {
+        "p": "かぎは 机[つくえ]の 上[うえ]に ある かもしれ＿。",
+        "o": [
+          "ません",
+          "ないでした",
+          "ます",
+          "ましょう"
+        ],
+        "a": "ません",
+        "t": {
+          "id": "Kuncinya mungkin ada di atas meja.",
+          "en": "The key might be on the desk."
+        },
+        "w": {
+          "id": "Bentuk sopan: かもしれません.",
+          "en": "Polite form: かもしれません."
+        }
+      },
+      {
+        "p": "あしたは 忙[いそが]しい＿ しれないから、今日[きょう] やろう。",
+        "o": [
+          "かも",
+          "でも",
+          "から",
+          "より"
+        ],
+        "a": "かも",
+        "t": {
+          "id": "Besok mungkin sibuk, jadi ayo kerjakan hari ini.",
+          "en": "I might be busy tomorrow, so let's do it today."
+        },
+        "w": {
+          "id": "Kata sifat い + かもしれない.",
+          "en": "い-adjective + かもしれない."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-hazu",
+    "name": "～はず",
+    "title": {
+      "id": "seharusnya (perkiraan)",
+      "en": "should, be expected to"
+    },
+    "meaning": {
+      "id": "～はずです = seharusnya (perkiraan yang yakin berdasarkan alasan). ～はずが ない = tidak mungkin.",
+      "en": "～はずです = should be, is expected to (a confident guess based on reasons). ～はずが ない = can't possibly."
+    },
+    "form": [
+      {
+        "id": "Bentuk biasa + はずです",
+        "en": "Plain form + はずです"
+      },
+      {
+        "id": "KB + の + はず; kata sifat な + な + はず",
+        "en": "Noun + の + はず; な-adjective + な + はず"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "荷物[にもつ]は あした 届[とど]く はずです。",
+        "id": "Paketnya seharusnya sampai besok.",
+        "en": "The parcel should arrive tomorrow."
+      },
+      {
+        "jp": "彼[かれ]が うそを つく はずが ありません。",
+        "id": "Tidak mungkin dia berbohong.",
+        "en": "There's no way he'd lie."
+      }
+    ],
+    "see": [
+      "n4-kamoshirenai",
+      "n4-tsumori"
+    ],
+    "stages": [
+      "n4-08"
+    ],
+    "q": [
+      {
+        "p": "会議[かいぎ]は 三時[さんじ]に 終[お]わる ＿です。",
+        "o": [
+          "はず",
+          "つもり",
+          "ため",
+          "こと"
+        ],
+        "a": "はず",
+        "t": {
+          "id": "Rapat seharusnya selesai jam tiga.",
+          "en": "The meeting should finish at three."
+        },
+        "w": {
+          "id": "Perkiraan yakin = ～はずです.",
+          "en": "A confident expectation = ～はずです."
+        }
+      },
+      {
+        "p": "田中[たなか]さんは 今日[きょう] 休[やす]み＿ はずです。",
+        "o": [
+          "の",
+          "な",
+          "だ",
+          "に"
+        ],
+        "a": "の",
+        "t": {
+          "id": "Tanaka-san seharusnya libur hari ini.",
+          "en": "Mr Tanaka should be off today."
+        },
+        "w": {
+          "id": "KB + の + はず.",
+          "en": "Noun + の + はず."
+        }
+      },
+      {
+        "p": "あんなに 練習[れんしゅう]したから、合格[ごうかく]する ＿です。",
+        "o": [
+          "はず",
+          "まま",
+          "ところ",
+          "ため"
+        ],
+        "a": "はず",
+        "t": {
+          "id": "Karena sudah berlatih sebanyak itu, seharusnya lulus.",
+          "en": "After all that practice, they should pass."
+        },
+        "w": {
+          "id": "Ada alasan kuat → ～はずです.",
+          "en": "A strong reason → ～はずです."
+        }
+      },
+      {
+        "p": "かぎを かけたから、だれも 入[はい]れる はずが ＿。",
+        "o": [
+          "ありません",
+          "あります",
+          "いません",
+          "なります"
+        ],
+        "a": "ありません",
+        "t": {
+          "id": "Sudah dikunci, jadi tidak mungkin ada yang bisa masuk.",
+          "en": "It's locked, so nobody can possibly get in."
+        },
+        "w": {
+          "id": "Tidak mungkin = ～はずが ありません.",
+          "en": "Can't possibly = ～はずが ありません."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-tame",
+    "name": "～ため（に）",
+    "title": {
+      "id": "untuk, demi",
+      "en": "for, in order to"
+    },
+    "meaning": {
+      "id": "Bentuk kamus / KB + の + ために = untuk, demi (tujuan yang dikendalikan sendiri). Juga bisa berarti karena (sebab).",
+      "en": "Dictionary form / noun + の + ために = for, in order to (a goal you control). It can also mean because of (cause)."
+    },
+    "form": [
+      {
+        "id": "Bentuk kamus / KB + の + ために",
+        "en": "Dictionary form / noun + の + ために"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "家[いえ]を 買[か]う ために、貯金[ちょきん]して います。",
+        "id": "Saya menabung untuk membeli rumah.",
+        "en": "I'm saving up to buy a house."
+      },
+      {
+        "jp": "家族[かぞく]の ために 働[はたら]きます。",
+        "id": "Saya bekerja demi keluarga.",
+        "en": "I work for my family."
+      }
+    ],
+    "see": [
+      "n4-youni"
+    ],
+    "stages": [
+      "n4-07"
+    ],
+    "q": [
+      {
+        "p": "日本[にほん]で 働[はたら]く ＿に、日本語[にほんご]を 勉強[べんきょう]して います。",
+        "o": [
+          "ため",
+          "そう",
+          "はず",
+          "つもり"
+        ],
+        "a": "ため",
+        "t": {
+          "id": "Saya belajar bahasa Jepang untuk bekerja di Jepang.",
+          "en": "I'm studying Japanese in order to work in Japan."
+        },
+        "w": {
+          "id": "Tujuan (kata kerja sengaja) = ～ために.",
+          "en": "A goal (deliberate verb) = ～ために."
+        }
+      },
+      {
+        "p": "健康[けんこう]＿ ために、毎朝[まいあさ] 走[はし]って います。",
+        "o": [
+          "の",
+          "な",
+          "に",
+          "を"
+        ],
+        "a": "の",
+        "t": {
+          "id": "Demi kesehatan, saya lari setiap pagi.",
+          "en": "I run every morning for my health."
+        },
+        "w": {
+          "id": "KB + の + ために.",
+          "en": "Noun + の + ために."
+        }
+      },
+      {
+        "p": "子[こ]どもの ＿、おもちゃを 買[か]いました。",
+        "o": [
+          "ために",
+          "ながら",
+          "はずに",
+          "そうに"
+        ],
+        "a": "ために",
+        "t": {
+          "id": "Saya membeli mainan untuk anak.",
+          "en": "I bought a toy for my child."
+        },
+        "w": {
+          "id": "Untuk (seseorang) = KB + の + ために.",
+          "en": "For (someone) = noun + の + ために."
+        }
+      },
+      {
+        "p": "大雪[おおゆき]の ＿、電車[でんしゃ]が 止[と]まりました。",
+        "o": [
+          "ため",
+          "よう",
+          "はず",
+          "そう"
+        ],
+        "a": "ため",
+        "t": {
+          "id": "Karena salju lebat, kereta berhenti.",
+          "en": "The trains stopped because of heavy snow."
+        },
+        "w": {
+          "id": "ため juga berarti karena (sebab, gaya resmi).",
+          "en": "ため can also mean because of (formal cause)."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-youni",
+    "name": "～ように",
+    "title": {
+      "id": "supaya, agar",
+      "en": "so that"
+    },
+    "meaning": {
+      "id": "～ように = supaya. Dipakai dengan kata kerja yang tidak dikendalikan (bentuk potensial, ない, わかる, 見[み]える). ～ように なる = menjadi bisa; ～ように する = berusaha.",
+      "en": "～ように = so that. Used with verbs you can't control (potential, ない-form, わかる, 見[み]える). ～ように なる = come to be able; ～ように する = make an effort to."
+    },
+    "form": [
+      {
+        "id": "Bentuk kamus / ない + ように",
+        "en": "Dictionary / ない form + ように"
+      },
+      {
+        "id": "～ように なる, ～ように する",
+        "en": "～ように なる, ～ように する"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "かぜを ひかない ように、コートを 着[き]て ください。",
+        "id": "Pakailah mantel supaya tidak masuk angin.",
+        "en": "Wear a coat so you don't catch a cold."
+      },
+      {
+        "jp": "日本語[にほんご]が 話[はな]せる ように なりました。",
+        "id": "Saya sudah bisa berbicara bahasa Jepang.",
+        "en": "I've become able to speak Japanese."
+      }
+    ],
+    "see": [
+      "n4-tame",
+      "n4-you",
+      "n5-naru"
+    ],
+    "stages": [
+      "n4-07"
+    ],
+    "q": [
+      {
+        "p": "後[うし]ろの 人[ひと]にも 聞[き]こえる ＿、大[おお]きい 声[こえ]で 話[はな]して ください。",
+        "o": [
+          "ように",
+          "ために",
+          "はずに",
+          "つもりで"
+        ],
+        "a": "ように",
+        "t": {
+          "id": "Tolong bicara dengan suara keras supaya orang di belakang juga dengar.",
+          "en": "Please speak loudly so people at the back can hear."
+        },
+        "w": {
+          "id": "聞[き]こえる tidak dikendalikan → ～ように.",
+          "en": "聞[き]こえる is not controllable → ～ように."
+        },
+        "x": {
+          "ために": {
+            "id": "ために butuh kata kerja yang disengaja, bukan 聞[き]こえる.",
+            "en": "ために needs a deliberate verb, not 聞[き]こえる."
+          }
+        }
+      },
+      {
+        "p": "忘[わす]れない ＿、メモして おきます。",
+        "o": [
+          "ように",
+          "あとで",
+          "ながら",
+          "まえに"
+        ],
+        "a": "ように",
+        "t": {
+          "id": "Supaya tidak lupa, saya catat dulu.",
+          "en": "I'll make a note so I don't forget."
+        },
+        "w": {
+          "id": "Bentuk ない + ように = supaya tidak.",
+          "en": "ない-form + ように = so as not to."
+        }
+      },
+      {
+        "p": "毎日[まいにち] 練習[れんしゅう]して、泳[およ]げる ように ＿。",
+        "o": [
+          "なりました",
+          "しました",
+          "いました",
+          "ありました"
+        ],
+        "a": "なりました",
+        "t": {
+          "id": "Setelah berlatih setiap hari, saya jadi bisa berenang.",
+          "en": "I practised every day and became able to swim."
+        },
+        "w": {
+          "id": "Menjadi bisa = ～ように なる.",
+          "en": "Come to be able = ～ように なる."
+        }
+      },
+      {
+        "p": "毎日[まいにち] 野菜[やさい]を 食[た]べる ように ＿ います。",
+        "o": [
+          "して",
+          "なって",
+          "あって",
+          "おいて"
+        ],
+        "a": "して",
+        "t": {
+          "id": "Saya berusaha makan sayur setiap hari.",
+          "en": "I try to eat vegetables every day."
+        },
+        "w": {
+          "id": "Berusaha (kebiasaan) = ～ように して いる.",
+          "en": "Make a point of = ～ように して いる."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-garu",
+    "name": "～がる",
+    "title": {
+      "id": "(orang lain) tampak …",
+      "en": "(someone else) shows signs of"
+    },
+    "meaning": {
+      "id": "Kata sifat perasaan (buang い) + がる = orang lain menunjukkan perasaan itu. Untuk keinginan orang lain: ～たがる, ほしがる.",
+      "en": "Feeling adjective (drop い) + がる = someone else shows that feeling. For someone else's wishes: ～たがる, ほしがる."
+    },
+    "form": [
+      {
+        "id": "Kata sifat い (buang い) + がる: 寒[さむ]がる, ほしがる",
+        "en": "い-adjective (drop い) + がる: 寒[さむ]がる, ほしがる"
+      },
+      {
+        "id": "Batang ます + たがる: 行[い]きたがる",
+        "en": "ます-stem + たがる: 行[い]きたがる"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "妹[いもうと]は 新[あたら]しい ゲームを ほしがって います。",
+        "id": "Adik perempuan saya ingin game baru.",
+        "en": "My younger sister wants a new game."
+      },
+      {
+        "jp": "子[こ]どもは 注射[ちゅうしゃ]を 怖[こわ]がります。",
+        "id": "Anak-anak takut disuntik.",
+        "en": "Children are scared of injections."
+      }
+    ],
+    "see": [
+      "n5-tai",
+      "n5-hoshii"
+    ],
+    "stages": [
+      "n4-08"
+    ],
+    "q": [
+      {
+        "p": "弟[おとうと]は 新[あたら]しい 自転車[じてんしゃ]を ＿ います。",
+        "o": [
+          "ほしがって",
+          "ほしくて",
+          "ほしい",
+          "ほしそう"
+        ],
+        "a": "ほしがって",
+        "t": {
+          "id": "Adik laki-laki saya ingin sepeda baru.",
+          "en": "My younger brother wants a new bike."
+        },
+        "w": {
+          "id": "Keinginan orang lain = ほしがる.",
+          "en": "Someone else's wish = ほしがる."
+        }
+      },
+      {
+        "p": "子[こ]どもたちは 海[うみ]へ 行[い]き＿ います。",
+        "o": [
+          "たがって",
+          "たくて",
+          "たい",
+          "そうで"
+        ],
+        "a": "たがって",
+        "t": {
+          "id": "Anak-anak ingin pergi ke laut.",
+          "en": "The children want to go to the sea."
+        },
+        "w": {
+          "id": "Orang lain ingin melakukan = ～たがって いる.",
+          "en": "Someone else wants to do = ～たがって いる."
+        }
+      },
+      {
+        "p": "犬[いぬ]が 雷[かみなり]を ＿。",
+        "o": [
+          "怖[こわ]がります",
+          "怖[こわ]いです",
+          "怖[こわ]そうです",
+          "怖[こわ]くなります"
+        ],
+        "a": "怖[こわ]がります",
+        "t": {
+          "id": "Anjing takut petir.",
+          "en": "The dog is scared of thunder."
+        },
+        "w": {
+          "id": "Perasaan pihak lain = ～がる. 怖[こわ]い hanya untuk perasaan saya.",
+          "en": "Another being's feeling = ～がる. 怖[こわ]い is for my own feeling."
+        }
+      },
+      {
+        "p": "妹[いもうと]は 寒[さむ]＿ いるので、ヒーターを つけました。",
+        "o": [
+          "がって",
+          "くて",
+          "そうで",
+          "いので"
+        ],
+        "a": "がって",
+        "t": {
+          "id": "Adik perempuan kedinginan, jadi saya menyalakan pemanas.",
+          "en": "My sister was feeling cold, so I turned on the heater."
+        },
+        "w": {
+          "id": "寒[さむ]い → 寒[さむ]がる.",
+          "en": "寒[さむ]い → 寒[さむ]がる."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-shi",
+    "name": "～し",
+    "title": {
+      "id": "dan juga, lagipula",
+      "en": "and also, and what's more"
+    },
+    "meaning": {
+      "id": "Bentuk biasa + し = menyebut beberapa alasan atau ciri: \"… dan juga …, (jadi) …\".",
+      "en": "Plain form + し = lists several reasons or features: \"… and what's more …, (so) …\"."
+    },
+    "form": [
+      {
+        "id": "Bentuk biasa + し (KB / kata sifat な + だし)",
+        "en": "Plain form + し (noun / な-adjective + だし)"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "この 店[みせ]は 安[やす]いし、おいしいし、よく 来[き]ます。",
+        "id": "Toko ini murah, enak lagi, jadi saya sering datang.",
+        "en": "This place is cheap and tasty, so I come often."
+      },
+      {
+        "jp": "雨[あめ]だし、寒[さむ]いし、今日[きょう]は 出[で]かけません。",
+        "id": "Hujan, dingin pula, hari ini saya tidak keluar.",
+        "en": "It's raining and cold, so I'm not going out today."
+      }
+    ],
+    "see": [
+      "n5-soshite",
+      "n5-kara-reason"
+    ],
+    "stages": [
+      "n4-01"
+    ],
+    "q": [
+      {
+        "p": "この 部屋[へや]は 広[ひろ]い＿、明[あか]るいし、気[き]に 入[い]りました。",
+        "o": [
+          "し",
+          "が",
+          "のに",
+          "ても"
+        ],
+        "a": "し",
+        "t": {
+          "id": "Kamar ini luas, terang pula, saya suka.",
+          "en": "This room is spacious and bright, so I like it."
+        },
+        "w": {
+          "id": "Menyebut beberapa alasan = ～し、～し.",
+          "en": "Listing reasons = ～し、～し."
+        }
+      },
+      {
+        "p": "あの 人[ひと]は 親切[しんせつ]＿し、おもしろいです。",
+        "o": [
+          "だ",
+          "な",
+          "の",
+          "で"
+        ],
+        "a": "だ",
+        "t": {
+          "id": "Orang itu baik hati, lucu pula.",
+          "en": "That person is kind and funny too."
+        },
+        "w": {
+          "id": "Kata sifat な + だ + し.",
+          "en": "な-adjective + だ + し."
+        }
+      },
+      {
+        "p": "お金[かね]も ない＿、時間[じかん]も ないです。",
+        "o": [
+          "し",
+          "と",
+          "のに",
+          "なら"
+        ],
+        "a": "し",
+        "t": {
+          "id": "Uang tidak ada, waktu pun tidak ada.",
+          "en": "I have no money, and no time either."
+        },
+        "w": {
+          "id": "～も ～し、～も = tidak … dan tidak juga ….",
+          "en": "～も ～し、～も = neither … nor …."
+        }
+      },
+      {
+        "p": "もう 遅[おそ]い＿、そろそろ 帰[かえ]ります。",
+        "o": [
+          "し",
+          "のに",
+          "ても",
+          "まで"
+        ],
+        "a": "し",
+        "t": {
+          "id": "Sudah malam (dan lain-lain), jadi saya pulang sebentar lagi.",
+          "en": "It's late (among other things), so I'll be heading home."
+        },
+        "w": {
+          "id": "し juga untuk satu alasan dengan nuansa \"antara lain\".",
+          "en": "し also gives one reason, hinting there are others."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-kadouka",
+    "name": "～かどうか・～か（疑問）",
+    "title": {
+      "id": "apakah … (atau tidak)",
+      "en": "whether (or not)"
+    },
+    "meaning": {
+      "id": "Pertanyaan di dalam kalimat. Pertanyaan ya/tidak: bentuk biasa + かどうか. Dengan kata tanya: kata tanya … + か.",
+      "en": "A question inside a sentence. Yes/no questions: plain form + かどうか. With a question word: question word … + か."
+    },
+    "form": [
+      {
+        "id": "Bentuk biasa + かどうか (KB / kata sifat な tanpa だ)",
+        "en": "Plain form + かどうか (noun / な-adjective without だ)"
+      },
+      {
+        "id": "Kata tanya + … + か",
+        "en": "Question word + … + か"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "あした 晴[は]れるか どうか わかりません。",
+        "id": "Saya tidak tahu apakah besok cerah atau tidak.",
+        "en": "I don't know whether it'll be sunny tomorrow."
+      },
+      {
+        "jp": "何時[なんじ]に 始[はじ]まるか 教[おし]えて ください。",
+        "id": "Tolong beri tahu jam berapa mulainya.",
+        "en": "Please tell me what time it starts."
+      }
+    ],
+    "see": [
+      "n5-ka"
+    ],
+    "stages": [
+      "n4-01"
+    ],
+    "q": [
+      {
+        "p": "彼[かれ]が パーティーに 来[く]るか ＿か わかりません。",
+        "o": [
+          "どう",
+          "なに",
+          "どこ",
+          "だれ"
+        ],
+        "a": "どう",
+        "t": {
+          "id": "Saya tidak tahu apakah dia datang ke pesta atau tidak.",
+          "en": "I don't know whether he's coming to the party."
+        },
+        "w": {
+          "id": "Ya/tidak = ～かどうか.",
+          "en": "Yes/no = ～かどうか."
+        }
+      },
+      {
+        "p": "会議[かいぎ]が 何時[なんじ]に 終[お]わる＿ 知[し]って いますか。",
+        "o": [
+          "か",
+          "かどうか",
+          "と",
+          "が"
+        ],
+        "a": "か",
+        "t": {
+          "id": "Kamu tahu jam berapa rapat selesai?",
+          "en": "Do you know what time the meeting ends?"
+        },
+        "w": {
+          "id": "Ada kata tanya (何時[なんじ]) → cukup か.",
+          "en": "With a question word (何時[なんじ]) → just か."
+        },
+        "x": {
+          "かどうか": {
+            "id": "かどうか hanya untuk pertanyaan ya/tidak, tanpa kata tanya.",
+            "en": "かどうか is only for yes/no questions without a question word."
+          }
+        }
+      },
+      {
+        "p": "この 答[こた]えが 正[ただ]しい＿ どうか、確[たし]かめて ください。",
+        "o": [
+          "か",
+          "と",
+          "が",
+          "の"
+        ],
+        "a": "か",
+        "t": {
+          "id": "Tolong periksa apakah jawaban ini benar atau tidak.",
+          "en": "Please check whether this answer is correct."
+        },
+        "w": {
+          "id": "Kata sifat い + かどうか.",
+          "en": "い-adjective + かどうか."
+        }
+      },
+      {
+        "p": "あの 人[ひと]が だれ＿ 覚[おぼ]えて いません。",
+        "o": [
+          "か",
+          "かどうか",
+          "と",
+          "のか"
+        ],
+        "a": "か",
+        "t": {
+          "id": "Saya tidak ingat siapa orang itu.",
+          "en": "I don't remember who that person is."
+        },
+        "w": {
+          "id": "Kata tanya だれ + か (tanpa だ).",
+          "en": "Question word だれ + か (no だ)."
+        }
+      }
+    ]
+  }
+]

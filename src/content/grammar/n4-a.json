@@ -1,0 +1,1995 @@
+[
+  {
+    "id": "n4-plain",
+    "name": "普通形",
+    "title": {
+      "id": "bentuk biasa (santai)",
+      "en": "plain form (casual)"
+    },
+    "meaning": {
+      "id": "Bentuk biasa dipakai dengan teman dan keluarga, dan di dalam banyak pola tata bahasa (～と思[おも]う, ～でしょう, ～から). Kata kerja: 行[い]く・行[い]かない・行[い]った・行[い]かなかった. Kata benda: 雨[あめ]だ・雨[あめ]じゃない・雨[あめ]だった.",
+      "en": "The plain form is used with friends and family, and inside many grammar patterns (～と思[おも]う, ～でしょう, ～から). Verbs: 行[い]く・行[い]かない・行[い]った・行[い]かなかった. Nouns: 雨[あめ]だ・雨[あめ]じゃない・雨[あめ]だった."
+    },
+    "form": [
+      {
+        "id": "Kata kerja: bentuk kamus / ない / た / なかった",
+        "en": "Verbs: dictionary / ない / た / なかった"
+      },
+      {
+        "id": "Kata sifat い: 寒[さむ]い / 寒[さむ]くない / 寒[さむ]かった",
+        "en": "い-adjectives: 寒[さむ]い / 寒[さむ]くない / 寒[さむ]かった"
+      },
+      {
+        "id": "KB, kata sifat な: ～だ / ～じゃない / ～だった",
+        "en": "Nouns, な-adjectives: ～だ / ～じゃない / ～だった"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "きのう 何[なに] した？",
+        "id": "Kemarin ngapain?",
+        "en": "What did you do yesterday?"
+      },
+      {
+        "jp": "今日[きょう]は 暇[ひま]じゃない。",
+        "id": "Hari ini aku tidak senggang.",
+        "en": "I'm not free today."
+      }
+    ],
+    "see": [
+      "n5-masu",
+      "n5-nai",
+      "n5-desu"
+    ],
+    "stages": [
+      "n4-01"
+    ],
+    "q": [
+      {
+        "p": "きのう 友[とも]だちと 映画[えいが]を ＿。",
+        "o": [
+          "見[み]た",
+          "見[み]ました",
+          "見[み]る",
+          "見[み]て"
+        ],
+        "a": "見[み]た",
+        "t": {
+          "id": "Kemarin aku nonton film sama teman. (santai)",
+          "en": "I saw a film with a friend yesterday. (casual)"
+        },
+        "w": {
+          "id": "Lampau santai = bentuk た.",
+          "en": "Casual past = た-form."
+        },
+        "x": {
+          "見[み]ました": {
+            "id": "見[み]ました benar, tetapi sopan, bukan santai.",
+            "en": "見[み]ました is correct but polite, not casual."
+          }
+        }
+      },
+      {
+        "p": "あしたは 雨[あめ]＿。",
+        "o": [
+          "だ",
+          "です",
+          "な",
+          "の"
+        ],
+        "a": "だ",
+        "t": {
+          "id": "Besok hujan. (santai)",
+          "en": "It's going to rain tomorrow. (casual)"
+        },
+        "w": {
+          "id": "です dalam bentuk santai = だ.",
+          "en": "です in casual speech = だ."
+        },
+        "x": {
+          "です": {
+            "id": "です benar, tetapi sopan, bukan santai.",
+            "en": "です is correct but polite, not casual."
+          }
+        }
+      },
+      {
+        "p": "今日[きょう]は 寒[さむ]＿。",
+        "o": [
+          "くない",
+          "じゃない",
+          "いない",
+          "くなかった"
+        ],
+        "a": "くない",
+        "t": {
+          "id": "Hari ini tidak dingin. (santai)",
+          "en": "It's not cold today. (casual)"
+        },
+        "w": {
+          "id": "Negatif santai kata sifat い: い → くない.",
+          "en": "Casual negative of an い-adjective: い → くない."
+        }
+      },
+      {
+        "p": "日曜日[にちようび]は どこにも 行[い]か＿。",
+        "o": [
+          "なかった",
+          "ない",
+          "ません",
+          "なくて"
+        ],
+        "a": "なかった",
+        "t": {
+          "id": "Hari Minggu (kemarin) aku tidak pergi ke mana-mana. (santai)",
+          "en": "I didn't go anywhere on Sunday. (casual)"
+        },
+        "w": {
+          "id": "Negatif lampau santai = ～なかった.",
+          "en": "Casual past negative = ～なかった."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-potential",
+    "name": "可能形",
+    "title": {
+      "id": "bisa (bentuk potensial)",
+      "en": "can (potential form)"
+    },
+    "meaning": {
+      "id": "Bentuk potensial menyatakan kemampuan atau kemungkinan: \"bisa …\". Objeknya biasanya memakai が.",
+      "en": "The potential form expresses ability or possibility: \"can …\". Its object usually takes が."
+    },
+    "form": [
+      {
+        "id": "Kata kerja う: bunyi u → e + る (話[はな]す → 話[はな]せる)",
+        "en": "う-verbs: u-sound → e + る (話[はな]す → 話[はな]せる)"
+      },
+      {
+        "id": "Kata kerja る: る → られる (食[た]べる → 食[た]べられる)",
+        "en": "る-verbs: る → られる (食[た]べる → 食[た]べられる)"
+      },
+      {
+        "id": "する → できる, 来[く]る → 来[こ]られる",
+        "en": "する → できる, 来[く]る → 来[こ]られる"
+      }
+    ],
+    "notes": [
+      {
+        "id": "見[み]える (kelihatan) dan 聞[き]こえる (terdengar) dipakai untuk hal yang tertangkap mata/telinga dengan sendirinya.",
+        "en": "見[み]える (be visible) and 聞[き]こえる (be audible) are used for what you see or hear without trying."
+      }
+    ],
+    "ex": [
+      {
+        "jp": "私[わたし]は 泳[およ]げます。",
+        "id": "Saya bisa berenang.",
+        "en": "I can swim."
+      },
+      {
+        "jp": "辛[から]い 物[もの]が 食[た]べられません。",
+        "id": "Saya tidak bisa makan makanan pedas.",
+        "en": "I can't eat spicy food."
+      }
+    ],
+    "see": [
+      "n4-koto-ga-dekiru",
+      "n4-passive"
+    ],
+    "stages": [
+      "n4-02"
+    ],
+    "q": [
+      {
+        "p": "私[わたし]は 日本語[にほんご]が 少[すこ]し ＿。",
+        "o": [
+          "話[はな]せます",
+          "話[はな]します",
+          "話[はな]されます",
+          "話[はな]させます"
+        ],
+        "a": "話[はな]せます",
+        "t": {
+          "id": "Saya bisa berbicara sedikit bahasa Jepang.",
+          "en": "I can speak a little Japanese."
+        },
+        "w": {
+          "id": "Potensial: 話[はな]す → 話[はな]せる.",
+          "en": "Potential: 話[はな]す → 話[はな]せる."
+        }
+      },
+      {
+        "p": "この 漢字[かんじ]が ＿か。",
+        "o": [
+          "読[よ]めます",
+          "読[よ]みます",
+          "読[よ]まれます",
+          "読[よ]ませます"
+        ],
+        "a": "読[よ]めます",
+        "t": {
+          "id": "Kamu bisa membaca kanji ini?",
+          "en": "Can you read this kanji?"
+        },
+        "w": {
+          "id": "読[よ]む → 読[よ]める; objek dengan が.",
+          "en": "読[よ]む → 読[よ]める; the object takes が."
+        }
+      },
+      {
+        "p": "朝[あさ] 早[はや]く ＿ないです。",
+        "o": [
+          "起[お]きられ",
+          "起[お]けら",
+          "起[お]きさせ",
+          "起[お]きれら"
+        ],
+        "a": "起[お]きられ",
+        "t": {
+          "id": "Saya tidak bisa bangun pagi-pagi.",
+          "en": "I can't get up early."
+        },
+        "w": {
+          "id": "Kata kerja る: 起[お]きる → 起[お]きられる → 起[お]きられない.",
+          "en": "る-verbs: 起[お]きる → 起[お]きられる → 起[お]きられない."
+        }
+      },
+      {
+        "p": "ここから 富士山[ふじさん]が ＿。",
+        "o": [
+          "見[み]えます",
+          "見[み]ます",
+          "見[み]せます",
+          "見[み]ています"
+        ],
+        "a": "見[み]えます",
+        "t": {
+          "id": "Dari sini Gunung Fuji kelihatan.",
+          "en": "You can see Mount Fuji from here."
+        },
+        "w": {
+          "id": "Terlihat dengan sendirinya = 見[み]える.",
+          "en": "Visible by itself = 見[み]える."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-koto-ga-dekiru",
+    "name": "～ことができる",
+    "title": {
+      "id": "bisa (melakukan)",
+      "en": "be able to"
+    },
+    "meaning": {
+      "id": "Bentuk kamus + ことが できる = bisa melakukan. Sama artinya dengan bentuk potensial, tetapi lebih formal.",
+      "en": "Dictionary form + ことが できる = can do. Same meaning as the potential form, but more formal."
+    },
+    "form": [
+      {
+        "id": "Bentuk kamus + こと + が + できる",
+        "en": "Dictionary form + こと + が + できる"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "姉[あね]は 車[くるま]を 運転[うんてん]する ことが できます。",
+        "id": "Kakak perempuan saya bisa menyetir mobil.",
+        "en": "My older sister can drive a car."
+      },
+      {
+        "jp": "ここでは お金[かね]を 両替[りょうがえ]する ことが できません。",
+        "id": "Di sini tidak bisa menukar uang.",
+        "en": "You can't change money here."
+      }
+    ],
+    "see": [
+      "n4-potential"
+    ],
+    "stages": [
+      "n4-02"
+    ],
+    "q": [
+      {
+        "p": "私[わたし]は ピアノを ひく ＿が できます。",
+        "o": [
+          "こと",
+          "もの",
+          "ところ",
+          "とき"
+        ],
+        "a": "こと",
+        "t": {
+          "id": "Saya bisa bermain piano.",
+          "en": "I can play the piano."
+        },
+        "w": {
+          "id": "Pola tetap: bentuk kamus + ことが できる.",
+          "en": "Set pattern: dictionary form + ことが できる."
+        }
+      },
+      {
+        "p": "この カードで 払[はら]う ことが ＿か。",
+        "o": [
+          "できます",
+          "します",
+          "なります",
+          "いります"
+        ],
+        "a": "できます",
+        "t": {
+          "id": "Bisa bayar dengan kartu ini?",
+          "en": "Can I pay with this card?"
+        },
+        "w": {
+          "id": "Bertanya kemungkinan: ～ことが できますか.",
+          "en": "Asking if it's possible: ～ことが できますか."
+        }
+      },
+      {
+        "p": "日本語[にほんご]で メールを ＿ ことが できます。",
+        "o": [
+          "書[か]く",
+          "書[か]いた",
+          "書[か]いて",
+          "書[か]け"
+        ],
+        "a": "書[か]く",
+        "t": {
+          "id": "Saya bisa menulis email dalam bahasa Jepang.",
+          "en": "I can write emails in Japanese."
+        },
+        "w": {
+          "id": "Di depan こと selalu bentuk kamus.",
+          "en": "Before こと it's the dictionary form."
+        }
+      },
+      {
+        "p": "図書館[としょかん]では 本[ほん]を 三冊[さんさつ]まで 借[か]りる ことが ＿。",
+        "o": [
+          "できます",
+          "します",
+          "なります",
+          "います"
+        ],
+        "a": "できます",
+        "t": {
+          "id": "Di perpustakaan bisa meminjam sampai tiga buku.",
+          "en": "You can borrow up to three books at the library."
+        },
+        "w": {
+          "id": "Aturan yang memungkinkan sesuatu = ～ことが できる.",
+          "en": "A rule that allows something = ～ことが できる."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-ta-koto-ga-aru",
+    "name": "～たことがある",
+    "title": {
+      "id": "pernah",
+      "en": "have done (experience)"
+    },
+    "meaning": {
+      "id": "Bentuk た + ことが ある = pernah melakukan (pengalaman). Negatifnya: ～たことが ない (belum pernah).",
+      "en": "た-form + ことが ある = have done before (experience). Negative: ～たことが ない (have never)."
+    },
+    "form": [
+      {
+        "id": "Bentuk た + こと + が + ある／ない",
+        "en": "た-form + こと + が + ある／ない"
+      }
+    ],
+    "notes": [
+      {
+        "id": "Bentuk kamus + ことが ある berarti \"kadang-kadang\", bukan \"pernah\".",
+        "en": "Dictionary form + ことが ある means \"sometimes\", not \"have done\"."
+      }
+    ],
+    "ex": [
+      {
+        "jp": "北海道[ほっかいどう]へ 行[い]った ことが あります。",
+        "id": "Saya pernah pergi ke Hokkaido.",
+        "en": "I've been to Hokkaido."
+      },
+      {
+        "jp": "納豆[なっとう]を 食[た]べた ことが ありません。",
+        "id": "Saya belum pernah makan natto.",
+        "en": "I've never eaten natto."
+      }
+    ],
+    "see": [
+      "n4-tari",
+      "n4-koto-ga-dekiru"
+    ],
+    "stages": [
+      "n4-03"
+    ],
+    "q": [
+      {
+        "p": "私[わたし]は 富士山[ふじさん]に 登[のぼ]った ＿が あります。",
+        "o": [
+          "こと",
+          "もの",
+          "の",
+          "とき"
+        ],
+        "a": "こと",
+        "t": {
+          "id": "Saya pernah mendaki Gunung Fuji.",
+          "en": "I've climbed Mount Fuji."
+        },
+        "w": {
+          "id": "Pernah = bentuk た + ことが ある.",
+          "en": "Have done = た-form + ことが ある."
+        }
+      },
+      {
+        "p": "すしを ＿ ことが ありますか。",
+        "o": [
+          "食[た]べた",
+          "食[た]べる",
+          "食[た]べて",
+          "食[た]べ"
+        ],
+        "a": "食[た]べた",
+        "t": {
+          "id": "Kamu pernah makan sushi?",
+          "en": "Have you ever eaten sushi?"
+        },
+        "w": {
+          "id": "Pengalaman memakai bentuk た.",
+          "en": "Experience uses the た-form."
+        },
+        "x": {
+          "食[た]べる": {
+            "id": "食[た]べる ことが ある = kadang-kadang makan, bukan pernah.",
+            "en": "食[た]べる ことが ある = sometimes eat, not have eaten."
+          }
+        }
+      },
+      {
+        "p": "一度[いちど]も 日本[にほん]へ 行[い]った ことが ＿。",
+        "o": [
+          "ありません",
+          "あります",
+          "できません",
+          "しません"
+        ],
+        "a": "ありません",
+        "t": {
+          "id": "Saya belum pernah sekali pun pergi ke Jepang.",
+          "en": "I've never once been to Japan."
+        },
+        "w": {
+          "id": "Belum pernah = ～たことが ありません.",
+          "en": "Never = ～たことが ありません."
+        }
+      },
+      {
+        "p": "あの 人[ひと]には 前[まえ]に 会[あ]った ことが ＿。",
+        "o": [
+          "あります",
+          "います",
+          "できます",
+          "します"
+        ],
+        "a": "あります",
+        "t": {
+          "id": "Saya pernah bertemu orang itu sebelumnya.",
+          "en": "I've met that person before."
+        },
+        "w": {
+          "id": "Pola ini selalu memakai ある, bukan いる.",
+          "en": "This pattern always uses ある, not いる."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-tari",
+    "name": "～たり～たりする",
+    "title": {
+      "id": "melakukan … dan … (antara lain)",
+      "en": "do things like … and …"
+    },
+    "meaning": {
+      "id": "Menyebut beberapa contoh kegiatan dari banyak kegiatan: \"…, …, dan lain-lain\". Juga untuk hal yang berganti-ganti.",
+      "en": "Lists a few example activities out of many: \"do things like … and …\". Also for things that alternate."
+    },
+    "form": [
+      {
+        "id": "Bentuk た + り, bentuk た + り + する",
+        "en": "た-form + り, た-form + り + する"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "休[やす]みの 日[ひ]は 掃除[そうじ]を したり、洗濯[せんたく]を したり します。",
+        "id": "Di hari libur saya bersih-bersih, mencuci, dan sebagainya.",
+        "en": "On my days off I do things like cleaning and laundry."
+      },
+      {
+        "jp": "子[こ]どもたちが 走[はし]ったり 歌[うた]ったり して います。",
+        "id": "Anak-anak berlari dan bernyanyi.",
+        "en": "The children are running around and singing."
+      }
+    ],
+    "see": [
+      "n5-ya",
+      "n4-ta-koto-ga-aru"
+    ],
+    "stages": [
+      "n4-03"
+    ],
+    "q": [
+      {
+        "p": "週末[しゅうまつ]は 本[ほん]を 読[よ]んだり、音楽[おんがく]を 聞[き]いた＿ します。",
+        "o": [
+          "り",
+          "ら",
+          "て",
+          "から"
+        ],
+        "a": "り",
+        "t": {
+          "id": "Akhir pekan saya membaca buku, mendengar musik, dan lain-lain.",
+          "en": "At weekends I do things like reading and listening to music."
+        },
+        "w": {
+          "id": "Setiap kegiatan memakai ～たり, lalu ditutup する.",
+          "en": "Each activity takes ～たり, then する closes the list."
+        }
+      },
+      {
+        "p": "日曜日[にちようび]は 掃除[そうじ]を ＿、買[か]い物[もの]を したり します。",
+        "o": [
+          "したり",
+          "して",
+          "したら",
+          "しながら"
+        ],
+        "a": "したり",
+        "t": {
+          "id": "Hari Minggu saya bersih-bersih, belanja, dan sebagainya.",
+          "en": "On Sundays I do things like cleaning and shopping."
+        },
+        "w": {
+          "id": "Kedua kegiatan sama-sama memakai ～たり.",
+          "en": "Both activities take ～たり."
+        }
+      },
+      {
+        "p": "休[やす]みの 日[ひ]は テレビを 見[み]たり、ゲームを したり ＿。",
+        "o": [
+          "します",
+          "です",
+          "あります",
+          "なります"
+        ],
+        "a": "します",
+        "t": {
+          "id": "Di hari libur saya nonton TV, main game, dan sebagainya.",
+          "en": "On days off I watch TV, play games and so on."
+        },
+        "w": {
+          "id": "Daftar ～たり ditutup dengan する.",
+          "en": "A ～たり list ends with する."
+        }
+      },
+      {
+        "p": "雨[あめ]が 降[ふ]ったり ＿ したり して います。",
+        "o": [
+          "やんだり",
+          "やんで",
+          "やめたり",
+          "やったり"
+        ],
+        "a": "やんだり",
+        "t": {
+          "id": "Hujannya sebentar turun, sebentar berhenti.",
+          "en": "The rain keeps starting and stopping."
+        },
+        "w": {
+          "id": "Hal yang berganti-ganti: 降[ふ]ったり やんだり.",
+          "en": "Alternating events: 降[ふ]ったり やんだり."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-temoii",
+    "name": "～てもいい",
+    "title": {
+      "id": "boleh",
+      "en": "may, it's OK to"
+    },
+    "meaning": {
+      "id": "Bentuk て + も いい = boleh. Untuk meminta izin: ～ても いいですか.",
+      "en": "て-form + も いい = may, it's all right to. To ask permission: ～ても いいですか."
+    },
+    "form": [
+      {
+        "id": "Bentuk て + も + いい(です)",
+        "en": "て-form + も + いい(です)"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "トイレを 借[か]りても いいですか。",
+        "id": "Boleh saya pinjam toiletnya?",
+        "en": "May I use your toilet?"
+      },
+      {
+        "jp": "鉛筆[えんぴつ]で 書[か]いても いいです。",
+        "id": "Boleh menulis dengan pensil.",
+        "en": "You may write in pencil."
+      }
+    ],
+    "see": [
+      "n4-tewaikenai",
+      "n4-nakutemoii"
+    ],
+    "stages": [
+      "n4-04"
+    ],
+    "q": [
+      {
+        "p": "ここで 写真[しゃしん]を 撮[と]って＿ いいですか。",
+        "o": [
+          "も",
+          "は",
+          "で",
+          "が"
+        ],
+        "a": "も",
+        "t": {
+          "id": "Boleh saya memotret di sini?",
+          "en": "May I take photos here?"
+        },
+        "w": {
+          "id": "Minta izin: ～ても いいですか.",
+          "en": "Asking permission: ～ても いいですか."
+        },
+        "x": {
+          "は": {
+            "id": "～ては diikuti いけない (larangan), bukan いい.",
+            "en": "～ては goes with いけない (not allowed), not いい."
+          }
+        }
+      },
+      {
+        "p": "窓[まど]を ＿も いいですか。",
+        "o": [
+          "開[あ]けて",
+          "開[あ]ける",
+          "開[あ]けた",
+          "開[あ]けない"
+        ],
+        "a": "開[あ]けて",
+        "t": {
+          "id": "Boleh saya buka jendelanya?",
+          "en": "May I open the window?"
+        },
+        "w": {
+          "id": "も menempel pada bentuk て.",
+          "en": "も attaches to the て-form."
+        }
+      },
+      {
+        "p": "A：これ、使[つか]っても いいですか。 B：ええ、＿。",
+        "o": [
+          "どうぞ",
+          "だめです",
+          "いけません",
+          "すみません"
+        ],
+        "a": "どうぞ",
+        "t": {
+          "id": "A: Boleh saya pakai ini? B: Ya, silakan.",
+          "en": "A: May I use this? B: Yes, go ahead."
+        },
+        "w": {
+          "id": "Memberi izin: ええ、どうぞ.",
+          "en": "Giving permission: ええ、どうぞ."
+        }
+      },
+      {
+        "p": "テストの とき、辞書[じしょ]を 見[み]＿ いいです。",
+        "o": [
+          "ても",
+          "ては",
+          "ながら",
+          "たり"
+        ],
+        "a": "ても",
+        "t": {
+          "id": "Saat ujian, boleh melihat kamus.",
+          "en": "You may look at a dictionary during the test."
+        },
+        "w": {
+          "id": "見[み]る → 見[み]て + も いい.",
+          "en": "見[み]る → 見[み]て + も いい."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-tewaikenai",
+    "name": "～てはいけない",
+    "title": {
+      "id": "tidak boleh",
+      "en": "must not"
+    },
+    "meaning": {
+      "id": "Bentuk て + は いけない = tidak boleh, dilarang. Dalam percakapan sering menjadi ～ちゃ だめ.",
+      "en": "て-form + は いけない = must not, not allowed. In speech it often becomes ～ちゃ だめ."
+    },
+    "form": [
+      {
+        "id": "Bentuk て + は + いけません",
+        "en": "て-form + は + いけません"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "ここに 車[くるま]を 止[と]めては いけません。",
+        "id": "Tidak boleh memarkir mobil di sini.",
+        "en": "You must not park here."
+      },
+      {
+        "jp": "図書館[としょかん]で 話[はな]しては いけません。",
+        "id": "Di perpustakaan tidak boleh berbicara.",
+        "en": "You must not talk in the library."
+      }
+    ],
+    "see": [
+      "n4-temoii",
+      "n5-naidekudasai"
+    ],
+    "stages": [
+      "n4-04"
+    ],
+    "q": [
+      {
+        "p": "ここで たばこを 吸[す]っては ＿。",
+        "o": [
+          "いけません",
+          "いいです",
+          "ください",
+          "あります"
+        ],
+        "a": "いけません",
+        "t": {
+          "id": "Di sini tidak boleh merokok.",
+          "en": "Smoking is not allowed here."
+        },
+        "w": {
+          "id": "Larangan: ～ては いけません.",
+          "en": "A prohibition: ～ては いけません."
+        }
+      },
+      {
+        "p": "授業中[じゅぎょうちゅう]に 携帯[けいたい]を 使[つか]って＿ いけません。",
+        "o": [
+          "は",
+          "も",
+          "で",
+          "が"
+        ],
+        "a": "は",
+        "t": {
+          "id": "Selama pelajaran tidak boleh memakai HP.",
+          "en": "You must not use your phone during class."
+        },
+        "w": {
+          "id": "て + は + いけません = tidak boleh.",
+          "en": "て + は + いけません = must not."
+        }
+      },
+      {
+        "p": "この 川[かわ]で ＿は いけません。",
+        "o": [
+          "泳[およ]いで",
+          "泳[およ]ぐ",
+          "泳[およ]いだ",
+          "泳[およ]が"
+        ],
+        "a": "泳[およ]いで",
+        "t": {
+          "id": "Tidak boleh berenang di sungai ini.",
+          "en": "You must not swim in this river."
+        },
+        "w": {
+          "id": "泳[およ]ぐ → 泳[およ]いで + は いけません.",
+          "en": "泳[およ]ぐ → 泳[およ]いで + は いけません."
+        }
+      },
+      {
+        "p": "お酒[さけ]を 飲[の]んで 運転[うんてん]しては ＿。",
+        "o": [
+          "いけません",
+          "いいです",
+          "ください",
+          "しまいます"
+        ],
+        "a": "いけません",
+        "t": {
+          "id": "Tidak boleh menyetir setelah minum alkohol.",
+          "en": "You must not drive after drinking."
+        },
+        "w": {
+          "id": "Aturan keras: ～ては いけません.",
+          "en": "A strict rule: ～ては いけません."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-nakereba",
+    "name": "～なければならない",
+    "title": {
+      "id": "harus",
+      "en": "must, have to"
+    },
+    "meaning": {
+      "id": "Bentuk ない (buang い) + ければ ならない / ～なくては いけない = harus. Dalam percakapan: ～なきゃ, ～なくちゃ.",
+      "en": "ない-form (drop い) + ければ ならない / ～なくては いけない = must, have to. In speech: ～なきゃ, ～なくちゃ."
+    },
+    "form": [
+      {
+        "id": "Bentuk ない (～な) + ければ なりません",
+        "en": "ない-form (～な) + ければ なりません"
+      },
+      {
+        "id": "Bentuk ない (～な) + くては いけません",
+        "en": "ない-form (～な) + くては いけません"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "毎朝[まいあさ] 六時[ろくじ]に 起[お]きなければ なりません。",
+        "id": "Setiap pagi saya harus bangun jam enam.",
+        "en": "I have to get up at six every morning."
+      },
+      {
+        "jp": "もう 行[い]かなきゃ。",
+        "id": "Aku harus pergi sekarang.",
+        "en": "I've got to go now."
+      }
+    ],
+    "see": [
+      "n4-nakutemoii",
+      "n5-nai"
+    ],
+    "stages": [
+      "n4-04"
+    ],
+    "q": [
+      {
+        "p": "あしたまでに レポートを 書[か]か＿ なりません。",
+        "o": [
+          "なければ",
+          "なくても",
+          "ないで",
+          "なくて"
+        ],
+        "a": "なければ",
+        "t": {
+          "id": "Saya harus menulis laporan sebelum besok.",
+          "en": "I have to write the report by tomorrow."
+        },
+        "w": {
+          "id": "Harus = ～なければ なりません.",
+          "en": "Must = ～なければ なりません."
+        }
+      },
+      {
+        "p": "毎日[まいにち] 薬[くすり]を 飲[の]まなければ ＿。",
+        "o": [
+          "なりません",
+          "いいです",
+          "ください",
+          "あります"
+        ],
+        "a": "なりません",
+        "t": {
+          "id": "Saya harus minum obat setiap hari.",
+          "en": "I have to take medicine every day."
+        },
+        "w": {
+          "id": "～なければ diikuti なりません.",
+          "en": "～なければ is followed by なりません."
+        }
+      },
+      {
+        "p": "八時[はちじ]までに 会社[かいしゃ]に 行[い]か＿ いけません。",
+        "o": [
+          "なくては",
+          "なくても",
+          "ないで",
+          "ては"
+        ],
+        "a": "なくては",
+        "t": {
+          "id": "Saya harus ke kantor sebelum jam delapan.",
+          "en": "I have to be at work by eight."
+        },
+        "w": {
+          "id": "～なくては いけません = harus.",
+          "en": "～なくては いけません = must."
+        }
+      },
+      {
+        "p": "もう 遅[おそ]いから、帰[かえ]ら＿。",
+        "o": [
+          "なきゃ",
+          "なくても",
+          "たら",
+          "ては"
+        ],
+        "a": "なきゃ",
+        "t": {
+          "id": "Sudah malam, aku harus pulang. (santai)",
+          "en": "It's late, I've got to go home. (casual)"
+        },
+        "w": {
+          "id": "Bentuk singkat santai: ～なきゃ.",
+          "en": "Casual short form: ～なきゃ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-nakutemoii",
+    "name": "～なくてもいい",
+    "title": {
+      "id": "tidak perlu",
+      "en": "don't have to"
+    },
+    "meaning": {
+      "id": "Bentuk ない (～な) + くても いい = tidak perlu, tidak usah. Lebih sopan: ～なくても かまいません.",
+      "en": "ない-form (～な) + くても いい = don't have to, no need to. More polite: ～なくても かまいません."
+    },
+    "form": [
+      {
+        "id": "Bentuk ない (～な) + くても + いい(です)",
+        "en": "ない-form (～な) + くても + いい(です)"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "あしたは 来[こ]なくても いいです。",
+        "id": "Besok tidak usah datang.",
+        "en": "You don't have to come tomorrow."
+      },
+      {
+        "jp": "全部[ぜんぶ] 食[た]べなくても いいですよ。",
+        "id": "Tidak perlu dihabiskan, kok.",
+        "en": "You don't have to eat it all."
+      }
+    ],
+    "see": [
+      "n4-nakereba",
+      "n4-temoii"
+    ],
+    "stages": [
+      "n4-04"
+    ],
+    "q": [
+      {
+        "p": "あしたは 来[こ]なくても ＿。",
+        "o": [
+          "いいです",
+          "いけません",
+          "なりません",
+          "ください"
+        ],
+        "a": "いいです",
+        "t": {
+          "id": "Besok tidak usah datang.",
+          "en": "You don't need to come tomorrow."
+        },
+        "w": {
+          "id": "Tidak perlu = ～なくても いいです.",
+          "en": "No need = ～なくても いいです."
+        }
+      },
+      {
+        "p": "まだ 時間[じかん]が ありますから、急[いそ]が＿ いいですよ。",
+        "o": [
+          "なくても",
+          "なければ",
+          "なくては",
+          "ても"
+        ],
+        "a": "なくても",
+        "t": {
+          "id": "Masih ada waktu, jadi tidak usah buru-buru.",
+          "en": "There's still time, so you don't have to hurry."
+        },
+        "w": {
+          "id": "急[いそ]ぐ → 急[いそ]がない → 急[いそ]がなくても いい.",
+          "en": "急[いそ]ぐ → 急[いそ]がない → 急[いそ]がなくても いい."
+        }
+      },
+      {
+        "p": "A：靴[くつ]を 脱[ぬ]がなければ なりませんか。 B：いいえ、＿ いいです。",
+        "o": [
+          "脱[ぬ]がなくても",
+          "脱[ぬ]がなければ",
+          "脱[ぬ]いでは",
+          "脱[ぬ]いでも"
+        ],
+        "a": "脱[ぬ]がなくても",
+        "t": {
+          "id": "A: Haruskah saya melepas sepatu? B: Tidak, tidak perlu.",
+          "en": "A: Do I have to take my shoes off? B: No, you don't have to."
+        },
+        "w": {
+          "id": "Jawaban \"tidak harus\" untuk ～なければ = ～なくても いい.",
+          "en": "The \"no need\" answer to ～なければ = ～なくても いい."
+        }
+      },
+      {
+        "p": "名前[なまえ]は 書[か]かなくても ＿。",
+        "o": [
+          "かまいません",
+          "いけません",
+          "なりません",
+          "ください"
+        ],
+        "a": "かまいません",
+        "t": {
+          "id": "Nama tidak perlu ditulis.",
+          "en": "You don't need to write your name."
+        },
+        "w": {
+          "id": "Bentuk sopan: ～なくても かまいません.",
+          "en": "Polite form: ～なくても かまいません."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-ageru",
+    "name": "あげる・さしあげる・やる",
+    "title": {
+      "id": "memberi (ke orang lain)",
+      "en": "give (to others)"
+    },
+    "meaning": {
+      "id": "あげる = memberi kepada orang lain (bukan kepada saya). さしあげる untuk atasan (hormat); やる untuk hewan, tanaman, atau adik.",
+      "en": "あげる = give to someone else (not to me). さしあげる for superiors (humble); やる for animals, plants or younger family."
+    },
+    "form": [
+      {
+        "id": "Pemberi + は + penerima + に + benda + を + あげる",
+        "en": "Giver + は + receiver + に + thing + を + あげる"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "私[わたし]は 友[とも]だちに 花[はな]を あげました。",
+        "id": "Saya memberi bunga kepada teman.",
+        "en": "I gave my friend flowers."
+      },
+      {
+        "jp": "毎朝[まいあさ] 花[はな]に 水[みず]を やります。",
+        "id": "Setiap pagi saya menyiram bunga.",
+        "en": "I water the flowers every morning."
+      }
+    ],
+    "see": [
+      "n4-kureru",
+      "n4-morau",
+      "n4-te-ageru"
+    ],
+    "stages": [
+      "n4-05"
+    ],
+    "q": [
+      {
+        "p": "私[わたし]は 妹[いもうと]に 本[ほん]を ＿。",
+        "o": [
+          "あげました",
+          "くれました",
+          "さしあげました",
+          "くださいました"
+        ],
+        "a": "あげました",
+        "t": {
+          "id": "Saya memberi buku kepada adik perempuan.",
+          "en": "I gave my younger sister a book."
+        },
+        "w": {
+          "id": "Saya memberi kepada orang lain = あげる.",
+          "en": "I give to someone else = あげる."
+        },
+        "x": {
+          "くれました": {
+            "id": "くれる hanya kalau penerimanya saya atau keluarga saya.",
+            "en": "くれる is only for when I (or my family) receive."
+          }
+        }
+      },
+      {
+        "p": "田中[たなか]さんは 山田[やまだ]さんに 花[はな]を ＿。",
+        "o": [
+          "あげました",
+          "くれました",
+          "いただきました",
+          "ください"
+        ],
+        "a": "あげました",
+        "t": {
+          "id": "Tanaka-san memberi bunga kepada Yamada-san.",
+          "en": "Mr Tanaka gave Ms Yamada flowers."
+        },
+        "w": {
+          "id": "Orang ketiga memberi kepada orang ketiga = あげる.",
+          "en": "A third person giving to another = あげる."
+        }
+      },
+      {
+        "p": "先生[せんせい]に お土産[みやげ]を ＿。",
+        "o": [
+          "さしあげました",
+          "くれました",
+          "やりました",
+          "くださいました"
+        ],
+        "a": "さしあげました",
+        "t": {
+          "id": "Saya memberi oleh-oleh kepada guru. (hormat)",
+          "en": "I gave my teacher a souvenir. (humble)"
+        },
+        "w": {
+          "id": "Memberi kepada atasan dengan hormat = さしあげる.",
+          "en": "Giving to a superior, humbly = さしあげる."
+        }
+      },
+      {
+        "p": "犬[いぬ]に えさを ＿。",
+        "o": [
+          "やりました",
+          "くれました",
+          "くださいました",
+          "いただきました"
+        ],
+        "a": "やりました",
+        "t": {
+          "id": "Saya memberi makan anjing.",
+          "en": "I fed the dog."
+        },
+        "w": {
+          "id": "Memberi kepada hewan = やる (あげる juga sering dipakai).",
+          "en": "Giving to an animal = やる (あげる is also common)."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-kureru",
+    "name": "くれる・くださる",
+    "title": {
+      "id": "memberi (kepada saya)",
+      "en": "give (to me)"
+    },
+    "meaning": {
+      "id": "くれる = orang lain memberi kepada saya (atau keluarga/kelompok saya). くださる adalah bentuk hormatnya.",
+      "en": "くれる = someone gives to me (or my family/group). くださる is its honorific form."
+    },
+    "form": [
+      {
+        "id": "Pemberi + が/は + (私[わたし]に) + benda + を + くれる",
+        "en": "Giver + が/は + (私[わたし]に) + thing + を + くれる"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "父[ちち]が この 時計[とけい]を くれました。",
+        "id": "Ayah memberi saya jam ini.",
+        "en": "My father gave me this watch."
+      },
+      {
+        "jp": "先生[せんせい]が 本[ほん]を くださいました。",
+        "id": "Guru memberi saya buku.",
+        "en": "My teacher gave me a book."
+      }
+    ],
+    "see": [
+      "n4-ageru",
+      "n4-morau",
+      "n4-te-ageru"
+    ],
+    "stages": [
+      "n4-05"
+    ],
+    "q": [
+      {
+        "p": "友[とも]だちが 私[わたし]に プレゼントを ＿。",
+        "o": [
+          "くれました",
+          "あげました",
+          "さしあげました",
+          "やりました"
+        ],
+        "a": "くれました",
+        "t": {
+          "id": "Teman memberi saya hadiah.",
+          "en": "My friend gave me a present."
+        },
+        "w": {
+          "id": "Diberi kepada saya = くれる.",
+          "en": "Given to me = くれる."
+        },
+        "x": {
+          "あげました": {
+            "id": "あげる tidak dipakai kalau penerimanya saya.",
+            "en": "あげる isn't used when I am the receiver."
+          }
+        }
+      },
+      {
+        "p": "先生[せんせい]が 私[わたし]に 辞書[じしょ]を ＿。",
+        "o": [
+          "くださいました",
+          "さしあげました",
+          "あげました",
+          "いただきました"
+        ],
+        "a": "くださいました",
+        "t": {
+          "id": "Guru memberi saya kamus. (hormat)",
+          "en": "My teacher gave me a dictionary. (honorific)"
+        },
+        "w": {
+          "id": "Atasan memberi kepada saya = くださる.",
+          "en": "A superior giving to me = くださる."
+        }
+      },
+      {
+        "p": "だれが この 花[はな]を ＿か。",
+        "o": [
+          "くれました",
+          "あげました",
+          "さしあげました",
+          "やりました"
+        ],
+        "a": "くれました",
+        "t": {
+          "id": "Siapa yang memberiku bunga ini?",
+          "en": "Who gave me these flowers?"
+        },
+        "w": {
+          "id": "Pemberi tidak diketahui, penerimanya saya = くれる.",
+          "en": "Unknown giver, I'm the receiver = くれる."
+        }
+      },
+      {
+        "p": "隣[となり]の 人[ひと]が 私[わたし]の 娘[むすめ]に お菓子[かし]を ＿。",
+        "o": [
+          "くれました",
+          "あげました",
+          "もらいました",
+          "さしあげました"
+        ],
+        "a": "くれました",
+        "t": {
+          "id": "Tetangga memberi kue kepada anak perempuan saya.",
+          "en": "Our neighbour gave my daughter some sweets."
+        },
+        "w": {
+          "id": "Penerimanya keluarga saya = tetap くれる.",
+          "en": "The receiver is my family = still くれる."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-morau",
+    "name": "もらう・いただく",
+    "title": {
+      "id": "menerima",
+      "en": "receive"
+    },
+    "meaning": {
+      "id": "もらう = menerima dari seseorang. Pemberinya ditandai に atau から. いただく adalah bentuk merendah (dari atasan).",
+      "en": "もらう = receive from someone. The giver takes に or から. いただく is the humble form (from a superior)."
+    },
+    "form": [
+      {
+        "id": "Penerima + は + pemberi + に/から + benda + を + もらう",
+        "en": "Receiver + は + giver + に/から + thing + を + もらう"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "姉[あね]に セーターを もらいました。",
+        "id": "Saya menerima sweter dari kakak perempuan.",
+        "en": "I got a sweater from my older sister."
+      },
+      {
+        "jp": "社長[しゃちょう]から 手紙[てがみ]を いただきました。",
+        "id": "Saya menerima surat dari direktur.",
+        "en": "I received a letter from the company president."
+      }
+    ],
+    "see": [
+      "n4-ageru",
+      "n4-kureru",
+      "n4-te-ageru"
+    ],
+    "stages": [
+      "n4-05"
+    ],
+    "q": [
+      {
+        "p": "私[わたし]は 友[とも]だちに 本[ほん]を ＿。",
+        "o": [
+          "もらいました",
+          "くれました",
+          "くださいました",
+          "やりました"
+        ],
+        "a": "もらいました",
+        "t": {
+          "id": "Saya menerima buku dari teman.",
+          "en": "I received a book from a friend."
+        },
+        "w": {
+          "id": "Menerima = もらう; pemberinya ditandai に.",
+          "en": "Receive = もらう; the giver takes に."
+        }
+      },
+      {
+        "p": "先生[せんせい]に 本[ほん]を ＿。",
+        "o": [
+          "いただきました",
+          "さしあげました",
+          "くださいました",
+          "やりました"
+        ],
+        "a": "いただきました",
+        "t": {
+          "id": "Saya menerima buku dari guru. (merendah)",
+          "en": "I received a book from my teacher. (humble)"
+        },
+        "w": {
+          "id": "Menerima dari atasan = いただく.",
+          "en": "Receiving from a superior = いただく."
+        }
+      },
+      {
+        "p": "誕生日[たんじょうび]に 父[ちち]＿ 時計[とけい]を もらいました。",
+        "o": [
+          "から",
+          "で",
+          "を",
+          "へ"
+        ],
+        "a": "から",
+        "t": {
+          "id": "Saya menerima jam dari ayah saat ulang tahun.",
+          "en": "I got a watch from my father for my birthday."
+        },
+        "w": {
+          "id": "Pemberi dengan もらう: から (atau に).",
+          "en": "The giver with もらう: から (or に)."
+        }
+      },
+      {
+        "p": "この ネクタイは 姉[あね]に ＿んです。",
+        "o": [
+          "もらった",
+          "あげた",
+          "くれた",
+          "やった"
+        ],
+        "a": "もらった",
+        "t": {
+          "id": "Dasi ini saya dapat dari kakak perempuan.",
+          "en": "I got this tie from my older sister."
+        },
+        "w": {
+          "id": "姉[あね]に + もらった = dapat dari kakak.",
+          "en": "姉[あね]に + もらった = got from my sister."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-te-ageru",
+    "name": "～てあげる・～てくれる・～てもらう",
+    "title": {
+      "id": "melakukan untuk orang lain",
+      "en": "doing things for others"
+    },
+    "meaning": {
+      "id": "Bentuk て + あげる (saya melakukan untuk orang lain), + くれる (orang lain melakukan untuk saya), + もらう (saya minta/mendapat bantuan orang lain).",
+      "en": "て-form + あげる (I do it for someone), + くれる (someone does it for me), + もらう (I get someone to do it)."
+    },
+    "form": [
+      {
+        "id": "Bentuk て + あげる / くれる / もらう",
+        "en": "て-form + あげる / くれる / もらう"
+      },
+      {
+        "id": "Minta tolong: ～て くれませんか / ～て もらえませんか",
+        "en": "Requests: ～て くれませんか / ～て もらえませんか"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "友[とも]だちが 引[ひ]っ越[こ]しを 手伝[てつだ]って くれました。",
+        "id": "Teman membantu saya pindahan.",
+        "en": "My friend helped me move."
+      },
+      {
+        "jp": "母[はは]に 弁当[べんとう]を 作[つく]って もらいました。",
+        "id": "Ibu membuatkan saya bekal.",
+        "en": "My mother made me a packed lunch."
+      }
+    ],
+    "see": [
+      "n4-ageru",
+      "n4-kureru",
+      "n4-morau"
+    ],
+    "stages": [
+      "n4-05"
+    ],
+    "q": [
+      {
+        "p": "私[わたし]は 弟[おとうと]に 宿題[しゅくだい]を 教[おし]えて ＿。",
+        "o": [
+          "あげました",
+          "くれました",
+          "ください",
+          "くださいました"
+        ],
+        "a": "あげました",
+        "t": {
+          "id": "Saya mengajari adik laki-laki saya PR-nya.",
+          "en": "I helped my younger brother with his homework."
+        },
+        "w": {
+          "id": "Saya melakukan untuk orang lain = ～て あげる.",
+          "en": "I do it for someone = ～て あげる."
+        }
+      },
+      {
+        "p": "友[とも]だちが 駅[えき]まで 送[おく]って ＿。",
+        "o": [
+          "くれました",
+          "あげました",
+          "もらいました",
+          "さしあげました"
+        ],
+        "a": "くれました",
+        "t": {
+          "id": "Teman mengantar saya sampai stasiun.",
+          "en": "My friend took me to the station."
+        },
+        "w": {
+          "id": "Orang lain melakukan untuk saya = ～て くれる.",
+          "en": "Someone does it for me = ～て くれる."
+        }
+      },
+      {
+        "p": "日本人[にほんじん]の 友[とも]だちに 作文[さくぶん]を 直[なお]して ＿。",
+        "o": [
+          "もらいました",
+          "くれました",
+          "あげました",
+          "やりました"
+        ],
+        "a": "もらいました",
+        "t": {
+          "id": "Saya minta teman Jepang memperbaiki karangan saya.",
+          "en": "I had a Japanese friend correct my essay."
+        },
+        "w": {
+          "id": "Orangnya ditandai に + ～て もらう = minta dilakukan.",
+          "en": "The person takes に + ～て もらう = get it done by them."
+        }
+      },
+      {
+        "p": "すみません、ちょっと 手伝[てつだ]って ＿ませんか。",
+        "o": [
+          "くれ",
+          "おき",
+          "もらい",
+          "さしあげ"
+        ],
+        "a": "くれ",
+        "t": {
+          "id": "Maaf, bisakah kamu membantu saya sebentar?",
+          "en": "Excuse me, could you help me for a moment?"
+        },
+        "w": {
+          "id": "Minta tolong dengan sopan: ～て くれませんか.",
+          "en": "A polite request: ～て くれませんか."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-tara",
+    "name": "～たら",
+    "title": {
+      "id": "kalau, setelah",
+      "en": "if, when"
+    },
+    "meaning": {
+      "id": "Bentuk た + ら = kalau (syarat), atau setelah … (sesudah hal itu terjadi). Paling serbaguna di antara bentuk syarat.",
+      "en": "た-form + ら = if (condition), or once/when (after it happens). The most versatile conditional."
+    },
+    "form": [
+      {
+        "id": "Bentuk た + ら",
+        "en": "た-form + ら"
+      }
+    ],
+    "notes": [
+      {
+        "id": "Dengan kalimat lampau, ～たら berarti \"waktu … ternyata\".",
+        "en": "With a past main clause, ～たら means \"when I did …, I found\"."
+      }
+    ],
+    "ex": [
+      {
+        "jp": "時間[じかん]が あったら、手伝[てつだ]って ください。",
+        "id": "Kalau ada waktu, tolong bantu.",
+        "en": "If you have time, please help."
+      },
+      {
+        "jp": "仕事[しごと]が 終[お]わったら、電話[でんわ]します。",
+        "id": "Setelah pekerjaan selesai, saya telepon.",
+        "en": "I'll call when I finish work."
+      }
+    ],
+    "see": [
+      "n4-ba",
+      "n4-to-cond",
+      "n4-nara"
+    ],
+    "stages": [
+      "n4-06"
+    ],
+    "q": [
+      {
+        "p": "雨[あめ]が 降[ふ]っ＿、行[い]きません。",
+        "o": [
+          "たら",
+          "ても",
+          "て",
+          "たり"
+        ],
+        "a": "たら",
+        "t": {
+          "id": "Kalau hujan, saya tidak pergi.",
+          "en": "If it rains, I won't go."
+        },
+        "w": {
+          "id": "Syarat \"kalau\" = ～たら.",
+          "en": "The condition \"if\" = ～たら."
+        },
+        "x": {
+          "ても": {
+            "id": "～ても = walaupun, bukan kalau.",
+            "en": "～ても = even if, not if."
+          }
+        }
+      },
+      {
+        "p": "駅[えき]に ＿ら、電話[でんわ]して ください。",
+        "o": [
+          "着[つ]いた",
+          "着[つ]く",
+          "着[つ]いて",
+          "着[つ]け"
+        ],
+        "a": "着[つ]いた",
+        "t": {
+          "id": "Kalau sudah sampai di stasiun, tolong telepon.",
+          "en": "Please call me when you get to the station."
+        },
+        "w": {
+          "id": "ら menempel pada bentuk た: 着[つ]いたら.",
+          "en": "ら attaches to the た-form: 着[つ]いたら."
+        }
+      },
+      {
+        "p": "宝[たから]くじが ＿、家[いえ]を 買[か]いたいです。",
+        "o": [
+          "当[あ]たったら",
+          "当[あ]たると",
+          "当[あ]たって",
+          "当[あ]たっても"
+        ],
+        "a": "当[あ]たったら",
+        "t": {
+          "id": "Kalau menang lotre, saya ingin membeli rumah.",
+          "en": "If I win the lottery, I want to buy a house."
+        },
+        "w": {
+          "id": "Syarat + keinginan: ～たら (と tidak bisa diikuti keinginan).",
+          "en": "Condition + wish: ～たら (と can't be followed by a wish)."
+        }
+      },
+      {
+        "p": "家[いえ]に 帰[かえ]っ＿、母[はは]から 手紙[てがみ]が 来[き]て いました。",
+        "o": [
+          "たら",
+          "ても",
+          "ながら",
+          "たり"
+        ],
+        "a": "たら",
+        "t": {
+          "id": "Waktu saya pulang, ternyata ada surat dari ibu.",
+          "en": "When I got home, there was a letter from my mother."
+        },
+        "w": {
+          "id": "～たら + lampau = waktu …, ternyata.",
+          "en": "～たら + past = when I …, I found."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-ba",
+    "name": "～ば",
+    "title": {
+      "id": "kalau (bentuk ば)",
+      "en": "if (ば-form)"
+    },
+    "meaning": {
+      "id": "Bentuk ば = kalau (syarat umum atau hipotesis). Sering dipakai dalam ～ば いい (sebaiknya) dan どう すれば いいですか.",
+      "en": "The ば-form = if (a general or hypothetical condition). Common in ～ば いい (you should) and どう すれば いいですか."
+    },
+    "form": [
+      {
+        "id": "Kata kerja: bunyi u → e + ば (行[い]く → 行[い]けば, 食[た]べる → 食[た]べれば)",
+        "en": "Verbs: u-sound → e + ば (行[い]く → 行[い]けば, 食[た]べる → 食[た]べれば)"
+      },
+      {
+        "id": "Kata sifat い: い → ければ (安[やす]い → 安[やす]ければ)",
+        "en": "い-adjectives: い → ければ (安[やす]い → 安[やす]ければ)"
+      },
+      {
+        "id": "する → すれば, 来[く]る → 来[く]れば, ある → あれば",
+        "en": "する → すれば, 来[く]る → 来[く]れば, ある → あれば"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "毎日[まいにち] 練習[れんしゅう]すれば、上手[じょうず]に なります。",
+        "id": "Kalau berlatih setiap hari, akan jadi pandai.",
+        "en": "If you practise every day, you'll get good."
+      },
+      {
+        "jp": "安[やす]ければ、買[か]います。",
+        "id": "Kalau murah, saya beli.",
+        "en": "If it's cheap, I'll buy it."
+      }
+    ],
+    "see": [
+      "n4-tara",
+      "n4-to-cond",
+      "n4-nara"
+    ],
+    "stages": [
+      "n4-06"
+    ],
+    "q": [
+      {
+        "p": "安[やす]＿、買[か]います。",
+        "o": [
+          "ければ",
+          "いば",
+          "くれば",
+          "くて"
+        ],
+        "a": "ければ",
+        "t": {
+          "id": "Kalau murah, saya beli.",
+          "en": "If it's cheap, I'll buy it."
+        },
+        "w": {
+          "id": "Kata sifat い: い → ければ.",
+          "en": "い-adjective: い → ければ."
+        }
+      },
+      {
+        "p": "この 薬[くすり]を ＿ば、すぐ 治[なお]ります。",
+        "o": [
+          "飲[の]め",
+          "飲[の]み",
+          "飲[の]む",
+          "飲[の]ま"
+        ],
+        "a": "飲[の]め",
+        "t": {
+          "id": "Kalau minum obat ini, cepat sembuh.",
+          "en": "If you take this medicine, you'll soon get better."
+        },
+        "w": {
+          "id": "Kata kerja う: む → め + ば.",
+          "en": "う-verb: む → め + ば."
+        }
+      },
+      {
+        "p": "時間[じかん]が ＿ば、行[い]きます。",
+        "o": [
+          "あれ",
+          "あり",
+          "ある",
+          "あら"
+        ],
+        "a": "あれ",
+        "t": {
+          "id": "Kalau ada waktu, saya pergi.",
+          "en": "If I have time, I'll go."
+        },
+        "w": {
+          "id": "ある → あれば.",
+          "en": "ある → あれば."
+        }
+      },
+      {
+        "p": "どう すれ＿ いいですか。",
+        "o": [
+          "ば",
+          "たら",
+          "と",
+          "なら"
+        ],
+        "a": "ば",
+        "t": {
+          "id": "Sebaiknya saya bagaimana?",
+          "en": "What should I do?"
+        },
+        "w": {
+          "id": "する → すれば; どう すれば いい = sebaiknya bagaimana.",
+          "en": "する → すれば; どう すれば いい = what should I do."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-to-cond",
+    "name": "～と（条件）",
+    "title": {
+      "id": "kalau (selalu/otomatis)",
+      "en": "if, whenever (natural result)"
+    },
+    "meaning": {
+      "id": "Bentuk kamus + と = kalau/setiap kali A, pasti B. Untuk hasil alami, kebiasaan, petunjuk jalan, dan cara kerja mesin. Tidak bisa diikuti ajakan, permintaan, atau keinginan.",
+      "en": "Dictionary form + と = if/whenever A, B always follows. For natural results, habits, directions and how machines work. It can't be followed by an invitation, request or wish."
+    },
+    "form": [
+      {
+        "id": "Bentuk kamus (atau ない) + と, hasil",
+        "en": "Dictionary (or ない) form + と, result"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "春[はる]に なると、暖[あたた]かく なります。",
+        "id": "Kalau musim semi tiba, cuaca menjadi hangat.",
+        "en": "When spring comes, it gets warm."
+      },
+      {
+        "jp": "この 道[みち]を まっすぐ 行[い]くと、駅[えき]が あります。",
+        "id": "Kalau jalan lurus di jalan ini, ada stasiun.",
+        "en": "Go straight along this road and you'll find the station."
+      }
+    ],
+    "see": [
+      "n4-tara",
+      "n4-ba",
+      "n4-nara"
+    ],
+    "stages": [
+      "n4-06"
+    ],
+    "q": [
+      {
+        "p": "この ボタンを 押[お]す＿、水[みず]が 出[で]ます。",
+        "o": [
+          "と",
+          "ば",
+          "たら",
+          "ても"
+        ],
+        "a": "と",
+        "t": {
+          "id": "Kalau tombol ini ditekan, air keluar.",
+          "en": "Press this button and water comes out."
+        },
+        "w": {
+          "id": "Cara kerja mesin: bentuk kamus + と.",
+          "en": "How a machine works: dictionary form + と."
+        }
+      },
+      {
+        "p": "春[はる]に なる＿、桜[さくら]が 咲[さ]きます。",
+        "o": [
+          "と",
+          "ば",
+          "たら",
+          "ても"
+        ],
+        "a": "と",
+        "t": {
+          "id": "Setiap musim semi tiba, bunga sakura mekar.",
+          "en": "When spring comes, the cherry blossoms bloom."
+        },
+        "w": {
+          "id": "Hasil alami yang selalu terjadi = と.",
+          "en": "A natural result that always happens = と."
+        }
+      },
+      {
+        "p": "まっすぐ 行[い]く＿、右[みぎ]に 銀行[ぎんこう]が あります。",
+        "o": [
+          "と",
+          "ば",
+          "たら",
+          "ても"
+        ],
+        "a": "と",
+        "t": {
+          "id": "Kalau jalan lurus, ada bank di sebelah kanan.",
+          "en": "Go straight and there's a bank on the right."
+        },
+        "w": {
+          "id": "Petunjuk jalan memakai と.",
+          "en": "Directions use と."
+        }
+      },
+      {
+        "p": "お金[かね]を 入[い]れる＿、切符[きっぷ]が 出[で]ます。",
+        "o": [
+          "と",
+          "ば",
+          "たら",
+          "ても"
+        ],
+        "a": "と",
+        "t": {
+          "id": "Kalau uang dimasukkan, tiket keluar.",
+          "en": "Put money in and a ticket comes out."
+        },
+        "w": {
+          "id": "A pasti diikuti B = と.",
+          "en": "A is always followed by B = と."
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-nara",
+    "name": "～なら",
+    "title": {
+      "id": "kalau (memang) …",
+      "en": "if (that's the case)"
+    },
+    "meaning": {
+      "id": "～なら = kalau (memang begitu), untuk memberi saran atau pendapat tentang topik yang disebut lawan bicara.",
+      "en": "～なら = if that's the case, used to give advice or an opinion about something the other person mentioned."
+    },
+    "form": [
+      {
+        "id": "Kata kerja/kata sifat (biasa), KB + なら",
+        "en": "Verb/adjective (plain), noun + なら"
+      }
+    ],
+    "ex": [
+      {
+        "jp": "日本[にほん]へ 行[い]くなら、京都[きょうと]が いいですよ。",
+        "id": "Kalau mau ke Jepang, Kyoto bagus, lho.",
+        "en": "If you're going to Japan, Kyoto is great."
+      },
+      {
+        "jp": "パソコンなら、あの 店[みせ]が 安[やす]いです。",
+        "id": "Kalau soal komputer, toko itu murah.",
+        "en": "For computers, that shop is cheap."
+      }
+    ],
+    "see": [
+      "n4-tara",
+      "n4-ba",
+      "n4-to-cond"
+    ],
+    "stages": [
+      "n4-06"
+    ],
+    "q": [
+      {
+        "p": "京都[きょうと]へ 行[い]く＿、新幹線[しんかんせん]が 便利[べんり]ですよ。",
+        "o": [
+          "なら",
+          "ば",
+          "たら",
+          "ても"
+        ],
+        "a": "なら",
+        "t": {
+          "id": "Kalau mau pergi ke Kyoto, Shinkansen praktis, lho.",
+          "en": "If you're going to Kyoto, the Shinkansen is convenient."
+        },
+        "w": {
+          "id": "Saran untuk rencana orang lain = ～なら.",
+          "en": "Advice about someone's plan = ～なら."
+        }
+      },
+      {
+        "p": "A：日本語[にほんご]の 本[ほん]を 探[さが]して います。 B：日本語[にほんご]の 本[ほん]＿、あの 店[みせ]に ありますよ。",
+        "o": [
+          "なら",
+          "たら",
+          "ば",
+          "と"
+        ],
+        "a": "なら",
+        "t": {
+          "id": "A: Saya mencari buku bahasa Jepang. B: Kalau buku bahasa Jepang, ada di toko itu.",
+          "en": "A: I'm looking for Japanese books. B: For Japanese books, that shop has them."
+        },
+        "w": {
+          "id": "KB + なら = kalau soal (hal yang disebut tadi).",
+          "en": "Noun + なら = as for (what you just mentioned)."
+        }
+      },
+      {
+        "p": "寒[さむ]い＿、窓[まど]を 閉[し]めましょうか。",
+        "o": [
+          "なら",
+          "と",
+          "ても",
+          "のに"
+        ],
+        "a": "なら",
+        "t": {
+          "id": "Kalau memang dingin, saya tutup jendelanya?",
+          "en": "If you're cold, shall I close the window?"
+        },
+        "w": {
+          "id": "Menanggapi keadaan orang lain + tawaran = なら.",
+          "en": "Responding to someone's situation + an offer = なら."
+        },
+        "x": {
+          "と": {
+            "id": "と tidak bisa diikuti tawaran (～ましょうか).",
+            "en": "と can't be followed by an offer (～ましょうか)."
+          }
+        }
+      },
+      {
+        "p": "お酒[さけ]を 飲[の]む＿、運転[うんてん]しないで ください。",
+        "o": [
+          "なら",
+          "と",
+          "ば",
+          "ても"
+        ],
+        "a": "なら",
+        "t": {
+          "id": "Kalau mau minum alkohol, jangan menyetir.",
+          "en": "If you're going to drink, please don't drive."
+        },
+        "w": {
+          "id": "Syarat + permintaan tentang rencana = なら.",
+          "en": "Condition + request about a plan = なら."
+        }
+      }
+    ]
+  }
+]

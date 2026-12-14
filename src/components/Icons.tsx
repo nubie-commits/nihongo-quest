@@ -67,6 +67,9 @@ export const Search = (p: P) => (
 export const Book = (p: P) => (
   <svg {...base(p)}><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" /></svg>
 )
+export const Pencil = (p: P) => (
+  <svg {...base(p)}><path d="M12 20h9" /><path d="M16.4 3.6a2.1 2.1 0 0 1 3 3L7.4 18.6a2 2 0 0 1-.9.5l-2.9.9a.5.5 0 0 1-.6-.6l.9-2.9a2 2 0 0 1 .5-.9z" /></svg>
+)
 export const ChevronLeft = (p: P) => (
   <svg {...base(p)}><path d="m15 18-6-6 6-6" /></svg>
 )

@@ -1,0 +1,790 @@
+[
+  {
+    "id": "n5-masu",
+    "name": "～ます・～ません",
+    "title": { "id": "kata kerja sopan", "en": "polite verbs" },
+    "meaning": {
+      "id": "～ます adalah bentuk sopan kata kerja untuk sekarang, kebiasaan, atau masa depan. ～ません adalah negatifnya.",
+      "en": "～ます is the polite verb form for the present, habits, or the future. ～ません is its negative."
+    },
+    "form": [
+      { "id": "Bentuk ます (pangkal) + ます / ません", "en": "Verb stem + ます / ません" },
+      { "id": "食[た]べる → 食[た]べます, 飲[の]む → 飲[の]みます, する → します, 来[く]る → 来[き]ます", "en": "食[た]べる → 食[た]べます, 飲[の]む → 飲[の]みます, する → します, 来[く]る → 来[き]ます" }
+    ],
+    "ex": [
+      { "jp": "毎朝[まいあさ] コーヒーを 飲[の]みます。", "id": "Setiap pagi saya minum kopi.", "en": "I drink coffee every morning." },
+      { "jp": "日曜日[にちようび]は 働[はたら]きません。", "id": "Hari Minggu saya tidak bekerja.", "en": "I don't work on Sundays." }
+    ],
+    "see": ["n5-mashita", "n4-plain"],
+    "stages": ["n5-07"],
+    "q": [
+      {
+        "p": "毎日[まいにち] 日本語[にほんご]を 勉強[べんきょう]し＿。",
+        "o": ["ます", "です", "る", "ません"],
+        "a": "ます",
+        "t": { "id": "Saya belajar bahasa Jepang setiap hari.", "en": "I study Japanese every day." },
+        "w": { "id": "Kebiasaan, sopan: し + ます.", "en": "A habit, polite: し + ます." }
+      },
+      {
+        "p": "私[わたし]は お酒[さけ]を 飲[の]み＿。",
+        "o": ["ません", "ます", "ないです", "でした"],
+        "a": "ません",
+        "t": { "id": "Saya tidak minum alkohol.", "en": "I don't drink alcohol." },
+        "w": { "id": "Negatif sopan: pangkal + ません.", "en": "Polite negative: stem + ません." }
+      },
+      {
+        "p": "あした 友[とも]だちに 会[あ]い＿。",
+        "o": ["ます", "ません", "です", "る"],
+        "a": "ます",
+        "t": { "id": "Besok saya bertemu teman.", "en": "I'm meeting a friend tomorrow." },
+        "w": { "id": "～ます juga untuk masa depan.", "en": "～ます is also used for the future." }
+      },
+      {
+        "p": "夜[よる] 十一時[じゅういちじ]に ＿ます。",
+        "o": ["寝[ね]", "寝[ね]る", "寝[ね]て", "寝[ね]た"],
+        "a": "寝[ね]",
+        "t": { "id": "Saya tidur jam sebelas malam.", "en": "I go to bed at eleven." },
+        "w": { "id": "Kata kerja る (ichidan): buang る, tambah ます: 寝[ね]る → 寝[ね]ます.", "en": "る-verbs: drop る, add ます: 寝[ね]る → 寝[ね]ます." }
+      }
+    ]
+  },
+  {
+    "id": "n5-mashita",
+    "name": "～ました・～ませんでした",
+    "title": { "id": "kata kerja sopan, lampau", "en": "polite past verbs" },
+    "meaning": {
+      "id": "～ました = sudah melakukan (lampau, sopan). ～ませんでした = tidak melakukan (lampau, sopan).",
+      "en": "～ました = did (polite past). ～ませんでした = did not (polite past negative)."
+    },
+    "form": [{ "id": "Pangkal + ました / ませんでした", "en": "Verb stem + ました / ませんでした" }],
+    "ex": [
+      { "jp": "きのう デパートで 靴[くつ]を 買[か]いました。", "id": "Kemarin saya membeli sepatu di toserba.", "en": "Yesterday I bought shoes at a department store." },
+      { "jp": "けさは 何[なに]も 食[た]べませんでした。", "id": "Tadi pagi saya tidak makan apa-apa.", "en": "I didn't eat anything this morning." }
+    ],
+    "see": ["n5-masu", "n5-deshita"],
+    "stages": ["n5-07"],
+    "q": [
+      {
+        "p": "きのう 映画[えいが]を 見[み]＿。",
+        "o": ["ました", "ます", "ません", "でした"],
+        "a": "ました",
+        "t": { "id": "Kemarin saya menonton film.", "en": "I watched a film yesterday." },
+        "w": { "id": "きのう (kemarin) = lampau: 見[み]ました.", "en": "きのう (yesterday) = past: 見[み]ました." }
+      },
+      {
+        "p": "けさ 朝[あさ]ご飯[はん]を 食[た]べ＿。",
+        "o": ["ませんでした", "ませんだった", "ました", "ないでした"],
+        "a": "ませんでした",
+        "t": { "id": "Tadi pagi saya tidak sarapan.", "en": "I didn't have breakfast this morning." },
+        "w": { "id": "Negatif lampau sopan: ません + でした.", "en": "Polite past negative: ません + でした." }
+      },
+      {
+        "p": "先週[せんしゅう] 京都[きょうと]へ 行[い]き＿。",
+        "o": ["ました", "ます", "ませんでした", "でした"],
+        "a": "ました",
+        "t": { "id": "Minggu lalu saya pergi ke Kyoto.", "en": "I went to Kyoto last week." },
+        "w": { "id": "Kejadian lampau: pangkal + ました.", "en": "A past event: stem + ました." }
+      },
+      {
+        "p": "きのうは 雨[あめ]でしたから、どこにも 行[い]き＿。",
+        "o": ["ませんでした", "ました", "ます", "でした"],
+        "a": "ませんでした",
+        "t": { "id": "Kemarin hujan, jadi saya tidak pergi ke mana-mana.", "en": "It rained yesterday, so I didn't go anywhere." },
+        "w": { "id": "どこにも + negatif = tidak ke mana-mana; lampau: ませんでした.", "en": "どこにも + negative = nowhere; past: ませんでした." }
+      }
+    ]
+  },
+  {
+    "id": "n5-mashou",
+    "name": "～ましょう",
+    "title": { "id": "ayo, mari", "en": "let's" },
+    "meaning": {
+      "id": "～ましょう mengajak: \"ayo …\". ～ましょうか menawarkan bantuan (\"boleh saya …?\") atau mengusulkan (\"bagaimana kalau kita …?\").",
+      "en": "～ましょう invites: \"let's …\". ～ましょうか offers help (\"shall I …?\") or suggests (\"shall we …?\")."
+    },
+    "form": [{ "id": "Pangkal + ましょう(か)", "en": "Verb stem + ましょう(か)" }],
+    "ex": [
+      { "jp": "そろそろ 帰[かえ]りましょう。", "id": "Ayo kita pulang sekarang.", "en": "Let's head home now." },
+      { "jp": "窓[まど]を 開[あ]けましょうか。", "id": "Boleh saya bukakan jendelanya?", "en": "Shall I open the window?" }
+    ],
+    "see": ["n5-masenka", "n4-volitional"],
+    "stages": ["n5-14"],
+    "q": [
+      {
+        "p": "いっしょに 帰[かえ]り＿。",
+        "o": ["ましょう", "ません", "ました", "ます"],
+        "a": "ましょう",
+        "t": { "id": "Ayo pulang bersama.", "en": "Let's go home together." },
+        "w": { "id": "\"Ayo\" = pangkal + ましょう.", "en": "\"Let's\" = stem + ましょう." }
+      },
+      {
+        "p": "少[すこ]し 休[やす]み＿か。",
+        "o": ["ましょう", "ました", "でした", "たい"],
+        "a": "ましょう",
+        "t": { "id": "Bagaimana kalau kita istirahat sebentar?", "en": "Shall we take a short break?" },
+        "w": { "id": "Usul \"bagaimana kalau kita …?\" = ましょうか.", "en": "The suggestion \"shall we …?\" = ましょうか." }
+      },
+      {
+        "p": "三時[さんじ]に 駅[えき]で 会[あ]い＿。",
+        "o": ["ましょう", "ません", "ました", "でした"],
+        "a": "ましょう",
+        "t": { "id": "Mari kita bertemu di stasiun jam tiga.", "en": "Let's meet at the station at three." },
+        "w": { "id": "Mengajak = ましょう.", "en": "An invitation = ましょう." }
+      },
+      {
+        "p": "重[おも]そうですね。持[も]ち＿か。",
+        "o": ["ましょう", "ません", "たい", "ました"],
+        "a": "ましょう",
+        "t": { "id": "Kelihatannya berat. Boleh saya bawakan?", "en": "That looks heavy. Shall I carry it?" },
+        "w": { "id": "Menawarkan bantuan = ましょうか.", "en": "Offering help = ましょうか." }
+      }
+    ]
+  },
+  {
+    "id": "n5-masenka",
+    "name": "～ませんか",
+    "title": { "id": "mau …? (ajakan sopan)", "en": "won't you …? (polite invitation)" },
+    "meaning": {
+      "id": "～ませんか adalah cara sopan mengajak orang lain: \"mau … bersama?\". Lebih halus daripada ～ましょう karena memberi pilihan.",
+      "en": "～ませんか politely invites someone: \"would you like to …?\". It is softer than ～ましょう because it leaves room to say no."
+    },
+    "form": [{ "id": "Pangkal + ませんか", "en": "Verb stem + ませんか" }],
+    "notes": [
+      {
+        "id": "Jawaban setuju: ええ、いいですね / ～ましょう. Menolak dengan halus: すみません、ちょっと….",
+        "en": "Accept with ええ、いいですね / ～ましょう. Decline politely with すみません、ちょっと…."
+      }
+    ],
+    "ex": [
+      { "jp": "いっしょに お昼[ひる]を 食[た]べませんか。", "id": "Mau makan siang bersama?", "en": "Would you like to have lunch together?" },
+      { "jp": "ええ、いいですね。行[い]きましょう。", "id": "Ya, boleh. Ayo pergi.", "en": "Yes, sounds good. Let's go." }
+    ],
+    "see": ["n5-mashou", "n5-ka"],
+    "stages": ["n5-14"],
+    "q": [
+      {
+        "p": "週末[しゅうまつ] いっしょに 映画[えいが]を 見[み]＿か。",
+        "o": ["ません", "ました", "たい", "ない"],
+        "a": "ません",
+        "t": { "id": "Akhir pekan ini, mau nonton film bersama?", "en": "Would you like to see a film together this weekend?" },
+        "w": { "id": "Ajakan sopan = pangkal + ませんか.", "en": "A polite invitation = stem + ませんか." }
+      },
+      {
+        "p": "お茶[ちゃ]でも 飲[の]み＿か。",
+        "o": ["ません", "ました", "ない", "た"],
+        "a": "ません",
+        "t": { "id": "Mau minum teh atau apa?", "en": "How about a cup of tea or something?" },
+        "w": { "id": "でも melunakkan ajakan; tetap ditutup ませんか.", "en": "でも softens the invitation; it still ends in ませんか." }
+      },
+      {
+        "p": "あした テニスを し＿か。",
+        "o": ["ません", "ました", "ない", "て"],
+        "a": "ません",
+        "t": { "id": "Besok mau main tenis?", "en": "Would you like to play tennis tomorrow?" },
+        "w": { "id": "する → しませんか.", "en": "する → しませんか." }
+      },
+      {
+        "p": "A：食[た]べに 行[い]きませんか。 B：＿、行[い]きましょう。",
+        "o": ["ええ", "いいえ", "どうぞ", "では"],
+        "a": "ええ",
+        "t": { "id": "A: Mau pergi makan? B: Ya, ayo pergi.", "en": "A: Want to go and eat? B: Yes, let's go." },
+        "w": { "id": "Menerima ajakan: ええ, lalu ～ましょう.", "en": "Accepting: ええ, then ～ましょう." }
+      }
+    ]
+  },
+  {
+    "id": "n5-tai",
+    "name": "～たい",
+    "title": { "id": "ingin (melakukan)", "en": "want to (do)" },
+    "meaning": {
+      "id": "～たい menyatakan keinginan pembicara untuk melakukan sesuatu. Berubah seperti kata sifat い: ～たくない, ～たかった.",
+      "en": "～たい says what the speaker wants to do. It changes like an い-adjective: ～たくない, ～たかった."
+    },
+    "form": [{ "id": "Pangkal + たい(です)", "en": "Verb stem + たい(です)" }],
+    "notes": [
+      {
+        "id": "Untuk keinginan orang lain dipakai ～たがっています, bukan ～たい.",
+        "en": "For what someone else wants, use ～たがっています, not ～たい."
+      }
+    ],
+    "ex": [
+      { "jp": "日本[にほん]へ 行[い]きたいです。", "id": "Saya ingin pergi ke Jepang.", "en": "I want to go to Japan." },
+      { "jp": "今日[きょう]は 外[そと]へ 出[で]たくないです。", "id": "Hari ini saya tidak ingin keluar.", "en": "I don't want to go out today." }
+    ],
+    "see": ["n5-hoshii", "n4-garu"],
+    "stages": ["n5-13"],
+    "q": [
+      {
+        "p": "冷[つめ]たい 水[みず]が 飲[の]み＿です。",
+        "o": ["たい", "ます", "ほしい", "たく"],
+        "a": "たい",
+        "t": { "id": "Saya ingin minum air dingin.", "en": "I want to drink cold water." },
+        "w": { "id": "Ingin melakukan = pangkal + たい.", "en": "Want to do = stem + たい." },
+        "x": { "ほしい": { "id": "ほしい menempel pada kata benda, bukan kata kerja.", "en": "ほしい goes with nouns, not verbs." } }
+      },
+      {
+        "p": "どこへ 行[い]き＿ですか。",
+        "o": ["たい", "ます", "ほしい", "ません"],
+        "a": "たい",
+        "t": { "id": "Kamu ingin pergi ke mana?", "en": "Where do you want to go?" },
+        "w": { "id": "行[い]く → 行[い]きたい.", "en": "行[い]く → 行[い]きたい." }
+      },
+      {
+        "p": "今日[きょう]は 何[なに]も し＿ないです。",
+        "o": ["たく", "たい", "たかっ", "て"],
+        "a": "たく",
+        "t": { "id": "Hari ini saya tidak ingin melakukan apa-apa.", "en": "I don't want to do anything today." },
+        "w": { "id": "Negatif たい seperti kata sifat い: たい → たくない.", "en": "たい negates like an い-adjective: たい → たくない." }
+      },
+      {
+        "p": "子[こ]どもの とき、パイロットに なり＿です。",
+        "o": ["たかった", "たい", "たくない", "ます"],
+        "a": "たかった",
+        "t": { "id": "Waktu kecil, saya ingin menjadi pilot.", "en": "When I was a child, I wanted to be a pilot." },
+        "w": { "id": "Keinginan di masa lalu: たい → たかった.", "en": "A past wish: たい → たかった." }
+      }
+    ]
+  },
+  {
+    "id": "n5-hoshii",
+    "name": "ほしい",
+    "title": { "id": "ingin (memiliki)", "en": "want (a thing)" },
+    "meaning": {
+      "id": "ほしい = ingin memiliki sesuatu. Bendanya ditandai が. ほしい adalah kata sifat い.",
+      "en": "ほしい = want to have something. The thing is marked with が. ほしい is an い-adjective."
+    },
+    "form": [{ "id": "Kata benda + が + ほしい(です)", "en": "Noun + が + ほしい(です)" }],
+    "ex": [
+      { "jp": "新[あたら]しい 時計[とけい]が ほしいです。", "id": "Saya ingin jam tangan baru.", "en": "I want a new watch." },
+      { "jp": "何[なに]も ほしくないです。", "id": "Saya tidak ingin apa-apa.", "en": "I don't want anything." }
+    ],
+    "see": ["n5-tai", "n5-ga"],
+    "stages": ["n5-13"],
+    "q": [
+      {
+        "p": "新[あたら]しい パソコンが ＿です。",
+        "o": ["ほしい", "たい", "ほしく", "ほしかっ"],
+        "a": "ほしい",
+        "t": { "id": "Saya ingin komputer baru.", "en": "I want a new computer." },
+        "w": { "id": "Ingin benda = KB + が + ほしい.", "en": "Want a thing = noun + が + ほしい." }
+      },
+      {
+        "p": "誕生日[たんじょうび]に 何[なに]＿ ほしいですか。",
+        "o": ["が", "で", "へ", "と"],
+        "a": "が",
+        "t": { "id": "Untuk ulang tahun, kamu ingin apa?", "en": "What do you want for your birthday?" },
+        "w": { "id": "Benda yang diinginkan ditandai が.", "en": "The wanted thing is marked with が." }
+      },
+      {
+        "p": "今[いま]は 何[なに]も ＿ないです。",
+        "o": ["ほしく", "ほしい", "ほし", "たく"],
+        "a": "ほしく",
+        "t": { "id": "Sekarang saya tidak ingin apa-apa.", "en": "I don't want anything right now." },
+        "w": { "id": "Negatif kata sifat い: ほしい → ほしくない.", "en": "い-adjective negative: ほしい → ほしくない." }
+      },
+      {
+        "p": "車[くるま]＿ ほしいです。",
+        "o": ["が", "に", "で", "へ"],
+        "a": "が",
+        "t": { "id": "Saya ingin mobil.", "en": "I want a car." },
+        "w": { "id": "ほしい memakai が.", "en": "ほしい takes が." }
+      }
+    ]
+  },
+  {
+    "id": "n5-tekudasai",
+    "name": "～てください",
+    "title": { "id": "tolong …", "en": "please do …" },
+    "meaning": {
+      "id": "Bentuk て + ください = permintaan sopan: \"tolong …\".",
+      "en": "て-form + ください = a polite request: \"please …\"."
+    },
+    "form": [
+      { "id": "Bentuk て + ください", "en": "て-form + ください" },
+      { "id": "書[か]く → 書[か]いて, 待[ま]つ → 待[ま]って, 読[よ]む → 読[よ]んで, 見[み]る → 見[み]て", "en": "書[か]く → 書[か]いて, 待[ま]つ → 待[ま]って, 読[よ]む → 読[よ]んで, 見[み]る → 見[み]て" }
+    ],
+    "ex": [
+      { "jp": "ゆっくり 話[はな]して ください。", "id": "Tolong bicara pelan-pelan.", "en": "Please speak slowly." },
+      { "jp": "ここに 座[すわ]って ください。", "id": "Silakan duduk di sini.", "en": "Please sit here." }
+    ],
+    "see": ["n5-naidekudasai", "n5-teiru"],
+    "stages": ["n5-09"],
+    "q": [
+      {
+        "p": "ここに 名前[なまえ]を 書[か]い＿ ください。",
+        "o": ["て", "た", "で", "に"],
+        "a": "て",
+        "t": { "id": "Tolong tulis nama di sini.", "en": "Please write your name here." },
+        "w": { "id": "書[か]く → 書[か]いて + ください.", "en": "書[か]く → 書[か]いて + ください." }
+      },
+      {
+        "p": "ちょっと 待[ま]＿ ください。",
+        "o": ["って", "て", "いて", "んで"],
+        "a": "って",
+        "t": { "id": "Tolong tunggu sebentar.", "en": "Please wait a moment." },
+        "w": { "id": "Kata kerja つ: 待[ま]つ → 待[ま]って.", "en": "つ-verbs: 待[ま]つ → 待[ま]って." }
+      },
+      {
+        "p": "窓[まど]を 開[あ]け＿ ください。",
+        "o": ["て", "って", "いて", "で"],
+        "a": "て",
+        "t": { "id": "Tolong buka jendelanya.", "en": "Please open the window." },
+        "w": { "id": "Kata kerja る (ichidan): 開[あ]ける → 開[あ]けて.", "en": "る-verbs: 開[あ]ける → 開[あ]けて." }
+      },
+      {
+        "p": "もう 一度[いちど] ＿ ください。",
+        "o": ["言[い]って", "言[い]いて", "言[い]て", "言[い]んで"],
+        "a": "言[い]って",
+        "t": { "id": "Tolong katakan sekali lagi.", "en": "Please say it once more." },
+        "w": { "id": "Kata kerja う: 言[い]う → 言[い]って.", "en": "う-verbs: 言[い]う → 言[い]って." }
+      }
+    ]
+  },
+  {
+    "id": "n5-naidekudasai",
+    "name": "～ないでください",
+    "title": { "id": "tolong jangan …", "en": "please don't …" },
+    "meaning": {
+      "id": "Bentuk ない + でください = larangan atau permintaan sopan: \"tolong jangan …\".",
+      "en": "ない-form + でください = a polite request not to do something: \"please don't …\"."
+    },
+    "form": [{ "id": "Bentuk ない + でください", "en": "ない-form + でください" }],
+    "ex": [
+      { "jp": "ここで 写真[しゃしん]を 撮[と]らないで ください。", "id": "Tolong jangan memotret di sini.", "en": "Please don't take photos here." },
+      { "jp": "心配[しんぱい]しないで ください。", "id": "Jangan khawatir.", "en": "Please don't worry." }
+    ],
+    "see": ["n5-tekudasai", "n5-nai", "n4-tewaikenai"],
+    "stages": ["n5-16"],
+    "q": [
+      {
+        "p": "ここで たばこを 吸[す]わ＿ ください。",
+        "o": ["ないで", "なくて", "ない", "て"],
+        "a": "ないで",
+        "t": { "id": "Tolong jangan merokok di sini.", "en": "Please don't smoke here." },
+        "w": { "id": "吸[す]う → 吸[す]わない → 吸[す]わないで ください.", "en": "吸[す]う → 吸[す]わない → 吸[す]わないで ください." }
+      },
+      {
+        "p": "この 部屋[へや]に ＿ ください。",
+        "o": ["入[はい]らないで", "入[はい]って", "入[はい]らなくて", "入[はい]らない"],
+        "a": "入[はい]らないで",
+        "t": { "id": "Tolong jangan masuk ke kamar ini.", "en": "Please don't enter this room." },
+        "w": { "id": "Larangan sopan: bentuk ない + で ください.", "en": "A polite \"don't\": ない-form + で ください." }
+      },
+      {
+        "p": "大丈夫[だいじょうぶ]ですよ。心配[しんぱい]し＿ ください。",
+        "o": ["ないで", "て", "なくて", "ません"],
+        "a": "ないで",
+        "t": { "id": "Tidak apa-apa. Jangan khawatir.", "en": "It's fine. Please don't worry." },
+        "w": { "id": "する → しない → しないで ください.", "en": "する → しない → しないで ください." }
+      },
+      {
+        "p": "あしたの 約束[やくそく]を 忘[わす]れ＿ ください。",
+        "o": ["ないで", "て", "なくて", "ない"],
+        "a": "ないで",
+        "t": { "id": "Jangan lupa janji besok, ya.", "en": "Please don't forget tomorrow's appointment." },
+        "w": { "id": "忘[わす]れる → 忘[わす]れない → 忘[わす]れないで ください.", "en": "忘[わす]れる → 忘[わす]れない → 忘[わす]れないで ください." }
+      }
+    ]
+  },
+  {
+    "id": "n5-teiru",
+    "name": "～ている",
+    "title": { "id": "sedang; keadaan", "en": "-ing; ongoing state" },
+    "meaning": {
+      "id": "Bentuk て + いる: (1) sedang melakukan sesuatu, (2) keadaan hasil perbuatan (sudah menikah, tinggal di), (3) kebiasaan atau pekerjaan.",
+      "en": "て-form + いる: (1) an action in progress, (2) a resulting state (is married, lives in), (3) a habit or occupation."
+    },
+    "form": [{ "id": "Bentuk て + います", "en": "て-form + います" }],
+    "notes": [
+      {
+        "id": "Dalam percakapan, い sering hilang: 食[た]べてる.",
+        "en": "In speech the い often drops: 食[た]べてる."
+      }
+    ],
+    "ex": [
+      { "jp": "弟[おとうと]は 今[いま] 寝[ね]て います。", "id": "Adik laki-laki saya sedang tidur.", "en": "My younger brother is sleeping now." },
+      { "jp": "私[わたし]は 大阪[おおさか]に 住[す]んで います。", "id": "Saya tinggal di Osaka.", "en": "I live in Osaka." }
+    ],
+    "see": ["n5-tekudasai", "n4-tearu"],
+    "stages": ["n5-10"],
+    "q": [
+      {
+        "p": "今[いま]、雨[あめ]が 降[ふ]っ＿。",
+        "o": ["て います", "て あります", "ましょう", "ません"],
+        "a": "て います",
+        "t": { "id": "Sekarang sedang hujan.", "en": "It's raining now." },
+        "w": { "id": "Sedang berlangsung = て + います.", "en": "In progress = て + います." }
+      },
+      {
+        "p": "田中[たなか]さんは 結婚[けっこん]し＿。",
+        "o": ["て います", "ます", "ましょう", "たいです"],
+        "a": "て います",
+        "t": { "id": "Tanaka-san sudah menikah. (statusnya sekarang)", "en": "Mr Tanaka is married. (current state)" },
+        "w": { "id": "Keadaan hasil perbuatan = ～て います.", "en": "A resulting state = ～て います." },
+        "x": { "ます": { "id": "結婚[けっこん]します = akan menikah, bukan sudah menikah.", "en": "結婚[けっこん]します = will get married, not is married." } }
+      },
+      {
+        "p": "姉[あね]は 銀行[ぎんこう]で 働[はたら]い＿。",
+        "o": ["て います", "て ください", "ましょう", "ません"],
+        "a": "て います",
+        "t": { "id": "Kakak perempuan saya bekerja di bank.", "en": "My older sister works at a bank." },
+        "w": { "id": "Pekerjaan tetap memakai ～て います.", "en": "An occupation uses ～て います." }
+      },
+      {
+        "p": "A：何[なに]を して いますか。 B：手紙[てがみ]を 書[か]い＿。",
+        "o": ["て います", "て ください", "て から", "ましょう"],
+        "a": "て います",
+        "t": { "id": "A: Sedang apa? B: Sedang menulis surat.", "en": "A: What are you doing? B: I'm writing a letter." },
+        "w": { "id": "Menjawab \"sedang apa\" = ～て います.", "en": "Answering \"what are you doing\" = ～て います." }
+      }
+    ]
+  },
+  {
+    "id": "n5-tekara",
+    "name": "～てから",
+    "title": { "id": "setelah …", "en": "after doing …" },
+    "meaning": {
+      "id": "Bentuk て + から = setelah melakukan A, lalu B. Menekankan urutan. Juga \"sejak\".",
+      "en": "て-form + から = after doing A, then B. It stresses the order. Also \"since\"."
+    },
+    "form": [{ "id": "Bentuk て + から, kalimat B", "en": "て-form + から, sentence B" }],
+    "ex": [
+      { "jp": "家[いえ]に 帰[かえ]ってから、宿題[しゅくだい]を します。", "id": "Setelah pulang ke rumah, saya mengerjakan PR.", "en": "After I get home, I do my homework." },
+      { "jp": "日本[にほん]に 来[き]てから、三年[さんねん]に なります。", "id": "Sudah tiga tahun sejak saya datang ke Jepang.", "en": "It's been three years since I came to Japan." }
+    ],
+    "see": ["n5-ta-ato-de", "n5-mae-ni"],
+    "stages": ["n5-18"],
+    "q": [
+      {
+        "p": "手[て]を 洗[あら]っ＿、ご飯[はん]を 食[た]べます。",
+        "o": ["てから", "ても", "たり", "てい"],
+        "a": "てから",
+        "t": { "id": "Setelah mencuci tangan, saya makan.", "en": "I eat after washing my hands." },
+        "w": { "id": "Urutan \"setelah A, B\" = ～てから.", "en": "The order \"after A, B\" = ～てから." }
+      },
+      {
+        "p": "宿題[しゅくだい]を し＿ 遊[あそ]びます。",
+        "o": ["てから", "ても", "たり", "たい"],
+        "a": "てから",
+        "t": { "id": "Saya bermain setelah mengerjakan PR.", "en": "I play after doing my homework." },
+        "w": { "id": "する → して + から.", "en": "する → して + から." }
+      },
+      {
+        "p": "日本[にほん]に 来[き]＿、もう 一年[いちねん]です。",
+        "o": ["てから", "ても", "たり", "ないで"],
+        "a": "てから",
+        "t": { "id": "Sudah setahun sejak saya datang ke Jepang.", "en": "It's already been a year since I came to Japan." },
+        "w": { "id": "～てから juga berarti \"sejak\".", "en": "～てから also means \"since\"." }
+      },
+      {
+        "p": "シャワーを 浴[あ]び＿ 寝[ね]ます。",
+        "o": ["てから", "ても", "たり", "たい"],
+        "a": "てから",
+        "t": { "id": "Saya tidur setelah mandi.", "en": "I go to bed after showering." },
+        "w": { "id": "浴[あ]びる → 浴[あ]びて + から.", "en": "浴[あ]びる → 浴[あ]びて + から." }
+      }
+    ]
+  },
+  {
+    "id": "n5-mae-ni",
+    "name": "～前に",
+    "title": { "id": "sebelum …", "en": "before …" },
+    "meaning": {
+      "id": "～前[まえ]に = sebelum. Kata kerja selalu dalam bentuk kamus, walau kalimatnya lampau. Juga setelah kata benda (KB + の前に) dan lama waktu (三年前[さんねんまえ] = tiga tahun lalu).",
+      "en": "～前[まえ]に = before. The verb is always in dictionary form, even in a past sentence. Also after nouns (noun + の前に) and periods (三年前[さんねんまえ] = three years ago)."
+    },
+    "form": [
+      { "id": "Bentuk kamus + 前[まえ]に", "en": "Dictionary form + 前[まえ]に" },
+      { "id": "KB + の + 前[まえ]に", "en": "Noun + の + 前[まえ]に" }
+    ],
+    "ex": [
+      { "jp": "寝[ね]る 前[まえ]に、本[ほん]を 読[よ]みます。", "id": "Sebelum tidur, saya membaca buku.", "en": "I read before going to bed." },
+      { "jp": "食事[しょくじ]の 前[まえ]に、手[て]を 洗[あら]って ください。", "id": "Tolong cuci tangan sebelum makan.", "en": "Please wash your hands before eating." }
+    ],
+    "see": ["n5-ta-ato-de", "n5-tekara"],
+    "stages": ["n5-18"],
+    "q": [
+      {
+        "p": "寝[ね]る ＿、歯[は]を みがきます。",
+        "o": ["前[まえ]に", "後[あと]で", "ながら", "から"],
+        "a": "前[まえ]に",
+        "t": { "id": "Sebelum tidur, saya menggosok gigi.", "en": "I brush my teeth before going to bed." },
+        "w": { "id": "Sebelum = bentuk kamus + 前[まえ]に.", "en": "Before = dictionary form + 前[まえ]に." }
+      },
+      {
+        "p": "食事[しょくじ]の ＿、薬[くすり]を 飲[の]みます。",
+        "o": ["前[まえ]に", "後[あと]で", "中[なか]に", "上[うえ]に"],
+        "a": "前[まえ]に",
+        "t": { "id": "Sebelum makan, saya minum obat.", "en": "I take medicine before meals." },
+        "w": { "id": "KB + の前[まえ]に = sebelum (kegiatan itu).", "en": "Noun + の前[まえ]に = before (that event)." }
+      },
+      {
+        "p": "日本[にほん]へ ＿ 前[まえ]に、日本語[にほんご]を 勉強[べんきょう]しました。",
+        "o": ["行[い]く", "行[い]った", "行[い]って", "行[い]き"],
+        "a": "行[い]く",
+        "t": { "id": "Sebelum pergi ke Jepang, saya belajar bahasa Jepang.", "en": "Before going to Japan, I studied Japanese." },
+        "w": { "id": "Di depan 前[まえ]に selalu bentuk kamus, meski kalimatnya lampau.", "en": "Before 前[まえ]に it's always the dictionary form, even in a past sentence." },
+        "x": { "行[い]った": { "id": "Bentuk た tidak dipakai di depan 前[まえ]に.", "en": "The た-form is not used before 前[まえ]に." } }
+      },
+      {
+        "p": "三年[さんねん]＿、ここに 来[き]ました。",
+        "o": ["前[まえ]に", "後[あと]で", "から", "まで"],
+        "a": "前[まえ]に",
+        "t": { "id": "Saya datang ke sini tiga tahun yang lalu.", "en": "I came here three years ago." },
+        "w": { "id": "Lama waktu + 前[まえ]に = … yang lalu.", "en": "A period + 前[まえ]に = … ago." }
+      }
+    ]
+  },
+  {
+    "id": "n5-ta-ato-de",
+    "name": "～た後で",
+    "title": { "id": "sesudah …", "en": "after …" },
+    "meaning": {
+      "id": "～た後[あと]で = sesudah melakukan sesuatu. Kata kerja selalu dalam bentuk た. Setelah kata benda: KB + の後[あと]で.",
+      "en": "～た後[あと]で = after doing something. The verb is always in た-form. After a noun: noun + の後[あと]で."
+    },
+    "form": [
+      { "id": "Bentuk た + 後[あと]で", "en": "た-form + 後[あと]で" },
+      { "id": "KB + の + 後[あと]で", "en": "Noun + の + 後[あと]で" }
+    ],
+    "ex": [
+      { "jp": "仕事[しごと]の 後[あと]で、ジムへ 行[い]きます。", "id": "Sesudah bekerja, saya pergi ke gym.", "en": "After work I go to the gym." },
+      { "jp": "ご飯[はん]を 食[た]べた 後[あと]で、散歩[さんぽ]しました。", "id": "Sesudah makan, saya berjalan-jalan.", "en": "After eating, I went for a walk." }
+    ],
+    "see": ["n5-mae-ni", "n5-tekara"],
+    "stages": ["n5-18"],
+    "q": [
+      {
+        "p": "仕事[しごと]が 終[お]わった ＿、飲[の]みに 行[い]きます。",
+        "o": ["後[あと]で", "前[まえ]に", "ながら", "まで"],
+        "a": "後[あと]で",
+        "t": { "id": "Sesudah pekerjaan selesai, saya pergi minum.", "en": "After work is over, I go for a drink." },
+        "w": { "id": "Bentuk た + 後[あと]で = sesudah.", "en": "た-form + 後[あと]で = after." }
+      },
+      {
+        "p": "映画[えいが]を ＿ 後[あと]で、食事[しょくじ]を しました。",
+        "o": ["見[み]た", "見[み]る", "見[み]て", "見[み]ない"],
+        "a": "見[み]た",
+        "t": { "id": "Sesudah menonton film, kami makan.", "en": "After watching the film, we had a meal." },
+        "w": { "id": "Di depan 後[あと]で selalu bentuk た.", "en": "Before 後[あと]で it's always the た-form." }
+      },
+      {
+        "p": "授業[じゅぎょう]の ＿、先生[せんせい]に 質問[しつもん]しました。",
+        "o": ["後[あと]で", "前[まえ]に", "中[なか]で", "上[うえ]で"],
+        "a": "後[あと]で",
+        "t": { "id": "Sesudah pelajaran, saya bertanya kepada guru.", "en": "After class, I asked the teacher a question." },
+        "w": { "id": "KB + の後[あと]で = sesudah (kegiatan itu).", "en": "Noun + の後[あと]で = after (that event)." }
+      },
+      {
+        "p": "宿題[しゅくだい]は ご飯[はん]を 食[た]べた ＿ します。",
+        "o": ["後[あと]で", "前[まえ]に", "から", "まで"],
+        "a": "後[あと]で",
+        "t": { "id": "PR-nya saya kerjakan sesudah makan.", "en": "I'll do my homework after eating." },
+        "w": { "id": "食[た]べた + 後[あと]で = sesudah makan.", "en": "食[た]べた + 後[あと]で = after eating." }
+      }
+    ]
+  },
+  {
+    "id": "n5-i-adj",
+    "name": "い形容詞",
+    "title": { "id": "kata sifat い", "en": "い-adjectives" },
+    "meaning": {
+      "id": "Kata sifat yang berakhiran い (高[たか]い, 寒[さむ]い). Langsung di depan kata benda. Berubah sendiri: ～くない (tidak), ～かった (lampau), ～くなかった.",
+      "en": "Adjectives ending in い (高[たか]い, 寒[さむ]い). They go straight before a noun and change themselves: ～くない (not), ～かった (past), ～くなかった."
+    },
+    "form": [
+      { "id": "高[たか]い → 高[たか]くない → 高[たか]かった → 高[たか]くなかった (+ です)", "en": "高[たか]い → 高[たか]くない → 高[たか]かった → 高[たか]くなかった (+ です)" },
+      { "id": "いい tidak beraturan: よくない, よかった", "en": "いい is irregular: よくない, よかった" }
+    ],
+    "ex": [
+      { "jp": "この ラーメンは おいしいです。", "id": "Ramen ini enak.", "en": "This ramen is delicious." },
+      { "jp": "きのうは 寒[さむ]かったです。", "id": "Kemarin dingin.", "en": "It was cold yesterday." }
+    ],
+    "see": ["n5-na-adj", "n5-naru"],
+    "stages": ["n5-06"],
+    "q": [
+      {
+        "p": "この かばんは ＿です。",
+        "o": ["高[たか]い", "高[たか]く", "高[たか]な", "高[たか]の"],
+        "a": "高[たか]い",
+        "t": { "id": "Tas ini mahal.", "en": "This bag is expensive." },
+        "w": { "id": "Kata sifat い + です, tanpa perubahan.", "en": "い-adjective + です, unchanged." }
+      },
+      {
+        "p": "きのうは ＿です。",
+        "o": ["暑[あつ]かった", "暑[あつ]い", "暑[あつ]いでした", "暑[あつ]く"],
+        "a": "暑[あつ]かった",
+        "t": { "id": "Kemarin panas.", "en": "It was hot yesterday." },
+        "w": { "id": "Lampau kata sifat い: い → かった.", "en": "い-adjective past: い → かった." },
+        "x": { "暑[あつ]いでした": { "id": "Kata sifat い tidak memakai でした.", "en": "い-adjectives don't take でした." } }
+      },
+      {
+        "p": "この 料理[りょうり]は あまり ＿ないです。",
+        "o": ["おいしく", "おいしい", "おいし", "おいしかった"],
+        "a": "おいしく",
+        "t": { "id": "Masakan ini tidak terlalu enak.", "en": "This dish isn't very good." },
+        "w": { "id": "Negatif kata sifat い: い → くない.", "en": "い-adjective negative: い → くない." }
+      },
+      {
+        "p": "＿ 天気[てんき]ですね。",
+        "o": ["いい", "よく", "いいな", "よかった"],
+        "a": "いい",
+        "t": { "id": "Cuacanya bagus, ya.", "en": "Nice weather, isn't it?" },
+        "w": { "id": "Kata sifat い langsung di depan kata benda: いい 天気[てんき].", "en": "An い-adjective goes straight before a noun: いい 天気[てんき]." }
+      }
+    ]
+  },
+  {
+    "id": "n5-na-adj",
+    "name": "な形容詞",
+    "title": { "id": "kata sifat な", "en": "な-adjectives" },
+    "meaning": {
+      "id": "Kata sifat yang memakai な di depan kata benda (静[しず]かな 町[まち]). Di akhir kalimat berubah seperti kata benda: です, じゃないです, でした.",
+      "en": "Adjectives that take な before a noun (静[しず]かな 町[まち]). At the end of a sentence they change like nouns: です, じゃないです, でした."
+    },
+    "form": [
+      { "id": "Kata sifat な + な + KB", "en": "な-adjective + な + noun" },
+      { "id": "Kata sifat な + です / じゃないです / でした", "en": "な-adjective + です / じゃないです / でした" }
+    ],
+    "notes": [
+      {
+        "id": "きれい dan 有名[ゆうめい] berakhiran い, tetapi termasuk kata sifat な.",
+        "en": "きれい and 有名[ゆうめい] end in い but are な-adjectives."
+      }
+    ],
+    "ex": [
+      { "jp": "ここは 静[しず]かな 公園[こうえん]です。", "id": "Ini taman yang tenang.", "en": "This is a quiet park." },
+      { "jp": "この 店[みせ]は 有名[ゆうめい]じゃないです。", "id": "Toko ini tidak terkenal.", "en": "This shop isn't famous." }
+    ],
+    "see": ["n5-i-adj", "n5-janai", "n5-naru"],
+    "stages": ["n5-06"],
+    "q": [
+      {
+        "p": "ここは ＿ 公園[こうえん]です。",
+        "o": ["静[しず]かな", "静[しず]か", "静[しず]かの", "静[しず]かい"],
+        "a": "静[しず]かな",
+        "t": { "id": "Ini taman yang tenang.", "en": "This is a quiet park." },
+        "w": { "id": "Di depan kata benda: kata sifat な + な.", "en": "Before a noun: な-adjective + な." }
+      },
+      {
+        "p": "この 町[まち]は ＿じゃないです。",
+        "o": ["にぎやか", "にぎやかな", "にぎやかく", "にぎやかい"],
+        "a": "にぎやか",
+        "t": { "id": "Kota ini tidak ramai.", "en": "This town isn't lively." },
+        "w": { "id": "Negatif kata sifat な: tanpa な + じゃないです.", "en": "な-adjective negative: without な + じゃないです." }
+      },
+      {
+        "p": "先週[せんしゅう]は とても ＿でした。",
+        "o": ["暇[ひま]", "暇[ひま]な", "暇[ひま]かった", "暇[ひま]い"],
+        "a": "暇[ひま]",
+        "t": { "id": "Minggu lalu saya sangat senggang.", "en": "I had a lot of free time last week." },
+        "w": { "id": "Lampau kata sifat な: tanpa な + でした.", "en": "な-adjective past: without な + でした." }
+      },
+      {
+        "p": "＿ 部屋[へや]ですね。",
+        "o": ["きれいな", "きれい", "きれいい", "きれいの"],
+        "a": "きれいな",
+        "t": { "id": "Kamarnya bersih, ya.", "en": "What a clean room." },
+        "w": { "id": "きれい adalah kata sifat な: きれいな 部屋[へや].", "en": "きれい is a な-adjective: きれいな 部屋[へや]." }
+      }
+    ]
+  },
+  {
+    "id": "n5-naru",
+    "name": "～くなる・～になる",
+    "title": { "id": "menjadi", "en": "to become" },
+    "meaning": {
+      "id": "なる = menjadi. Kata sifat い: い → く + なる. Kata sifat な dan kata benda: + に + なる.",
+      "en": "なる = to become. い-adjectives: い → く + なる. な-adjectives and nouns: + に + なる."
+    },
+    "form": [
+      { "id": "Kata sifat い (～く) + なる", "en": "い-adjective (～く) + なる" },
+      { "id": "Kata sifat な / KB + に + なる", "en": "な-adjective / noun + に + なる" }
+    ],
+    "ex": [
+      { "jp": "だんだん 寒[さむ]く なりました。", "id": "Perlahan-lahan menjadi dingin.", "en": "It has gradually got colder." },
+      { "jp": "妹[いもうと]は 先生[せんせい]に なりました。", "id": "Adik perempuan saya menjadi guru.", "en": "My younger sister became a teacher." }
+    ],
+    "see": ["n5-i-adj", "n5-na-adj"],
+    "stages": ["n5-06"],
+    "q": [
+      {
+        "p": "春[はる]に なって、暖[あたた]か＿ なりました。",
+        "o": ["く", "に", "な", "い"],
+        "a": "く",
+        "t": { "id": "Sudah musim semi, jadi hangat.", "en": "Spring has come and it's got warm." },
+        "w": { "id": "暖[あたた]かい adalah kata sifat い: い → く + なる.", "en": "暖[あたた]かい is an い-adjective: い → く + なる." }
+      },
+      {
+        "p": "掃除[そうじ]を して、部屋[へや]が きれい＿ なりました。",
+        "o": ["に", "く", "な", "で"],
+        "a": "に",
+        "t": { "id": "Setelah dibersihkan, kamarnya menjadi bersih.", "en": "After cleaning, the room became clean." },
+        "w": { "id": "きれい adalah kata sifat な: + に + なる.", "en": "きれい is a な-adjective: + に + なる." }
+      },
+      {
+        "p": "兄[あに]は 医者[いしゃ]＿ なりました。",
+        "o": ["に", "く", "を", "で"],
+        "a": "に",
+        "t": { "id": "Kakak laki-laki saya menjadi dokter.", "en": "My older brother became a doctor." },
+        "w": { "id": "Kata benda + に + なる.", "en": "Noun + に + なる." }
+      },
+      {
+        "p": "夜[よる]に なって、空[そら]が 暗[くら]＿ なりました。",
+        "o": ["く", "に", "な", "い"],
+        "a": "く",
+        "t": { "id": "Malam tiba dan langit menjadi gelap.", "en": "Night came and the sky got dark." },
+        "w": { "id": "暗[くら]い → 暗[くら]く + なる.", "en": "暗[くら]い → 暗[くら]く + なる." }
+      }
+    ]
+  },
+  {
+    "id": "n5-aru-iru",
+    "name": "あります・います",
+    "title": { "id": "ada", "en": "there is, to have" },
+    "meaning": {
+      "id": "あります untuk benda mati dan tumbuhan; います untuk manusia dan hewan. Tempatnya ditandai に, yang ada ditandai が.",
+      "en": "あります is for things and plants; います is for people and animals. The place takes に, the thing that exists takes が."
+    },
+    "form": [
+      { "id": "Tempat + に + KB + が + あります/います", "en": "Place + に + noun + が + あります/います" },
+      { "id": "KB + は + tempat + に + あります/います", "en": "Noun + は + place + に + あります/います" }
+    ],
+    "ex": [
+      { "jp": "公園[こうえん]に 子[こ]どもが います。", "id": "Ada anak-anak di taman.", "en": "There are children in the park." },
+      { "jp": "駅[えき]の 前[まえ]に 銀行[ぎんこう]が あります。", "id": "Ada bank di depan stasiun.", "en": "There's a bank in front of the station." }
+    ],
+    "see": ["n5-ga", "n5-ni"],
+    "stages": ["n5-08"],
+    "q": [
+      {
+        "p": "教室[きょうしつ]に 学生[がくせい]が ＿。",
+        "o": ["います", "あります", "です", "ます"],
+        "a": "います",
+        "t": { "id": "Ada mahasiswa di kelas.", "en": "There are students in the classroom." },
+        "w": { "id": "Manusia = います.", "en": "People = います." }
+      },
+      {
+        "p": "冷蔵庫[れいぞうこ]に 牛乳[ぎゅうにゅう]が ＿。",
+        "o": ["あります", "います", "です", "ます"],
+        "a": "あります",
+        "t": { "id": "Ada susu di kulkas.", "en": "There's milk in the fridge." },
+        "w": { "id": "Benda mati = あります.", "en": "Things = あります." }
+      },
+      {
+        "p": "木[き]の 下[した]に 犬[いぬ]が ＿。",
+        "o": ["います", "あります", "です", "いります"],
+        "a": "います",
+        "t": { "id": "Ada anjing di bawah pohon.", "en": "There's a dog under the tree." },
+        "w": { "id": "Hewan = います.", "en": "Animals = います." }
+      },
+      {
+        "p": "私[わたし]には 兄[あに]が 二人[ふたり] ＿。",
+        "o": ["います", "あります", "です", "ます"],
+        "a": "います",
+        "t": { "id": "Saya punya dua kakak laki-laki.", "en": "I have two older brothers." },
+        "w": { "id": "Punya saudara (manusia) = います.", "en": "Having siblings (people) = います." }
+      }
+    ]
+  }
+]

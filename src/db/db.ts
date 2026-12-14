@@ -82,6 +82,47 @@ export async function getTimeAttackBest(): Promise<number> {
   return ((await db.kv.get('timeAttackBest'))?.value as number | undefined) ?? 0
 }
 
+/** Best result per grammar level challenge (kept in kv, not in stages, so Stats stage counts stay as they are). */
+export interface GrammarBest {
+  best: number
+  stars: number
+  passed: boolean
+  attempts: number
+}
+export type GrammarBests = Partial<Record<'n5' | 'n4', GrammarBest>>
+
+export async function getGrammarBests(): Promise<GrammarBests> {
+  return ((await db.kv.get('grammarBest'))?.value as GrammarBests | undefined) ?? {}
+}
+
+/** Daily grammar challenge: last day played, that day's best score, and days in a row played. */
+export interface GrammarDailyState {
+  day: string
+  percent: number
+  streak: number
+}
+
+export async function getGrammarDaily(): Promise<GrammarDailyState | null> {
+  return ((await db.kv.get('grammarDaily'))?.value as GrammarDailyState | undefined) ?? null
+}
+
+/** Days in a row after playing on `today`: kept on the same day, +1 after yesterday, else restarts at 1. */
+export function nextDayStreak(prev: { day: string; streak: number } | null, today = localDay()): number {
+  if (!prev) return 1
+  if (prev.day === today) return Math.max(prev.streak, 1)
+  const y = new Date(today + 'T12:00:00')
+  y.setDate(y.getDate() - 1)
+  return prev.day === localDay(y) ? prev.streak + 1 : 1
+}
+
+/** A day streak as shown: 0 once a day has been missed. */
+export function liveDayStreak(s: { day: string; streak: number } | null, today = localDay()): number {
+  if (!s) return 0
+  const y = new Date(today + 'T12:00:00')
+  y.setDate(y.getDate() - 1)
+  return s.day === today || s.day === localDay(y) ? s.streak : 0
+}
+
 export const DEFAULT_PROFILE: Profile = { xp: 0, streak: 0, lastActiveDay: null, bestCombo: 0 }
 
 export async function getProfile(): Promise<Profile> {

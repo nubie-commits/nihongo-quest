@@ -1,17 +1,17 @@
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react'
 import { curriculum } from '../content/loader'
 import type { LevelId } from '../content/schema'
-import { db, getDaily, getProfile, getTimeAttackBest, localDay, nextStreak, DEFAULT_PROFILE, type DailyState, type Profile, type StageProgress } from '../db/db'
+import { db, getDaily, getGrammarBests, getGrammarDaily, getProfile, getTimeAttackBest, localDay, nextDayStreak, nextStreak, DEFAULT_PROFILE, type DailyState, type GrammarBests, type GrammarDailyState, type Profile, type StageProgress } from '../db/db'
 import { DAILY_BONUS_XP } from '../engine/daily'
 import type { AnswerRecord } from '../engine/quizSession'
 import { FIRST_CLEAR_BONUS } from '../engine/scoring'
 import { nextSrs } from '../engine/srs'
 
-export type PlayMode = 'stage' | 'boss' | 'review' | 'daily' | 'timeattack' | 'list'
+export type PlayMode = 'stage' | 'boss' | 'review' | 'daily' | 'timeattack' | 'list' | 'grammar' | 'grammar-challenge' | 'grammar-daily'
 
 export interface AttemptResult {
   mode: PlayMode
-  /** Stage or boss id (stage and boss modes only). */
+  /** Stage or boss id (stage and boss modes); 'n5' / 'n4' for a grammar challenge. */
   stageId?: string
   level?: LevelId
   percent: number
@@ -43,6 +43,9 @@ interface ProgressCtx {
   dueCount: number
   /** Most correct answers in one Time Attack run. */
   timeAttackBest: number
+  /** Best grammar challenge result per level. */
+  grammarBests: GrammarBests
+  grammarDaily: GrammarDailyState | null
   recordAttempt: (r: AttemptResult) => Promise<AttemptOutcome>
   isPassed: (id: string) => boolean
   isUnlocked: (id: string) => boolean
@@ -64,10 +67,14 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
   const [daily, setDaily] = useState<DailyState | null>(null)
   const [dueCount, setDueCount] = useState(0)
   const [timeAttackBest, setTimeAttackBest] = useState(0)
+  const [grammarBests, setGrammarBests] = useState<GrammarBests>({})
+  const [grammarDaily, setGrammarDaily] = useState<GrammarDailyState | null>(null)
 
   useEffect(() => {
-    Promise.all([db.stages.toArray(), getProfile(), getDaily(), countDue(), getTimeAttackBest()]).then(([rows, p, d, due, ta]) => {
+    Promise.all([db.stages.toArray(), getProfile(), getDaily(), countDue(), getTimeAttackBest(), getGrammarBests(), getGrammarDaily()]).then(([rows, p, d, due, ta, gb, gd]) => {
       setTimeAttackBest(ta)
+      setGrammarBests(gb)
+      setGrammarDaily(gd)
       setStages(Object.fromEntries(rows.map((r) => [r.stageId, r])))
       setProfile(p)
       setDaily(d)
@@ -142,6 +149,32 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
         await db.kv.put({ key: 'daily', value: dailyState })
       }
 
+      let gBests: GrammarBests | null = null
+      if (r.mode === 'grammar-challenge' && (r.stageId === 'n5' || r.stageId === 'n4')) {
+        const all = await getGrammarBests()
+        const prev = all[r.stageId]
+        firstClear = r.passed && !prev?.passed
+        newBest = r.percent > (prev?.best ?? -1)
+        gBests = {
+          ...all,
+          [r.stageId]: {
+            best: Math.max(prev?.best ?? 0, r.percent),
+            stars: Math.max(prev?.stars ?? 0, r.stars),
+            passed: !!prev?.passed || r.passed,
+            attempts: (prev?.attempts ?? 0) + 1,
+          },
+        }
+        await db.kv.put({ key: 'grammarBest', value: gBests })
+      }
+
+      let gDaily: GrammarDailyState | null = null
+      if (r.mode === 'grammar-daily') {
+        const prev = await getGrammarDaily()
+        dailyBonus = prev?.day !== today
+        gDaily = { day: today, percent: Math.max(prev?.day === today ? prev.percent : 0, r.percent), streak: nextDayStreak(prev, today) }
+        await db.kv.put({ key: 'grammarDaily', value: gDaily })
+      }
+
       let previousBest = 0
       let taBest: number | null = null
       if (r.mode === 'timeattack') {
@@ -175,19 +208,21 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
         bestCombo: Math.max(before.bestCombo, r.bestCombo),
       }
       await db.kv.put({ key: 'profile', value: after })
-      return { row, dailyState, taBest, result: { xpGained, firstClear, dailyBonus, newBest, previousBest, profileBefore: before, profileAfter: after } }
+      return { row, dailyState, taBest, gBests, gDaily, result: { xpGained, firstClear, dailyBonus, newBest, previousBest, profileBefore: before, profileAfter: after } }
     })
     const row = outcome.row
     if (row) setStages((s) => ({ ...s, [row.stageId]: row }))
     if (outcome.dailyState) setDaily(outcome.dailyState)
     if (outcome.taBest !== null) setTimeAttackBest(outcome.taBest)
+    if (outcome.gBests) setGrammarBests(outcome.gBests)
+    if (outcome.gDaily) setGrammarDaily(outcome.gDaily)
     setProfile(outcome.result.profileAfter)
     setDueCount(await countDue())
     return outcome.result
   }, [])
 
   return (
-    <Ctx.Provider value={{ ready, stages, profile, daily, dueCount, timeAttackBest, recordAttempt, isPassed, isUnlocked, isLevelUnlocked, unlockedStageIds, refreshDue }}>
+    <Ctx.Provider value={{ ready, stages, profile, daily, dueCount, timeAttackBest, grammarBests, grammarDaily, recordAttempt, isPassed, isUnlocked, isLevelUnlocked, unlockedStageIds, refreshDue }}>
       {children}
     </Ctx.Provider>
   )

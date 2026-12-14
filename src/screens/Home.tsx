@@ -8,7 +8,7 @@ import { useInstallPrompt } from '../hooks/useInstallPrompt'
 import { useProgress } from '../hooks/useProgress'
 import { useSettings } from '../hooks/useSettings'
 import { useT } from '../i18n/useT'
-import { BarChart, Book, Calendar, Crown, Download, Flame, Lock, Moon, Repeat, Search, Settings, Sun, Timer } from '../components/Icons'
+import { BarChart, Book, Calendar, ChevronRight, Crown, Download, Flame, Lock, Moon, Pencil, Repeat, Search, Settings, Sun, Timer } from '../components/Icons'
 import { Stars } from '../components/Stars'
 
 // Horizontal offsets (px) that make the stage path zig-zag down the screen.
@@ -17,7 +17,7 @@ const ZIGZAG = [0, 56, 84, 56, 0, -56, -84, -56]
 export function Home() {
   const { t, pick, lang } = useT()
   const { settings, update } = useSettings()
-  const { profile, ready, daily, dueCount, timeAttackBest } = useProgress()
+  const { profile, ready, daily, dueCount, timeAttackBest, grammarDaily } = useProgress()
   const { canInstall, install, dismiss } = useInstallPrompt()
   const { rank, next } = rankFor(profile.xp)
   const streak = displayStreak(profile)
@@ -90,6 +90,17 @@ export function Home() {
             <span className="block truncate text-sm">{t('dictSearch')}</span>
           </span>
           <Search width={20} height={20} className="shrink-0" />
+        </Link>
+
+        <Link to="/grammar" className="mt-2 flex min-h-14 items-center gap-3 rounded-2xl border-2 border-line bg-surface px-4 text-muted hover:border-brand">
+          <Pencil width={22} height={22} className="shrink-0 text-brand-strong" />
+          <span className="min-w-0 flex-1">
+            <span className="block font-bold text-ink">{t('grammar')}</span>
+            <span className="block truncate text-sm">{t('grammarHint')}</span>
+          </span>
+          {grammarDaily?.day === localDay()
+            ? <span className="shrink-0 rounded-full bg-surface-2 px-2 text-xs font-medium text-muted">{t('dailyDoneToday')}</span>
+            : <ChevronRight width={20} height={20} className="shrink-0" />}
         </Link>
 
         {ready && curriculum.levels.map((level, li) => <LevelSection key={level.id} level={level} levelIndex={li} pick={pick} />)}
