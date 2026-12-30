@@ -335,6 +335,9 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
       <div className="mx-auto flex min-h-dvh max-w-xl flex-col px-5 pt-[max(1rem,env(safe-area-inset-top))] pb-[max(1.25rem,env(safe-area-inset-bottom))]">
         <TopClose onClick={() => navigate(source.exit ?? '/')} label={t('back')} />
         <main id="main" className="flex flex-1 flex-col items-center justify-center text-center">
+          {source.mode === 'stage' && source.id && (
+            <Link to={`/lesson/${source.id}`} className="mb-4 inline-flex min-h-11 items-center rounded-full border-2 border-line bg-surface px-4 text-sm font-bold">{t('lessonRead')}</Link>
+          )}
           {(source.mode === 'boss' || source.mode === 'grammar-challenge') && <Crown width={56} height={56} className="mb-3 text-gold" />}
           {source.mode === 'review' && <Repeat width={48} height={48} className="mb-3 text-brand-strong" />}
           {(source.mode === 'daily' || source.mode === 'grammar-daily') && <Calendar width={48} height={48} className="mb-3 text-brand-strong" />}
@@ -501,6 +504,7 @@ function Result({ source, session, outcome, onRetry, onReload }: { source: Sourc
         ) : (
           <PrimaryButton onClick={onRetry}>{t('retry')}</PrimaryButton>
         )}
+        {source.mode === 'stage' && source.id && !passed && <SecondaryButton onClick={() => navigate(`/lesson/${source.id}`)}>{t('lessonRead')}</SecondaryButton>}
         {(source.mode === 'list' || source.mode === 'grammar' || source.mode === 'grammar-challenge') && (
           <SecondaryButton onClick={() => navigate(source.exit ?? '/')}>
             {t(source.mode === 'list' ? 'dictBackToList' : source.mode === 'grammar' ? 'grammarBackPoint' : 'grammarBack')}

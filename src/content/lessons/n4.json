@@ -1,0 +1,231 @@
+[
+  {
+    "stage": "n4-01",
+    "sections": [
+      {
+        "h": { "id": "Bentuk sopan dan bentuk biasa", "en": "Polite and plain forms" },
+        "p": [{ "id": "Bentuk biasa dipakai dengan teman dan keluarga, dan di dalam banyak pola N4. Artinya sama dengan bentuk sopan; hanya tingkat kesopanannya yang berbeda.", "en": "The plain form is used with friends and family, and inside many N4 patterns. It means the same as the polite form; only the politeness differs." }],
+        "table": {
+          "head": ["", { "id": "sopan", "en": "polite" }, { "id": "biasa", "en": "plain" }],
+          "rows": [
+            [{ "id": "kata kerja", "en": "verb" }, "たべます", "たべる"],
+            ["", "たべません", "たべない"],
+            ["", "たべました", "たべた"],
+            ["", "たべませんでした", "たべなかった"],
+            [{ "id": "kata sifat い", "en": "い-adjective" }, "たかいです", "たかい"],
+            ["", "たかかったです", "たかかった"],
+            [{ "id": "KB / kata sifat な", "en": "noun / な-adjective" }, "あめです", "あめだ"],
+            ["", "あめじゃないです", "あめじゃない"],
+            ["", "あめでした", "あめだった"]
+          ]
+        }
+      },
+      {
+        "h": { "id": "Percakapan santai", "en": "Casual conversation" },
+        "ex": [
+          { "jp": "A：あした ひま？", "id": "A: Besok senggang?", "en": "A: Free tomorrow?" },
+          { "jp": "B：うん、ひまだよ。どうして？", "id": "B: Iya, senggang. Kenapa?", "en": "B: Yeah, I'm free. Why?" },
+          { "jp": "A：えいが、見[み]に 行[い]かない？", "id": "A: Mau nonton film?", "en": "A: Want to go and see a film?" }
+        ],
+        "p": [{ "id": "Dalam percakapan santai, か pertanyaan biasanya diganti nada naik, dan だ sering dihilangkan di akhir pertanyaan.", "en": "In casual speech, question か is usually replaced by rising intonation, and だ is often dropped at the end of questions." }]
+      }
+    ]
+  },
+  {
+    "stage": "n4-02",
+    "sections": [
+      {
+        "h": { "id": "Membuat bentuk potensial", "en": "Making the potential form" },
+        "table": {
+          "head": [{ "id": "grup", "en": "group" }, { "id": "aturan", "en": "rule" }, { "id": "contoh", "en": "example" }],
+          "rows": [
+            ["1", { "id": "-u → -e + る", "en": "-u → -e + る" }, "かく → かける, のむ → のめる"],
+            ["2", { "id": "る → られる", "en": "る → られる" }, "たべる → たべられる"],
+            [{ "id": "tak beraturan", "en": "irregular" }, "", "する → できる, くる → こられる"]
+          ]
+        },
+        "p": [{ "id": "Hasilnya adalah kata kerja grup 2 baru: のめる → のめます, のめない. Objek biasanya berpindah dari を ke が: 日本語[にほんご]が はなせます.", "en": "The result is a new group 2 verb: のめる → のめます, のめない. The object usually switches from を to が: 日本語[にほんご]が はなせます." }]
+      },
+      {
+        "h": { "id": "Contoh", "en": "Examples" },
+        "ex": [
+          { "jp": "わたしは およげません。", "id": "Saya tidak bisa berenang.", "en": "I can't swim." },
+          { "jp": "この アプリで きっぷが かえます。", "id": "Dengan aplikasi ini kamu bisa beli tiket.", "en": "You can buy tickets with this app." }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "n4-03",
+    "sections": [
+      {
+        "h": { "id": "Menceritakan pengalaman", "en": "Talking about experiences" },
+        "table": {
+          "head": [{ "id": "pola", "en": "pattern" }, { "id": "arti", "en": "meaning" }],
+          "rows": [
+            ["～た ことが あります", { "id": "pernah …", "en": "have … before" }],
+            ["～た ことが ありません", { "id": "belum pernah …", "en": "have never …" }],
+            ["～たり ～たり します", { "id": "melakukan … dan … (antara lain)", "en": "do things like … and …" }],
+            ["～て みます", { "id": "mencoba …", "en": "try …" }],
+            ["～て しまいました", { "id": "terlanjur …, sudah habis …", "en": "ended up …, finished …" }]
+          ]
+        }
+      },
+      {
+        "h": { "id": "Percakapan", "en": "Conversation" },
+        "ex": [
+          { "jp": "A：日本[にほん]へ 行[い]った ことが ありますか。", "id": "A: Pernah ke Jepang?", "en": "A: Have you been to Japan?" },
+          { "jp": "B：いいえ、まだ ありません。でも、いつか 行[い]って みたいです。", "id": "B: Belum. Tapi suatu hari saya ingin mencoba ke sana.", "en": "B: Not yet. But I'd like to go some day." },
+          { "jp": "A：やすみの 日[ひ]は 何[なに]を しますか。", "id": "A: Di hari libur ngapain?", "en": "A: What do you do on days off?" },
+          { "jp": "B：本[ほん]を 読[よ]んだり、さんぽしたり します。", "id": "B: Baca buku, jalan-jalan, dan lain-lain.", "en": "B: I read, go for walks, that kind of thing." }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "n4-04",
+    "sections": [
+      {
+        "h": { "id": "Izin, larangan, kewajiban", "en": "Permission, prohibition, obligation" },
+        "table": {
+          "head": [{ "id": "pola", "en": "pattern" }, { "id": "arti", "en": "meaning" }, { "id": "contoh", "en": "example" }],
+          "rows": [
+            ["～ても いい", { "id": "boleh", "en": "may" }, "すわっても いいですか"],
+            ["～ては いけない", { "id": "tidak boleh", "en": "must not" }, "ここで たべては いけません"],
+            ["～なければ ならない", { "id": "harus", "en": "must" }, "はやく ねなければ なりません"],
+            ["～なくても いい", { "id": "tidak perlu", "en": "don't have to" }, "あした 来[こ]なくても いいです"]
+          ]
+        },
+        "p": [{ "id": "Dua pola pertama dari bentuk て; dua pola terakhir dari bentuk ない: のまない → のまなければ / のまなくても.", "en": "The first two come from the て-form; the last two from the ない-form: のまない → のまなければ / のまなくても." }]
+      }
+    ]
+  },
+  {
+    "stage": "n4-05",
+    "sections": [
+      {
+        "h": { "id": "Siapa memberi kepada siapa?", "en": "Who gives to whom?" },
+        "table": {
+          "head": [{ "id": "kata kerja", "en": "verb" }, { "id": "arah", "en": "direction" }, { "id": "contoh", "en": "example" }],
+          "rows": [
+            ["あげる", { "id": "saya / orang → orang lain", "en": "I / someone → someone else" }, "ともだちに はなを あげました"],
+            ["くれる", { "id": "orang lain → saya (atau keluarga saya)", "en": "someone → me (or my family)" }, "ともだちが はなを くれました"],
+            ["もらう", { "id": "saya menerima dari orang", "en": "I receive from someone" }, "ともだちに はなを もらいました"]
+          ]
+        },
+        "p": [{ "id": "Bentuk sopan: さしあげる (memberi kepada atasan), くださる (atasan memberi kepada saya), いただく (menerima dari atasan). Dengan bentuk て, kata-kata ini berarti melakukan sesuatu untuk orang lain: てつだって くれました = (dia) membantu saya.", "en": "Polite forms: さしあげる (give to a superior), くださる (a superior gives me), いただく (receive from a superior). With the て-form they mean doing something for someone: てつだって くれました = (they) helped me." }]
+      }
+    ]
+  },
+  {
+    "stage": "n4-06",
+    "sections": [
+      {
+        "h": { "id": "Empat cara berkata \"kalau\"", "en": "Four ways to say \"if\"" },
+        "table": {
+          "head": [{ "id": "pola", "en": "pattern" }, { "id": "dipakai untuk", "en": "used for" }, { "id": "contoh", "en": "example" }],
+          "rows": [
+            ["～たら", { "id": "paling luas: kalau / setelah", "en": "widest: if / once" }, "あめが ふったら、いきません"],
+            ["～ば", { "id": "syarat, saran (どう すれば いい)", "en": "conditions, advice (どう すれば いい)" }, "やすければ、かいます"],
+            ["～と", { "id": "hasil yang selalu terjadi", "en": "results that always follow" }, "おすと、ドアが あきます"],
+            ["～なら", { "id": "menanggapi topik orang lain", "en": "responding to someone's topic" }, "京都[きょうと]なら、秋[あき]が いいです"]
+          ]
+        },
+        "p": [{ "id": "Kalau ragu, pakai ～たら. ～と tidak bisa diikuti permintaan, ajakan, atau keinginan.", "en": "When in doubt, use ～たら. ～と can't be followed by a request, invitation or wish." }]
+      }
+    ]
+  },
+  {
+    "stage": "n4-07",
+    "sections": [
+      {
+        "h": { "id": "Bentuk ajakan (volitional)", "en": "The volitional form" },
+        "table": {
+          "head": [{ "id": "grup", "en": "group" }, { "id": "aturan", "en": "rule" }, { "id": "contoh", "en": "example" }],
+          "rows": [
+            ["1", { "id": "-u → -ou", "en": "-u → -ou" }, "いく → いこう, のむ → のもう"],
+            ["2", { "id": "る → よう", "en": "る → よう" }, "たべる → たべよう"],
+            [{ "id": "tak beraturan", "en": "irregular" }, "", "する → しよう, くる → こよう"]
+          ]
+        }
+      },
+      {
+        "h": { "id": "Membicarakan rencana", "en": "Talking about plans" },
+        "table": {
+          "head": [{ "id": "pola", "en": "pattern" }, { "id": "nuansa", "en": "nuance" }],
+          "rows": [
+            ["～ようと 思[おも]って います", { "id": "berpikir untuk, berniat", "en": "thinking of doing" }],
+            ["～つもりです", { "id": "niat yang sudah diputuskan", "en": "a decided intention" }],
+            ["～予定[よてい]です", { "id": "sudah dijadwalkan", "en": "scheduled" }]
+          ]
+        },
+        "ex": [
+          { "jp": "らいねん 日本[にほん]で はたらこうと 思[おも]って います。", "id": "Saya berpikir untuk bekerja di Jepang tahun depan.", "en": "I'm thinking of working in Japan next year." },
+          { "jp": "かいぎは 三時[さんじ]に おわる 予定[よてい]です。", "id": "Rapat dijadwalkan selesai jam tiga.", "en": "The meeting is scheduled to end at three." }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "n4-08",
+    "sections": [
+      {
+        "h": { "id": "Dari mana informasinya?", "en": "Where does the information come from?" },
+        "table": {
+          "head": [{ "id": "pola", "en": "pattern" }, { "id": "dasar", "en": "basis" }, { "id": "contoh", "en": "example" }],
+          "rows": [
+            ["～そう", { "id": "yang dilihat sendiri", "en": "what you see" }, "おいしそうです"],
+            ["～そうだ", { "id": "yang didengar (katanya)", "en": "what you heard" }, "おいしいそうです"],
+            ["～ようだ・～みたい", { "id": "dugaan dari bukti", "en": "a guess from evidence" }, "だれも いない ようです"],
+            ["～らしい", { "id": "kabar, rupanya", "en": "apparently, rumour" }, "やめた らしいです"],
+            ["～かもしれない", { "id": "mungkin (kurang yakin)", "en": "might (unsure)" }, "あめが ふるかもしれません"],
+            ["～はずだ", { "id": "seharusnya (yakin, ada alasan)", "en": "should (confident, with a reason)" }, "もう ついた はずです"]
+          ]
+        },
+        "p": [{ "id": "Perhatikan bedanya: おいしそう (kelihatannya enak) vs おいしいそう (katanya enak).", "en": "Mind the difference: おいしそう (looks tasty) vs おいしいそう (I hear it's tasty)." }]
+      }
+    ]
+  },
+  {
+    "stage": "n4-09",
+    "sections": [
+      {
+        "h": { "id": "Pasif dan kausatif", "en": "Passive and causative" },
+        "table": {
+          "head": [{ "id": "grup", "en": "group" }, { "id": "pasif (di-)", "en": "passive" }, { "id": "kausatif (menyuruh)", "en": "causative" }],
+          "rows": [
+            ["1", "かく → かかれる", "かく → かかせる"],
+            ["2", "たべる → たべられる", "たべる → たべさせる"],
+            ["する", "される", "させる"],
+            ["くる", "こられる", "こさせる"]
+          ]
+        },
+        "p": [{ "id": "Pada kalimat pasif, pelaku ditandai に: 先生[せんせい]に ほめられた (dipuji guru). Pada kausatif, orang yang disuruh juga ditandai に: こどもに やさいを たべさせた.", "en": "In passive sentences the doer takes に: 先生[せんせい]に ほめられた (praised by the teacher). In causatives, the person made to act also takes に: こどもに やさいを たべさせた." }]
+      }
+    ]
+  },
+  {
+    "stage": "n4-10",
+    "sections": [
+      {
+        "h": { "id": "Dua arah keigo", "en": "Two directions of keigo" },
+        "p": [{ "id": "Sonkeigo (bahasa hormat) meninggikan perbuatan orang lain. Kenjougo (bahasa merendah) merendahkan perbuatan diri sendiri. Keduanya sama-sama menghormati lawan bicara.", "en": "Sonkeigo (honorific) raises other people's actions. Kenjougo (humble) lowers your own. Both show respect to the listener." }],
+        "table": {
+          "head": [{ "id": "biasa", "en": "plain" }, { "id": "hormat", "en": "honorific" }, { "id": "merendah", "en": "humble" }],
+          "rows": [
+            ["いく・くる", "いらっしゃる", "まいる"],
+            ["いる", "いらっしゃる", "おる"],
+            ["たべる・のむ", "めしあがる", "いただく"],
+            ["いう", "おっしゃる", "もうす"],
+            ["する", "なさる", "いたす"],
+            ["みる", "ごらんに なる", "はいけんする"]
+          ]
+        },
+        "ex": [
+          { "jp": "しゃちょうは なんじに いらっしゃいますか。", "id": "Pukul berapa direktur datang?", "en": "What time will the president come?" },
+          { "jp": "はじめまして。リナと もうします。", "id": "Salam kenal. Nama saya Rina.", "en": "How do you do. My name is Rina." }
+        ]
+      }
+    ]
+  }
+]

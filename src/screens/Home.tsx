@@ -186,7 +186,7 @@ function LevelSection({ level, levelIndex, pick }: { level: CurriculumLevel; lev
             return (
               <li key={n.id} style={{ transform: `translateX(${ZIGZAG[i % ZIGZAG.length]}px)` }}>
                 {open ? (
-                  <Link to={`/play/${n.id}`} ref={isCurrent ? current : undefined} aria-label={t('stageNode', { title: n.title, state })}
+                  <Link to={n.boss ? `/play/${n.id}` : `/lesson/${n.id}`} ref={isCurrent ? current : undefined} aria-label={t('stageNode', { title: n.title, state })}
                     className="flex flex-col items-center rounded-3xl p-1">
                     {body}
                   </Link>

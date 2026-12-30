@@ -7,6 +7,7 @@ import { Home } from './screens/Home'
 import { DailyRoute, GrammarChallengeRoute, GrammarDailyRoute, GrammarQuizRoute, ListQuizRoute, PlayRoute, ReviewRoute, TimeAttackRoute } from './screens/Play'
 import { GrammarIndex, GrammarPage } from './screens/grammar/Grammar'
 import { Settings } from './screens/Settings'
+import { LessonRoute } from './screens/Lesson'
 import { Stats } from './screens/Stats'
 import { Credits } from './screens/Credits'
 import { DictSearch } from './screens/dict/DictSearch'
@@ -32,6 +33,7 @@ export function App() {
           <SkipLink />
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/lesson/:id" element={<LessonRoute />} />
             <Route path="/play/:id" element={<PlayRoute />} />
             <Route path="/review" element={<ReviewRoute />} />
             <Route path="/daily" element={<DailyRoute />} />

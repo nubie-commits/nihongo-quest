@@ -1,0 +1,563 @@
+[
+  {
+    "stage": "h01",
+    "sections": [
+      {
+        "h": { "id": "Tiga jenis huruf", "en": "Three scripts" },
+        "p": [
+          { "id": "Bahasa Jepang ditulis dengan tiga jenis huruf. Hiragana untuk kata asli Jepang dan partikel, katakana untuk kata serapan dan nama asing, dan kanji untuk makna (misalnya 山[やま] = gunung). Romaji (huruf Latin) hanya alat bantu.", "en": "Japanese uses three scripts. Hiragana is for native words and particles, katakana for loanwords and foreign names, and kanji for meaning (e.g. 山[やま] = mountain). Romaji (Latin letters) is only a learning aid." },
+          { "id": "Setiap huruf kana adalah satu ketukan (suku kata), bukan satu bunyi konsonan. Mulailah dari lima vokal: a, i, u, e, o — diucapkan seperti dalam bahasa Indonesia.", "en": "Each kana is one beat (syllable), not one consonant. Start with the five vowels: a, i, u, e, o — pronounced as in Spanish or Indonesian." }
+        ]
+      },
+      {
+        "h": { "id": "Vokal dan baris か", "en": "Vowels and the か row" },
+        "p": [{ "id": "Tekan huruf untuk mendengar bunyinya. Baris か adalah k + vokal.", "en": "Tap a character to hear it. The か row is k + vowel." }],
+        "kana": [["あ", "い", "う", "え", "お"], ["か", "き", "く", "け", "こ"]]
+      },
+      {
+        "h": { "id": "Tips membaca", "en": "Reading tips" },
+        "p": [
+          { "id": "あ dan お mirip: お punya coretan kecil di kanan atas dan tidak ada garis yang menembus lengkungan bawah.", "en": "あ and お look alike: お has a small dash at the top right." },
+          { "id": "い terdiri dari dua garis pendek berdampingan. こ adalah dua garis mendatar; い dua garis tegak.", "en": "い is two short strokes side by side. こ is two horizontal strokes; い two vertical ones." },
+          { "id": "う diucapkan dengan bibir agak rileks, tidak terlalu dimonyongkan.", "en": "う is said with relaxed lips, not strongly rounded." }
+        ]
+      },
+      {
+        "h": { "id": "Kata pertama", "en": "First words" },
+        "ex": [
+          { "jp": "あい", "id": "cinta", "en": "love" },
+          { "jp": "いえ", "id": "rumah", "en": "house" },
+          { "jp": "かお", "id": "wajah", "en": "face" },
+          { "jp": "えき", "id": "stasiun", "en": "station" },
+          { "jp": "あき", "id": "musim gugur", "en": "autumn" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "h02",
+    "sections": [
+      {
+        "h": { "id": "Baris さ dan た", "en": "The さ and た rows" },
+        "kana": [["さ", "し", "す", "せ", "そ"], ["た", "ち", "つ", "て", "と"]]
+      },
+      {
+        "h": { "id": "Bunyi yang tidak teratur", "en": "Irregular sounds" },
+        "p": [
+          { "id": "Tiga huruf tidak mengikuti pola: し dibaca \"shi\" (bukan si), ち dibaca \"chi\" (seperti \"ci\" dalam bahasa Indonesia), dan つ dibaca \"tsu\".", "en": "Three characters break the pattern: し is \"shi\" (not si), ち is \"chi\", and つ is \"tsu\"." },
+          { "id": "Hati-hati dengan bentuk: さ vs ち (cerminan), し adalah kail panjang, つ adalah lengkungan mendatar.", "en": "Watch the shapes: さ vs ち (mirror images), し is a long hook, つ is a horizontal curve." }
+        ],
+        "table": {
+          "head": ["kana", "romaji", { "id": "bukan", "en": "not" }],
+          "rows": [["し", "shi", "si"], ["ち", "chi", "ti"], ["つ", "tsu", "tu"]]
+        }
+      },
+      {
+        "h": { "id": "Contoh kata", "en": "Example words" },
+        "ex": [
+          { "jp": "すし", "id": "sushi", "en": "sushi" },
+          { "jp": "あさ", "id": "pagi", "en": "morning" },
+          { "jp": "くつ", "id": "sepatu", "en": "shoes" },
+          { "jp": "そと", "id": "luar", "en": "outside" },
+          { "jp": "ちかてつ", "id": "kereta bawah tanah", "en": "subway" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "h03",
+    "sections": [
+      {
+        "h": { "id": "Baris な dan は", "en": "The な and は rows" },
+        "kana": [["な", "に", "ぬ", "ね", "の"], ["は", "ひ", "ふ", "へ", "ほ"]]
+      },
+      {
+        "h": { "id": "Tips membaca", "en": "Reading tips" },
+        "p": [
+          { "id": "ふ dibaca \"fu\", di antara f dan h, dengan bibir hampir tertutup.", "en": "ふ is \"fu\", between f and h, with lips almost closed." },
+          { "id": "Sebagai partikel, は dibaca \"wa\" dan へ dibaca \"e\". Dalam kata biasa tetap \"ha\" dan \"he\".", "en": "As particles, は is read \"wa\" and へ is read \"e\". In normal words they stay \"ha\" and \"he\"." },
+          { "id": "ぬ dan め mirip: ぬ punya lingkaran kecil di ujung. ね, れ, dan わ juga mirip: lihat ujung kanannya (lingkaran, ekor lurus, atau lengkung).", "en": "ぬ and め look alike: ぬ ends with a small loop. ね, れ and わ are also similar: look at the right end (loop, straight tail, or curve)." },
+          { "id": "は dan ほ: ほ punya dua garis mendatar di kanan, は hanya satu.", "en": "は and ほ: ほ has two horizontal strokes on the right, は only one." }
+        ]
+      },
+      {
+        "h": { "id": "Contoh kata", "en": "Example words" },
+        "ex": [
+          { "jp": "ねこ", "id": "kucing", "en": "cat" },
+          { "jp": "いぬ", "id": "anjing", "en": "dog" },
+          { "jp": "はな", "id": "bunga; hidung", "en": "flower; nose" },
+          { "jp": "ふね", "id": "kapal", "en": "ship" },
+          { "jp": "ひと", "id": "orang", "en": "person" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "h04",
+    "sections": [
+      {
+        "h": { "id": "Baris ま dan や", "en": "The ま and や rows" },
+        "p": [{ "id": "Baris や hanya punya tiga huruf: や, ゆ, よ.", "en": "The や row has only three characters: や, ゆ, よ." }],
+        "kana": [["ま", "み", "む", "め", "も"], ["や", "", "ゆ", "", "よ"]]
+      },
+      {
+        "h": { "id": "Tips membaca", "en": "Reading tips" },
+        "p": [
+          { "id": "ま dan も: ま punya dua garis mendatar yang ditembus garis tegak; も punya kail ke atas di bawah.", "en": "ま and も: ま has two horizontal strokes crossed by a vertical; も has a hook curving up at the bottom." },
+          { "id": "め tidak punya lingkaran di ujung (bandingkan dengan ぬ).", "en": "め has no loop at the end (compare ぬ)." },
+          { "id": "よ dan ま: よ hanya punya satu garis mendatar pendek.", "en": "よ and ま: よ has only one short horizontal stroke." }
+        ]
+      },
+      {
+        "h": { "id": "Contoh kata", "en": "Example words" },
+        "ex": [
+          { "jp": "やま", "id": "gunung", "en": "mountain" },
+          { "jp": "ゆき", "id": "salju", "en": "snow" },
+          { "jp": "みみ", "id": "telinga", "en": "ear" },
+          { "jp": "ゆめ", "id": "mimpi", "en": "dream" },
+          { "jp": "よむ", "id": "membaca", "en": "to read" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "h05",
+    "sections": [
+      {
+        "h": { "id": "Baris ら, わ, dan ん", "en": "The ら row, わ and ん" },
+        "kana": [["ら", "り", "る", "れ", "ろ"], ["わ", "", "", "", "を"], ["ん", "", "", "", ""]]
+      },
+      {
+        "h": { "id": "Tips membaca", "en": "Reading tips" },
+        "p": [
+          { "id": "Bunyi r Jepang ringan, di antara r dan l: lidah hanya menyentuh langit-langit sekali.", "en": "The Japanese r is light, between r and l: the tongue taps the roof of the mouth once." },
+          { "id": "を dibaca \"o\" dan hanya dipakai sebagai partikel objek.", "en": "を is read \"o\" and is used only as the object particle." },
+          { "id": "ん adalah satu ketukan sendiri. Bunyinya menyesuaikan huruf berikutnya: sebelum m/b/p menjadi \"m\" (てんぷら = tempura), sebelum k/g atau di akhir kata menjadi \"ng\".", "en": "ん is a beat of its own. Its sound adapts to the next one: before m/b/p it is \"m\" (てんぷら = tempura), before k/g or at the end of a word it is \"ng\"." },
+          { "id": "る dan ろ: る punya lingkaran kecil di ujung, ろ tidak.", "en": "る and ろ: る has a small loop at the end, ろ does not." }
+        ]
+      },
+      {
+        "h": { "id": "Contoh kata", "en": "Example words" },
+        "ex": [
+          { "jp": "さくら", "id": "bunga sakura", "en": "cherry blossom" },
+          { "jp": "くるま", "id": "mobil", "en": "car" },
+          { "jp": "わたし", "id": "saya", "en": "I, me" },
+          { "jp": "ほん", "id": "buku", "en": "book" },
+          { "jp": "てんき", "id": "cuaca", "en": "weather" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "h06",
+    "sections": [
+      {
+        "h": { "id": "Semua 46 hiragana dasar", "en": "All 46 basic hiragana" },
+        "p": [{ "id": "Ulangi seluruh tabel. Baca baris demi baris, lalu coba acak.", "en": "Review the whole chart. Read it row by row, then try at random." }],
+        "kana": [
+          ["あ", "い", "う", "え", "お"], ["か", "き", "く", "け", "こ"], ["さ", "し", "す", "せ", "そ"], ["た", "ち", "つ", "て", "と"],
+          ["な", "に", "ぬ", "ね", "の"], ["は", "ひ", "ふ", "へ", "ほ"], ["ま", "み", "む", "め", "も"], ["や", "", "ゆ", "", "よ"],
+          ["ら", "り", "る", "れ", "ろ"], ["わ", "", "", "", "を"], ["ん", "", "", "", ""]
+        ]
+      },
+      {
+        "h": { "id": "Pasangan yang sering tertukar", "en": "Pairs that are easy to mix up" },
+        "table": {
+          "head": [{ "id": "huruf", "en": "characters" }, { "id": "perbedaan", "en": "difference" }],
+          "rows": [
+            ["あ・お", { "id": "お punya coretan kecil di kanan atas", "en": "お has a small dash at the top right" }],
+            ["さ・ち", { "id": "bentuknya cerminan", "en": "mirror images" }],
+            ["ぬ・め", { "id": "ぬ berakhir dengan lingkaran", "en": "ぬ ends with a loop" }],
+            ["ね・れ・わ", { "id": "ujung kanan: lingkaran / ekor / lengkung", "en": "right end: loop / tail / curve" }],
+            ["は・ほ", { "id": "ほ punya dua garis mendatar", "en": "ほ has two horizontal strokes" }],
+            ["る・ろ", { "id": "る punya lingkaran kecil", "en": "る has a small loop" }],
+            ["き・さ", { "id": "き punya dua garis mendatar", "en": "き has two horizontal strokes" }]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "stage": "h07",
+    "sections": [
+      {
+        "h": { "id": "Dakuten ゛", "en": "Dakuten ゛" },
+        "p": [
+          { "id": "Dua titik kecil (゛) membuat bunyi menjadi \"bersuara\": k → g, s → z, t → d, h → b.", "en": "Two small marks (゛) make the sound voiced: k → g, s → z, t → d, h → b." },
+          { "id": "じ dibaca \"ji\". ぢ dan づ jarang dipakai; bunyinya sama dengan じ (ji) dan ず (zu).", "en": "じ is \"ji\". ぢ and づ are rare; they sound the same as じ (ji) and ず (zu)." }
+        ],
+        "kana": [["が", "ぎ", "ぐ", "げ", "ご"], ["ざ", "じ", "ず", "ぜ", "ぞ"], ["だ", "ぢ", "づ", "で", "ど"], ["ば", "び", "ぶ", "べ", "ぼ"]]
+      },
+      {
+        "h": { "id": "Contoh kata", "en": "Example words" },
+        "ex": [
+          { "jp": "かぎ", "id": "kunci", "en": "key" },
+          { "jp": "ごはん", "id": "nasi; makanan", "en": "rice; meal" },
+          { "jp": "かぜ", "id": "angin", "en": "wind" },
+          { "jp": "でんわ", "id": "telepon", "en": "telephone" },
+          { "jp": "かばん", "id": "tas", "en": "bag" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "h08",
+    "sections": [
+      {
+        "h": { "id": "Handakuten ゜", "en": "Handakuten ゜" },
+        "p": [{ "id": "Lingkaran kecil (゜) hanya dipakai pada baris は: h → p.", "en": "The small circle (゜) is used only on the は row: h → p." }],
+        "kana": [["ぱ", "ぴ", "ぷ", "ぺ", "ぽ"]]
+      },
+      {
+        "h": { "id": "Tiga versi baris は", "en": "Three versions of the は row" },
+        "table": {
+          "head": [{ "id": "dasar", "en": "plain" }, "゛", "゜"],
+          "rows": [["は ha", "ば ba", "ぱ pa"], ["ひ hi", "び bi", "ぴ pi"], ["ふ fu", "ぶ bu", "ぷ pu"], ["へ he", "べ be", "ぺ pe"], ["ほ ho", "ぼ bo", "ぽ po"]]
+        }
+      },
+      {
+        "h": { "id": "Contoh kata", "en": "Example words" },
+        "ex": [
+          { "jp": "さんぽ", "id": "jalan-jalan", "en": "a walk" },
+          { "jp": "えんぴつ", "id": "pensil", "en": "pencil" },
+          { "jp": "かんぱい", "id": "bersulang!", "en": "cheers!" },
+          { "jp": "てんぷら", "id": "tempura", "en": "tempura" },
+          { "jp": "ぺらぺら", "id": "lancar (berbicara)", "en": "fluent" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "h09",
+    "sections": [
+      {
+        "h": { "id": "Kombinasi dengan ゃ ゅ ょ kecil", "en": "Combinations with small ゃ ゅ ょ" },
+        "p": [
+                    { "id": "Perhatikan ukurannya: きや (ki-ya, dua ketukan) berbeda dengan きゃ (kya, satu ketukan).", "en": "Watch the size: きや (ki-ya, two beats) is different from きゃ (kya, one beat)." }
+        ],
+        "kana": [["きゃ", "きゅ", "きょ"], ["しゃ", "しゅ", "しょ"], ["ちゃ", "ちゅ", "ちょ"], ["にゃ", "にゅ", "にょ"], ["ひゃ", "ひゅ", "ひょ"], ["みゃ", "みゅ", "みょ"], ["りゃ", "りゅ", "りょ"]]
+      },
+      {
+        "h": { "id": "Contoh kata", "en": "Example words" },
+        "ex": [
+          { "jp": "おちゃ", "id": "teh hijau", "en": "green tea" },
+          { "jp": "かいしゃ", "id": "perusahaan", "en": "company" },
+          { "jp": "でんしゃ", "id": "kereta listrik", "en": "train" },
+          { "jp": "ひゃく", "id": "seratus", "en": "one hundred" },
+          { "jp": "りょこう", "id": "perjalanan wisata", "en": "trip" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "h10",
+    "sections": [
+      {
+        "h": { "id": "Kombinasi dengan dakuten dan handakuten", "en": "Combinations with dakuten and handakuten" },
+        "p": [{ "id": "Pola yang sama berlaku untuk ぎ, じ, び, ぴ. じゃ, じゅ, じょ dibaca \"ja, ju, jo\".", "en": "The same pattern works for ぎ, じ, び, ぴ. じゃ, じゅ, じょ are read \"ja, ju, jo\"." }],
+        "kana": [["ぎゃ", "ぎゅ", "ぎょ"], ["じゃ", "じゅ", "じょ"], ["びゃ", "びゅ", "びょ"], ["ぴゃ", "ぴゅ", "ぴょ"]]
+      },
+      {
+        "h": { "id": "Hati-hati!", "en": "Careful!" },
+        "p": [{ "id": "Ukuran huruf mengubah arti: びょういん (byouin) = rumah sakit, tetapi びよういん (biyouin) = salon kecantikan.", "en": "Character size changes the meaning: びょういん (byouin) = hospital, but びよういん (biyouin) = beauty salon." }],
+        "ex": [
+          { "jp": "びょういん", "id": "rumah sakit", "en": "hospital" },
+          { "jp": "びよういん", "id": "salon kecantikan", "en": "beauty salon" },
+          { "jp": "じしょ", "id": "kamus", "en": "dictionary" },
+          { "jp": "ぎゅうにゅう", "id": "susu sapi", "en": "milk" },
+          { "jp": "じょうず", "id": "pandai", "en": "skilful" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "h11",
+    "sections": [
+      {
+        "h": { "id": "っ kecil (konsonan ganda)", "en": "Small っ (double consonant)" },
+        "p": [
+          { "id": "っ kecil tidak dibaca \"tsu\". Ia membuat jeda singkat satu ketukan sebelum konsonan berikutnya, sehingga konsonan itu terdengar ganda: きって = kit-te.", "en": "A small っ is not read \"tsu\". It makes a short one-beat pause before the next consonant, so that consonant sounds doubled: きって = kit-te." },
+          { "id": "Jeda ini mengubah arti: きて (datanglah) ≠ きって (perangko).", "en": "The pause changes meaning: きて (come) ≠ きって (stamp)." }
+        ],
+        "ex": [
+          { "jp": "きって", "id": "perangko", "en": "stamp" },
+          { "jp": "がっこう", "id": "sekolah", "en": "school" },
+          { "jp": "ざっし", "id": "majalah", "en": "magazine" },
+          { "jp": "ちょっと", "id": "sebentar, sedikit", "en": "a little" }
+        ]
+      },
+      {
+        "h": { "id": "Vokal panjang", "en": "Long vowels" },
+        "p": [
+          { "id": "Vokal panjang diucapkan dua ketukan. Di hiragana ditulis dengan menambah vokal: ああ, いい, うう, ええ/えい, おお/おう.", "en": "Long vowels last two beats. In hiragana they are written by adding a vowel: ああ, いい, うう, ええ/えい, おお/おう." },
+          { "id": "Panjang pendek mengubah arti: おばさん (bibi) ≠ おばあさん (nenek), おじさん (paman) ≠ おじいさん (kakek).", "en": "Length changes meaning: おばさん (aunt) ≠ おばあさん (grandmother), おじさん (uncle) ≠ おじいさん (grandfather)." }
+        ],
+        "ex": [
+          { "jp": "おかあさん", "id": "ibu", "en": "mother" },
+          { "jp": "おばあさん", "id": "nenek", "en": "grandmother" },
+          { "jp": "せんせい", "id": "guru (dibaca sensee)", "en": "teacher (read sensee)" },
+          { "jp": "とけい", "id": "jam", "en": "clock" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "k01",
+    "sections": [
+      {
+        "h": { "id": "Katakana untuk kata asing", "en": "Katakana for foreign words" },
+        "p": [
+          { "id": "Katakana punya bunyi yang sama dengan hiragana, tetapi bentuknya lebih bersudut. Dipakai untuk kata serapan (コーヒー = kopi), nama asing (インドネシア), dan penekanan.", "en": "Katakana has the same sounds as hiragana, but more angular shapes. It is used for loanwords (コーヒー = coffee), foreign names (インドネシア) and emphasis." }
+        ],
+        "kana": [["ア", "イ", "ウ", "エ", "オ"], ["カ", "キ", "ク", "ケ", "コ"]]
+      },
+      {
+        "h": { "id": "Tips membaca", "en": "Reading tips" },
+        "p": [
+          { "id": "カ dan か hampir sama, hanya tanpa coretan kecil. キ, コ juga mirip versi hiragananya.", "en": "カ looks like か without the small dash. キ and コ also resemble their hiragana." },
+          { "id": "ア seperti huruf \"7\" yang miring; ウ punya topi kecil; エ seperti huruf \"I\" kapital.", "en": "ア looks like a slanted \"7\"; ウ has a small hat; エ looks like a capital \"I\"." }
+        ],
+        "ex": [
+          { "jp": "ココア", "id": "cokelat panas", "en": "cocoa" },
+          { "jp": "カカオ", "id": "kakao", "en": "cacao" },
+          { "jp": "ケーキ", "id": "kue", "en": "cake" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "k02",
+    "sections": [
+      {
+        "h": { "id": "Baris サ dan タ", "en": "The サ and タ rows" },
+        "kana": [["サ", "シ", "ス", "セ", "ソ"], ["タ", "チ", "ツ", "テ", "ト"]]
+      },
+      {
+        "h": { "id": "シ・ツ dan ソ・ン", "en": "シ・ツ and ソ・ン" },
+        "p": [
+          { "id": "シ (shi): titik-titiknya berjajar ke bawah di kiri, garis panjang naik dari bawah. ツ (tsu): titik-titiknya di atas, garis panjang turun dari atas.", "en": "シ (shi): the dots line up down the left, and the long stroke rises from below. ツ (tsu): the dots sit on top, and the long stroke falls from above." },
+          { "id": "ソ (so) ditulis dari atas ke bawah; ン (n) garis panjangnya naik dari bawah.", "en": "ソ (so) is written top-down; ン (n) has its long stroke rising from below." }
+        ],
+        "ex": [
+          { "jp": "テスト", "id": "ujian", "en": "test" },
+          { "jp": "タクシー", "id": "taksi", "en": "taxi" },
+          { "jp": "スキー", "id": "ski", "en": "skiing" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "k03",
+    "sections": [
+      {
+        "h": { "id": "Baris ナ dan ハ", "en": "The ナ and ハ rows" },
+        "kana": [["ナ", "ニ", "ヌ", "ネ", "ノ"], ["ハ", "ヒ", "フ", "ヘ", "ホ"]]
+      },
+      {
+        "h": { "id": "Tips membaca", "en": "Reading tips" },
+        "p": [
+          { "id": "ヘ hampir sama di hiragana dan katakana. ニ seperti kanji dua (二[に]).", "en": "ヘ is almost the same in hiragana and katakana. ニ looks like the kanji for two (二[に])." },
+          { "id": "ヌ dan ス: ヌ punya coretan tambahan di tengah. ハ seperti dua garis yang membuka ke bawah.", "en": "ヌ and ス: ヌ has an extra stroke in the middle. ハ looks like two strokes opening downward." }
+        ],
+        "ex": [
+          { "jp": "ナイフ", "id": "pisau", "en": "knife" },
+          { "jp": "ネクタイ", "id": "dasi", "en": "necktie" },
+          { "jp": "ホテル", "id": "hotel", "en": "hotel" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "k04",
+    "sections": [
+      {
+        "h": { "id": "Baris マ dan ヤ", "en": "The マ and ヤ rows" },
+        "kana": [["マ", "ミ", "ム", "メ", "モ"], ["ヤ", "", "ユ", "", "ヨ"]]
+      },
+      {
+        "h": { "id": "Tips membaca", "en": "Reading tips" },
+        "p": [
+          { "id": "ミ adalah tiga garis miring. メ seperti tanda silang. モ mirip も tanpa lengkungan.", "en": "ミ is three slanted strokes. メ looks like a cross. モ resembles も without the curve." },
+          { "id": "マ dan ア: マ punya garis pendek di bawah yang miring ke kanan.", "en": "マ and ア: マ has a short lower stroke slanting right." }
+        ],
+        "ex": [
+          { "jp": "メモ", "id": "catatan", "en": "memo" },
+          { "jp": "マスク", "id": "masker", "en": "mask" },
+          { "jp": "ミルク", "id": "susu", "en": "milk" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "k05",
+    "sections": [
+      {
+        "h": { "id": "Baris ラ, ワ, ン", "en": "The ラ row, ワ and ン" },
+        "p": [{ "id": "ヲ hampir tidak pernah dipakai; partikel を tetap ditulis dengan hiragana.", "en": "ヲ is almost never used; the particle を is written in hiragana." }],
+        "kana": [["ラ", "リ", "ル", "レ", "ロ"], ["ワ", "", "", "", "ヲ"], ["ン", "", "", "", ""]]
+      },
+      {
+        "h": { "id": "Tips membaca", "en": "Reading tips" },
+        "p": [{ "id": "ロ adalah kotak, mirip kanji 口[くち] (mulut). ワ dan ウ: ワ tidak punya titik di atas. ル seperti dua kaki dengan satu tertekuk.", "en": "ロ is a box, like the kanji 口[くち] (mouth). ワ and ウ: ワ has no dot on top. ル looks like two legs, one bent." }],
+        "ex": [
+          { "jp": "レモン", "id": "lemon", "en": "lemon" },
+          { "jp": "ワイン", "id": "anggur (minuman)", "en": "wine" },
+          { "jp": "トイレ", "id": "toilet", "en": "toilet" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "k06",
+    "sections": [
+      {
+        "h": { "id": "Semua 46 katakana dasar", "en": "All 46 basic katakana" },
+        "kana": [
+          ["ア", "イ", "ウ", "エ", "オ"], ["カ", "キ", "ク", "ケ", "コ"], ["サ", "シ", "ス", "セ", "ソ"], ["タ", "チ", "ツ", "テ", "ト"],
+          ["ナ", "ニ", "ヌ", "ネ", "ノ"], ["ハ", "ヒ", "フ", "ヘ", "ホ"], ["マ", "ミ", "ム", "メ", "モ"], ["ヤ", "", "ユ", "", "ヨ"],
+          ["ラ", "リ", "ル", "レ", "ロ"], ["ワ", "", "", "", "ヲ"], ["ン", "", "", "", ""]
+        ]
+      },
+      {
+        "h": { "id": "Pasangan yang sering tertukar", "en": "Pairs that are easy to mix up" },
+        "table": {
+          "head": [{ "id": "huruf", "en": "characters" }, { "id": "perbedaan", "en": "difference" }],
+          "rows": [
+            ["シ・ツ", { "id": "arah titik dan garis panjang", "en": "direction of dots and long stroke" }],
+            ["ソ・ン", { "id": "ン garisnya naik dari bawah", "en": "ン's stroke rises from below" }],
+            ["ク・ケ・タ", { "id": "ケ punya garis tembus, タ punya garis di dalam", "en": "ケ has a crossing stroke, タ a stroke inside" }],
+            ["ス・ヌ", { "id": "ヌ punya coretan tambahan", "en": "ヌ has an extra stroke" }],
+            ["ウ・ワ・フ", { "id": "ウ punya titik di atas; フ hanya satu garis", "en": "ウ has a dot on top; フ is a single stroke" }],
+            ["チ・テ", { "id": "チ garis tengahnya melengkung", "en": "チ's middle stroke curves" }]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "stage": "k07",
+    "sections": [
+      {
+        "h": { "id": "Dakuten di katakana", "en": "Dakuten in katakana" },
+        "p": [{ "id": "Aturannya sama dengan hiragana: k → g, s → z, t → d, h → b. ジ dibaca \"ji\".", "en": "Same rules as hiragana: k → g, s → z, t → d, h → b. ジ is \"ji\"." }],
+        "kana": [["ガ", "ギ", "グ", "ゲ", "ゴ"], ["ザ", "ジ", "ズ", "ゼ", "ゾ"], ["ダ", "ヂ", "ヅ", "デ", "ド"], ["バ", "ビ", "ブ", "ベ", "ボ"]]
+      },
+      {
+        "h": { "id": "Contoh kata", "en": "Example words" },
+        "ex": [
+          { "jp": "ゲーム", "id": "permainan", "en": "game" },
+          { "jp": "ドア", "id": "pintu", "en": "door" },
+          { "jp": "バス", "id": "bus", "en": "bus" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "k08",
+    "sections": [
+      {
+        "h": { "id": "Baris パ", "en": "The パ row" },
+        "kana": [["パ", "ピ", "プ", "ペ", "ポ"]],
+        "p": [{ "id": "ペ dan ぺ hampir sama di hiragana dan katakana.", "en": "ペ and ぺ are almost identical in hiragana and katakana." }]
+      },
+      {
+        "h": { "id": "Contoh kata", "en": "Example words" },
+        "ex": [
+          { "jp": "パン", "id": "roti", "en": "bread" },
+          { "jp": "ピアノ", "id": "piano", "en": "piano" },
+          { "jp": "パソコン", "id": "komputer (PC)", "en": "computer (PC)" },
+          { "jp": "ポスト", "id": "kotak pos", "en": "postbox" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "k09",
+    "sections": [
+      {
+        "h": { "id": "Kombinasi katakana", "en": "Katakana combinations" },
+        "p": [{ "id": "Sama seperti hiragana: huruf -i + ャ/ュ/ョ kecil = satu ketukan.", "en": "Same as hiragana: an -i character + small ャ/ュ/ョ = one beat." }],
+        "kana": [["キャ", "キュ", "キョ"], ["シャ", "シュ", "ショ"], ["チャ", "チュ", "チョ"], ["ニャ", "ニュ", "ニョ"], ["ヒャ", "ヒュ", "ヒョ"], ["ミャ", "ミュ", "ミョ"], ["リャ", "リュ", "リョ"]]
+      },
+      {
+        "h": { "id": "Contoh kata", "en": "Example words" },
+        "ex": [
+          { "jp": "シャツ", "id": "kemeja", "en": "shirt" },
+          { "jp": "キャベツ", "id": "kubis", "en": "cabbage" },
+          { "jp": "チョコ", "id": "cokelat", "en": "chocolate" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "k10",
+    "sections": [
+      {
+        "h": { "id": "Kombinasi dengan dakuten", "en": "Combinations with dakuten" },
+        "kana": [["ギャ", "ギュ", "ギョ"], ["ジャ", "ジュ", "ジョ"], ["ビャ", "ビュ", "ビョ"], ["ピャ", "ピュ", "ピョ"]]
+      },
+      {
+        "h": { "id": "Contoh kata", "en": "Example words" },
+        "ex": [
+          { "jp": "ジャム", "id": "selai", "en": "jam" },
+          { "jp": "ジャズ", "id": "musik jaz", "en": "jazz" },
+          { "jp": "ジョギング", "id": "lari pagi", "en": "jogging" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "k11",
+    "sections": [
+      {
+        "h": { "id": "Tanda panjang ー", "en": "The long mark ー" },
+        "p": [
+          { "id": "Di katakana, vokal panjang ditulis dengan garis ー (tegak jika teks vertikal). Panjangnya satu ketukan tambahan.", "en": "In katakana, a long vowel is written with the bar ー (vertical in vertical text). It adds one beat." },
+          { "id": "Panjang mengubah arti: ビル (gedung) ≠ ビール (bir).", "en": "Length changes meaning: ビル (building) ≠ ビール (beer)." }
+        ],
+        "ex": [
+          { "jp": "コーヒー", "id": "kopi", "en": "coffee" },
+          { "jp": "ビール", "id": "bir", "en": "beer" },
+          { "jp": "ビル", "id": "gedung", "en": "building" },
+          { "jp": "ラーメン", "id": "ramen", "en": "ramen" }
+        ]
+      },
+      {
+        "h": { "id": "ッ kecil", "en": "Small ッ" },
+        "p": [{ "id": "Seperti っ: jeda satu ketukan yang menggandakan konsonan berikutnya.", "en": "Like っ: a one-beat pause that doubles the next consonant." }],
+        "ex": [
+          { "jp": "ベッド", "id": "tempat tidur", "en": "bed" },
+          { "jp": "サッカー", "id": "sepak bola", "en": "football" },
+          { "jp": "カップ", "id": "cangkir", "en": "cup" }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "k12",
+    "sections": [
+      {
+        "h": { "id": "Bunyi asing", "en": "Foreign sounds" },
+        "p": [{ "id": "Untuk bunyi yang tidak ada dalam bahasa Jepang asli, katakana memakai vokal kecil: テ + ィ = ティ (ti), フ + ァ = ファ (fa).", "en": "For sounds that native Japanese lacks, katakana uses small vowels: テ + ィ = ティ (ti), フ + ァ = ファ (fa)." }],
+        "table": {
+          "head": ["kana", "romaji", { "id": "contoh", "en": "example" }],
+          "rows": [
+            ["ティ・ディ", "ti, di", "パーティー"],
+            ["ファ・フィ・フェ・フォ", "fa, fi, fe, fo", "ファイル"],
+            ["シェ・ジェ・チェ", "she, je, che", "シェフ"],
+            ["ウィ・ウェ・ウォ", "wi, we, wo", "ウェブ"]
+          ]
+        }
+      },
+      {
+        "h": { "id": "Contoh kata", "en": "Example words" },
+        "ex": [
+          { "jp": "パーティー", "id": "pesta", "en": "party" },
+          { "jp": "カフェ", "id": "kafe", "en": "café" },
+          { "jp": "フォーク", "id": "garpu", "en": "fork" },
+          { "jp": "ソファ", "id": "sofa", "en": "sofa" }
+        ]
+      }
+    ]
+  }
+]

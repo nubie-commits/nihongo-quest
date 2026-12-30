@@ -1,0 +1,516 @@
+[
+  {
+    "stage": "n5-01",
+    "sections": [
+      {
+        "h": { "id": "Salam sehari-hari", "en": "Everyday greetings" },
+        "table": {
+          "head": [{ "id": "ungkapan", "en": "phrase" }, { "id": "kapan dipakai", "en": "when" }],
+          "rows": [
+            ["おはようございます", { "id": "selamat pagi (sampai sekitar jam 10)", "en": "good morning (until about 10 a.m.)" }],
+            ["こんにちは", { "id": "selamat siang, halo", "en": "hello, good afternoon" }],
+            ["こんばんは", { "id": "selamat malam (bertemu)", "en": "good evening (meeting)" }],
+            ["おやすみなさい", { "id": "selamat tidur", "en": "good night (going to bed)" }],
+            ["ありがとうございます", { "id": "terima kasih", "en": "thank you" }],
+            ["すみません", { "id": "maaf; permisi; terima kasih (sungkan)", "en": "sorry; excuse me; thanks (for the trouble)" }],
+            ["さようなら", { "id": "selamat tinggal", "en": "goodbye" }],
+            ["じゃ、また", { "id": "sampai jumpa (santai)", "en": "see you (casual)" }]
+          ]
+        },
+        "p": [{ "id": "Untuk teman dekat, おはよう dan ありがとう cukup tanpa ございます.", "en": "With close friends, おはよう and ありがとう are fine without ございます." }]
+      },
+      {
+        "h": { "id": "Berkenalan", "en": "Introducing yourself" },
+        "ex": [
+          { "jp": "はじめまして。", "id": "Salam kenal. (pertama bertemu)", "en": "Nice to meet you. (first meeting)" },
+          { "jp": "リナです。インドネシアから 来[き]ました。", "id": "Saya Rina. Saya dari Indonesia.", "en": "I'm Rina. I'm from Indonesia." },
+          { "jp": "どうぞ よろしく おねがいします。", "id": "Mohon bantuannya. (penutup perkenalan)", "en": "Pleased to meet you. (closing an introduction)" }
+        ]
+      },
+      {
+        "h": { "id": "Angka", "en": "Numbers" },
+        "p": [
+          { "id": "Angka Jepang dibentuk seperti bahasa Indonesia: 十一[じゅういち] = sepuluh-satu (11), 二十[にじゅう] = dua-puluh (20), 二十五[にじゅうご] = 25.", "en": "Japanese numbers combine like Chinese: 十一[じゅういち] = ten-one (11), 二十[にじゅう] = two-ten (20), 二十五[にじゅうご] = 25." },
+          { "id": "4, 7, dan 9 punya dua bacaan: よん/し, なな/しち, きゅう/く. Untuk menghitung biasa pakai よん, なな, きゅう.", "en": "4, 7 and 9 have two readings: よん/し, なな/しち, きゅう/く. For plain counting use よん, なな, きゅう." }
+        ],
+        "table": {
+          "head": ["", "kanji", "kana"],
+          "rows": [
+            ["1", "一", "いち"], ["2", "二", "に"], ["3", "三", "さん"], ["4", "四", "よん・し"], ["5", "五", "ご"],
+            ["6", "六", "ろく"], ["7", "七", "なな・しち"], ["8", "八", "はち"], ["9", "九", "きゅう・く"], ["10", "十", "じゅう"],
+            ["100", "百", "ひゃく"], ["1.000", "千", "せん"], ["10.000", "一万", "いちまん"]
+          ]
+        }
+      },
+      {
+        "h": { "id": "Bacaan khusus ratusan dan ribuan", "en": "Special readings for hundreds and thousands" },
+        "table": {
+          "head": ["", "kana"],
+          "rows": [["300", "さんびゃく"], ["600", "ろっぴゃく"], ["800", "はっぴゃく"], ["3.000", "さんぜん"], ["8.000", "はっせん"]]
+        },
+        "ex": [
+          { "jp": "これは 五百円[ごひゃくえん]です。", "id": "Ini 500 yen.", "en": "This is 500 yen." },
+          { "jp": "ぜんぶで 三千円[さんぜんえん]です。", "id": "Semuanya 3.000 yen.", "en": "That's 3,000 yen in total." }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "n5-02",
+    "sections": [
+      {
+        "h": { "id": "Pola kalimat A は B です", "en": "The pattern A は B です" },
+        "p": [
+          { "id": "Kalimat paling dasar: \"A adalah B\". は (dibaca wa) menandai topik, です di akhir membuat kalimat sopan.", "en": "The most basic sentence: \"A is B\". は (read wa) marks the topic, and です at the end makes it polite." },
+          { "id": "Dalam bahasa Jepang, kata kerja/predikat selalu di akhir kalimat. Subjek yang sudah jelas (misalnya \"saya\") sering dihilangkan.", "en": "In Japanese the predicate always comes last. An obvious subject (such as \"I\") is often left out." }
+        ],
+        "table": {
+          "head": [{ "id": "bentuk", "en": "form" }, { "id": "contoh", "en": "example" }, { "id": "arti", "en": "meaning" }],
+          "rows": [
+            [{ "id": "positif", "en": "positive" }, "がくせいです", { "id": "adalah pelajar", "en": "is a student" }],
+            [{ "id": "negatif", "en": "negative" }, "がくせいじゃないです", { "id": "bukan pelajar", "en": "is not a student" }],
+            [{ "id": "tanya", "en": "question" }, "がくせいですか", { "id": "apakah pelajar?", "en": "is (he) a student?" }],
+            [{ "id": "lampau", "en": "past" }, "がくせいでした", { "id": "dulu pelajar", "en": "was a student" }]
+          ]
+        }
+      },
+      {
+        "h": { "id": "Menjawab pertanyaan", "en": "Answering questions" },
+        "ex": [
+          { "jp": "A：田中[たなか]さんは 先生[せんせい]ですか。", "id": "A: Apakah Tanaka-san guru?", "en": "A: Is Mr Tanaka a teacher?" },
+          { "jp": "B：はい、先生[せんせい]です。", "id": "B: Ya, dia guru.", "en": "B: Yes, he is." },
+          { "jp": "B：いいえ、先生[せんせい]じゃないです。", "id": "B: Tidak, dia bukan guru.", "en": "B: No, he isn't." },
+          { "jp": "おしごとは なんですか。", "id": "Apa pekerjaan Anda?", "en": "What do you do for work?" }
+        ],
+        "p": [{ "id": "さん ditambahkan pada nama orang lain, tidak pernah pada nama sendiri.", "en": "さん is added to other people's names, never to your own." }]
+      }
+    ]
+  },
+  {
+    "stage": "n5-03",
+    "sections": [
+      {
+        "h": { "id": "Topik は dan subjek が", "en": "Topic は and subject が" },
+        "p": [
+          { "id": "は memperkenalkan topik yang sudah diketahui (\"kalau soal …\"). が menandai subjek yang baru atau yang ditekankan, dan selalu dipakai setelah kata tanya.", "en": "は introduces a known topic (\"as for …\"). が marks a new or emphasised subject, and is always used after question words." },
+          { "id": "Pertanyaan dengan だれが dijawab dengan が: だれが 来[き]ましたか → 田中[たなか]さんが 来[き]ました.", "en": "A question with だれが is answered with が: だれが 来[き]ましたか → 田中[たなか]さんが 来[き]ました." }
+        ],
+        "ex": [
+          { "jp": "わたしは コーヒーが すきです。", "id": "Saya suka kopi.", "en": "I like coffee." },
+          { "jp": "だれが 来[き]ましたか。", "id": "Siapa yang datang?", "en": "Who came?" }
+        ]
+      },
+      {
+        "h": { "id": "も dan の", "en": "も and の" },
+        "ex": [
+          { "jp": "わたしも 学生[がくせい]です。", "id": "Saya juga pelajar.", "en": "I'm a student too." },
+          { "jp": "これは わたしの ほんです。", "id": "Ini buku saya.", "en": "This is my book." },
+          { "jp": "日本語[にほんご]の 先生[せんせい]", "id": "guru bahasa Jepang", "en": "Japanese teacher" }
+        ],
+        "p": [{ "id": "も menggantikan は atau が (bukan ditambahkan). の menghubungkan dua kata benda; urutannya kebalikan bahasa Indonesia: わたしの ほん = buku saya.", "en": "も replaces は or が (it is not added). の links two nouns: わたしの ほん = my book." }]
+      }
+    ]
+  },
+  {
+    "stage": "n5-04",
+    "sections": [
+      {
+        "h": { "id": "Partikel menunjukkan peran kata", "en": "Particles show each word's role" },
+        "p": [{ "id": "Partikel selalu berada setelah kata yang ditandainya. Karena itu urutan kata Jepang cukup bebas, asalkan kata kerja di akhir.", "en": "A particle always follows the word it marks. That's why Japanese word order is fairly free, as long as the verb comes last." }],
+        "table": {
+          "head": [{ "id": "partikel", "en": "particle" }, { "id": "fungsi", "en": "role" }, { "id": "contoh", "en": "example" }],
+          "rows": [
+            ["を (o)", { "id": "objek", "en": "object" }, "パンを 食[た]べます"],
+            ["に", { "id": "waktu, tujuan, penerima", "en": "time, destination, recipient" }, "七時[しちじ]に 起[お]きます"],
+            ["へ (e)", { "id": "arah", "en": "direction" }, "日本[にほん]へ 行[い]きます"],
+            ["で", { "id": "tempat kegiatan, alat", "en": "place of action, means" }, "バスで 行[い]きます"],
+            ["と", { "id": "bersama, dan", "en": "with, and" }, "友[とも]だちと 行[い]きます"]
+          ]
+        }
+      },
+      {
+        "h": { "id": "Satu kalimat, banyak partikel", "en": "One sentence, many particles" },
+        "ex": [
+          { "jp": "日曜日[にちようび]に 友[とも]だちと 電車[でんしゃ]で デパートへ 行[い]きます。", "id": "Hari Minggu saya pergi ke mal naik kereta bersama teman.", "en": "On Sunday I go to the department store by train with a friend." },
+          { "jp": "レストランで ばんごはんを 食[た]べました。", "id": "Saya makan malam di restoran.", "en": "I had dinner at a restaurant." }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "n5-05",
+    "sections": [
+      {
+        "h": { "id": "Tabel こそあど", "en": "The こそあど table" },
+        "p": [{ "id": "こ = dekat pembicara, そ = dekat lawan bicara, あ = jauh dari keduanya, ど = kata tanya.", "en": "こ = near the speaker, そ = near the listener, あ = far from both, ど = question word." }],
+        "table": {
+          "head": ["", "こ", "そ", "あ", "ど"],
+          "rows": [
+            [{ "id": "benda", "en": "thing" }, "これ", "それ", "あれ", "どれ"],
+            [{ "id": "+ KB", "en": "+ noun" }, "この", "その", "あの", "どの"],
+            [{ "id": "tempat", "en": "place" }, "ここ", "そこ", "あそこ", "どこ"],
+            [{ "id": "arah (sopan)", "en": "direction (polite)" }, "こちら", "そちら", "あちら", "どちら"]
+          ]
+        }
+      },
+      {
+        "h": { "id": "Contoh", "en": "Examples" },
+        "ex": [
+          { "jp": "これは なんですか。", "id": "Ini apa?", "en": "What is this?" },
+          { "jp": "その かばんは だれのですか。", "id": "Tas itu milik siapa?", "en": "Whose bag is that?" },
+          { "jp": "トイレは あそこです。", "id": "Toiletnya di sana.", "en": "The toilet is over there." }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "n5-06",
+    "sections": [
+      {
+        "h": { "id": "Dua jenis kata sifat", "en": "Two kinds of adjectives" },
+        "p": [{ "id": "Kata sifat い berakhir dengan い dan berubah sendiri. Kata sifat な diikuti です/じゃない dan memakai な di depan kata benda.", "en": "い-adjectives end in い and conjugate themselves. な-adjectives take です/じゃない and use な before a noun." }],
+        "table": {
+          "head": ["", { "id": "kata sifat い", "en": "い-adjective" }, { "id": "kata sifat な", "en": "な-adjective" }],
+          "rows": [
+            [{ "id": "sekarang", "en": "present" }, "たかいです", "しずかです"],
+            [{ "id": "tidak", "en": "negative" }, "たかくないです", "しずかじゃないです"],
+            [{ "id": "dulu", "en": "past" }, "たかかったです", "しずかでした"],
+            [{ "id": "dulu tidak", "en": "past negative" }, "たかくなかったです", "しずかじゃなかったです"],
+            [{ "id": "+ KB", "en": "+ noun" }, "たかい ほん", "しずかな へや"]
+          ]
+        }
+      },
+      {
+        "h": { "id": "Awas pengecualian", "en": "Watch the exceptions" },
+        "p": [
+          { "id": "いい (baik) berubah menjadi よくない dan よかった.", "en": "いい (good) becomes よくない and よかった." },
+          { "id": "きれい (cantik/bersih) dan きらい (tidak suka) adalah kata sifat な, walaupun berakhir dengan い.", "en": "きれい (pretty/clean) and きらい (dislike) are な-adjectives even though they end in い." }
+        ],
+        "ex": [
+          { "jp": "きのうは 天気[てんき]が よかったです。", "id": "Kemarin cuacanya bagus.", "en": "The weather was nice yesterday." },
+          { "jp": "きれいな まちですね。", "id": "Kotanya indah, ya.", "en": "What a pretty town." }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "n5-07",
+    "sections": [
+      {
+        "h": { "id": "Empat bentuk ます", "en": "The four ます forms" },
+        "table": {
+          "head": ["", { "id": "bentuk", "en": "form" }, "", ""],
+          "rows": [
+            [{ "id": "sekarang / nanti", "en": "present / future" }, "～ます", "たべます", "いきます"],
+            [{ "id": "tidak", "en": "negative" }, "～ません", "たべません", "いきません"],
+            [{ "id": "lampau", "en": "past" }, "～ました", "たべました", "いきました"],
+            [{ "id": "lampau tidak", "en": "past negative" }, "～ませんでした", "たべませんでした", "いきませんでした"]
+          ]
+        }
+      },
+      {
+        "h": { "id": "Tiga golongan kata kerja", "en": "Three verb groups" },
+        "p": [
+          { "id": "Grup 1 (kata kerja う): bunyi akhir -u menjadi -i + ます: のむ → のみます, かく → かきます, はなす → はなします.", "en": "Group 1 (う-verbs): the final -u becomes -i + ます: のむ → のみます, かく → かきます, はなす → はなします." },
+          { "id": "Grup 2 (kata kerja る): buang る + ます: たべる → たべます, みる → みます.", "en": "Group 2 (る-verbs): drop る + ます: たべる → たべます, みる → みます." },
+          { "id": "Tak beraturan: する → します, くる → きます.", "en": "Irregular: する → します, くる → きます." }
+        ],
+        "ex": [
+          { "jp": "まいあさ コーヒーを のみます。", "id": "Setiap pagi saya minum kopi.", "en": "I drink coffee every morning." },
+          { "jp": "きのうは べんきょうしませんでした。", "id": "Kemarin saya tidak belajar.", "en": "I didn't study yesterday." }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "n5-08",
+    "sections": [
+      {
+        "h": { "id": "あります atau います?", "en": "あります or います?" },
+        "p": [{ "id": "あります untuk benda mati dan tumbuhan; います untuk manusia dan hewan. Pola: tempat + に + benda + が + あります/います.", "en": "あります is for objects and plants; います for people and animals. Pattern: place + に + thing + が + あります/います." }],
+        "ex": [
+          { "jp": "つくえの うえに ほんが あります。", "id": "Di atas meja ada buku.", "en": "There is a book on the desk." },
+          { "jp": "こうえんに 子[こ]どもが います。", "id": "Di taman ada anak-anak.", "en": "There are children in the park." },
+          { "jp": "ねこは いすの したに います。", "id": "Kucingnya ada di bawah kursi.", "en": "The cat is under the chair." }
+        ]
+      },
+      {
+        "h": { "id": "Kata posisi", "en": "Position words" },
+        "p": [{ "id": "Posisi adalah kata benda: benda + の + posisi. つくえの うえ = atas meja.", "en": "Positions are nouns: thing + の + position. つくえの うえ = on top of the desk." }],
+        "table": {
+          "head": ["kana", { "id": "arti", "en": "meaning" }],
+          "rows": [
+            ["うえ", { "id": "atas", "en": "on, above" }], ["した", { "id": "bawah", "en": "under" }], ["なか", { "id": "dalam", "en": "inside" }],
+            ["そと", { "id": "luar", "en": "outside" }], ["まえ", { "id": "depan", "en": "in front" }], ["うしろ", { "id": "belakang", "en": "behind" }],
+            ["となり", { "id": "sebelah", "en": "next to" }], ["ちかく", { "id": "dekat", "en": "near" }]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "stage": "n5-09",
+    "sections": [
+      {
+        "h": { "id": "Membuat bentuk て", "en": "Making the て-form" },
+        "p": [{ "id": "Grup 2: buang る + て (たべる → たべて). する → して, くる → きて. Grup 1 berubah menurut huruf akhirnya:", "en": "Group 2: drop る + て (たべる → たべて). する → して, くる → きて. Group 1 changes by its last kana:" }],
+        "table": {
+          "head": [{ "id": "akhiran", "en": "ending" }, "て", { "id": "contoh", "en": "example" }],
+          "rows": [
+            ["う・つ・る", "って", "かう → かって, まつ → まって"],
+            ["む・ぶ・ぬ", "んで", "のむ → のんで, あそぶ → あそんで"],
+            ["く", "いて", "かく → かいて"],
+            ["ぐ", "いで", "およぐ → およいで"],
+            ["す", "して", "はなす → はなして"],
+            [{ "id": "pengecualian", "en": "exception" }, "", "いく → いって"]
+          ]
+        }
+      },
+      {
+        "h": { "id": "Memakai bentuk て", "en": "Using the て-form" },
+        "ex": [
+          { "jp": "ちょっと まって ください。", "id": "Tolong tunggu sebentar.", "en": "Please wait a moment." },
+          { "jp": "あさ おきて、シャワーを あびます。", "id": "Pagi saya bangun, lalu mandi.", "en": "In the morning I get up and take a shower." },
+          { "jp": "ここに なまえを かいて ください。", "id": "Tolong tulis nama di sini.", "en": "Please write your name here." }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "n5-10",
+    "sections": [
+      {
+        "h": { "id": "Dua arti ～ています", "en": "Two meanings of ～ています" },
+        "table": {
+          "head": [{ "id": "arti", "en": "meaning" }, { "id": "contoh", "en": "example" }],
+          "rows": [
+            [{ "id": "sedang (berlangsung)", "en": "in progress" }, "いま ごはんを たべています"],
+            [{ "id": "keadaan yang berlanjut", "en": "ongoing state" }, "けっこんしています"],
+            [{ "id": "kebiasaan, pekerjaan", "en": "habit, job" }, "ぎんこうで はたらいています"]
+          ]
+        },
+        "p": [{ "id": "しって います (tahu) dan すんで います (tinggal) selalu memakai ～ています. Negatif \"tidak tahu\" adalah しりません.", "en": "しって います (know) and すんで います (live) always use ～ています. \"Don't know\" is しりません." }]
+      },
+      {
+        "h": { "id": "Contoh", "en": "Examples" },
+        "ex": [
+          { "jp": "あには 東京[とうきょう]に すんで います。", "id": "Kakak laki-laki saya tinggal di Tokyo.", "en": "My older brother lives in Tokyo." },
+          { "jp": "いま あめが ふって います。", "id": "Sekarang sedang hujan.", "en": "It's raining now." }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "n5-11",
+    "sections": [
+      {
+        "h": { "id": "Jam", "en": "Telling the time" },
+        "table": {
+          "head": ["", "kana", "", "kana"],
+          "rows": [
+            ["1時", "いちじ", "7時", "しちじ"], ["2時", "にじ", "8時", "はちじ"], ["3時", "さんじ", "9時", "くじ"],
+            ["4時", "よじ", "10時", "じゅうじ"], ["5時", "ごじ", "11時", "じゅういちじ"], ["6時", "ろくじ", "12時", "じゅうにじ"]
+          ]
+        },
+        "p": [{ "id": "Menit = 分[ふん] atau 分[ぷん]: ごふん (5), じゅっぷん (10), さんじゅっぷん (30). Setengah = 半[はん]: しちじはん (7.30). Pagi / siang-sore: ごぜん / ごご.", "en": "Minutes = 分[ふん] or 分[ぷん]: ごふん (5), じゅっぷん (10), さんじゅっぷん (30). Half past = 半[はん]: しちじはん (7:30). a.m. / p.m.: ごぜん / ごご." }]
+      },
+      {
+        "h": { "id": "Hari dalam seminggu", "en": "Days of the week" },
+        "table": {
+          "head": ["", "kana", { "id": "arti", "en": "meaning" }],
+          "rows": [
+            ["月曜日", "げつようび", { "id": "Senin", "en": "Monday" }], ["火曜日", "かようび", { "id": "Selasa", "en": "Tuesday" }],
+            ["水曜日", "すいようび", { "id": "Rabu", "en": "Wednesday" }], ["木曜日", "もくようび", { "id": "Kamis", "en": "Thursday" }],
+            ["金曜日", "きんようび", { "id": "Jumat", "en": "Friday" }], ["土曜日", "どようび", { "id": "Sabtu", "en": "Saturday" }],
+            ["日曜日", "にちようび", { "id": "Minggu", "en": "Sunday" }]
+          ]
+        }
+      },
+      {
+        "h": { "id": "Tanggal dengan bacaan khusus", "en": "Dates with special readings" },
+        "table": {
+          "head": ["", "kana", "", "kana"],
+          "rows": [
+            ["1日", "ついたち", "6日", "むいか"], ["2日", "ふつか", "7日", "なのか"], ["3日", "みっか", "8日", "ようか"],
+            ["4日", "よっか", "9日", "ここのか"], ["5日", "いつか", "10日", "とおか"], ["14日", "じゅうよっか", "20日", "はつか"]
+          ]
+        },
+        "ex": [
+          { "jp": "まいあさ 六時[ろくじ]に おきます。", "id": "Setiap pagi saya bangun jam enam.", "en": "I get up at six every morning." },
+          { "jp": "しごとは 九時[くじ]から 五時[ごじ]までです。", "id": "Kerja dari jam sembilan sampai jam lima.", "en": "Work is from nine to five." }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "n5-12",
+    "sections": [
+      {
+        "h": { "id": "Kata bantu bilangan", "en": "Counters" },
+        "table": {
+          "head": [{ "id": "kata bantu", "en": "counter" }, { "id": "untuk", "en": "for" }, "1", "2", "3"],
+          "rows": [
+            ["～つ", { "id": "benda umum", "en": "general things" }, "ひとつ", "ふたつ", "みっつ"],
+            ["～人[にん]", { "id": "orang", "en": "people" }, "ひとり", "ふたり", "さんにん"],
+            ["～枚[まい]", { "id": "benda tipis", "en": "flat things" }, "いちまい", "にまい", "さんまい"],
+            ["～本[ほん]", { "id": "benda panjang", "en": "long things" }, "いっぽん", "にほん", "さんぼん"],
+            ["～匹[ひき]", { "id": "hewan kecil", "en": "small animals" }, "いっぴき", "にひき", "さんびき"],
+            ["～台[だい]", { "id": "mesin, kendaraan", "en": "machines, vehicles" }, "いちだい", "にだい", "さんだい"],
+            ["～冊[さつ]", { "id": "buku", "en": "books" }, "いっさつ", "にさつ", "さんさつ"]
+          ]
+        }
+      },
+      {
+        "h": { "id": "Contoh", "en": "Examples" },
+        "ex": [
+          { "jp": "かぞくは 四人[よにん]です。", "id": "Keluarga saya empat orang.", "en": "There are four people in my family." },
+          { "jp": "ビールを 二本[にほん] ください。", "id": "Tolong bir dua botol.", "en": "Two bottles of beer, please." },
+          { "jp": "いぬが 三匹[さんびき] います。", "id": "Ada tiga ekor anjing.", "en": "There are three dogs." }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "n5-13",
+    "sections": [
+      {
+        "h": { "id": "Ingin melakukan dan ingin memiliki", "en": "Wanting to do, wanting to have" },
+        "table": {
+          "head": ["", { "id": "pola", "en": "pattern" }, { "id": "contoh", "en": "example" }],
+          "rows": [
+            [{ "id": "ingin melakukan", "en": "want to do" }, "～たいです", "日本[にほん]へ いきたいです"],
+            [{ "id": "tidak ingin", "en": "don't want to" }, "～たくないです", "はたらきたくないです"],
+            [{ "id": "ingin memiliki", "en": "want (a thing)" }, "～が ほしいです", "くるまが ほしいです"]
+          ]
+        },
+        "p": [{ "id": "たい dan ほしい hanya untuk keinginan sendiri (atau bertanya kepada lawan bicara). Untuk orang ketiga, lihat ～がる di N4.", "en": "たい and ほしい describe only your own wishes (or ask the listener's). For third persons, see ～がる in N4." }]
+      }
+    ]
+  },
+  {
+    "stage": "n5-14",
+    "sections": [
+      {
+        "h": { "id": "Mengajak dengan sopan", "en": "Inviting politely" },
+        "table": {
+          "head": [{ "id": "pola", "en": "pattern" }, { "id": "arti", "en": "meaning" }],
+          "rows": [
+            ["～ませんか", { "id": "maukah …? (ajakan halus)", "en": "won't you …? (soft invitation)" }],
+            ["～ましょう", { "id": "ayo …", "en": "let's …" }],
+            ["～ましょうか", { "id": "bagaimana kalau …? / boleh saya …?", "en": "shall we …? / shall I …?" }]
+          ]
+        }
+      },
+      {
+        "h": { "id": "Percakapan", "en": "Conversation" },
+        "ex": [
+          { "jp": "A：いっしょに えいがを 見[み]ませんか。", "id": "A: Mau nonton film bareng?", "en": "A: Would you like to see a film together?" },
+          { "jp": "B：いいですね。見[み]ましょう。", "id": "B: Boleh. Ayo nonton.", "en": "B: Sounds good. Let's." },
+          { "jp": "B：すみません、日曜日[にちようび]は ちょっと…。", "id": "B: Maaf, hari Minggu agak… (menolak halus)", "en": "B: Sorry, Sunday is a bit… (polite refusal)" }
+        ],
+        "p": [{ "id": "Orang Jepang jarang berkata \"tidak\" secara langsung. ちょっと… dengan nada menggantung sudah berarti menolak.", "en": "Japanese speakers rarely say \"no\" directly. A trailing ちょっと… already means no." }]
+      }
+    ]
+  },
+  {
+    "stage": "n5-15",
+    "sections": [
+      {
+        "h": { "id": "Membandingkan", "en": "Comparing" },
+        "table": {
+          "head": [{ "id": "pola", "en": "pattern" }, { "id": "arti", "en": "meaning" }],
+          "rows": [
+            ["A は B より ～", { "id": "A lebih ~ daripada B", "en": "A is more ~ than B" }],
+            ["A と B と どちらが ～ですか", { "id": "mana yang lebih ~, A atau B?", "en": "which is more ~, A or B?" }],
+            ["A の ほうが ～です", { "id": "A yang lebih ~", "en": "A is more ~" }],
+            ["X の 中[なか]で Y が いちばん ～", { "id": "di antara X, Y paling ~", "en": "of X, Y is the most ~" }]
+          ]
+        }
+      },
+      {
+        "h": { "id": "Contoh", "en": "Examples" },
+        "ex": [
+          { "jp": "でんしゃは バスより はやいです。", "id": "Kereta lebih cepat daripada bus.", "en": "Trains are faster than buses." },
+          { "jp": "なつと ふゆと どちらが すきですか。", "id": "Kamu lebih suka musim panas atau musim dingin?", "en": "Which do you like better, summer or winter?" },
+          { "jp": "くだものの 中[なか]で マンゴーが いちばん すきです。", "id": "Di antara buah-buahan, saya paling suka mangga.", "en": "Of all fruit, I like mangoes best." }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "n5-16",
+    "sections": [
+      {
+        "h": { "id": "Membuat bentuk ない", "en": "Making the ない-form" },
+        "table": {
+          "head": [{ "id": "grup", "en": "group" }, { "id": "aturan", "en": "rule" }, { "id": "contoh", "en": "example" }],
+          "rows": [
+            ["1", { "id": "-u → -a + ない", "en": "-u → -a + ない" }, "かく → かかない, のむ → のまない"],
+            ["1 (う)", { "id": "う → わない", "en": "う → わない" }, "かう → かわない"],
+            ["2", { "id": "buang る + ない", "en": "drop る + ない" }, "たべる → たべない"],
+            [{ "id": "tak beraturan", "en": "irregular" }, "", "する → しない, くる → こない"],
+            [{ "id": "khusus", "en": "special" }, "", "ある → ない"]
+          ]
+        }
+      },
+      {
+        "h": { "id": "Contoh", "en": "Examples" },
+        "ex": [
+          { "jp": "あした がっこうへ いかない。", "id": "Besok aku tidak ke sekolah.", "en": "I'm not going to school tomorrow." },
+          { "jp": "ここで しゃしんを とらないで ください。", "id": "Tolong jangan memotret di sini.", "en": "Please don't take photos here." }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "n5-17",
+    "sections": [
+      {
+        "h": { "id": "Menyambung kalimat", "en": "Joining sentences" },
+        "table": {
+          "head": [{ "id": "kata", "en": "word" }, { "id": "arti", "en": "meaning" }, { "id": "posisi", "en": "position" }],
+          "rows": [
+            ["～から", { "id": "karena", "en": "because" }, { "id": "akhir anak kalimat", "en": "end of clause" }],
+            ["～が", { "id": "tetapi", "en": "but" }, { "id": "akhir anak kalimat", "en": "end of clause" }],
+            ["でも", { "id": "tetapi", "en": "but" }, { "id": "awal kalimat", "en": "start of sentence" }],
+            ["そして", { "id": "dan, lalu", "en": "and" }, { "id": "awal kalimat", "en": "start of sentence" }],
+            ["それから", { "id": "setelah itu", "en": "after that" }, { "id": "awal kalimat", "en": "start of sentence" }]
+          ]
+        }
+      },
+      {
+        "h": { "id": "Contoh", "en": "Examples" },
+        "ex": [
+          { "jp": "あついですから、まどを あけます。", "id": "Karena panas, saya buka jendela.", "en": "It's hot, so I'll open the window." },
+          { "jp": "この 店[みせ]は たかいですが、おいしいです。", "id": "Toko ini mahal, tetapi enak.", "en": "This place is expensive, but good." },
+          { "jp": "ひるごはんを 食[た]べました。それから、こうえんへ 行[い]きました。", "id": "Saya makan siang. Setelah itu, saya ke taman.", "en": "I had lunch. After that, I went to the park." }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "n5-18",
+    "sections": [
+      {
+        "h": { "id": "Bentuk kamus", "en": "The dictionary form" },
+        "p": [{ "id": "Bentuk kamus adalah bentuk dasar kata kerja (yang tertulis di kamus): のみます → のむ, たべます → たべる, します → する, きます → くる.", "en": "The dictionary form is a verb's base form (the one in dictionaries): のみます → のむ, たべます → たべる, します → する, きます → くる." }]
+      },
+      {
+        "h": { "id": "Urutan kegiatan", "en": "Order of events" },
+        "table": {
+          "head": [{ "id": "pola", "en": "pattern" }, { "id": "arti", "en": "meaning" }],
+          "rows": [
+            [{ "id": "bentuk kamus + まえに", "en": "dictionary form + まえに" }, { "id": "sebelum …", "en": "before …" }],
+            [{ "id": "KB + の + まえに", "en": "noun + の + まえに" }, { "id": "sebelum …", "en": "before …" }],
+            [{ "id": "bentuk た + あとで", "en": "た-form + あとで" }, { "id": "setelah …", "en": "after …" }],
+            [{ "id": "bentuk て + から", "en": "て-form + から" }, { "id": "setelah … (lalu)", "en": "after … (then)" }]
+          ]
+        },
+        "ex": [
+          { "jp": "ねる まえに はを みがきます。", "id": "Sebelum tidur saya gosok gigi.", "en": "I brush my teeth before bed." },
+          { "jp": "しごとの あとで、ジムへ 行[い]きます。", "id": "Setelah kerja, saya ke gym.", "en": "After work I go to the gym." }
+        ]
+      }
+    ]
+  }
+]
