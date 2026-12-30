@@ -1,0 +1,12 @@
+{
+ "id": "s1-test",
+ "level": "n5",
+ "title": {"id": "Ujian Level 1", "en": "Level 1 test"},
+ "intro": {"id": "20 soal dari semua bab Level 1, dalam beberapa bagian. Tanpa nyawa. Nilai minimal 80% untuk membuka level berikutnya.", "en": "20 questions from every Level 1 chapter, in sections. No hearts. Score at least 80% to open the next level."},
+ "passPercent": 80,
+ "sections": [
+  {"key": "moji_goi", "title": {"id": "文字・語彙 Huruf & kosakata", "en": "文字・語彙 Script & vocabulary"}, "count": 8, "fromStages": [], "types": ["kanji_reading", "vocab_jp_id", "vocab_id_jp"]},
+  {"key": "bunpou", "title": {"id": "文法 Tata bahasa", "en": "文法 Grammar"}, "count": 8, "fromStages": [], "types": ["particle", "grammar", "builder", "translate"]},
+  {"key": "choukai", "title": {"id": "聴解 Menyimak", "en": "聴解 Listening"}, "count": 4, "fromStages": [], "types": ["listening"]}
+ ]
+}

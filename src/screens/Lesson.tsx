@@ -6,7 +6,7 @@ import { JpText } from '../components/JpText'
 import { Romaji } from '../components/Romaji'
 import { SpeakButton } from '../components/SpeakButton'
 import { Stars } from '../components/Stars'
-import { curriculum, loadStage, locate } from '../content/loader'
+import { curriculum, loadStage, locate, mapPath } from '../content/loader'
 import type { Bilingual, LevelId } from '../content/schema'
 import { DictHeader, Section, StatusText } from '../dict/ui'
 import { romanizeChunk } from '../engine/kanaToRomaji'
@@ -35,10 +35,11 @@ function LessonPage({ id }: { id: string }) {
   const { points } = useGrammar()
   const [lesson, setLesson] = useState<Lesson | null | undefined>(undefined)
   const [intro, setIntro] = useState<Bilingual | null>(null)
+  const [level, setLevel] = useState<LevelId>('n5')
   const loc = locate(id)!
   const meta = curriculum.levels[loc.levelIndex].stages[loc.stageIndex]
-  const level = loc.level.id as LevelId
   const best = stages[id]
+  const chapter = loc.level.track === 'course' ? loc.stageIndex + 1 : null
 
   useEffect(() => {
     let alive = true
@@ -47,6 +48,7 @@ function LessonPage({ id }: { id: string }) {
         if (!alive) return
         setLesson(all.get(id) ?? null)
         setIntro(stage.intro ?? null)
+        setLevel(stage.level)
       },
       () => alive && setLesson(null),
     )
@@ -55,13 +57,15 @@ function LessonPage({ id }: { id: string }) {
     }
   }, [id])
 
-  const grammar = (points ?? []).filter((g) => g.stages.includes(id))
+  const grammar = (points ?? []).filter((g) => meta.grammar.includes(g.id) || g.stages.includes(id))
 
   return (
     <div className="mx-auto min-h-dvh max-w-xl pb-[max(7rem,calc(env(safe-area-inset-bottom)+6rem))]">
-      <DictHeader title={<JpText text={pick(meta.title)} />} fallback="/" />
+      <DictHeader title={<JpText text={pick(meta.title)} />} fallback={mapPath(id)} />
       <main id="main" tabIndex={-1} className="px-4 outline-none">
-        <p className="mt-5 text-sm font-bold uppercase tracking-wide text-brand-strong">{t('lessonLabel', { n: id.toUpperCase() })}</p>
+        <p className="mt-5 text-sm font-bold uppercase tracking-wide text-brand-strong">
+          {chapter ? `${pick(loc.level.title)} · ${t('chapterLabel', { n: chapter })}` : t('lessonLabel', { n: id.toUpperCase() })}
+        </p>
         <h2 className="mt-1 text-3xl font-extrabold leading-tight"><JpText text={pick(meta.title)} /></h2>
         {best && (
           <p className="mt-2 flex items-center gap-2 text-sm text-muted"><Stars n={best.stars} /> {t('bestScore', { n: best.bestScore })}</p>

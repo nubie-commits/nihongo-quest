@@ -150,7 +150,10 @@ export function GrammarPage() {
   const { isUnlocked } = useProgress()
   const g = points?.find((p) => p.id === id)
   const byId = useMemo(() => new Map((points ?? []).map((p) => [p.id, p])), [points])
-  const stageTitle = (sid: string) => curriculum.levels.flatMap((l) => l.stages).find((s) => s.id === sid)?.title
+  // Map stages that teach this point: chapters listing it, plus stages it names that are on the map.
+  const where = g
+    ? curriculum.levels.flatMap((l) => l.stages.map((s, i) => ({ s, l, i }))).filter(({ s }) => s.grammar.includes(g.id) || g.stages.includes(s.id))
+    : []
 
   return (
     <div className="mx-auto min-h-dvh max-w-xl pb-[max(2rem,env(safe-area-inset-bottom))]">
@@ -221,16 +224,17 @@ export function GrammarPage() {
               </Section>
             )}
 
-            {g.stages.length > 0 && (
+            {where.length > 0 && (
               <Section id="gp-lessons" title={t('grammarLessons')}>
                 <ul className="overflow-hidden rounded-2xl border-2 border-line bg-surface">
-                  {g.stages.map((sid, i) => {
-                    const title = stageTitle(sid)
-                    const label = <><span className="shrink-0 text-sm font-bold text-muted">{sid.toUpperCase()}</span><span className="min-w-0 flex-1 font-bold">{title ? <JpText text={pick(title)} /> : sid}</span></>
+                  {where.map(({ s, l, i: n }, i) => {
+                    const sid = s.id
+                    const tag = l.track === 'course' ? `${pick(l.title).replace(/:.*/, '')} · ${t('chapterLabel', { n: n + 1 })}` : sid.toUpperCase()
+                    const label = <><span className="shrink-0 text-sm font-bold text-muted">{tag}</span><span className="min-w-0 flex-1 font-bold"><JpText text={pick(s.title)} /></span></>
                     return (
                       <li key={sid} className={i > 0 ? 'border-t border-line' : ''}>
                         {isUnlocked(sid) ? (
-                          <Link to={`/play/${sid}`} className="flex min-h-14 items-center gap-3 px-4 py-2 hover:bg-surface-2">
+                          <Link to={`/lesson/${sid}`} className="flex min-h-14 items-center gap-3 px-4 py-2 hover:bg-surface-2">
                             {label}<ChevronRight className="shrink-0 text-muted" width={18} height={18} />
                           </Link>
                         ) : (

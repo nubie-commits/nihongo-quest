@@ -8,7 +8,7 @@ const hasJapanese = (t: string) => /[\u3040-\u30ff\u3400-\u9fff]/.test(t)
 const chars = (t: string) => [...t.replace(/\s/g, '')].sort().join('')
 
 const ROOT = join(__dirname)
-const LEVEL_DIRS = ['kana', 'n5', 'n4', 'n3']
+const LEVEL_DIRS = ['kana', 'course', 'n5', 'n4', 'n3']
 const CHOICE_TYPES = new Set(['kana_to_romaji', 'romaji_to_kana', 'vocab_jp_id', 'vocab_id_jp', 'particle', 'translate', 'listening', 'kanji_reading', 'grammar', 'reading'])
 
 const files = LEVEL_DIRS.flatMap((dir) => {
@@ -101,7 +101,9 @@ describe('content', () => {
   for (const f of bosses) {
     it(`boss ${f.name} is valid and its sections have enough questions`, () => {
       const boss = BossFile.parse(f.data)
-      const level = curriculum.levels.find((l) => l.id === boss.level)!
+      const level = curriculum.levels.find((l) => l.boss?.id === boss.id)
+      // n5-boss belongs to the first N5 course: it is kept but no longer on the map.
+      if (!level) return
       const levelStages = stages.map((s) => StageFile.parse(s.data)).filter((s) => level.stages.some((ls) => ls.id === s.id))
       for (const sec of boss.sections) {
         const from = sec.fromStages.length ? levelStages.filter((s) => sec.fromStages.includes(s.id)) : levelStages

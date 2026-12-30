@@ -2,7 +2,7 @@ import { useCallback, useEffect, useReducer, useRef, useState } from 'react'
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
 import { answerFeedback, fanfare } from '../audio/feedback'
 import { hasJapaneseVoice, stopSpeaking } from '../audio/tts'
-import { curriculum, isBossId, loadBoss, loadStage, nextOnMap } from '../content/loader'
+import { curriculum, isBossId, loadBoss, loadStage, locate, mapPath, nextOnMap } from '../content/loader'
 import { answersOf, displayOption, type Bilingual, type BossFile, type LevelId, type Question, type QuestionType } from '../content/schema'
 import { db, localDay } from '../db/db'
 import { DAILY_BONUS_XP, DAILY_COUNT, drawDaily } from '../engine/daily'
@@ -99,12 +99,13 @@ export function TimeAttackRoute() {
 async function loadSource(mode: PlayMode, id: string | null, unlocked: string[]): Promise<Source> {
   if (mode === 'boss' && id) {
     const boss = await loadBoss(id)
-    const level = curriculum.levels.find((l) => l.id === boss.level)!
+    const level = curriculum.levels.find((l) => l.boss?.id === id)!
     const levelStages = await Promise.all(level.stages.map((s) => loadStage(s.id)))
     return {
       mode, id, level: boss.level, title: boss.title, intro: boss.intro, boss, passPercent: boss.passPercent, lives: null,
       count: boss.sections.reduce((n, s) => n + s.count, 0),
       draw: (excludeTypes, recent) => drawBoss(boss, levelStages, { excludeTypes, recent }),
+      exit: mapPath(id),
     }
   }
   if (mode === 'stage' && id) {
@@ -113,6 +114,7 @@ async function loadSource(mode: PlayMode, id: string | null, unlocked: string[])
       mode, id, level: stage.level, title: stage.title, intro: stage.intro, boss: null, passPercent: STAGE_PASS_PERCENT, lives: LIVES_PER_ATTEMPT,
       count: stage.drawCount,
       draw: (excludeTypes, recent) => drawQuestions(stage.questions, stage.drawCount, { excludeTypes, recent }),
+      exit: mapPath(id),
     }
   }
   if (mode === 'list' && id) {
@@ -189,7 +191,7 @@ async function loadSource(mode: PlayMode, id: string | null, unlocked: string[])
       })
       .filter((q): q is Question => !!q)
     return {
-      mode, id: null, title: { id: 'Ulangan', en: 'Review' }, boss: null, passPercent: null, lives: null,
+      mode, id: null, title: { id: 'Ulangan', en: 'Review' }, boss: null, passPercent: null, lives: null, exit: '/challenge',
       count: Math.min(pool.length, REVIEW_SESSION_SIZE),
       draw: (excludeTypes) => shuffle(pool.filter((q) => !excludeTypes.has(q.type)).slice(0, REVIEW_SESSION_SIZE)).map((q) => withShuffledOptions(q)),
     }
@@ -197,13 +199,13 @@ async function loadSource(mode: PlayMode, id: string | null, unlocked: string[])
   const files = await Promise.all(unlocked.map((s) => loadStage(s)))
   if (mode === 'timeattack') {
     return {
-      mode, id: null, title: { id: 'Time Attack', en: 'Time Attack' }, boss: null, passPercent: null, lives: null,
+      mode, id: null, title: { id: 'Time Attack', en: 'Time Attack' }, boss: null, passPercent: null, lives: null, exit: '/challenge',
       count: TIME_ATTACK_SECONDS,
       draw: () => drawTimeAttack(files.map((f) => f.questions)),
     }
   }
   return {
-    mode: 'daily', id: null, title: { id: 'Tantangan Harian', en: 'Daily Challenge' }, boss: null, passPercent: null, lives: null,
+    mode: 'daily', id: null, title: { id: 'Tantangan Harian', en: 'Daily Challenge' }, boss: null, passPercent: null, lives: null, exit: '/challenge',
     count: DAILY_COUNT,
     draw: (excludeTypes) => drawDaily(files.map((f) => f.questions), localDay(), excludeTypes),
   }
@@ -434,6 +436,8 @@ function Result({ source, session, outcome, onRetry, onReload }: { source: Sourc
   const rankBefore = outcome && rankFor(outcome.profileBefore.xp).rank
   const rankAfter = outcome && rankFor(outcome.profileAfter.xp).rank
   const mistakes = session.answers.filter((a) => !a.correct)
+  // Tantangan chapters and level tests get their own wording; Kana keeps stages and the boss.
+  const course = !!source.id && locate(source.id)?.level.track === 'course'
 
   const title =
     source.mode === 'review' ? t('resultReviewDone')
@@ -441,8 +445,9 @@ function Result({ source, session, outcome, onRetry, onReload }: { source: Sourc
     : source.mode === 'list' || source.mode === 'grammar' ? t('resultListDone')
     : source.mode === 'grammar-challenge' ? (passed ? t('resultChallengePassed') : t('resultFailed'))
     : isTA ? t('resultTimeUp')
+    : source.mode === 'boss' && course ? (passed ? t('resultTestPassed') : t('resultTestFailed'))
     : source.mode === 'boss' ? (passed ? t('resultBossPassed') : t('resultBossFailed'))
-    : passed ? t('resultPassed') : session.endReason === 'out_of_lives' ? t('resultOutOfLives') : t('resultFailed')
+    : passed ? t(course ? 'resultChapterPassed' : 'resultPassed') : session.endReason === 'out_of_lives' ? t('resultOutOfLives') : t('resultFailed')
 
   const label = (q: Question, text: string) => {
     const l = displayOption(q, text, lang)
@@ -492,13 +497,14 @@ function Result({ source, session, outcome, onRetry, onReload }: { source: Sourc
       </main>
       <div className="mt-6 flex flex-col gap-3">
         {canContinue ? (
-          <PrimaryButton onClick={() => navigate(`/play/${next}`)}>{t('continue')}</PrimaryButton>
+          // The next chapter opens on its lesson page; a level test starts straight away.
+          <PrimaryButton onClick={() => navigate(isBossId(next) ? `/play/${next}` : `/lesson/${next}`)}>{t('continue')}</PrimaryButton>
         ) : source.mode === 'review' ? (
-          dueCount > 0 ? <PrimaryButton onClick={onReload}>{t('review')} ({t('dueCount', { n: dueCount })})</PrimaryButton> : <PrimaryButton onClick={() => navigate('/')}>{t('home')}</PrimaryButton>
+          dueCount > 0 ? <PrimaryButton onClick={onReload}>{t('review')} ({t('dueCount', { n: dueCount })})</PrimaryButton> : <PrimaryButton onClick={() => navigate(source.exit ?? '/')}>{t('back')}</PrimaryButton>
         ) : isTA ? (
           <PrimaryButton onClick={onRetry}>{t('retry')}</PrimaryButton>
         ) : source.mode === 'daily' ? (
-          <PrimaryButton onClick={() => navigate('/')}>{t('home')}</PrimaryButton>
+          <PrimaryButton onClick={() => navigate(source.exit ?? '/')}>{t('back')}</PrimaryButton>
         ) : source.mode === 'grammar-daily' ? (
           <PrimaryButton onClick={() => navigate(source.exit ?? '/grammar')}>{t('grammarBack')}</PrimaryButton>
         ) : (
@@ -513,7 +519,7 @@ function Result({ source, session, outcome, onRetry, onReload }: { source: Sourc
         {(source.mode === 'stage' || source.mode === 'boss' || isTA || (source.mode === 'review' && dueCount > 0)) && (
           <div className="grid grid-cols-2 gap-3">
             {canContinue && <SecondaryButton onClick={onRetry}>{t('retry')}</SecondaryButton>}
-            <SecondaryButton onClick={() => navigate('/')} className={canContinue ? '' : 'col-span-2'}>{t('home')}</SecondaryButton>
+            <SecondaryButton onClick={() => navigate(source.exit ?? '/')} className={canContinue ? '' : 'col-span-2'}>{t('back')}</SecondaryButton>
           </div>
         )}
       </div>

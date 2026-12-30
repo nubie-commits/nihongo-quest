@@ -6,14 +6,17 @@ import { parseLessons } from './lesson'
 const raw = import.meta.glob<unknown>('../content/lessons/*.json', { eager: true, import: 'default' })
 const lessons = parseLessons(Object.keys(raw).sort().map((k) => raw[k]))
 const stageIds = (curriculum as { levels: { stages: { id: string }[] }[] }).levels.flatMap((l) => l.stages.map((s) => s.id))
+// Lessons of the first N5 course stay for stages that are no longer on the map; their files remain.
+const stageFiles = new Set(Object.keys(import.meta.glob('../content/{kana,course,n5,n4}/*.json')).map((k) => k.split('/').pop()!.replace('.json', '')))
 
 // Every kanji in running text needs furigana (tables may pair kanji with a kana column instead).
 const KANJI_OUTSIDE_FURIGANA = /[㐀-鿿豈-﫿々](?![㐀-鿿豈-﫿々]*\[)/
 const furiganaOk = (s: string) => !KANJI_OUTSIDE_FURIGANA.test(s) && /^[^[\]]*(\[[ぁ-ゖー]+\][^[\]]*)*$/.test(s)
 
 describe('lessons', () => {
-  it('every stage has exactly one lesson, and every lesson has a stage', () => {
-    expect([...lessons.keys()].sort()).toEqual([...stageIds].sort())
+  it('every map stage has a lesson, and every lesson has a stage file', () => {
+    expect(stageIds.filter((id) => !lessons.has(id))).toEqual([])
+    expect([...lessons.keys()].filter((id) => !stageFiles.has(id))).toEqual([])
   })
 
   it('running text has furigana, examples have romaji', () => {

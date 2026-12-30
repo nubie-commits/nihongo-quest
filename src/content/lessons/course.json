@@ -1,0 +1,2301 @@
+[
+  {
+    "stage": "c01",
+    "sections": [
+      {
+        "h": {
+          "id": "Salam sepanjang hari",
+          "en": "Greetings through the day"
+        },
+        "p": [
+          {
+            "id": "Salam Jepang berubah menurut waktu. Bentuk panjang dengan ございます lebih sopan; dengan teman cukup bentuk pendek.",
+            "en": "Japanese greetings change with the time of day. The long forms with ございます are polite; with friends the short forms are fine."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "salam",
+              "en": "greeting"
+            },
+            {
+              "id": "arti",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "おはようございます",
+              {
+                "id": "selamat pagi (sopan)",
+                "en": "good morning (polite)"
+              }
+            ],
+            [
+              "おはよう",
+              {
+                "id": "pagi! (santai)",
+                "en": "morning! (casual)"
+              }
+            ],
+            [
+              "こんにちは",
+              {
+                "id": "halo, selamat siang",
+                "en": "hello, good afternoon"
+              }
+            ],
+            [
+              "こんばんは",
+              {
+                "id": "selamat malam (bertemu)",
+                "en": "good evening (meeting)"
+              }
+            ],
+            [
+              "おやすみなさい",
+              {
+                "id": "selamat tidur",
+                "en": "good night (going to bed)"
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "h": {
+          "id": "Terima kasih, maaf, permisi",
+          "en": "Thanks, sorry, excuse me"
+        },
+        "p": [
+          {
+            "id": "すみません sangat serbaguna: untuk minta maaf, memanggil pelayan (\"permisi\"), dan berterima kasih saat merepotkan orang.",
+            "en": "すみません is very versatile: it apologises, gets attention (\"excuse me\") and thanks someone who went to trouble for you."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "ありがとうございます。",
+            "id": "Terima kasih.",
+            "en": "Thank you."
+          },
+          {
+            "jp": "どういたしまして。",
+            "id": "Sama-sama.",
+            "en": "You’re welcome."
+          },
+          {
+            "jp": "すみません。",
+            "id": "Maaf / permisi.",
+            "en": "Sorry / excuse me."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Saat makan dan berpisah",
+          "en": "At meals and when parting"
+        },
+        "ex": [
+          {
+            "jp": "いただきます。",
+            "id": "Diucapkan sebelum makan.",
+            "en": "Said before eating."
+          },
+          {
+            "jp": "ごちそうさまでした。",
+            "id": "Diucapkan sesudah makan.",
+            "en": "Said after eating."
+          },
+          {
+            "jp": "さようなら。",
+            "id": "Selamat tinggal.",
+            "en": "Goodbye."
+          },
+          {
+            "jp": "じゃ、また あした。",
+            "id": "Sampai besok.",
+            "en": "See you tomorrow."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "c02",
+    "sections": [
+      {
+        "h": {
+          "id": "Ungkapan di kelas",
+          "en": "Classroom phrases"
+        },
+        "p": [
+          {
+            "id": "Ungkapan ini membantu saat belajar dengan guru atau teman Jepang. おねがいします berarti \"tolong\".",
+            "en": "These help when studying with a teacher or Japanese friends. おねがいします means \"please\"."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "わかりました。",
+            "id": "Saya mengerti.",
+            "en": "I understand."
+          },
+          {
+            "jp": "わかりません。",
+            "id": "Saya tidak mengerti.",
+            "en": "I don’t understand."
+          },
+          {
+            "jp": "もう いちど おねがいします。",
+            "id": "Tolong sekali lagi.",
+            "en": "Once more, please."
+          },
+          {
+            "jp": "ゆっくり おねがいします。",
+            "id": "Tolong pelan-pelan.",
+            "en": "Slowly, please."
+          },
+          {
+            "jp": "しつもんが あります。",
+            "id": "Saya punya pertanyaan.",
+            "en": "I have a question."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Angka 0–10",
+          "en": "Numbers 0–10"
+        },
+        "p": [
+          {
+            "id": "Angka 4, 7 dan 9 punya dua bacaan. Untuk menghitung biasa, よん, なな dan きゅう paling umum.",
+            "en": "4, 7 and 9 have two readings. When counting, よん, なな and きゅう are the most common."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "angka",
+              "en": "number"
+            },
+            {
+              "id": "bacaan",
+              "en": "reading"
+            }
+          ],
+          "rows": [
+            [
+              "0",
+              "ゼロ / れい"
+            ],
+            [
+              "1",
+              "いち"
+            ],
+            [
+              "2",
+              "に"
+            ],
+            [
+              "3",
+              "さん"
+            ],
+            [
+              "4",
+              "よん / し"
+            ],
+            [
+              "5",
+              "ご"
+            ],
+            [
+              "6",
+              "ろく"
+            ],
+            [
+              "7",
+              "なな / しち"
+            ],
+            [
+              "8",
+              "はち"
+            ],
+            [
+              "9",
+              "きゅう / く"
+            ],
+            [
+              "10",
+              "じゅう"
+            ]
+          ]
+        }
+      },
+      {
+        "h": {
+          "id": "Puluhan, ratusan, ribuan",
+          "en": "Tens, hundreds, thousands"
+        },
+        "p": [
+          {
+            "id": "Angka besar disusun seperti blok: にじゅう さん = 2×10 + 3 = 23. Perhatikan bunyi yang berubah: さんびゃく (300), ろっぴゃく (600), はっぴゃく (800), さんぜん (3.000), はっせん (8.000).",
+            "en": "Big numbers are built in blocks: にじゅう さん = 2×10 + 3 = 23. Watch the sound changes: さんびゃく (300), ろっぴゃく (600), はっぴゃく (800), さんぜん (3,000), はっせん (8,000)."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "angka",
+              "en": "number"
+            },
+            {
+              "id": "bacaan",
+              "en": "reading"
+            }
+          ],
+          "rows": [
+            [
+              "20",
+              "にじゅう"
+            ],
+            [
+              "100",
+              "ひゃく"
+            ],
+            [
+              "300",
+              "さんびゃく"
+            ],
+            [
+              "1.000",
+              "せん"
+            ],
+            [
+              "10.000",
+              "いちまん"
+            ]
+          ]
+        }
+      },
+      {
+        "h": {
+          "id": "Bertanya kata",
+          "en": "Asking for a word"
+        },
+        "p": [
+          {
+            "id": "Untuk menanyakan kata dalam bahasa Jepang: (kata)は 日本語[にほんご]で なんですか.",
+            "en": "To ask for a word in Japanese: (word)は 日本語[にほんご]で なんですか."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "これは 日本語[にほんご]で なんですか。",
+            "id": "Ini bahasa Jepangnya apa?",
+            "en": "What is this in Japanese?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "c03",
+    "sections": [
+      {
+        "h": {
+          "id": "A は B です",
+          "en": "A は B です"
+        },
+        "p": [
+          {
+            "id": "Pola dasar: A は B です = A adalah B. は (dibaca \"wa\") menandai topik. です membuat kalimat sopan.",
+            "en": "The basic pattern: A は B です = A is B. は (read \"wa\") marks the topic. です makes it polite."
+          },
+          {
+            "id": "Negatif: じゃないです (atau じゃありません). Pertanyaan: tambahkan か di akhir, tanpa mengubah urutan kata.",
+            "en": "Negative: じゃないです (or じゃありません). Question: add か at the end; word order stays the same."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "わたしは アニです。",
+            "id": "Saya Ani.",
+            "en": "I’m Ani."
+          },
+          {
+            "jp": "わたしは 学生[がくせい]じゃないです。",
+            "id": "Saya bukan pelajar.",
+            "en": "I’m not a student."
+          },
+          {
+            "jp": "マリアさんは 先生[せんせい]ですか。",
+            "id": "Apakah Maria guru?",
+            "en": "Is Maria a teacher?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Asal, pekerjaan, bahasa",
+          "en": "Origin, job, languages"
+        },
+        "p": [
+          {
+            "id": "Negara + じん = orang (negara itu). (tempat)から 来[き]ました = saya dari (tempat). (bahasa)が できます = bisa (bahasa).",
+            "en": "Country + じん = a person from there. (place)から 来[き]ました = I come from (place). (language)が できます = I can speak (language)."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "インドネシアじんです。",
+            "id": "Saya orang Indonesia.",
+            "en": "I’m Indonesian."
+          },
+          {
+            "jp": "ジャカルタから 来[き]ました。",
+            "id": "Saya dari Jakarta.",
+            "en": "I’m from Jakarta."
+          },
+          {
+            "jp": "日本語[にほんご]が すこし できます。",
+            "id": "Saya bisa sedikit bahasa Jepang.",
+            "en": "I can speak a little Japanese."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Perkenalan lengkap",
+          "en": "A full introduction"
+        },
+        "p": [
+          {
+            "id": "さん dipakai setelah nama orang lain, tidak pernah untuk diri sendiri.",
+            "en": "さん goes after other people’s names, never after your own."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "はじめまして。",
+            "id": "Salam kenal.",
+            "en": "Nice to meet you."
+          },
+          {
+            "jp": "わたしは エンジニアです。",
+            "id": "Saya insinyur.",
+            "en": "I’m an engineer."
+          },
+          {
+            "jp": "どうぞ よろしく おねがいします。",
+            "id": "Mohon bantuannya.",
+            "en": "Pleased to meet you."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "c04",
+    "sections": [
+      {
+        "h": {
+          "id": "Keluarga sendiri dan keluarga orang lain",
+          "en": "My family and yours"
+        },
+        "p": [
+          {
+            "id": "Bahasa Jepang memakai kata berbeda untuk keluarga sendiri (rendah hati) dan keluarga orang lain (hormat).",
+            "en": "Japanese uses different words for your own family (humble) and someone else’s (respectful)."
+          }
+        ],
+        "table": {
+          "head": [
+            "",
+            {
+              "id": "keluarga saya",
+              "en": "my family"
+            },
+            {
+              "id": "keluarga Anda",
+              "en": "your family"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "id": "ayah",
+                "en": "father"
+              },
+              "ちち",
+              "おとうさん"
+            ],
+            [
+              {
+                "id": "ibu",
+                "en": "mother"
+              },
+              "はは",
+              "おかあさん"
+            ],
+            [
+              {
+                "id": "kakak laki-laki",
+                "en": "older brother"
+              },
+              "あに",
+              "おにいさん"
+            ],
+            [
+              {
+                "id": "kakak perempuan",
+                "en": "older sister"
+              },
+              "あね",
+              "おねえさん"
+            ],
+            [
+              {
+                "id": "adik laki-laki",
+                "en": "younger brother"
+              },
+              "おとうと",
+              "おとうとさん"
+            ],
+            [
+              {
+                "id": "adik perempuan",
+                "en": "younger sister"
+              },
+              "いもうと",
+              "いもうとさん"
+            ]
+          ]
+        }
+      },
+      {
+        "h": {
+          "id": "Berapa orang, berapa umur",
+          "en": "How many people, how old"
+        },
+        "p": [
+          {
+            "id": "Orang dihitung dengan ～にん, kecuali 1 dan 2: ひとり, ふたり. Umur memakai ～さい; perhatikan いっさい (1), はっさい (8), じゅっさい (10). Umur 20 punya kata khusus: はたち.",
+            "en": "People are counted with ～にん, except 1 and 2: ひとり, ふたり. Age uses ～さい; note いっさい (1), はっさい (8), じゅっさい (10). Twenty has its own word: はたち."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "かぞくは よにんです。",
+            "id": "Keluarga saya empat orang.",
+            "en": "There are four of us in my family."
+          },
+          {
+            "jp": "おとうとは じゅうさんさいです。",
+            "id": "Adik laki-laki saya tiga belas tahun.",
+            "en": "My younger brother is thirteen."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Tempat tinggal",
+          "en": "Where you live"
+        },
+        "p": [
+          {
+            "id": "(tempat)に すんでいます = tinggal di (tempat). Gunakan に, bukan で.",
+            "en": "(place)に すんでいます = live in (place). Use に, not で."
+          },
+          {
+            "id": "も berarti \"juga\": あにも 学生[がくせい]です = kakak laki-laki saya juga pelajar.",
+            "en": "も means \"also\": あにも 学生[がくせい]です = my brother is a student too."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "わたしは バンドンに すんでいます。",
+            "id": "Saya tinggal di Bandung.",
+            "en": "I live in Bandung."
+          },
+          {
+            "jp": "ちちも ははも ジャカルタに すんでいます。",
+            "id": "Ayah dan ibu saya juga tinggal di Jakarta.",
+            "en": "Both my parents live in Jakarta."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "c05",
+    "sections": [
+      {
+        "h": {
+          "id": "Kata makanan",
+          "en": "Food words"
+        },
+        "table": {
+          "head": [
+            {
+              "id": "kata",
+              "en": "word"
+            },
+            {
+              "id": "arti",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "ごはん",
+              {
+                "id": "nasi; makanan",
+                "en": "rice; a meal"
+              }
+            ],
+            [
+              "パン",
+              {
+                "id": "roti",
+                "en": "bread"
+              }
+            ],
+            [
+              "にく",
+              {
+                "id": "daging",
+                "en": "meat"
+              }
+            ],
+            [
+              "さかな",
+              {
+                "id": "ikan",
+                "en": "fish"
+              }
+            ],
+            [
+              "やさい",
+              {
+                "id": "sayur",
+                "en": "vegetables"
+              }
+            ],
+            [
+              "くだもの",
+              {
+                "id": "buah",
+                "en": "fruit"
+              }
+            ],
+            [
+              "たまご",
+              {
+                "id": "telur",
+                "en": "egg"
+              }
+            ],
+            [
+              "ぎゅうにゅう",
+              {
+                "id": "susu",
+                "en": "milk"
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "h": {
+          "id": "Suka: ～が すきです",
+          "en": "Liking: ～が すきです"
+        },
+        "p": [
+          {
+            "id": "すき adalah kata sifat, bukan kata kerja. Benda yang disukai ditandai が, bukan を.",
+            "en": "すき is an adjective, not a verb. The thing you like takes が, not を."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "なにが すきですか。",
+            "id": "Kamu suka apa?",
+            "en": "What do you like?"
+          },
+          {
+            "jp": "さかなが すきです。",
+            "id": "Saya suka ikan.",
+            "en": "I like fish."
+          },
+          {
+            "jp": "パンと ごはんが すきです。",
+            "id": "Saya suka roti dan nasi.",
+            "en": "I like bread and rice."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Seberapa suka",
+          "en": "How much you like it"
+        },
+        "p": [
+          {
+            "id": "とても dan だいすき dipakai dengan kalimat positif. あまり selalu dengan negatif: あまり すきじゃないです = kurang suka.",
+            "en": "とても and だいすき go with positives. あまり always takes a negative: あまり すきじゃないです = don’t like it much."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "ungkapan",
+              "en": "phrase"
+            },
+            {
+              "id": "arti",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "だいすきです",
+              {
+                "id": "sangat suka",
+                "en": "love it"
+              }
+            ],
+            [
+              "とても すきです",
+              {
+                "id": "suka sekali",
+                "en": "like it a lot"
+              }
+            ],
+            [
+              "すきです",
+              {
+                "id": "suka",
+                "en": "like it"
+              }
+            ],
+            [
+              "あまり すきじゃないです",
+              {
+                "id": "kurang suka",
+                "en": "don’t like it much"
+              }
+            ],
+            [
+              "きらいです",
+              {
+                "id": "tidak suka",
+                "en": "dislike it"
+              }
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "stage": "c06",
+    "sections": [
+      {
+        "h": {
+          "id": "Kata kerja ～ます",
+          "en": "～ます verbs"
+        },
+        "p": [
+          {
+            "id": "Kata kerja sopan berakhir ～ます. Negatifnya ～ません. Bentuk ini dipakai untuk kebiasaan dan masa depan.",
+            "en": "Polite verbs end in ～ます; the negative is ～ません. This form covers habits and the future."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "kata kerja",
+              "en": "verb"
+            },
+            {
+              "id": "arti",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "たべます",
+              {
+                "id": "makan",
+                "en": "eat"
+              }
+            ],
+            [
+              "のみます",
+              {
+                "id": "minum",
+                "en": "drink"
+              }
+            ],
+            [
+              "かいます",
+              {
+                "id": "membeli",
+                "en": "buy"
+              }
+            ],
+            [
+              "つくります",
+              {
+                "id": "membuat, memasak",
+                "en": "make, cook"
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "h": {
+          "id": "を untuk objek, で untuk tempat",
+          "en": "を for the object, で for the place"
+        },
+        "p": [
+          {
+            "id": "Benda yang dimakan atau diminum ditandai を (dibaca \"o\"). Tempat kegiatan ditandai で. で juga menandai alat: はしで = dengan sumpit.",
+            "en": "What you eat or drink takes を (read \"o\"). Where you do it takes で. で also marks a tool: はしで = with chopsticks."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "まいあさ コーヒーを のみます。",
+            "id": "Setiap pagi saya minum kopi.",
+            "en": "I drink coffee every morning."
+          },
+          {
+            "jp": "しょくどうで ひるごはんを たべます。",
+            "id": "Saya makan siang di kantin.",
+            "en": "I eat lunch in the cafeteria."
+          },
+          {
+            "jp": "はしで たべます。",
+            "id": "Saya makan dengan sumpit.",
+            "en": "I eat with chopsticks."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Waktu makan",
+          "en": "Mealtimes"
+        },
+        "p": [
+          {
+            "id": "あさごはん (sarapan), ひるごはん (makan siang), ばんごはん (makan malam). なにも + negatif = tidak … apa pun.",
+            "en": "あさごはん (breakfast), ひるごはん (lunch), ばんごはん (dinner). なにも + negative = nothing at all."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "あさは なにも たべません。",
+            "id": "Pagi hari saya tidak makan apa-apa.",
+            "en": "I don’t eat anything in the morning."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "c07",
+    "sections": [
+      {
+        "h": {
+          "id": "Ruangan di rumah",
+          "en": "Rooms of a home"
+        },
+        "table": {
+          "head": [
+            {
+              "id": "kata",
+              "en": "word"
+            },
+            {
+              "id": "arti",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "いえ / うち",
+              {
+                "id": "rumah",
+                "en": "house / home"
+              }
+            ],
+            [
+              "アパート",
+              {
+                "id": "apartemen",
+                "en": "apartment"
+              }
+            ],
+            [
+              "へや",
+              {
+                "id": "kamar",
+                "en": "room"
+              }
+            ],
+            [
+              "だいどころ",
+              {
+                "id": "dapur",
+                "en": "kitchen"
+              }
+            ],
+            [
+              "おふろ",
+              {
+                "id": "kamar mandi",
+                "en": "bath"
+              }
+            ],
+            [
+              "トイレ",
+              {
+                "id": "toilet",
+                "en": "toilet"
+              }
+            ],
+            [
+              "にわ",
+              {
+                "id": "halaman",
+                "en": "garden"
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "h": {
+          "id": "あります dan います",
+          "en": "あります and います"
+        },
+        "p": [
+          {
+            "id": "Untuk benda dan tumbuhan pakai あります; untuk manusia dan hewan pakai います. Tempatnya ditandai に: (tempat)に (benda)が あります.",
+            "en": "Use あります for things and plants, います for people and animals. The place takes に: (place)に (thing)が あります."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "だいどころに れいぞうこが あります。",
+            "id": "Di dapur ada kulkas.",
+            "en": "There’s a fridge in the kitchen."
+          },
+          {
+            "jp": "にわに いぬが います。",
+            "id": "Di halaman ada anjing.",
+            "en": "There’s a dog in the garden."
+          },
+          {
+            "jp": "にわが ありません。",
+            "id": "Tidak ada halaman.",
+            "en": "There’s no garden."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Menghitung benda: ひとつ, ふたつ…",
+          "en": "Counting things: ひとつ, ふたつ…"
+        },
+        "p": [
+          {
+            "id": "Benda umum dihitung dengan angka Jepang asli. Jumlahnya diletakkan tepat sebelum kata kerja. Bertanya: いくつ.",
+            "en": "General things use the native Japanese numbers. The number goes right before the verb. To ask: いくつ."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "jumlah",
+              "en": "number"
+            },
+            {
+              "id": "bacaan",
+              "en": "reading"
+            }
+          ],
+          "rows": [
+            [
+              "1",
+              "ひとつ"
+            ],
+            [
+              "2",
+              "ふたつ"
+            ],
+            [
+              "3",
+              "みっつ"
+            ],
+            [
+              "4",
+              "よっつ"
+            ],
+            [
+              "5",
+              "いつつ"
+            ],
+            [
+              "6",
+              "むっつ"
+            ],
+            [
+              "7",
+              "ななつ"
+            ],
+            [
+              "8",
+              "やっつ"
+            ],
+            [
+              "9",
+              "ここのつ"
+            ],
+            [
+              "10",
+              "とお"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "stage": "c08",
+    "sections": [
+      {
+        "h": {
+          "id": "Letak benda",
+          "en": "Where things are"
+        },
+        "p": [
+          {
+            "id": "Pola: (benda acuan)の (posisi)に (benda)が あります/います.",
+            "en": "Pattern: (reference)の (position)に (thing)が あります/います."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "kata",
+              "en": "word"
+            },
+            {
+              "id": "arti",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "うえ",
+              {
+                "id": "atas",
+                "en": "on, above"
+              }
+            ],
+            [
+              "した",
+              {
+                "id": "bawah",
+                "en": "under"
+              }
+            ],
+            [
+              "なか",
+              {
+                "id": "dalam",
+                "en": "inside"
+              }
+            ],
+            [
+              "まえ",
+              {
+                "id": "depan",
+                "en": "in front"
+              }
+            ],
+            [
+              "うしろ",
+              {
+                "id": "belakang",
+                "en": "behind"
+              }
+            ],
+            [
+              "となり",
+              {
+                "id": "sebelah",
+                "en": "next to"
+              }
+            ]
+          ]
+        },
+        "ex": [
+          {
+            "jp": "つくえの うえに ほんが あります。",
+            "id": "Di atas meja ada buku.",
+            "en": "There’s a book on the desk."
+          },
+          {
+            "jp": "いすの したに ねこが います。",
+            "id": "Di bawah kursi ada kucing.",
+            "en": "There’s a cat under the chair."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Kata sifat い dan な",
+          "en": "い and な adjectives"
+        },
+        "p": [
+          {
+            "id": "Ada dua jenis kata sifat. Kata sifat い berakhir dengan い (おおきい, たかい). Kata sifat な tidak (きれい, しずか), walaupun きれい berakhir dengan bunyi い.",
+            "en": "There are two kinds. い-adjectives end in い (おおきい, たかい). な-adjectives do not (きれい, しずか), even though きれい ends in an い sound."
+          }
+        ],
+        "table": {
+          "head": [
+            "",
+            {
+              "id": "positif",
+              "en": "positive"
+            },
+            {
+              "id": "negatif",
+              "en": "negative"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "id": "い",
+                "en": "い"
+              },
+              "たかいです",
+              "たかくないです"
+            ],
+            [
+              {
+                "id": "な",
+                "en": "な"
+              },
+              "きれいです",
+              "きれいじゃないです"
+            ],
+            [
+              {
+                "id": "いい (khusus)",
+                "en": "いい (special)"
+              },
+              "いいです",
+              "よくないです"
+            ]
+          ]
+        }
+      },
+      {
+        "h": {
+          "id": "Memuji kamar",
+          "en": "Complimenting a room"
+        },
+        "p": [
+          {
+            "id": "ね di akhir kalimat mengajak lawan bicara setuju: いい へやですね = kamarnya bagus, ya.",
+            "en": "ね at the end invites agreement: いい へやですね = nice room, isn’t it?"
+          }
+        ],
+        "ex": [
+          {
+            "jp": "ひろくて いい へやですね。",
+            "id": "Kamarnya luas dan bagus, ya.",
+            "en": "What a nice, spacious room."
+          },
+          {
+            "jp": "この へやは あまり ひろくないです。",
+            "id": "Kamar ini tidak terlalu luas.",
+            "en": "This room isn’t very big."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "c09",
+    "sections": [
+      {
+        "h": {
+          "id": "Jam dan menit",
+          "en": "Hours and minutes"
+        },
+        "p": [
+          {
+            "id": "Jam: angka + じ. Perhatikan よじ (4), しちじ (7), くじ (9). Menit: ～ふん atau ～ぷん: いっぷん, さんぷん, ろっぷん, じゅっぷん. Setengah = はん.",
+            "en": "Hours: number + じ. Note よじ (4), しちじ (7), くじ (9). Minutes: ～ふん or ～ぷん: いっぷん, さんぷん, ろっぷん, じゅっぷん. Half past = はん."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "waktu",
+              "en": "time"
+            },
+            {
+              "id": "bacaan",
+              "en": "reading"
+            }
+          ],
+          "rows": [
+            [
+              "4:00",
+              "よじ"
+            ],
+            [
+              "7:30",
+              "しちじ はん"
+            ],
+            [
+              "9:10",
+              "くじ じゅっぷん"
+            ],
+            [
+              "12:05",
+              "じゅうにじ ごふん"
+            ]
+          ]
+        },
+        "ex": [
+          {
+            "jp": "いま なんじですか。",
+            "id": "Sekarang jam berapa?",
+            "en": "What time is it?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "に untuk jam",
+          "en": "に for clock times"
+        },
+        "p": [
+          {
+            "id": "Kegiatan pada jam tertentu: (jam)に + kata kerja. Kata seperti まいあさ (setiap pagi) dan あした (besok) tidak memakai に.",
+            "en": "An action at a clock time: (time)に + verb. Words like まいあさ (every morning) and あした (tomorrow) take no に."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "しちじに おきます。",
+            "id": "Saya bangun jam tujuh.",
+            "en": "I get up at seven."
+          },
+          {
+            "jp": "まいばん じゅういちじに ねます。",
+            "id": "Setiap malam saya tidur jam sebelas.",
+            "en": "I go to bed at eleven every night."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Lampau: ～ました",
+          "en": "Past: ～ました"
+        },
+        "p": [
+          {
+            "id": "～ます → ～ました (sudah), ～ません → ～ませんでした (tidak, di masa lalu).",
+            "en": "～ます → ～ました (did), ～ません → ～ませんでした (didn’t)."
+          }
+        ],
+        "table": {
+          "head": [
+            "",
+            {
+              "id": "sekarang/nanti",
+              "en": "non-past"
+            },
+            {
+              "id": "lampau",
+              "en": "past"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "id": "positif",
+                "en": "positive"
+              },
+              "みます",
+              "みました"
+            ],
+            [
+              {
+                "id": "negatif",
+                "en": "negative"
+              },
+              "みません",
+              "みませんでした"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "stage": "c10",
+    "sections": [
+      {
+        "h": {
+          "id": "Hari dalam seminggu",
+          "en": "Days of the week"
+        },
+        "table": {
+          "head": [
+            {
+              "id": "hari",
+              "en": "day"
+            },
+            {
+              "id": "bacaan",
+              "en": "reading"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "id": "Senin",
+                "en": "Monday"
+              },
+              "げつようび"
+            ],
+            [
+              {
+                "id": "Selasa",
+                "en": "Tuesday"
+              },
+              "かようび"
+            ],
+            [
+              {
+                "id": "Rabu",
+                "en": "Wednesday"
+              },
+              "すいようび"
+            ],
+            [
+              {
+                "id": "Kamis",
+                "en": "Thursday"
+              },
+              "もくようび"
+            ],
+            [
+              {
+                "id": "Jumat",
+                "en": "Friday"
+              },
+              "きんようび"
+            ],
+            [
+              {
+                "id": "Sabtu",
+                "en": "Saturday"
+              },
+              "どようび"
+            ],
+            [
+              {
+                "id": "Minggu",
+                "en": "Sunday"
+              },
+              "にちようび"
+            ]
+          ]
+        }
+      },
+      {
+        "h": {
+          "id": "Tanggal",
+          "en": "Dates"
+        },
+        "p": [
+          {
+            "id": "Tanggal 1–10 punya bacaan khusus: ついたち, ふつか, みっか, よっか, いつか, むいか, なのか, ようか, ここのか, とおか. Juga はつか (20). Bulan: angka + がつ.",
+            "en": "Dates 1–10 have special readings: ついたち, ふつか, みっか, よっか, いつか, むいか, なのか, ようか, ここのか, とおか. Also はつか (20th). Months: number + がつ."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "たんじょうびは ごがつ いつかです。",
+            "id": "Ulang tahun saya tanggal lima Mei.",
+            "en": "My birthday is the fifth of May."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Mengatur janji",
+          "en": "Making plans"
+        },
+        "p": [
+          {
+            "id": "Tanya waktu yang cocok: いつが いいですか. Usulkan: (hari)は どうですか. Menolak halus: (hari)は ちょっと…, tanpa menyelesaikan kalimat.",
+            "en": "Ask what suits: いつが いいですか. Suggest: (day)は どうですか. Decline softly: (day)は ちょっと…, leaving it unfinished."
+          },
+          {
+            "id": "から dan まで = dari dan sampai: くじから ごじまで.",
+            "en": "から and まで = from and until: くじから ごじまで."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "A：どようびは どうですか。",
+            "id": "A: Bagaimana kalau Sabtu?",
+            "en": "A: How about Saturday?"
+          },
+          {
+            "jp": "B：すみません、どようびは ちょっと…",
+            "id": "B: Maaf, Sabtu agak…",
+            "en": "B: Sorry, Saturday is a bit…"
+          },
+          {
+            "jp": "A：じゃ、にちようびは？",
+            "id": "A: Kalau Minggu?",
+            "en": "A: Then how about Sunday?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "c11",
+    "sections": [
+      {
+        "h": {
+          "id": "Hobi",
+          "en": "Hobbies"
+        },
+        "p": [
+          {
+            "id": "Tanya: しゅみは なんですか. Jawab dengan kata benda atau kegiatan.",
+            "en": "Ask: しゅみは なんですか. Answer with a noun or an activity."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "kata",
+              "en": "word"
+            },
+            {
+              "id": "arti",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "スポーツ",
+              {
+                "id": "olahraga",
+                "en": "sport"
+              }
+            ],
+            [
+              "おんがく",
+              {
+                "id": "musik",
+                "en": "music"
+              }
+            ],
+            [
+              "えいが",
+              {
+                "id": "film",
+                "en": "film"
+              }
+            ],
+            [
+              "りょうり",
+              {
+                "id": "memasak",
+                "en": "cooking"
+              }
+            ],
+            [
+              "りょこう",
+              {
+                "id": "jalan-jalan",
+                "en": "travel"
+              }
+            ],
+            [
+              "どくしょ",
+              {
+                "id": "membaca buku",
+                "en": "reading"
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "h": {
+          "id": "Bisa dan pandai",
+          "en": "Can and good at"
+        },
+        "p": [
+          {
+            "id": "(kegiatan)が できます = bisa. (kegiatan)が じょうずです = pandai. Keduanya memakai が. じょうず untuk orang lain; untuk diri sendiri lebih sopan bilang すこし できます.",
+            "en": "(activity)が できます = can do. (activity)が じょうずです = good at. Both take が. Use じょうず about others; about yourself, すこし できます sounds more modest."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "ピアノが できます。",
+            "id": "Saya bisa main piano.",
+            "en": "I can play the piano."
+          },
+          {
+            "jp": "アニさんは りょうりが じょうずです。",
+            "id": "Ani pandai memasak.",
+            "en": "Ani is a good cook."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Seberapa sering",
+          "en": "How often"
+        },
+        "p": [
+          {
+            "id": "よく (sering) dan ときどき (kadang-kadang) dengan kalimat positif; あまり (jarang) dan ぜんぜん (sama sekali) dengan negatif.",
+            "en": "よく (often) and ときどき (sometimes) take a positive verb; あまり (rarely) and ぜんぜん (never) take a negative."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "よく おんがくを ききます。",
+            "id": "Saya sering mendengarkan musik.",
+            "en": "I often listen to music."
+          },
+          {
+            "jp": "ときどき テニスを します。",
+            "id": "Kadang-kadang saya main tenis.",
+            "en": "I sometimes play tennis."
+          },
+          {
+            "jp": "テレビは あまり みません。",
+            "id": "Saya jarang menonton TV.",
+            "en": "I don’t watch TV much."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "c12",
+    "sections": [
+      {
+        "h": {
+          "id": "Mengajak: ～ませんか",
+          "en": "Inviting: ～ませんか"
+        },
+        "p": [
+          {
+            "id": "Ubah ～ます menjadi ～ませんか untuk mengajak dengan sopan: \"maukah …?\". いっしょに = bersama.",
+            "en": "Change ～ます to ～ませんか for a polite invitation: \"would you like to…?\". いっしょに = together."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "いっしょに ひるごはんを たべませんか。",
+            "id": "Maukah makan siang bersama?",
+            "en": "Shall we have lunch together?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Menjawab ajakan",
+          "en": "Answering an invitation"
+        },
+        "p": [
+          {
+            "id": "Setuju: ええ、～ましょう atau いいですね. Menolak: すみません、ちょっと…. Sayang sekali: ざんねんです.",
+            "en": "Accept: ええ、～ましょう or いいですね. Decline: すみません、ちょっと…. What a shame: ざんねんです."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "ええ、いきましょう。",
+            "id": "Ya, ayo pergi.",
+            "en": "Sure, let’s go."
+          },
+          {
+            "jp": "いいですね。",
+            "id": "Ide bagus.",
+            "en": "Sounds good."
+          },
+          {
+            "jp": "すみません、きょうは ちょっと…",
+            "id": "Maaf, hari ini agak…",
+            "en": "Sorry, today is a bit…"
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Pergi untuk melakukan sesuatu",
+          "en": "Going to do something"
+        },
+        "p": [
+          {
+            "id": "Tujuan pergi: kata kerja tanpa ます + に + いきます. みます → みに いきます (pergi menonton). Untuk kata benda kegiatan: かいものに いきます.",
+            "en": "Purpose: verb stem + に + いきます. みます → みに いきます (go to see). With an activity noun: かいものに いきます."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "えいがを みに いきませんか。",
+            "id": "Maukah pergi menonton film?",
+            "en": "Shall we go and see a film?"
+          },
+          {
+            "jp": "どこで あいましょうか。",
+            "id": "Kita bertemu di mana?",
+            "en": "Where shall we meet?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "c13",
+    "sections": [
+      {
+        "h": {
+          "id": "Naik apa: ～で",
+          "en": "By what: ～で"
+        },
+        "p": [
+          {
+            "id": "Alat transportasi ditandai で: バスで, でんしゃで. Jalan kaki tidak memakai で: あるいて いきます. Bertanya: どうやって いきますか.",
+            "en": "Transport takes で: バスで, でんしゃで. On foot needs no で: あるいて いきます. To ask: どうやって いきますか."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "kata",
+              "en": "word"
+            },
+            {
+              "id": "arti",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "でんしゃ",
+              {
+                "id": "kereta",
+                "en": "train"
+              }
+            ],
+            [
+              "ちかてつ",
+              {
+                "id": "kereta bawah tanah",
+                "en": "subway"
+              }
+            ],
+            [
+              "バス",
+              {
+                "id": "bus",
+                "en": "bus"
+              }
+            ],
+            [
+              "タクシー",
+              {
+                "id": "taksi",
+                "en": "taxi"
+              }
+            ],
+            [
+              "じてんしゃ",
+              {
+                "id": "sepeda",
+                "en": "bicycle"
+              }
+            ],
+            [
+              "ひこうき",
+              {
+                "id": "pesawat",
+                "en": "plane"
+              }
+            ]
+          ]
+        },
+        "ex": [
+          {
+            "jp": "ちかてつで かいしゃへ いきます。",
+            "id": "Saya ke kantor naik kereta bawah tanah.",
+            "en": "I go to work by subway."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Dari mana sampai mana",
+          "en": "From where to where"
+        },
+        "p": [
+          {
+            "id": "A から B まで = dari A sampai B. Tujuan pergi ditandai へ (dibaca \"e\") atau に.",
+            "en": "A から B まで = from A to B. The destination takes へ (read \"e\") or に."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "うちから えきまで あるいて じゅっぷんです。",
+            "id": "Dari rumah ke stasiun sepuluh menit jalan kaki.",
+            "en": "It’s a ten-minute walk from home to the station."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "ここ, そこ, あそこ, どこ",
+          "en": "ここ, そこ, あそこ, どこ"
+        },
+        "p": [
+          {
+            "id": "ここ = di sini (dekat saya), そこ = di situ (dekat Anda), あそこ = di sana (jauh dari kita berdua), どこ = di mana.",
+            "en": "ここ = here (near me), そこ = there (near you), あそこ = over there (far from both), どこ = where."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "すみません、えきは どこですか。",
+            "id": "Permisi, stasiunnya di mana?",
+            "en": "Excuse me, where is the station?"
+          },
+          {
+            "jp": "あそこです。",
+            "id": "Di sana.",
+            "en": "Over there."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "c14",
+    "sections": [
+      {
+        "h": {
+          "id": "Kata sifat sebelum kata benda",
+          "en": "Adjectives before nouns"
+        },
+        "p": [
+          {
+            "id": "Kata sifat い langsung di depan kata benda: ふるい おてら. Kata sifat な memakai な: ゆうめいな おてら, しずかな まち.",
+            "en": "い-adjectives go straight before the noun: ふるい おてら. な-adjectives add な: ゆうめいな おてら, しずかな まち."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "ゆうめいな おてらです。",
+            "id": "Ini kuil yang terkenal.",
+            "en": "It’s a famous temple."
+          },
+          {
+            "jp": "にぎやかな まちですね。",
+            "id": "Kotanya ramai, ya.",
+            "en": "What a lively town."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Menggabung sifat: ～くて, ～で",
+          "en": "Joining adjectives: ～くて, ～で"
+        },
+        "p": [
+          {
+            "id": "Untuk \"… dan …\": kata sifat い → ganti い dengan くて (やすくて); kata sifat な dan kata benda → で (しずかで). いい → よくて.",
+            "en": "For \"… and …\": い-adjectives swap い for くて (やすくて); な-adjectives and nouns take で (しずかで). いい → よくて."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "ふるくて きれいな まちです。",
+            "id": "Kotanya tua dan indah.",
+            "en": "It’s an old and beautiful town."
+          },
+          {
+            "jp": "この みせは やすくて おいしいです。",
+            "id": "Toko ini murah dan enak.",
+            "en": "This place is cheap and good."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Seperti apa: どんな",
+          "en": "What kind: どんな"
+        },
+        "p": [
+          {
+            "id": "どんな + kata benda = (benda) yang seperti apa. Jawab dengan kata sifat.",
+            "en": "どんな + noun = what kind of (noun). Answer with adjectives."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "kata",
+              "en": "word"
+            },
+            {
+              "id": "arti",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "おてら",
+              {
+                "id": "kuil Buddha",
+                "en": "Buddhist temple"
+              }
+            ],
+            [
+              "じんじゃ",
+              {
+                "id": "kuil Shinto",
+                "en": "Shinto shrine"
+              }
+            ],
+            [
+              "おしろ",
+              {
+                "id": "istana",
+                "en": "castle"
+              }
+            ],
+            [
+              "ゆうめい",
+              {
+                "id": "terkenal",
+                "en": "famous"
+              }
+            ],
+            [
+              "にぎやか",
+              {
+                "id": "ramai",
+                "en": "lively"
+              }
+            ],
+            [
+              "しずか",
+              {
+                "id": "tenang, sepi",
+                "en": "quiet"
+              }
+            ]
+          ]
+        },
+        "ex": [
+          {
+            "jp": "きょうとは どんな まちですか。",
+            "id": "Kyoto kota yang seperti apa?",
+            "en": "What kind of city is Kyoto?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "c15",
+    "sections": [
+      {
+        "h": {
+          "id": "Ingin punya: ほしい",
+          "en": "Wanting things: ほしい"
+        },
+        "p": [
+          {
+            "id": "(benda)が ほしいです = ingin (benda). ほしい adalah kata sifat い, jadi negatifnya ほしくないです. Untuk orang lain jangan pakai ほしい secara langsung.",
+            "en": "(thing)が ほしいです = I want (thing). ほしい is an い-adjective, so the negative is ほしくないです. Don’t use it directly about other people."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "あたらしい くるまが ほしいです。",
+            "id": "Saya ingin mobil baru.",
+            "en": "I want a new car."
+          },
+          {
+            "jp": "たんじょうびに なにが ほしいですか。",
+            "id": "Kamu ingin apa untuk ulang tahun?",
+            "en": "What do you want for your birthday?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Memberi dan menerima",
+          "en": "Giving and receiving"
+        },
+        "p": [
+          {
+            "id": "あげます = memberi (dari saya keluar). もらいます = menerima. Penerima pada あげます ditandai に; pemberi pada もらいます ditandai に atau から.",
+            "en": "あげます = give (outwards from me). もらいます = receive. With あげます the receiver takes に; with もらいます the giver takes に or から."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "pola",
+              "en": "pattern"
+            },
+            {
+              "id": "arti",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "Aは Bに Cを あげます",
+              {
+                "id": "A memberi B barang C",
+                "en": "A gives B the thing C"
+              }
+            ],
+            [
+              "Aは Bに / Bから Cを もらいます",
+              {
+                "id": "A menerima C dari B",
+                "en": "A receives C from B"
+              }
+            ]
+          ]
+        },
+        "ex": [
+          {
+            "jp": "ともだちに はなを あげました。",
+            "id": "Saya memberi teman bunga.",
+            "en": "I gave my friend flowers."
+          },
+          {
+            "jp": "ははに とけいを もらいました。",
+            "id": "Saya menerima jam dari ibu.",
+            "en": "I got a watch from my mother."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Memuji hadiah",
+          "en": "Complimenting a present"
+        },
+        "p": [
+          {
+            "id": "かわいい = lucu, きれい = cantik. Tambahkan ですね: かわいいですね! Saat memberi hadiah: これ、どうぞ.",
+            "en": "かわいい = cute, きれい = pretty. Add ですね: かわいいですね! When handing a present over: これ、どうぞ."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "これ、プレゼントです。どうぞ。",
+            "id": "Ini hadiah. Silakan.",
+            "en": "This is for you."
+          },
+          {
+            "jp": "わあ、かわいいですね。",
+            "id": "Wah, lucu ya.",
+            "en": "Oh, it’s cute!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "c16",
+    "sections": [
+      {
+        "h": {
+          "id": "これ dan この",
+          "en": "これ and この"
+        },
+        "p": [
+          {
+            "id": "これ/それ/あれ/どれ berdiri sendiri sebagai kata benda. この/その/あの/どの harus diikuti kata benda: この かばん.",
+            "en": "これ/それ/あれ/どれ stand alone as nouns. この/その/あの/どの need a noun after them: この かばん."
+          }
+        ],
+        "table": {
+          "head": [
+            "",
+            {
+              "id": "sendiri",
+              "en": "alone"
+            },
+            {
+              "id": "+ kata benda",
+              "en": "+ noun"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "id": "dekat saya",
+                "en": "near me"
+              },
+              "これ",
+              "この"
+            ],
+            [
+              {
+                "id": "dekat Anda",
+                "en": "near you"
+              },
+              "それ",
+              "その"
+            ],
+            [
+              {
+                "id": "jauh",
+                "en": "far"
+              },
+              "あれ",
+              "あの"
+            ],
+            [
+              {
+                "id": "yang mana",
+                "en": "which"
+              },
+              "どれ",
+              "どの"
+            ]
+          ]
+        }
+      },
+      {
+        "h": {
+          "id": "Harga dan meminta barang",
+          "en": "Prices and asking for things"
+        },
+        "p": [
+          {
+            "id": "いくらですか = berapa harganya. (benda)を ください = saya minta (benda). Jumlah diletakkan sebelum ください: ふたつ ください.",
+            "en": "いくらですか = how much is it. (thing)を ください = I’d like (thing). The number goes before ください: ふたつ ください."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "いらっしゃいませ。",
+            "id": "Selamat datang.",
+            "en": "Welcome."
+          },
+          {
+            "jp": "この シャツは いくらですか。",
+            "id": "Kemeja ini berapa harganya?",
+            "en": "How much is this shirt?"
+          },
+          {
+            "jp": "これを ください。",
+            "id": "Saya minta yang ini.",
+            "en": "I’ll take this one."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Kata bantu bilangan",
+          "en": "Counters"
+        },
+        "p": [
+          {
+            "id": "Bentuk benda menentukan kata bantu bilangan. Bunyinya sering berubah: いっぽん, さんぼん, ろっぽん; いっぴき, さんびき.",
+            "en": "A thing’s shape decides its counter. Sounds often change: いっぽん, さんぼん, ろっぽん; いっぴき, さんびき."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "kata bantu",
+              "en": "counter"
+            },
+            {
+              "id": "untuk",
+              "en": "for"
+            }
+          ],
+          "rows": [
+            [
+              "～まい",
+              {
+                "id": "benda tipis: kertas, tiket, kaus",
+                "en": "flat things: paper, tickets, shirts"
+              }
+            ],
+            [
+              "～ほん",
+              {
+                "id": "benda panjang: pena, botol, payung",
+                "en": "long things: pens, bottles, umbrellas"
+              }
+            ],
+            [
+              "～さつ",
+              {
+                "id": "buku",
+                "en": "books"
+              }
+            ],
+            [
+              "～だい",
+              {
+                "id": "mesin, kendaraan",
+                "en": "machines, vehicles"
+              }
+            ],
+            [
+              "～ひき",
+              {
+                "id": "hewan kecil",
+                "en": "small animals"
+              }
+            ],
+            [
+              "～えん",
+              {
+                "id": "yen",
+                "en": "yen"
+              }
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "stage": "c17",
+    "sections": [
+      {
+        "h": {
+          "id": "Lampau kata sifat",
+          "en": "Past adjectives"
+        },
+        "p": [
+          {
+            "id": "Kata sifat い: ～い → ～かったです; negatif ～くなかったです. Kata sifat な dan kata benda: ～でした; negatif ～じゃなかったです. いい → よかったです.",
+            "en": "い-adjectives: ～い → ～かったです; negative ～くなかったです. な-adjectives and nouns: ～でした; negative ～じゃなかったです. いい → よかったです."
+          }
+        ],
+        "table": {
+          "head": [
+            "",
+            {
+              "id": "lampau",
+              "en": "past"
+            },
+            {
+              "id": "lampau negatif",
+              "en": "past negative"
+            }
+          ],
+          "rows": [
+            [
+              "たのしい",
+              "たのしかったです",
+              "たのしくなかったです"
+            ],
+            [
+              "いい",
+              "よかったです",
+              "よくなかったです"
+            ],
+            [
+              "きれい",
+              "きれいでした",
+              "きれいじゃなかったです"
+            ],
+            [
+              "あめ",
+              "あめでした",
+              "あめじゃなかったです"
+            ]
+          ]
+        }
+      },
+      {
+        "h": {
+          "id": "Bercerita tentang liburan",
+          "en": "Telling about a holiday"
+        },
+        "p": [
+          {
+            "id": "Tanya kesan: ～は どうでしたか. Ceritakan kegiatan dengan ～ました.",
+            "en": "Ask for impressions: ～は どうでしたか. Tell what you did with ～ました."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "やすみは どうでしたか。",
+            "id": "Liburannya bagaimana?",
+            "en": "How was your holiday?"
+          },
+          {
+            "jp": "バリへ いきました。とても たのしかったです。",
+            "id": "Saya pergi ke Bali. Menyenangkan sekali.",
+            "en": "I went to Bali. It was great fun."
+          },
+          {
+            "jp": "うみが きれいでした。",
+            "id": "Lautnya indah.",
+            "en": "The sea was beautiful."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Jangan dobel lampau",
+          "en": "Don’t double the past"
+        },
+        "p": [
+          {
+            "id": "Pada kata sifat い, lampau ada di かった, bukan di です. Jadi たのしいでした salah; yang benar たのしかったです.",
+            "en": "For い-adjectives the past lives in かった, not in です. So たのしいでした is wrong; say たのしかったです."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "c18",
+    "sections": [
+      {
+        "h": {
+          "id": "Ingin melakukan: ～たい",
+          "en": "Wanting to do: ～たい"
+        },
+        "p": [
+          {
+            "id": "Kata kerja tanpa ます + たいです = ingin …. たい berubah seperti kata sifat い: たくないです (tidak ingin), たかったです (dulu ingin).",
+            "en": "Verb stem + たいです = want to …. たい changes like an い-adjective: たくないです (don’t want to), たかったです (wanted to)."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "ます",
+              "en": "ます"
+            },
+            {
+              "id": "たい",
+              "en": "たい"
+            }
+          ],
+          "rows": [
+            [
+              "いきます",
+              "いきたいです"
+            ],
+            [
+              "たべます",
+              "たべたいです"
+            ],
+            [
+              "みます",
+              "みたいです"
+            ],
+            [
+              "します",
+              "したいです"
+            ]
+          ]
+        },
+        "ex": [
+          {
+            "jp": "つぎは ほっかいどうに いきたいです。",
+            "id": "Berikutnya saya ingin pergi ke Hokkaido.",
+            "en": "Next I want to go to Hokkaido."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Alasan: ～から",
+          "en": "Reasons: ～から"
+        },
+        "p": [
+          {
+            "id": "Kalimat + から = karena. Alasan diletakkan di depan.",
+            "en": "Sentence + から = because. The reason comes first."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "さむいですから、まどを しめます。",
+            "id": "Karena dingin, saya menutup jendela.",
+            "en": "It’s cold, so I’ll shut the window."
+          },
+          {
+            "jp": "ゆきが みたいですから、ほっかいどうに いきたいです。",
+            "id": "Saya ingin ke Hokkaido karena ingin melihat salju.",
+            "en": "I want to go to Hokkaido because I want to see snow."
+          }
+        ]
+      },
+      {
+        "h": {
+          "id": "Kata sambung",
+          "en": "Linking words"
+        },
+        "p": [
+          {
+            "id": "Di awal kalimat kedua: そして (dan juga), それから (lalu, setelah itu), でも (tetapi).",
+            "en": "At the start of the second sentence: そして (and also), それから (and then), でも (but)."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "ひらがなは やさしいです。でも、かんじは むずかしいです。",
+            "id": "Hiragana mudah. Tetapi kanji sulit.",
+            "en": "Hiragana is easy. But kanji is hard."
+          },
+          {
+            "jp": "ごはんを たべました。それから、えいがを みました。",
+            "id": "Saya makan. Setelah itu saya menonton film.",
+            "en": "I ate. Then I watched a film."
+          }
+        ]
+      }
+    ]
+  }
+]

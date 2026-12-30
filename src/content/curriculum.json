@@ -3,8 +3,8 @@
     {
       "id": "kana",
       "title": {
-        "id": "Level 0: Kana",
-        "en": "Level 0: Kana"
+        "id": "Kana",
+        "en": "Kana"
       },
       "subtitle": {
         "id": "Hiragana & katakana",
@@ -203,83 +203,289 @@
           "id": "Ujian Bos: Kana",
           "en": "Boss Test: Kana"
         }
-      }
+      },
+      "track": "kana"
     },
     {
-      "id": "n5",
+      "id": "s1",
+      "track": "course",
       "title": {
-        "id": "Level 1: N5",
-        "en": "Level 1: N5"
+        "id": "Level 1",
+        "en": "Level 1"
       },
       "subtitle": {
-        "id": "Tata bahasa & kosakata dasar",
-        "en": "Basic grammar & vocabulary"
+        "id": "Pemula A1 · salam, angka, perkenalan, keluarga, makanan",
+        "en": "Starter A1 · greetings, numbers, introductions, family, food"
       },
       "comingSoon": false,
       "stages": [
         {
-          "id": "n5-01",
-          "glyph": "一",
+          "id": "c01",
           "title": {
-            "id": "Salam & angka",
-            "en": "Greetings & numbers"
-          }
+            "id": "Salam",
+            "en": "Greetings"
+          },
+          "glyph": "1"
         },
         {
-          "id": "n5-02",
-          "glyph": "です",
+          "id": "c02",
           "title": {
-            "id": "です & じゃないです",
-            "en": "です & じゃないです"
-          }
+            "id": "Ungkapan kelas & angka",
+            "en": "Classroom phrases & numbers"
+          },
+          "glyph": "2"
         },
         {
-          "id": "n5-03",
-          "glyph": "は",
+          "id": "c03",
           "title": {
-            "id": "は vs が, も, の",
-            "en": "は vs が, も, の"
-          }
+            "id": "Perkenalan diri",
+            "en": "Introducing yourself"
+          },
+          "glyph": "3",
+          "grammar": [
+            "n5-desu",
+            "n5-janai",
+            "n5-ka",
+            "n5-no"
+          ]
         },
         {
-          "id": "n5-04",
-          "glyph": "を",
+          "id": "c04",
           "title": {
-            "id": "Partikel を に で へ と",
-            "en": "Particles を に で へ と"
-          }
+            "id": "Keluarga",
+            "en": "Family"
+          },
+          "glyph": "4",
+          "grammar": [
+            "n5-mo"
+          ]
         },
         {
-          "id": "n5-05",
-          "glyph": "これ",
+          "id": "c05",
           "title": {
-            "id": "こそあど",
-            "en": "こそあど (this/that)"
-          }
+            "id": "Makanan kesukaan",
+            "en": "Favourite food"
+          },
+          "glyph": "5",
+          "grammar": [
+            "n5-suki",
+            "n5-ga",
+            "n5-to"
+          ]
+        }
+      ],
+      "boss": {
+        "id": "s1-test",
+        "title": {
+          "id": "Ujian Level 1",
+          "en": "Level 1 test"
+        }
+      }
+    },
+    {
+      "id": "s2",
+      "track": "course",
+      "title": {
+        "id": "Level 2",
+        "en": "Level 2"
+      },
+      "subtitle": {
+        "id": "Pemula A1 · makan, rumah, kamar, jam, jadwal",
+        "en": "Starter A1 · meals, home, rooms, time, plans"
+      },
+      "comingSoon": false,
+      "stages": [
+        {
+          "id": "c06",
+          "title": {
+            "id": "Makan & minum",
+            "en": "Eating & drinking"
+          },
+          "glyph": "6",
+          "grammar": [
+            "n5-wo",
+            "n5-de",
+            "n5-masu"
+          ]
         },
         {
-          "id": "n5-06",
-          "glyph": "大",
+          "id": "c07",
           "title": {
-            "id": "Kata sifat い & な",
-            "en": "い- & な-adjectives"
-          }
+            "id": "Rumah",
+            "en": "Home"
+          },
+          "glyph": "7",
+          "grammar": [
+            "n5-aru-iru"
+          ]
         },
         {
-          "id": "n5-07",
-          "glyph": "ます",
+          "id": "c08",
           "title": {
-            "id": "Kata kerja ます & lampau",
-            "en": "ます verbs & past"
-          }
+            "id": "Kamar & letak barang",
+            "en": "Rooms & where things are"
+          },
+          "glyph": "8",
+          "grammar": [
+            "n5-i-adj",
+            "n5-na-adj",
+            "n5-ni"
+          ]
         },
         {
-          "id": "n5-08",
-          "glyph": "上",
+          "id": "c09",
           "title": {
-            "id": "あります & います",
-            "en": "あります & います"
-          }
+            "id": "Kegiatan sehari-hari & jam",
+            "en": "Daily routine & time"
+          },
+          "glyph": "9",
+          "grammar": [
+            "n5-mashita"
+          ]
+        },
+        {
+          "id": "c10",
+          "title": {
+            "id": "Hari & janji",
+            "en": "Days & making plans"
+          },
+          "glyph": "10",
+          "grammar": [
+            "n5-kara-made"
+          ]
+        }
+      ],
+      "boss": {
+        "id": "s2-test",
+        "title": {
+          "id": "Ujian Level 2",
+          "en": "Level 2 test"
+        }
+      }
+    },
+    {
+      "id": "s3",
+      "track": "course",
+      "title": {
+        "id": "Level 3",
+        "en": "Level 3"
+      },
+      "subtitle": {
+        "id": "Pemula A1 · hobi, ajakan, transportasi, wisata",
+        "en": "Starter A1 · hobbies, invitations, transport, sightseeing"
+      },
+      "comingSoon": false,
+      "stages": [
+        {
+          "id": "c11",
+          "title": {
+            "id": "Hobi",
+            "en": "Hobbies"
+          },
+          "glyph": "11"
+        },
+        {
+          "id": "c12",
+          "title": {
+            "id": "Mengajak teman",
+            "en": "Inviting friends"
+          },
+          "glyph": "12",
+          "grammar": [
+            "n5-masenka",
+            "n5-mashou"
+          ]
+        },
+        {
+          "id": "c13",
+          "title": {
+            "id": "Transportasi & kota",
+            "en": "Getting around town"
+          },
+          "glyph": "13",
+          "grammar": [
+            "n5-he",
+            "n5-koko"
+          ]
+        },
+        {
+          "id": "c14",
+          "title": {
+            "id": "Tempat wisata",
+            "en": "Places to visit"
+          },
+          "glyph": "14"
+        }
+      ],
+      "boss": {
+        "id": "s3-test",
+        "title": {
+          "id": "Ujian Level 3",
+          "en": "Level 3 test"
+        }
+      }
+    },
+    {
+      "id": "s4",
+      "track": "course",
+      "title": {
+        "id": "Level 4",
+        "en": "Level 4"
+      },
+      "subtitle": {
+        "id": "Pemula A1 · hadiah, belanja, liburan, rencana + persiapan N4",
+        "en": "Starter A1 · presents, shopping, holidays, plans + N4 preparation"
+      },
+      "comingSoon": false,
+      "stages": [
+        {
+          "id": "c15",
+          "title": {
+            "id": "Hadiah",
+            "en": "Presents"
+          },
+          "glyph": "15",
+          "grammar": [
+            "n5-hoshii"
+          ]
+        },
+        {
+          "id": "c16",
+          "title": {
+            "id": "Belanja",
+            "en": "Shopping"
+          },
+          "glyph": "16",
+          "grammar": [
+            "n5-kore",
+            "n5-kono"
+          ]
+        },
+        {
+          "id": "c17",
+          "title": {
+            "id": "Cerita liburan",
+            "en": "Holiday stories"
+          },
+          "glyph": "17",
+          "grammar": [
+            "n5-deshita"
+          ]
+        },
+        {
+          "id": "c18",
+          "title": {
+            "id": "Rencana berikutnya",
+            "en": "Next plans"
+          },
+          "glyph": "18",
+          "grammar": [
+            "n5-tai",
+            "n5-kara-reason",
+            "n5-demo",
+            "n5-soshite",
+            "n5-ga-but"
+          ]
         },
         {
           "id": "n5-09",
@@ -295,38 +501,6 @@
           "title": {
             "id": "～ています",
             "en": "～ています"
-          }
-        },
-        {
-          "id": "n5-11",
-          "glyph": "時",
-          "title": {
-            "id": "Jam, hari & tanggal",
-            "en": "Time, days & dates"
-          }
-        },
-        {
-          "id": "n5-12",
-          "glyph": "人",
-          "title": {
-            "id": "Kata bantu bilangan",
-            "en": "Counters"
-          }
-        },
-        {
-          "id": "n5-13",
-          "glyph": "たい",
-          "title": {
-            "id": "～たい & ほしい",
-            "en": "～たい & ほしい"
-          }
-        },
-        {
-          "id": "n5-14",
-          "glyph": "会",
-          "title": {
-            "id": "Mengajak: ～ませんか",
-            "en": "Invitations: ～ませんか"
           }
         },
         {
@@ -346,14 +520,6 @@
           }
         },
         {
-          "id": "n5-17",
-          "glyph": "から",
-          "title": {
-            "id": "Kata sambung",
-            "en": "Linking words"
-          }
-        },
-        {
           "id": "n5-18",
           "glyph": "前",
           "title": {
@@ -363,18 +529,19 @@
         }
       ],
       "boss": {
-        "id": "n5-boss",
+        "id": "s4-test",
         "title": {
-          "id": "Ujian Bos: N5",
-          "en": "Boss Test: N5"
+          "id": "Ujian Level 4",
+          "en": "Level 4 test"
         }
       }
     },
     {
       "id": "n4",
+      "track": "course",
       "title": {
-        "id": "Level 2: N4",
-        "en": "Level 2: N4"
+        "id": "Level 5: N4",
+        "en": "Level 5: N4"
       },
       "subtitle": {
         "id": "Bentuk kata kerja & percakapan sehari-hari",
@@ -469,13 +636,17 @@
           "id": "Ujian Bos: N4",
           "en": "Boss Test: N4"
         }
-      }
+      },
+      "alsoUnlockedBy": [
+        "n5-boss"
+      ]
     },
     {
       "id": "n3",
+      "track": "course",
       "title": {
-        "id": "Level 3: N3",
-        "en": "Level 3: N3"
+        "id": "Level 6: N3",
+        "en": "Level 6: N3"
       },
       "subtitle": {
         "id": "Segera hadir",

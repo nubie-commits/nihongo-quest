@@ -125,16 +125,25 @@ export const CurriculumStage = z.object({
   title: Bilingual,
   /** Short glyph shown on the map node, e.g. あ */
   glyph: z.string().min(1),
+  /** Grammar point ids explained with this chapter (shown on its lesson page). */
+  grammar: z.array(z.string()).default([]),
 })
 
+/**
+ * Levels belong to a track: 'kana' (the Kana menu) or 'course' (the Tantangan menu).
+ * Inside a track, each level opens when the previous level's test is passed.
+ */
 export const CurriculumLevel = z.object({
-  id: LevelId,
+  id: z.string().min(1),
+  track: z.enum(['kana', 'course']).default('course'),
   title: Bilingual,
   subtitle: Bilingual,
   /** Content not built yet: shown on the map as "coming soon". */
   comingSoon: z.boolean().default(false),
   stages: z.array(CurriculumStage),
   boss: z.object({ id: z.string(), title: Bilingual }).nullable(),
+  /** Passing any of these also opens the level (tests from the earlier course layout). */
+  alsoUnlockedBy: z.array(z.string()).default([]),
 })
 
 export const Curriculum = z.object({ levels: z.array(CurriculumLevel).min(1) })

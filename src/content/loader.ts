@@ -1,10 +1,11 @@
 import curriculumJson from './curriculum.json'
-import { BossFile, Curriculum, StageFile } from './schema'
+import { BossFile, Curriculum, StageFile, type CurriculumLevel } from './schema'
 
 export const curriculum: Curriculum = Curriculum.parse(curriculumJson)
 
 // Each content file becomes its own lazily loaded chunk (all precached for offline use).
-const modules = import.meta.glob<unknown>(['./kana/*.json', './n5/*.json', './n4/*.json', './n3/*.json'], { import: 'default' })
+// n5/ holds the first course's stages: some are chapters of Level 4, all still back old review items.
+const modules = import.meta.glob<unknown>(['./kana/*.json', './course/*.json', './n5/*.json', './n4/*.json', './n3/*.json'], { import: 'default' })
 const byId = new Map(Object.entries(modules).map(([path, load]) => [path.split('/').pop()!.replace('.json', ''), load]))
 
 const stageCache = new Map<string, Promise<StageFile>>()
@@ -42,13 +43,33 @@ export function locate(id: string) {
   return null
 }
 
-/** The stage that follows `id` on the map (next stage, then the boss). */
+/** The level before `levelIndex` in the same track (kana or course), if any. */
+export function previousLevel(levelIndex: number): CurriculumLevel | null {
+  const track = curriculum.levels[levelIndex]?.track
+  for (let i = levelIndex - 1; i >= 0; i--) if (curriculum.levels[i].track === track) return curriculum.levels[i]
+  return null
+}
+
+/** The level after `levelIndex` in the same track, if any. */
+export function nextLevel(levelIndex: number): CurriculumLevel | null {
+  const track = curriculum.levels[levelIndex]?.track
+  return curriculum.levels.slice(levelIndex + 1).find((l) => l.track === track) ?? null
+}
+
+/** Where the map holding `id` lives: the Kana screen or the level's page in Tantangan. */
+export function mapPath(id: string): string {
+  const loc = locate(id)
+  if (!loc) return '/'
+  return loc.level.track === 'kana' ? '/kana' : `/challenge/${loc.level.id}`
+}
+
+/** The stage that follows `id` on the map (next stage, then the test, then the next level). */
 export function nextOnMap(id: string): string | null {
   const loc = locate(id)
   if (!loc) return null
   if (loc.isBoss) {
-    const nextLevel = curriculum.levels[loc.levelIndex + 1]
-    return nextLevel && !nextLevel.comingSoon ? (nextLevel.stages[0]?.id ?? null) : null
+    const next = nextLevel(loc.levelIndex)
+    return next && !next.comingSoon ? (next.stages[0]?.id ?? null) : null
   }
   return loc.level.stages[loc.stageIndex + 1]?.id ?? loc.level.boss?.id ?? null
 }

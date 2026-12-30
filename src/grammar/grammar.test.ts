@@ -7,7 +7,11 @@ import { CHALLENGE_SIZE, drawChallenge, drawGrammarDaily, drawPointQuiz, grammar
 
 const raw = import.meta.glob<unknown>('../content/grammar/*.json', { eager: true, import: 'default' })
 const points: GrammarPoint[] = parseGrammar(Object.keys(raw).sort().map((k) => raw[k]))
-const stageIds = new Set((curriculum as { levels: { stages: { id: string }[] }[] }).levels.flatMap((l) => l.stages.map((s) => s.id)))
+type Cur = { levels: { stages: { id: string; grammar?: string[] }[] }[] }
+const curStages = (curriculum as Cur).levels.flatMap((l) => l.stages)
+// Grammar points may name stages of the first N5 course: their files are still on disk.
+const stageFiles = import.meta.glob('../content/{kana,course,n5,n4}/*.json')
+const stageIds = new Set(Object.keys(stageFiles).map((k) => k.split('/').pop()!.replace('.json', '')))
 const ids = new Set(points.map((g) => g.id))
 
 // Every kanji needs furigana, so romaji and readings are complete.
@@ -22,6 +26,10 @@ describe('grammar content', () => {
       for (const s of g.stages) expect(stageIds.has(s), `${g.id} stage ${s}`).toBe(true)
       expect(g.see).not.toContain(g.id)
     }
+  })
+
+  it('chapter grammar lists name real grammar points', () => {
+    for (const s of curStages) for (const g of s.grammar ?? []) expect(ids.has(g), `${s.id} grammar ${g}`).toBe(true)
   })
 
   it('questions have one blank and exactly one listed answer', () => {

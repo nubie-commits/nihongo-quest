@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react'
-import { curriculum } from '../content/loader'
+import { curriculum, previousLevel } from '../content/loader'
 import type { LevelId } from '../content/schema'
 import { db, getDaily, getGrammarBests, getGrammarDaily, getProfile, getTimeAttackBest, localDay, nextDayStreak, nextStreak, DEFAULT_PROFILE, type DailyState, type GrammarBests, type GrammarDailyState, type Profile, type StageProgress } from '../db/db'
 import { DAILY_BONUS_XP } from '../engine/daily'
@@ -91,9 +91,10 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     (levelIndex: number) => {
       const level = curriculum.levels[levelIndex]
       if (!level || level.comingSoon) return false
-      if (levelIndex === 0) return true
-      const prev = curriculum.levels[levelIndex - 1]
-      return !!prev.boss && isPassed(prev.boss.id)
+      // The first level of each track is open; later ones need the previous level's test.
+      const prev = previousLevel(levelIndex)
+      if (!prev) return true
+      return (!!prev.boss && isPassed(prev.boss.id)) || level.alsoUnlockedBy.some(isPassed)
     },
     [isPassed],
   )
@@ -102,9 +103,14 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     (id: string) => {
       for (const [li, level] of curriculum.levels.entries()) {
         const si = level.stages.findIndex((s) => s.id === id)
-        if (si >= 0) return isLevelUnlocked(li) && (si === 0 || isPassed(level.stages[si - 1].id))
-        // The boss is open as soon as its level is: passing it early is a "jump test".
-        if (level.boss?.id === id) return isLevelUnlocked(li)
+        // A stage passed earlier stays open even if the map around it changed.
+        if (si >= 0) return isPassed(id) || (isLevelUnlocked(li) && (si === 0 || isPassed(level.stages[si - 1].id)))
+        if (level.boss?.id === id) {
+          if (!isLevelUnlocked(li)) return false
+          // Kana: the boss is open as soon as its level is (a "jump test").
+          // Course levels: the level test opens after the last chapter is passed.
+          return level.track === 'kana' || isPassed(id) || level.stages.length === 0 || isPassed(level.stages[level.stages.length - 1].id)
+        }
       }
       return false
     },

@@ -43,8 +43,10 @@ export function Stats() {
   }, [])
 
   const { rank } = rankFor(profile.xp)
-  const totalStages = curriculum.levels.reduce((n, l) => n + l.stages.length + (l.boss ? 1 : 0), 0)
-  const passed = Object.values(stages).filter((s) => s.passed).length
+  const mapIds = new Set(curriculum.levels.flatMap((l) => [...l.stages.map((s) => s.id), ...(l.boss ? [l.boss.id] : [])]))
+  const totalStages = mapIds.size
+  // Rows from stages that are no longer on the map (the first N5 course) are not counted.
+  const passed = Object.values(stages).filter((s) => s.passed && mapIds.has(s.stageId)).length
 
   return (
     <div className="mx-auto min-h-dvh max-w-xl px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-[max(2rem,env(safe-area-inset-bottom))]">
