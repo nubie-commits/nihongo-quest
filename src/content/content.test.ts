@@ -92,6 +92,13 @@ describe('content', () => {
     expect(dupes).toEqual([])
   })
 
+  it('Level 1 chapters start gently: no kanji-reading questions', () => {
+    const first = curriculum.levels.find((l) => l.track === 'course')!
+    const ids = new Set(first.stages.map((s) => s.id))
+    const hard = stages.filter((f) => ids.has(f.data.id)).flatMap((f) => (f.data.questions as Question[]).filter((q) => q.type === 'kanji_reading').map((q) => q.id))
+    expect(hard).toEqual([])
+  })
+
   it('every curriculum stage and boss has a file', () => {
     const have = new Set(files.map((f) => f.data.id))
     const missing = curriculum.levels.flatMap((l) => [...l.stages.map((s) => s.id), ...(l.boss ? [l.boss.id] : [])]).filter((id) => !have.has(id))

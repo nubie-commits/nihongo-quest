@@ -142,6 +142,8 @@ export const CurriculumLevel = z.object({
   comingSoon: z.boolean().default(false),
   stages: z.array(CurriculumStage),
   boss: z.object({ id: z.string(), title: Bilingual }).nullable(),
+  /** Romaji shows by default here (while the romaji setting is on Auto): the first course levels. */
+  romaji: z.boolean().default(false),
   /** Passing any of these also opens the level (tests from the earlier course layout). */
   alsoUnlockedBy: z.array(z.string()).default([]),
 })

@@ -56,6 +56,11 @@ export function nextLevel(levelIndex: number): CurriculumLevel | null {
   return curriculum.levels.slice(levelIndex + 1).find((l) => l.track === track) ?? null
 }
 
+/** Whether quizzes and lessons of this stage or test show romaji by default. */
+export function romajiByDefault(id: string): boolean {
+  return locate(id)?.level.romaji ?? false
+}
+
 /** Where the map holding `id` lives: the Kana screen or the level's page in Tantangan. */
 export function mapPath(id: string): string {
   const loc = locate(id)

@@ -3,7 +3,7 @@
  "level": "n5",
  "title": {"id": "Kamar & letak barang", "en": "Rooms & where things are"},
  "intro": {"id": "Menjelaskan kamar dengan kata sifat い/な dan letak benda: うえ, した, なか, まえ, うしろ, となり.", "en": "Describing a room with い/な adjectives and where things are: うえ, した, なか, まえ, うしろ, となり."},
- "drawCount": 12,
+ "drawCount": 10,
  "passages": [
   {"id": "n5-08-p1", "jp": "私[わたし]の へやに つくえと いすが あります。つくえの 上[うえ]に 本[ほん]と とけいが あります。いすの 下[した]に ねこが います。ねこの 名前[なまえ]は タマです。", "translation": {"id": "Di kamar saya ada meja dan kursi. Di atas meja ada buku dan jam. Di bawah kursi ada kucing. Nama kucingnya Tama.", "en": "In my room there is a desk and a chair. On the desk there is a book and a clock. Under the chair there is a cat. The cat's name is Tama."}},
   {"id": "n5-08-p2", "jp": "えきの まえに こうえんが あります。こうえんに 大[おお]きい 木[き]が あります。木[き]の 下[した]に こどもと いぬが います。こうえんの となりは ぎんこうです。", "translation": {"id": "Di depan stasiun ada taman. Di taman ada pohon besar. Di bawah pohon ada anak-anak dan anjing. Di sebelah taman ada bank.", "en": "In front of the station there is a park. In the park there is a big tree. Under the tree there are children and a dog. Next to the park is a bank."}}

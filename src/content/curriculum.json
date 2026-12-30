@@ -218,6 +218,7 @@
         "en": "Starter A1 · greetings, numbers, introductions, family, food"
       },
       "comingSoon": false,
+      "romaji": true,
       "stages": [
         {
           "id": "c01",
@@ -294,6 +295,7 @@
         "en": "Starter A1 · meals, home, rooms, time, plans"
       },
       "comingSoon": false,
+      "romaji": true,
       "stages": [
         {
           "id": "c06",

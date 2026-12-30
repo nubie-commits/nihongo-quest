@@ -6,7 +6,7 @@ import { JpText } from '../components/JpText'
 import { Romaji } from '../components/Romaji'
 import { SpeakButton } from '../components/SpeakButton'
 import { Stars } from '../components/Stars'
-import { curriculum, loadStage, locate, mapPath } from '../content/loader'
+import { curriculum, loadStage, locate, mapPath, romajiByDefault } from '../content/loader'
 import type { Bilingual, LevelId } from '../content/schema'
 import { DictHeader, Section, StatusText } from '../dict/ui'
 import { romanizeChunk } from '../engine/kanaToRomaji'
@@ -48,7 +48,8 @@ function LessonPage({ id }: { id: string }) {
         if (!alive) return
         setLesson(all.get(id) ?? null)
         setIntro(stage.intro ?? null)
-        setLevel(stage.level)
+        // The first course levels show romaji by default, like Kana.
+        setLevel(romajiByDefault(id) ? 'kana' : stage.level)
       },
       () => alive && setLesson(null),
     )

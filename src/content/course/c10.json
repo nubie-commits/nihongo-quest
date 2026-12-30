@@ -3,7 +3,7 @@
  "level": "n5",
  "title": {"id": "Hari & janji", "en": "Days & making plans"},
  "intro": {"id": "Nama hari, tanggal, dan mengatur janji: いつが いいですか, ～は どうですか, ～は ちょっと….", "en": "Days, dates and making plans: いつが いいですか, ～は どうですか, ～は ちょっと…."},
- "drawCount": 12,
+ "drawCount": 10,
  "passages": [
   {"id": "n5-11-p1", "jp": "わたしは まいあさ 六時[ろくじ]に おきます。七時半[しちじはん]に うちを でます。会社[かいしゃ]は 九時[くじ]から 五時[ごじ]までです。土曜日[どようび]と 日曜日[にちようび]は やすみです。", "translation": {"id": "Setiap pagi saya bangun jam enam. Saya keluar rumah jam setengah delapan. Kantor dari jam sembilan sampai jam lima. Hari Sabtu dan Minggu libur.", "en": "I get up at six every morning. I leave home at half past seven. Work is from nine to five. Saturdays and Sundays are days off."}}
  ],

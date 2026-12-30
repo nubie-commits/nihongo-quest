@@ -3,7 +3,7 @@
  "level": "n5",
  "title": {"id": "Kegiatan sehari-hari & jam", "en": "Daily routine & time"},
  "intro": {"id": "Menyebut jam (～じ, ～ふん), kegiatan harian dengan ～ます/～ました, dan に untuk waktu.", "en": "Telling the time (～じ, ～ふん), daily activities with ～ます/～ました, and に for times."},
- "drawCount": 12,
+ "drawCount": 10,
  "questions": [
   {"id": "c09-q001", "type": "kanji_reading", "prompt": "いま 四時です。", "target": "四時", "audioText": "いまよじです。", "promptTranslation": {"id": "Sekarang jam empat.", "en": "It's four o'clock now."}, "options": ["よじ", "よんじ", "しじ", "よっじ"], "answer": "よじ", "explanation_id": "Jam empat dibaca よじ (bukan よんじ).", "explanation_en": "Four o'clock is よじ (not よんじ).", "distractorNotes": {"よんじ": {"id": "よん dipakai untuk angka 4 biasa, tetapi jam 4 khusus よじ.", "en": "よん is the usual 4, but 4 o'clock is the special よじ."}, "しじ": {"id": "し dihindari untuk jam karena terdengar seperti 'mati'.", "en": "し is avoided for times (it sounds like 'death')."}}, "example": {"jp": "四時[よじ]に 会[あ]いましょう。", "id": "Ayo bertemu jam empat.", "en": "Let's meet at four."}, "tags": ["kanji:四", "kanji:時", "time"]},
   {"id": "c09-q002", "type": "kanji_reading", "prompt": "九時に ねます。", "target": "九時", "audioText": "くじにねます。", "promptTranslation": {"id": "Saya tidur jam sembilan.", "en": "I go to bed at nine."}, "options": ["くじ", "きゅうじ", "ここのじ", "くうじ"], "answer": "くじ", "explanation_id": "Jam sembilan dibaca くじ.", "explanation_en": "Nine o'clock is くじ.", "distractorNotes": {"きゅうじ": {"id": "きゅう dipakai untuk angka 9 biasa, tetapi jam 9 = くじ.", "en": "きゅう is the usual 9, but 9 o'clock is くじ."}}, "example": {"jp": "じゅぎょうは 九時[くじ]からです。", "id": "Kelas mulai jam sembilan.", "en": "Class starts at nine."}, "tags": ["kanji:九", "kanji:時", "time"]},

@@ -2,7 +2,7 @@ import { useCallback, useEffect, useReducer, useRef, useState } from 'react'
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
 import { answerFeedback, fanfare } from '../audio/feedback'
 import { hasJapaneseVoice, stopSpeaking } from '../audio/tts'
-import { curriculum, isBossId, loadBoss, loadStage, locate, mapPath, nextOnMap } from '../content/loader'
+import { curriculum, isBossId, loadBoss, loadStage, locate, mapPath, nextOnMap, romajiByDefault } from '../content/loader'
 import { answersOf, displayOption, type Bilingual, type BossFile, type LevelId, type Question, type QuestionType } from '../content/schema'
 import { db, localDay } from '../db/db'
 import { DAILY_BONUS_XP, DAILY_COUNT, drawDaily } from '../engine/daily'
@@ -96,6 +96,27 @@ export function TimeAttackRoute() {
   return ready ? <Play mode="timeattack" id={null} /> : null
 }
 
+// Tantangan quizzes warm up: recognising words first, building sentences last.
+const TYPE_STEP: Partial<Record<QuestionType, number>> = {
+  vocab_jp_id: 0, vocab_id_jp: 0, kana_to_romaji: 0, romaji_to_kana: 0,
+  listening: 1, kanji_reading: 1, kana_typed: 1,
+  particle: 2, grammar: 2,
+  translate: 3, reading: 3,
+  builder: 4,
+}
+const easyFirst = (qs: Question[]) => [...qs].sort((a, b) => (TYPE_STEP[a.type] ?? 2) - (TYPE_STEP[b.type] ?? 2))
+
+/**
+ * Course stages: easy question types first, and in the first levels romaji by default.
+ * Romaji follows the question's level ('kana' = shown while the setting is Auto); the stage's
+ * own level is still what progress records.
+ */
+function shapeCourse(id: string, qs: Question[]): Question[] {
+  if (locate(id)?.level.track !== 'course') return qs
+  const ordered = easyFirst(qs)
+  return romajiByDefault(id) ? ordered.map((q) => ({ ...q, level: 'kana' as const })) : ordered
+}
+
 async function loadSource(mode: PlayMode, id: string | null, unlocked: string[]): Promise<Source> {
   if (mode === 'boss' && id) {
     const boss = await loadBoss(id)
@@ -104,7 +125,7 @@ async function loadSource(mode: PlayMode, id: string | null, unlocked: string[])
     return {
       mode, id, level: boss.level, title: boss.title, intro: boss.intro, boss, passPercent: boss.passPercent, lives: null,
       count: boss.sections.reduce((n, s) => n + s.count, 0),
-      draw: (excludeTypes, recent) => drawBoss(boss, levelStages, { excludeTypes, recent }),
+      draw: (excludeTypes, recent) => drawBoss(boss, levelStages, { excludeTypes, recent }).map((q) => (romajiByDefault(id) ? { ...q, level: 'kana' as const } : q)),
       exit: mapPath(id),
     }
   }
@@ -113,7 +134,7 @@ async function loadSource(mode: PlayMode, id: string | null, unlocked: string[])
     return {
       mode, id, level: stage.level, title: stage.title, intro: stage.intro, boss: null, passPercent: STAGE_PASS_PERCENT, lives: LIVES_PER_ATTEMPT,
       count: stage.drawCount,
-      draw: (excludeTypes, recent) => drawQuestions(stage.questions, stage.drawCount, { excludeTypes, recent }),
+      draw: (excludeTypes, recent) => shapeCourse(id, drawQuestions(stage.questions, stage.drawCount, { excludeTypes, recent })),
       exit: mapPath(id),
     }
   }
