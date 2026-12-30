@@ -1,7 +1,7 @@
 import { useMemo, type ReactNode } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { Calendar, ChevronRight, Crown, Lock, Search, X } from '../../components/Icons'
-import { JpText, plainJp } from '../../components/JpText'
+import { JpText } from '../../components/JpText'
 import { Romaji } from '../../components/Romaji'
 import { SpeakButton } from '../../components/SpeakButton'
 import { Stars } from '../../components/Stars'
@@ -203,7 +203,7 @@ export function GrammarPage() {
                       <Romaji text={e.jp} level={g.level} />
                       <p className="mt-0.5">{pick(e)}</p>
                     </div>
-                    <SpeakButton text={plainJp(e.jp)} />
+                    <SpeakButton text={e.jp} />
                   </li>
                 ))}
               </ul>

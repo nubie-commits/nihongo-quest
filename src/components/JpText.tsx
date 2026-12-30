@@ -21,6 +21,12 @@ export function parseFurigana(text: string): Part[] {
 export const plainJp = (text: string) => text.replace(/\[[^\]]+\]/g, '')
 
 /**
+ * Text for the speech voice: each kanji run is replaced by its furigana, so the voice reads
+ * the reading taught here. Bare kanji are ambiguous: some voices read 八 as や instead of はち.
+ */
+export const speechJp = (text: string) => plainJp(text.replace(/[\u3400-\u9fff\uf900-\ufaff々〆ヶ]+\[([^\]]+)\]/g, '$1'))
+
+/**
  * Japanese text with optional furigana (follows the furigana setting unless forced).
  * `underline` marks the first occurrence of a word (kanji reading questions) without furigana.
  */

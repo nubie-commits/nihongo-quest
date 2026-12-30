@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { speak } from '../audio/tts'
 import { useT } from '../i18n/useT'
-import { plainJp } from './JpText'
+import { speechJp } from './JpText'
 import { Turtle, Volume } from './Icons'
 
 /** 🔊 button for Japanese text. Shows a short notice when no Japanese voice is installed. */
@@ -11,7 +11,7 @@ export function SpeakButton({ text, slow, size = 'md', className = '' }: { text:
   const dim = size === 'lg' ? 'h-16 w-16' : 'h-11 w-11'
   const play = (rate: number) => {
     setMissing(false)
-    if (!speak(plainJp(text), rate, () => setMissing(true))) setMissing(true)
+    if (!speak(speechJp(text), rate, () => setMissing(true))) setMissing(true)
   }
   return (
     <span className={`inline-flex flex-col items-center gap-2 ${className}`}>

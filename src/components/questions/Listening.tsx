@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { speak } from '../../audio/tts'
 import { useT } from '../../i18n/useT'
-import { JpText, plainJp } from '../JpText'
+import { JpText, speechJp } from '../JpText'
 import { SpeakButton } from '../SpeakButton'
 import { ChoiceOptions } from './ChoiceOptions'
 import { QuestionLayout } from './KanaChoice'
@@ -12,7 +12,7 @@ export function Listening({ question, answered, onAnswer }: QuestionProps) {
   const { t, pick } = useT()
   const audio = question.audioText ?? question.prompt
   useEffect(() => {
-    const id = setTimeout(() => speak(plainJp(audio)), 250)
+    const id = setTimeout(() => speak(speechJp(audio)), 250)
     return () => clearTimeout(id)
   }, [question.id, audio])
   return (
