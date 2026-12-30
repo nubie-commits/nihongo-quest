@@ -9,4 +9,6 @@ export interface QuestionProps {
 }
 
 export const hasJapanese = (s: string) => /[぀-ヿ㐀-鿿]/.test(s)
+/** Kana reading practice: the romaji stays hidden until the learner has answered. */
+export const isReadQuestion = (q: Question) => q.tags.includes('read')
 export const isWordQuestion = (q: Question) => q.tags.includes('word')

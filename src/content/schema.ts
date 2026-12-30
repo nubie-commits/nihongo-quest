@@ -64,6 +64,8 @@ const QuestionFields = z.object({
   /** Typed and builder questions: an array lists every accepted answer. */
   answer: z.union([z.string().min(1), z.array(z.string().min(1)).min(1)]),
   passageId: z.string().optional(),
+  /** Tantangan chapters: the sub-chapter (1-based) that teaches and asks this question. */
+  part: z.number().int().min(1).optional(),
   explanation_id: z.string().min(1),
   explanation_en: z.string().min(1),
   /** Notes keyed by a wrong option (its Indonesian text for meaning choices): why it is wrong. */
@@ -82,7 +84,9 @@ export const StageFile = z
     title: Bilingual,
     intro: Bilingual.optional(),
     /** How many questions one attempt draws from the pool. */
-    drawCount: z.number().int().min(10).max(15),
+    drawCount: z.number().int().min(10).max(25),
+    /** How many of those questions come from given types; the rest are drawn from the other types. */
+    mix: z.partialRecord(QuestionType, z.number().int().min(1)).optional(),
     passages: z.array(Passage).default([]),
     questions: z.array(QuestionFields).min(25),
   })
@@ -120,6 +124,14 @@ export const BossFile = z.object({
 })
 export type BossFile = z.infer<typeof BossFile>
 
+/** A sub-chapter: a short explanation and its own quiz. Its id is `<chapter>.<n>`, n from 1. */
+export const CurriculumPart = z.object({
+  title: Bilingual,
+  /** Grammar point ids explained in this sub-chapter. */
+  grammar: z.array(z.string()).default([]),
+})
+export type CurriculumPart = z.infer<typeof CurriculumPart>
+
 export const CurriculumStage = z.object({
   id: z.string().min(1),
   title: Bilingual,
@@ -127,6 +139,8 @@ export const CurriculumStage = z.object({
   glyph: z.string().min(1),
   /** Grammar point ids explained with this chapter (shown on its lesson page). */
   grammar: z.array(z.string()).default([]),
+  /** Sub-chapters, in order. Empty for Kana stages, which stay a single lesson and quiz. */
+  parts: z.array(CurriculumPart).default([]),
 })
 
 /**

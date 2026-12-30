@@ -33,8 +33,23 @@ export function isBossId(id: string): boolean {
   return curriculum.levels.some((l) => l.boss?.id === id)
 }
 
-/** Where a stage or boss sits in the curriculum. */
-export function locate(id: string) {
+/** Splits a sub-chapter id (c01.2) into its chapter and number; null for any other id. */
+export function splitPart(id: string): { stageId: string; part: number } | null {
+  const m = id.match(/^(.+)\.(\d+)$/)
+  return m ? { stageId: m[1], part: Number(m[2]) } : null
+}
+
+export const partId = (stageId: string, part: number) => `${stageId}.${part}`
+
+/** A chapter's sub-chapters with their ids (none for Kana stages and tests). */
+export function partsOf(stageId: string) {
+  const stage = curriculum.levels.flatMap((l) => l.stages).find((s) => s.id === stageId)
+  return (stage?.parts ?? []).map((p, i) => ({ ...p, id: partId(stageId, i + 1), n: i + 1 }))
+}
+
+/** Where a stage, sub-chapter or boss sits in the curriculum (a sub-chapter sits where its chapter does). */
+export function locate(anyId: string) {
+  const id = splitPart(anyId)?.stageId ?? anyId
   for (const [li, level] of curriculum.levels.entries()) {
     const si = level.stages.findIndex((s) => s.id === id)
     if (si >= 0) return { level, levelIndex: li, stageIndex: si, isBoss: false as const }
@@ -61,11 +76,30 @@ export function romajiByDefault(id: string): boolean {
   return locate(id)?.level.romaji ?? false
 }
 
-/** Where the map holding `id` lives: the Kana screen or the level's page in Tantangan. */
+/** The page that lists `id`: the Kana map, the chapter page for a chapter and its parts, or the level page. */
 export function mapPath(id: string): string {
   const loc = locate(id)
   if (!loc) return '/'
-  return loc.level.track === 'kana' ? '/kana' : `/challenge/${loc.level.id}`
+  if (loc.level.track === 'kana') return '/kana'
+  const stageId = splitPart(id)?.stageId ?? id
+  return partsOf(stageId).length ? `/chapter/${stageId}` : `/challenge/${loc.level.id}`
+}
+
+/** Where a learner goes to work on `id`: a test's quiz, a chapter's page, or a lesson. */
+export function studyPath(id: string): string {
+  if (isBossId(id)) return `/play/${id}`
+  return partsOf(id).length ? `/chapter/${id}` : `/lesson/${id}`
+}
+
+/** What follows `id`: the next sub-chapter, then the chapter's quiz, then the next stage or test. */
+export function nextStepAfter(id: string): { id: string; to: string } | null {
+  const p = splitPart(id)
+  if (p) {
+    const next = partsOf(p.stageId)[p.part]
+    return next ? { id: next.id, to: `/lesson/${next.id}` } : { id: p.stageId, to: `/play/${p.stageId}` }
+  }
+  const next = nextOnMap(id)
+  return next ? { id: next, to: studyPath(next) } : null
 }
 
 /** The stage that follows `id` on the map (next stage, then the test, then the next level). */

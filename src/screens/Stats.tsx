@@ -12,7 +12,7 @@ import { X } from '../components/Icons'
 
 /** Particle tag → the particle itself. */
 const PARTICLES: Record<string, string> = {
-  wa: 'は', ga: 'が', wo: 'を', ni: 'に', de: 'で', e: 'へ', to: 'と', no: 'の', mo: 'も', ka: 'か', kara: 'から', made: 'まで', yori: 'より', ya: 'や', ne: 'ね', yo: 'よ',
+  wa: 'は', ga: 'が', wo: 'を', ni: 'に', de: 'で', e: 'へ', to: 'と', no: 'の', mo: 'も', ka: 'か', kara: 'から', made: 'まで', madeni: 'までに', yori: 'より', ya: 'や', ne: 'ね', yo: 'よ',
 }
 
 // Gojūon grid: rows of five, '' = empty cell. Katakana is the same grid shifted by 0x60.

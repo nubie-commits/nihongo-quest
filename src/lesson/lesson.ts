@@ -8,6 +8,8 @@ const Cell = z.union([z.string(), Bilingual])
 export type Cell = z.infer<typeof Cell>
 
 export const LessonSection = z.object({
+  /** The sub-chapter (1-based) this section belongs to, in chapters that have them. */
+  part: z.number().int().min(1).optional(),
   /** Heading. */
   h: Bilingual,
   /** Paragraphs; kanji carry furigana as 漢字[かんじ]. */

@@ -6,7 +6,7 @@ import { JpText } from '../components/JpText'
 import { Romaji } from '../components/Romaji'
 import { SpeakButton } from '../components/SpeakButton'
 import { Stars } from '../components/Stars'
-import { curriculum, loadStage, locate, mapPath, romajiByDefault } from '../content/loader'
+import { curriculum, loadStage, locate, mapPath, partsOf, romajiByDefault, splitPart } from '../content/loader'
 import type { Bilingual, LevelId } from '../content/schema'
 import { DictHeader, Section, StatusText } from '../dict/ui'
 import { romanizeChunk } from '../engine/kanaToRomaji'
@@ -18,13 +18,15 @@ import { loadLessons, type Cell, type Lesson, type LessonSection } from '../less
 /** "A：…" speaker labels are shown but not read aloud or romanised. */
 const spoken = (jp: string) => jp.replace(/^[AB]：/, '')
 
-/** /lesson/:id — the explanation for a stage, then a button to its quiz. */
+/** /lesson/:id — the explanation for a Kana stage or a sub-chapter (c01.2), then a button to its quiz. */
 export function LessonRoute() {
   const { id = '' } = useParams()
   const { ready, isUnlocked } = useProgress()
   if (!ready) return null
   const loc = locate(id)
-  if (!loc || loc.isBoss || !isUnlocked(id)) return <Navigate to="/" replace />
+  if (!loc || loc.isBoss || !isUnlocked(id)) return <Navigate to={loc && splitPart(id) ? mapPath(id) : '/'} replace />
+  // A chapter's explanation lives in its sub-chapters.
+  if (partsOf(id).length) return <Navigate to={`/chapter/${id}`} replace />
   return <LessonPage key={id} id={id} />
 }
 
@@ -40,14 +42,20 @@ function LessonPage({ id }: { id: string }) {
   const meta = curriculum.levels[loc.levelIndex].stages[loc.stageIndex]
   const best = stages[id]
   const chapter = loc.level.track === 'course' ? loc.stageIndex + 1 : null
+  const split = splitPart(id)
+  const stageId = split?.stageId ?? id
+  const part = split ? partsOf(stageId)[split.part - 1] : null
+  const title = part?.title ?? meta.title
 
   useEffect(() => {
     let alive = true
-    Promise.all([loadLessons(), loadStage(id)]).then(
+    Promise.all([loadLessons(), loadStage(stageId)]).then(
       ([all, stage]) => {
         if (!alive) return
-        setLesson(all.get(id) ?? null)
-        setIntro(stage.intro ?? null)
+        const full = all.get(stageId) ?? null
+        setLesson(full && split ? { ...full, sections: full.sections.filter((s) => s.part === split.part) } : full)
+        // A chapter's intro is on its own page.
+        setIntro(split ? null : (stage.intro ?? null))
         // The first course levels show romaji by default, like Kana.
         setLevel(romajiByDefault(id) ? 'kana' : stage.level)
       },
@@ -56,25 +64,27 @@ function LessonPage({ id }: { id: string }) {
     return () => {
       alive = false
     }
+    // The id fixes the chapter and part.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [id])
 
-  const grammar = (points ?? []).filter((g) => meta.grammar.includes(g.id) || g.stages.includes(id))
+  const grammar = (points ?? []).filter((g) => (part ? part.grammar.includes(g.id) : meta.grammar.includes(g.id) || g.stages.includes(id)))
 
   return (
     <div className="mx-auto min-h-dvh max-w-xl pb-[max(7rem,calc(env(safe-area-inset-bottom)+6rem))]">
-      <DictHeader title={<JpText text={pick(meta.title)} />} fallback={mapPath(id)} />
+      <DictHeader title={<JpText text={pick(title)} />} fallback={mapPath(id)} />
       <main id="main" tabIndex={-1} className="px-4 outline-none">
         <p className="mt-5 text-sm font-bold uppercase tracking-wide text-brand-strong">
-          {chapter ? `${pick(loc.level.title)} · ${t('chapterLabel', { n: chapter })}` : t('lessonLabel', { n: id.toUpperCase() })}
+          {chapter ? `${pick(loc.level.title)} · ${split ? t('partLabel', { n: chapter, m: split.part }) : t('chapterLabel', { n: chapter })}` : t('lessonLabel', { n: id.toUpperCase() })}
         </p>
-        <h2 className="mt-1 text-3xl font-extrabold leading-tight"><JpText text={pick(meta.title)} /></h2>
+        <h2 className="mt-1 text-3xl font-extrabold leading-tight"><JpText text={pick(title)} /></h2>
         {best && (
           <p className="mt-2 flex items-center gap-2 text-sm text-muted"><Stars n={best.stars} /> {t('bestScore', { n: best.bestScore })}</p>
         )}
         {intro && <p className="mt-4 rounded-2xl bg-brand-soft px-4 py-3 leading-relaxed"><JpText text={pick(intro)} /></p>}
 
         {lesson === undefined && <StatusText>{t('loading')}</StatusText>}
-        {lesson?.sections.map((s, i) => <LessonBlock key={i} s={s} n={i} level={level} />)}
+        {lesson?.sections.map((s, i) => <LessonBlock key={i} s={s} n={i} level={level} heading={s.h.id === title.id ? t('lessonExplain') : pick(s.h)} />)}
 
         {grammar.length > 0 && (
           <Section id="l-grammar" title={t('lessonGrammar')}>
@@ -123,7 +133,7 @@ function CellText({ c }: { c: Cell }) {
   return <JpText text={typeof c === 'string' ? c : pick(c)} />
 }
 
-function LessonBlock({ s, n, level }: { s: LessonSection; n: number; level: LevelId }) {
+function LessonBlock({ s, n, level, heading }: { s: LessonSection; n: number; level: LevelId; heading: string }) {
   const { t, pick } = useT()
   const [missing, setMissing] = useState(false)
   const play = (c: string) => {
@@ -131,7 +141,7 @@ function LessonBlock({ s, n, level }: { s: LessonSection; n: number; level: Leve
     if (!speak(c, 0.8, () => setMissing(true))) setMissing(true)
   }
   return (
-    <Section id={`l-${n}`} title={pick(s.h)}>
+    <Section id={`l-${n}`} title={heading}>
       {s.p.map((p, i) => <p key={i} className="mt-2 leading-relaxed first:mt-0"><JpText text={pick(p)} /></p>)}
 
       {s.kana && (
@@ -157,7 +167,7 @@ function LessonBlock({ s, n, level }: { s: LessonSection; n: number; level: Leve
         <div className="mt-3 overflow-x-auto rounded-2xl border-2 border-line">
           <table className="w-full border-collapse text-left text-sm">
             <thead className="bg-surface-2">
-              <tr>{s.table.head.map((h, i) => <th key={i} scope="col" className="px-3 py-2 font-bold text-muted"><CellText c={h} /></th>)}</tr>
+              <tr>{s.table.head.map((h, i) => <th key={i} scope="col" className="px-3 py-2 font-bold text-muted [&_*]:[overflow-wrap:normal]!"><CellText c={h} /></th>)}</tr>
             </thead>
             <tbody className="bg-surface">
               {s.table.rows.map((r, i) => (

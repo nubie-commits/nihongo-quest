@@ -4,7 +4,7 @@ import { Romaji } from '../Romaji'
 import { SpeakButton } from '../SpeakButton'
 import { ChoiceOptions } from './ChoiceOptions'
 import { QuestionLayout } from './KanaChoice'
-import { hasJapanese, type QuestionProps } from './types'
+import { hasJapanese, isReadQuestion, type QuestionProps } from './types'
 
 /**
  * vocab_jp_id and translate: Japanese prompt, choose the meaning.
@@ -13,7 +13,7 @@ import { hasJapanese, type QuestionProps } from './types'
 export function MeaningChoice({ question, answered, onAnswer }: QuestionProps) {
   const { t, lang } = useT()
   const jpPrompt = hasJapanese(question.prompt)
-  const instr = question.type === 'translate' ? t('instrTranslate') : question.type === 'vocab_id_jp' ? t('instrVocabIdJp') : t('instrVocabJpId')
+  const instr = question.type === 'translate' ? t('instrTranslate') : question.type === 'vocab_id_jp' ? t(question.tags.includes('sentence') ? 'instrSentenceIdJp' : 'instrVocabIdJp') : t('instrVocabJpId')
   const long = [...question.prompt].length > 10
   return (
     <QuestionLayout
@@ -23,7 +23,7 @@ export function MeaningChoice({ question, answered, onAnswer }: QuestionProps) {
         jpPrompt ? (
           <>
             <p className={`font-bold ${long ? 'text-2xl leading-[2.2]' : 'text-5xl leading-[1.8]'}`}><JpText text={question.prompt} /></p>
-            <Romaji text={question.prompt} level={question.level} given={question.promptRomaji} className="mt-1 text-base text-muted" />
+            {(answered || !isReadQuestion(question)) && <Romaji text={question.prompt} level={question.level} given={question.promptRomaji} className="mt-1 text-base text-muted" />}
             {(answered || question.type === 'translate') && <SpeakButton text={question.audioText ?? question.prompt} className="mt-3" />}
           </>
         ) : (

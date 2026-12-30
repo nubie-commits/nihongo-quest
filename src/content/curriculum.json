@@ -226,7 +226,51 @@
             "id": "Salam",
             "en": "Greetings"
           },
-          "glyph": "1"
+          "glyph": "1",
+          "parts": [
+            {
+              "title": {
+                "id": "Baca kana 1",
+                "en": "Read kana 1"
+              }
+            },
+            {
+              "title": {
+                "id": "Baca kana 2",
+                "en": "Read kana 2"
+              }
+            },
+            {
+              "title": {
+                "id": "Salam sepanjang hari",
+                "en": "Greetings through the day"
+              }
+            },
+            {
+              "title": {
+                "id": "Terima kasih, maaf, permisi",
+                "en": "Thanks, sorry, excuse me"
+              }
+            },
+            {
+              "title": {
+                "id": "Saat makan dan berpisah",
+                "en": "At meals and when parting"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            },
+            {
+              "title": {
+                "id": "Percakapan",
+                "en": "Conversation"
+              }
+            }
+          ]
         },
         {
           "id": "c02",
@@ -234,7 +278,57 @@
             "id": "Ungkapan kelas & angka",
             "en": "Classroom phrases & numbers"
           },
-          "glyph": "2"
+          "glyph": "2",
+          "parts": [
+            {
+              "title": {
+                "id": "Baca kana 1",
+                "en": "Read kana 1"
+              }
+            },
+            {
+              "title": {
+                "id": "Baca kana 2",
+                "en": "Read kana 2"
+              }
+            },
+            {
+              "title": {
+                "id": "Ungkapan di kelas",
+                "en": "Classroom phrases"
+              }
+            },
+            {
+              "title": {
+                "id": "Angka 0–10",
+                "en": "Numbers 0–10"
+              }
+            },
+            {
+              "title": {
+                "id": "Puluhan, ratusan, ribuan",
+                "en": "Tens, hundreds, thousands"
+              }
+            },
+            {
+              "title": {
+                "id": "Bertanya kata",
+                "en": "Asking for a word"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            },
+            {
+              "title": {
+                "id": "Percakapan",
+                "en": "Conversation"
+              }
+            }
+          ]
         },
         {
           "id": "c03",
@@ -248,6 +342,58 @@
             "n5-janai",
             "n5-ka",
             "n5-no"
+          ],
+          "parts": [
+            {
+              "title": {
+                "id": "Baca kana 1",
+                "en": "Read kana 1"
+              }
+            },
+            {
+              "title": {
+                "id": "Baca kana 2",
+                "en": "Read kana 2"
+              }
+            },
+            {
+              "title": {
+                "id": "A は B です",
+                "en": "A は B です"
+              },
+              "grammar": [
+                "n5-ka",
+                "n5-desu",
+                "n5-janai"
+              ]
+            },
+            {
+              "title": {
+                "id": "Asal, pekerjaan, bahasa",
+                "en": "Origin, job, languages"
+              }
+            },
+            {
+              "title": {
+                "id": "Perkenalan lengkap",
+                "en": "A full introduction"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              },
+              "grammar": [
+                "n5-no"
+              ]
+            },
+            {
+              "title": {
+                "id": "Percakapan",
+                "en": "Conversation"
+              }
+            }
           ]
         },
         {
@@ -259,6 +405,53 @@
           "glyph": "4",
           "grammar": [
             "n5-mo"
+          ],
+          "parts": [
+            {
+              "title": {
+                "id": "Baca kana 1",
+                "en": "Read kana 1"
+              }
+            },
+            {
+              "title": {
+                "id": "Baca kana 2",
+                "en": "Read kana 2"
+              }
+            },
+            {
+              "title": {
+                "id": "Keluarga sendiri dan keluarga orang lain",
+                "en": "My family and yours"
+              }
+            },
+            {
+              "title": {
+                "id": "Berapa orang, berapa umur",
+                "en": "How many people, how old"
+              }
+            },
+            {
+              "title": {
+                "id": "Tempat tinggal",
+                "en": "Where you live"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              },
+              "grammar": [
+                "n5-mo"
+              ]
+            },
+            {
+              "title": {
+                "id": "Percakapan",
+                "en": "Conversation"
+              }
+            }
           ]
         },
         {
@@ -272,6 +465,57 @@
             "n5-suki",
             "n5-ga",
             "n5-to"
+          ],
+          "parts": [
+            {
+              "title": {
+                "id": "Baca kana 1",
+                "en": "Read kana 1"
+              }
+            },
+            {
+              "title": {
+                "id": "Baca kana 2",
+                "en": "Read kana 2"
+              }
+            },
+            {
+              "title": {
+                "id": "Kata makanan",
+                "en": "Food words"
+              }
+            },
+            {
+              "title": {
+                "id": "Suka: ～が すきです",
+                "en": "Liking: ～が すきです"
+              },
+              "grammar": [
+                "n5-suki"
+              ]
+            },
+            {
+              "title": {
+                "id": "Seberapa suka",
+                "en": "How much you like it"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              },
+              "grammar": [
+                "n5-ga",
+                "n5-to"
+              ]
+            },
+            {
+              "title": {
+                "id": "Percakapan",
+                "en": "Conversation"
+              }
+            }
           ]
         }
       ],
@@ -308,6 +552,51 @@
             "n5-wo",
             "n5-de",
             "n5-masu"
+          ],
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Kata kerja ～ます",
+                "en": "～ます verbs"
+              },
+              "grammar": [
+                "n5-masu"
+              ]
+            },
+            {
+              "title": {
+                "id": "を untuk objek, で untuk tempat",
+                "en": "を for the object, で for the place"
+              },
+              "grammar": [
+                "n5-wo",
+                "n5-de"
+              ]
+            },
+            {
+              "title": {
+                "id": "Waktu makan",
+                "en": "Mealtimes"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            },
+            {
+              "title": {
+                "id": "Percakapan",
+                "en": "Conversation"
+              }
+            }
           ]
         },
         {
@@ -319,6 +608,47 @@
           "glyph": "7",
           "grammar": [
             "n5-aru-iru"
+          ],
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Ruangan di rumah",
+                "en": "Rooms of a home"
+              }
+            },
+            {
+              "title": {
+                "id": "あります dan います",
+                "en": "あります and います"
+              },
+              "grammar": [
+                "n5-aru-iru"
+              ]
+            },
+            {
+              "title": {
+                "id": "Menghitung benda: ひとつ, ふたつ…",
+                "en": "Counting things: ひとつ, ふたつ…"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            },
+            {
+              "title": {
+                "id": "Percakapan",
+                "en": "Conversation"
+              }
+            }
           ]
         },
         {
@@ -332,6 +662,51 @@
             "n5-i-adj",
             "n5-na-adj",
             "n5-ni"
+          ],
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Letak benda",
+                "en": "Where things are"
+              },
+              "grammar": [
+                "n5-ni"
+              ]
+            },
+            {
+              "title": {
+                "id": "Kata sifat い dan な",
+                "en": "い and な adjectives"
+              },
+              "grammar": [
+                "n5-i-adj",
+                "n5-na-adj"
+              ]
+            },
+            {
+              "title": {
+                "id": "Memuji kamar",
+                "en": "Complimenting a room"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            },
+            {
+              "title": {
+                "id": "Percakapan",
+                "en": "Conversation"
+              }
+            }
           ]
         },
         {
@@ -343,6 +718,47 @@
           "glyph": "9",
           "grammar": [
             "n5-mashita"
+          ],
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Jam dan menit",
+                "en": "Hours and minutes"
+              }
+            },
+            {
+              "title": {
+                "id": "に untuk jam",
+                "en": "に for clock times"
+              }
+            },
+            {
+              "title": {
+                "id": "Lampau: ～ました",
+                "en": "Past: ～ました"
+              },
+              "grammar": [
+                "n5-mashita"
+              ]
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            },
+            {
+              "title": {
+                "id": "Percakapan",
+                "en": "Conversation"
+              }
+            }
           ]
         },
         {
@@ -354,6 +770,47 @@
           "glyph": "10",
           "grammar": [
             "n5-kara-made"
+          ],
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Hari dalam seminggu",
+                "en": "Days of the week"
+              },
+              "grammar": [
+                "n5-kara-made"
+              ]
+            },
+            {
+              "title": {
+                "id": "Tanggal",
+                "en": "Dates"
+              }
+            },
+            {
+              "title": {
+                "id": "Mengatur janji",
+                "en": "Making plans"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            },
+            {
+              "title": {
+                "id": "Percakapan",
+                "en": "Conversation"
+              }
+            }
           ]
         }
       ],
@@ -384,7 +841,45 @@
             "id": "Hobi",
             "en": "Hobbies"
           },
-          "glyph": "11"
+          "glyph": "11",
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Hobi",
+                "en": "Hobbies"
+              }
+            },
+            {
+              "title": {
+                "id": "Bisa dan pandai",
+                "en": "Can and good at"
+              }
+            },
+            {
+              "title": {
+                "id": "Seberapa sering",
+                "en": "How often"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            },
+            {
+              "title": {
+                "id": "Percakapan",
+                "en": "Conversation"
+              }
+            }
+          ]
         },
         {
           "id": "c12",
@@ -396,6 +891,50 @@
           "grammar": [
             "n5-masenka",
             "n5-mashou"
+          ],
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Mengajak: ～ませんか",
+                "en": "Inviting: ～ませんか"
+              },
+              "grammar": [
+                "n5-masenka"
+              ]
+            },
+            {
+              "title": {
+                "id": "Menjawab ajakan",
+                "en": "Answering an invitation"
+              },
+              "grammar": [
+                "n5-mashou"
+              ]
+            },
+            {
+              "title": {
+                "id": "Pergi untuk melakukan sesuatu",
+                "en": "Going to do something"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            },
+            {
+              "title": {
+                "id": "Percakapan",
+                "en": "Conversation"
+              }
+            }
           ]
         },
         {
@@ -408,6 +947,50 @@
           "grammar": [
             "n5-he",
             "n5-koko"
+          ],
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Naik apa: ～で",
+                "en": "By what: ～で"
+              },
+              "grammar": [
+                "n5-he"
+              ]
+            },
+            {
+              "title": {
+                "id": "Dari mana sampai mana",
+                "en": "From where to where"
+              }
+            },
+            {
+              "title": {
+                "id": "ここ, そこ, あそこ, どこ",
+                "en": "ここ, そこ, あそこ, どこ"
+              },
+              "grammar": [
+                "n5-koko"
+              ]
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            },
+            {
+              "title": {
+                "id": "Percakapan",
+                "en": "Conversation"
+              }
+            }
           ]
         },
         {
@@ -416,7 +999,45 @@
             "id": "Tempat wisata",
             "en": "Places to visit"
           },
-          "glyph": "14"
+          "glyph": "14",
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Kata sifat sebelum kata benda",
+                "en": "Adjectives before nouns"
+              }
+            },
+            {
+              "title": {
+                "id": "Menggabung sifat: ～くて, ～で",
+                "en": "Joining adjectives: ～くて, ～で"
+              }
+            },
+            {
+              "title": {
+                "id": "Seperti apa: どんな",
+                "en": "What kind: どんな"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            },
+            {
+              "title": {
+                "id": "Percakapan",
+                "en": "Conversation"
+              }
+            }
+          ]
         }
       ],
       "boss": {
@@ -449,6 +1070,47 @@
           "glyph": "15",
           "grammar": [
             "n5-hoshii"
+          ],
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Ingin punya: ほしい",
+                "en": "Wanting things: ほしい"
+              },
+              "grammar": [
+                "n5-hoshii"
+              ]
+            },
+            {
+              "title": {
+                "id": "Memberi dan menerima",
+                "en": "Giving and receiving"
+              }
+            },
+            {
+              "title": {
+                "id": "Memuji hadiah",
+                "en": "Complimenting a present"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            },
+            {
+              "title": {
+                "id": "Percakapan",
+                "en": "Conversation"
+              }
+            }
           ]
         },
         {
@@ -461,6 +1123,48 @@
           "grammar": [
             "n5-kore",
             "n5-kono"
+          ],
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "これ dan この",
+                "en": "これ and この"
+              },
+              "grammar": [
+                "n5-kore",
+                "n5-kono"
+              ]
+            },
+            {
+              "title": {
+                "id": "Harga dan meminta barang",
+                "en": "Prices and asking for things"
+              }
+            },
+            {
+              "title": {
+                "id": "Kata bantu bilangan",
+                "en": "Counters"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            },
+            {
+              "title": {
+                "id": "Percakapan",
+                "en": "Conversation"
+              }
+            }
           ]
         },
         {
@@ -472,6 +1176,47 @@
           "glyph": "17",
           "grammar": [
             "n5-deshita"
+          ],
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Lampau kata sifat",
+                "en": "Past adjectives"
+              },
+              "grammar": [
+                "n5-deshita"
+              ]
+            },
+            {
+              "title": {
+                "id": "Bercerita tentang liburan",
+                "en": "Telling about a holiday"
+              }
+            },
+            {
+              "title": {
+                "id": "Jangan dobel lampau",
+                "en": "Don’t double the past"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            },
+            {
+              "title": {
+                "id": "Percakapan",
+                "en": "Conversation"
+              }
+            }
           ]
         },
         {
@@ -487,6 +1232,55 @@
             "n5-demo",
             "n5-soshite",
             "n5-ga-but"
+          ],
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Ingin melakukan: ～たい",
+                "en": "Wanting to do: ～たい"
+              },
+              "grammar": [
+                "n5-tai"
+              ]
+            },
+            {
+              "title": {
+                "id": "Alasan: ～から",
+                "en": "Reasons: ～から"
+              },
+              "grammar": [
+                "n5-kara-reason"
+              ]
+            },
+            {
+              "title": {
+                "id": "Kata sambung",
+                "en": "Linking words"
+              },
+              "grammar": [
+                "n5-ga-but",
+                "n5-demo",
+                "n5-soshite"
+              ]
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            },
+            {
+              "title": {
+                "id": "Percakapan",
+                "en": "Conversation"
+              }
+            }
           ]
         },
         {
@@ -495,7 +1289,36 @@
           "title": {
             "id": "Bentuk て & ～てください",
             "en": "て-form & ～てください"
-          }
+          },
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Pola",
+                "en": "The pattern"
+              },
+              "grammar": [
+                "n5-tekudasai"
+              ]
+            },
+            {
+              "title": {
+                "id": "Kalimat contoh",
+                "en": "Example sentences"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            }
+          ]
         },
         {
           "id": "n5-10",
@@ -503,7 +1326,37 @@
           "title": {
             "id": "～ています",
             "en": "～ています"
-          }
+          },
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Pola",
+                "en": "The pattern"
+              },
+              "grammar": [
+                "n5-teiru",
+                "n5-mou-mada"
+              ]
+            },
+            {
+              "title": {
+                "id": "Kalimat contoh",
+                "en": "Example sentences"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            }
+          ]
         },
         {
           "id": "n5-15",
@@ -511,7 +1364,37 @@
           "title": {
             "id": "Perbandingan",
             "en": "Comparisons"
-          }
+          },
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Pola",
+                "en": "The pattern"
+              },
+              "grammar": [
+                "n5-yori",
+                "n5-ichiban"
+              ]
+            },
+            {
+              "title": {
+                "id": "Kalimat contoh",
+                "en": "Example sentences"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            }
+          ]
         },
         {
           "id": "n5-16",
@@ -519,7 +1402,37 @@
           "title": {
             "id": "Bentuk ない",
             "en": "ない-form"
-          }
+          },
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Pola",
+                "en": "The pattern"
+              },
+              "grammar": [
+                "n5-naidekudasai",
+                "n5-nai"
+              ]
+            },
+            {
+              "title": {
+                "id": "Kalimat contoh",
+                "en": "Example sentences"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            }
+          ]
         },
         {
           "id": "n5-18",
@@ -527,7 +1440,38 @@
           "title": {
             "id": "Sebelum & sesudah",
             "en": "Before & after"
-          }
+          },
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Pola",
+                "en": "The pattern"
+              },
+              "grammar": [
+                "n5-tekara",
+                "n5-mae-ni",
+                "n5-ta-ato-de"
+              ]
+            },
+            {
+              "title": {
+                "id": "Kalimat contoh",
+                "en": "Example sentences"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            }
+          ]
         }
       ],
       "boss": {
@@ -557,7 +1501,49 @@
             "id": "Bentuk biasa & bahasa santai",
             "en": "Plain form & casual speech"
           },
-          "glyph": "普"
+          "glyph": "普",
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Pola",
+                "en": "The pattern"
+              },
+              "grammar": [
+                "n4-plain",
+                "n4-node",
+                "n4-noni",
+                "n4-toki",
+                "n4-nagara",
+                "n4-sugiru",
+                "n4-kata",
+                "n4-yasui-nikui",
+                "n4-hajimeru",
+                "n4-ndesu",
+                "n4-shi",
+                "n4-kadouka",
+                "n5-desu",
+                "n5-deshou"
+              ]
+            },
+            {
+              "title": {
+                "id": "Kalimat contoh",
+                "en": "Example sentences"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            }
+          ]
         },
         {
           "id": "n4-02",
@@ -565,7 +1551,37 @@
             "id": "Bentuk potensial (bisa ～)",
             "en": "Potential form (can ～)"
           },
-          "glyph": "可"
+          "glyph": "可",
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Pola",
+                "en": "The pattern"
+              },
+              "grammar": [
+                "n4-potential",
+                "n4-koto-ga-dekiru"
+              ]
+            },
+            {
+              "title": {
+                "id": "Kalimat contoh",
+                "en": "Example sentences"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            }
+          ]
         },
         {
           "id": "n4-03",
@@ -573,7 +1589,39 @@
             "id": "Pengalaman ～たことがある & ～たり",
             "en": "Experience ～たことがある & ～たり"
           },
-          "glyph": "たり"
+          "glyph": "たり",
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Pola",
+                "en": "The pattern"
+              },
+              "grammar": [
+                "n4-ta-koto-ga-aru",
+                "n4-tari",
+                "n4-teshimau",
+                "n4-temiru"
+              ]
+            },
+            {
+              "title": {
+                "id": "Kalimat contoh",
+                "en": "Example sentences"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            }
+          ]
         },
         {
           "id": "n4-04",
@@ -581,7 +1629,39 @@
             "id": "Boleh, tidak boleh, harus",
             "en": "May, must not, must"
           },
-          "glyph": "ても"
+          "glyph": "ても",
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Pola",
+                "en": "The pattern"
+              },
+              "grammar": [
+                "n4-temoii",
+                "n4-tewaikenai",
+                "n4-nakereba",
+                "n4-nakutemoii"
+              ]
+            },
+            {
+              "title": {
+                "id": "Kalimat contoh",
+                "en": "Example sentences"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            }
+          ]
         },
         {
           "id": "n4-05",
@@ -589,7 +1669,39 @@
             "id": "Memberi & menerima: あげる・くれる・もらう",
             "en": "Giving & receiving: あげる・くれる・もらう"
           },
-          "glyph": "あげ"
+          "glyph": "あげ",
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Pola",
+                "en": "The pattern"
+              },
+              "grammar": [
+                "n4-ageru",
+                "n4-kureru",
+                "n4-morau",
+                "n4-te-ageru"
+              ]
+            },
+            {
+              "title": {
+                "id": "Kalimat contoh",
+                "en": "Example sentences"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            }
+          ]
         },
         {
           "id": "n4-06",
@@ -597,7 +1709,39 @@
             "id": "Pengandaian: たら・ば・と・なら",
             "en": "Conditionals: たら・ば・と・なら"
           },
-          "glyph": "たら"
+          "glyph": "たら",
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Pola",
+                "en": "The pattern"
+              },
+              "grammar": [
+                "n4-tara",
+                "n4-ba",
+                "n4-to-cond",
+                "n4-nara"
+              ]
+            },
+            {
+              "title": {
+                "id": "Kalimat contoh",
+                "en": "Example sentences"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            }
+          ]
         },
         {
           "id": "n4-07",
@@ -605,7 +1749,43 @@
             "id": "Niat & rencana: ～よう・つもり・予定",
             "en": "Intentions & plans: ～よう・つもり・予定"
           },
-          "glyph": "思"
+          "glyph": "思",
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Pola",
+                "en": "The pattern"
+              },
+              "grammar": [
+                "n4-volitional",
+                "n4-you-to-omou",
+                "n4-tsumori",
+                "n4-yotei",
+                "n4-tearu",
+                "n4-teoku",
+                "n4-tame",
+                "n4-youni"
+              ]
+            },
+            {
+              "title": {
+                "id": "Kalimat contoh",
+                "en": "Example sentences"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            }
+          ]
         },
         {
           "id": "n4-08",
@@ -613,7 +1793,43 @@
             "id": "Kelihatannya & katanya: そう・よう・みたい",
             "en": "Looks like & I hear: そう・よう・みたい"
           },
-          "glyph": "そう"
+          "glyph": "そう",
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Pola",
+                "en": "The pattern"
+              },
+              "grammar": [
+                "n4-sou-looks",
+                "n4-sou-hearsay",
+                "n4-you",
+                "n4-mitai",
+                "n4-rashii",
+                "n4-kamoshirenai",
+                "n4-hazu",
+                "n4-garu"
+              ]
+            },
+            {
+              "title": {
+                "id": "Kalimat contoh",
+                "en": "Example sentences"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            }
+          ]
         },
         {
           "id": "n4-09",
@@ -621,7 +1837,37 @@
             "id": "Pasif & kausatif",
             "en": "Passive & causative"
           },
-          "glyph": "受"
+          "glyph": "受",
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Pola",
+                "en": "The pattern"
+              },
+              "grammar": [
+                "n4-passive",
+                "n4-causative"
+              ]
+            },
+            {
+              "title": {
+                "id": "Kalimat contoh",
+                "en": "Example sentences"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            }
+          ]
         },
         {
           "id": "n4-10",
@@ -629,7 +1875,37 @@
             "id": "Keigo dasar: hormat & merendah",
             "en": "Basic keigo: honorific & humble"
           },
-          "glyph": "敬"
+          "glyph": "敬",
+          "parts": [
+            {
+              "title": {
+                "id": "Kata baru",
+                "en": "New words"
+              }
+            },
+            {
+              "title": {
+                "id": "Pola",
+                "en": "The pattern"
+              },
+              "grammar": [
+                "n4-sonkeigo",
+                "n4-kenjougo"
+              ]
+            },
+            {
+              "title": {
+                "id": "Kalimat contoh",
+                "en": "Example sentences"
+              }
+            },
+            {
+              "title": {
+                "id": "Partikel",
+                "en": "Particles"
+              }
+            }
+          ]
         }
       ],
       "boss": {

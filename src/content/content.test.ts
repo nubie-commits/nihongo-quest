@@ -2,6 +2,7 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
+import { parseLessons } from '../lesson/lesson'
 import { answersOf, BossFile, Curriculum, StageFile, type Question } from './schema'
 
 const hasJapanese = (t: string) => /[\u3040-\u30ff\u3400-\u9fff]/.test(t)
@@ -97,6 +98,42 @@ describe('content', () => {
     const ids = new Set(first.stages.map((s) => s.id))
     const hard = stages.filter((f) => ids.has(f.data.id)).flatMap((f) => (f.data.questions as Question[]).filter((q) => q.type === 'kanji_reading').map((q) => q.id))
     expect(hard).toEqual([])
+  })
+
+  it('Level 1 chapters open with kana reading', () => {
+    const first = curriculum.levels.find((l) => l.track === 'course')!
+    for (const s of first.stages) expect(StageFile.parse(stages.find((f) => f.data.id === s.id)!.data).mix?.kana_to_romaji, s.id).toBeGreaterThanOrEqual(4)
+  })
+
+  it('every Tantangan chapter asks at least 20 questions, with particle blanks, from a pool that can vary', () => {
+    for (const s of curriculum.levels.filter((l) => l.track === 'course').flatMap((l) => l.stages)) {
+      const file = StageFile.parse(stages.find((f) => f.data.id === s.id)!.data)
+      expect(file.drawCount, s.id).toBeGreaterThanOrEqual(20)
+      expect(file.questions.length, s.id).toBeGreaterThanOrEqual(40)
+      expect(file.mix?.particle, s.id).toBeGreaterThanOrEqual(2)
+      for (const [type, n] of Object.entries(file.mix ?? {})) {
+        expect(file.questions.filter((q) => q.type === type).length, `${s.id} ${type}`).toBeGreaterThan(n)
+      }
+    }
+  })
+
+  it('every Tantangan chapter is split into sub-chapters that each teach and ask enough', () => {
+    const lessons = parseLessons(['course', 'n5', 'n4'].map((f) => JSON.parse(readFileSync(join(ROOT, 'lessons', `${f}.json`), 'utf8'))))
+    for (const s of curriculum.levels.filter((l) => l.track === 'course').flatMap((l) => l.stages)) {
+      expect(s.parts.length, s.id).toBeGreaterThanOrEqual(4)
+      const file = StageFile.parse(stages.find((f) => f.data.id === s.id)!.data)
+      // Nothing may be left without a home: every question and lesson section belongs to a sub-chapter.
+      expect(file.questions.filter((q) => !q.part || q.part > s.parts.length).map((q) => q.id)).toEqual([])
+      const sections = lessons.get(s.id)!.sections
+      expect(sections.filter((x) => !x.part || x.part > s.parts.length).map((x) => `${s.id} ${x.h.en}`)).toEqual([])
+      s.parts.forEach((_, i) => {
+        expect(sections.some((x) => x.part === i + 1), `${s.id}.${i + 1} explanation`).toBe(true)
+        // Phones without a Japanese voice skip listening questions, so those do not count.
+        expect(file.questions.filter((q) => q.part === i + 1 && q.type !== 'listening').length, `${s.id}.${i + 1}`).toBeGreaterThanOrEqual(10)
+      })
+      const cards = s.parts.flatMap((p) => p.grammar)
+      expect(s.grammar.filter((g) => !cards.includes(g)), s.id).toEqual([])
+    }
   })
 
   it('every curriculum stage and boss has a file', () => {

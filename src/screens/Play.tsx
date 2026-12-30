@@ -2,13 +2,13 @@ import { useCallback, useEffect, useReducer, useRef, useState } from 'react'
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
 import { answerFeedback, fanfare } from '../audio/feedback'
 import { hasJapaneseVoice, stopSpeaking } from '../audio/tts'
-import { curriculum, isBossId, loadBoss, loadStage, locate, mapPath, nextOnMap, romajiByDefault } from '../content/loader'
+import { curriculum, isBossId, loadBoss, loadStage, locate, mapPath, nextStepAfter, partId, partsOf, romajiByDefault, splitPart } from '../content/loader'
 import { answersOf, displayOption, type Bilingual, type BossFile, type LevelId, type Question, type QuestionType } from '../content/schema'
 import { db, localDay } from '../db/db'
 import { DAILY_BONUS_XP, DAILY_COUNT, drawDaily } from '../engine/daily'
-import { drawBoss, drawQuestions, withShuffledOptions, type BossQuestion } from '../engine/draw'
+import { drawBoss, drawQuestions, partQuizSize, withShuffledOptions, type BossQuestion } from '../engine/draw'
 import { correctCount, createSession, isCorrect, sessionReducer, type SessionState } from '../engine/quizSession'
-import { LIVES_PER_ATTEMPT, rankFor, scorePercent, STAGE_PASS_PERCENT, starsFor, FIRST_CLEAR_BONUS } from '../engine/scoring'
+import { LIVES_PER_ATTEMPT, livesFor, rankFor, scorePercent, STAGE_PASS_PERCENT, starsFor, FIRST_CLEAR_BONUS } from '../engine/scoring'
 import { REVIEW_SESSION_SIZE } from '../engine/srs'
 import { loadDict } from '../dict/dict'
 import { DICT_STAGE, dictQuestion, myWordIds, wordIdOf } from '../dict/myWords'
@@ -48,9 +48,9 @@ interface Source {
 /** /play/:id — remounts per stage so moving on starts clean. Locked stages go back to the map. */
 export function PlayRoute() {
   const { id = '' } = useParams()
-  const { ready, isUnlocked } = useProgress()
+  const { ready, isQuizOpen } = useProgress()
   if (!ready) return null
-  if (!isUnlocked(id)) return <Navigate to="/" replace />
+  if (!isQuizOpen(id)) return <Navigate to={locate(id) ? mapPath(id) : '/'} replace />
   return <Play key={id} mode={isBossId(id) ? 'boss' : 'stage'} id={id} />
 }
 
@@ -96,15 +96,18 @@ export function TimeAttackRoute() {
   return ready ? <Play mode="timeattack" id={null} /> : null
 }
 
-// Tantangan quizzes warm up: recognising words first, building sentences last.
+// Tantangan quizzes warm up: reading kana and recognising words first, building sentences last.
 const TYPE_STEP: Partial<Record<QuestionType, number>> = {
-  vocab_jp_id: 0, vocab_id_jp: 0, kana_to_romaji: 0, romaji_to_kana: 0,
+  kana_to_romaji: -1, romaji_to_kana: -1,
+  vocab_jp_id: 0, vocab_id_jp: 0.5,
   listening: 1, kanji_reading: 1, kana_typed: 1,
   particle: 2, grammar: 2,
   translate: 3, reading: 3,
   builder: 4,
 }
-const easyFirst = (qs: Question[]) => [...qs].sort((a, b) => (TYPE_STEP[a.type] ?? 2) - (TYPE_STEP[b.type] ?? 2))
+// Recalling a whole Japanese sentence is harder than understanding one.
+const stepOf = (q: Question) => (q.tags.includes('sentence') ? 3.5 : (TYPE_STEP[q.type] ?? 2))
+const easyFirst = (qs: Question[]) => [...qs].sort((a, b) => stepOf(a) - stepOf(b))
 
 /**
  * Course stages: easy question types first, and in the first levels romaji by default.
@@ -117,7 +120,7 @@ function shapeCourse(id: string, qs: Question[]): Question[] {
   return romajiByDefault(id) ? ordered.map((q) => ({ ...q, level: 'kana' as const })) : ordered
 }
 
-async function loadSource(mode: PlayMode, id: string | null, unlocked: string[]): Promise<Source> {
+async function loadSource(mode: PlayMode, id: string | null, unlocked: string[], isOpen: (id: string) => boolean): Promise<Source> {
   if (mode === 'boss' && id) {
     const boss = await loadBoss(id)
     const level = curriculum.levels.find((l) => l.boss?.id === id)!
@@ -129,12 +132,24 @@ async function loadSource(mode: PlayMode, id: string | null, unlocked: string[])
       exit: mapPath(id),
     }
   }
+  const part = id ? splitPart(id) : null
+  if (mode === 'stage' && id && part) {
+    const stage = await loadStage(part.stageId)
+    const pool = stage.questions.filter((q) => q.part === part.part)
+    const count = partQuizSize(pool.length)
+    return {
+      mode, id, level: stage.level, title: partsOf(part.stageId)[part.part - 1].title, boss: null, passPercent: STAGE_PASS_PERCENT, lives: livesFor(count),
+      count,
+      draw: (excludeTypes, recent) => shapeCourse(id, drawQuestions(pool, count, { excludeTypes, recent })),
+      exit: mapPath(id),
+    }
+  }
   if (mode === 'stage' && id) {
     const stage = await loadStage(id)
     return {
-      mode, id, level: stage.level, title: stage.title, intro: stage.intro, boss: null, passPercent: STAGE_PASS_PERCENT, lives: LIVES_PER_ATTEMPT,
+      mode, id, level: stage.level, title: stage.title, intro: stage.intro, boss: null, passPercent: STAGE_PASS_PERCENT, lives: livesFor(stage.drawCount),
       count: stage.drawCount,
-      draw: (excludeTypes, recent) => shapeCourse(id, drawQuestions(stage.questions, stage.drawCount, { excludeTypes, recent })),
+      draw: (excludeTypes, recent) => shapeCourse(id, drawQuestions(stage.questions, stage.drawCount, { excludeTypes, recent, mix: stage.mix })),
       exit: mapPath(id),
     }
   }
@@ -217,18 +232,19 @@ async function loadSource(mode: PlayMode, id: string | null, unlocked: string[])
       draw: (excludeTypes) => shuffle(pool.filter((q) => !excludeTypes.has(q.type)).slice(0, REVIEW_SESSION_SIZE)).map((q) => withShuffledOptions(q)),
     }
   }
-  const files = await Promise.all(unlocked.map((s) => loadStage(s)))
+  // Only what has been taught: sub-chapters that are still locked are left out.
+  const pools = (await Promise.all(unlocked.map((s) => loadStage(s)))).map((f) => f.questions.filter((q) => !q.part || !partsOf(f.id).length || isOpen(partId(f.id, q.part))))
   if (mode === 'timeattack') {
     return {
       mode, id: null, title: { id: 'Time Attack', en: 'Time Attack' }, boss: null, passPercent: null, lives: null, exit: '/challenge',
       count: TIME_ATTACK_SECONDS,
-      draw: () => drawTimeAttack(files.map((f) => f.questions)),
+      draw: () => drawTimeAttack(pools),
     }
   }
   return {
     mode: 'daily', id: null, title: { id: 'Tantangan Harian', en: 'Daily Challenge' }, boss: null, passPercent: null, lives: null, exit: '/challenge',
     count: DAILY_COUNT,
-    draw: (excludeTypes) => drawDaily(files.map((f) => f.questions), localDay(), excludeTypes),
+    draw: (excludeTypes) => drawDaily(pools, localDay(), excludeTypes),
   }
 }
 
@@ -273,7 +289,7 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
     let alive = true
     ;(async () => {
       try {
-        const [voice, src] = await Promise.all([hasJapaneseVoice(), loadSource(mode, id, progress.unlockedStageIds())])
+        const [voice, src] = await Promise.all([hasJapaneseVoice(), loadSource(mode, id, progress.unlockedStageIds(), progress.isUnlocked)])
         if (alive) {
           setNoVoice(!voice)
           setSource(src)
@@ -340,7 +356,7 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
       : source.count
     const rules =
       source.mode === 'boss' ? t('rulesBoss', { n: bossCount, p: source.passPercent ?? 0 })
-      : source.mode === 'stage' ? t('rulesStage', { n: source.count, p: source.passPercent ?? 0 })
+      : source.mode === 'stage' ? t('rulesStage', { n: source.count, l: source.lives ?? 0, p: source.passPercent ?? 0 })
       : source.mode === 'daily' ? t('rulesDaily', { n: source.count, b: DAILY_BONUS_XP })
       : source.mode === 'timeattack' ? t('rulesTimeAttack', { s: TIME_ATTACK_SECONDS, p: TIME_ATTACK_PENALTY })
       : source.mode === 'list' || source.mode === 'grammar' ? t('rulesList', { n: source.count })
@@ -420,7 +436,7 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
             <div className="h-full rounded-full bg-brand transition-all duration-300" style={{ width: `${((session.index + (answered ? 1 : 0)) / session.questions.length) * 100}%` }} />
           </div>
         )}
-        {session.lives !== null && <Hearts lives={session.lives} />}
+        {session.lives !== null && <Hearts lives={session.lives} total={source.lives ?? session.lives} />}
       </div>
       <div className="mt-2 flex h-7 items-center justify-between text-sm">
         <span className="text-muted">
@@ -446,14 +462,14 @@ function Play({ mode, id }: { mode: PlayMode; id: string | null }) {
 function Result({ source, session, outcome, onRetry, onReload }: { source: Source; session: SessionState; outcome: AttemptOutcome | null; onRetry: () => void; onReload: () => void }) {
   const { t, pick, lang } = useT()
   const navigate = useNavigate()
-  const { isUnlocked, dueCount } = useProgress()
+  const { isUnlocked, isQuizOpen, dueCount } = useProgress()
   const isTA = source.mode === 'timeattack'
   const percent = scorePercent(correctCount(session), isTA ? session.answers.length : session.questions.length)
   const graded = source.passPercent !== null
   const passed = !graded || (session.endReason === 'completed' && percent >= source.passPercent!)
   const stars = graded && passed ? starsFor(percent, source.passPercent!) : 0
-  const next = source.id ? nextOnMap(source.id) : null
-  const canContinue = graded && passed && next && isUnlocked(next)
+  const next = source.id ? nextStepAfter(source.id) : null
+  const canContinue = graded && passed && next && (next.to.startsWith('/play/') ? isQuizOpen(next.id) : isUnlocked(next.id))
   const rankBefore = outcome && rankFor(outcome.profileBefore.xp).rank
   const rankAfter = outcome && rankFor(outcome.profileAfter.xp).rank
   const mistakes = session.answers.filter((a) => !a.correct)
@@ -468,7 +484,7 @@ function Result({ source, session, outcome, onRetry, onReload }: { source: Sourc
     : isTA ? t('resultTimeUp')
     : source.mode === 'boss' && course ? (passed ? t('resultTestPassed') : t('resultTestFailed'))
     : source.mode === 'boss' ? (passed ? t('resultBossPassed') : t('resultBossFailed'))
-    : passed ? t(course ? 'resultChapterPassed' : 'resultPassed') : session.endReason === 'out_of_lives' ? t('resultOutOfLives') : t('resultFailed')
+    : passed ? t(source.id && splitPart(source.id) ? 'resultPartPassed' : course ? 'resultChapterPassed' : 'resultPassed') : session.endReason === 'out_of_lives' ? t('resultOutOfLives') : t('resultFailed')
 
   const label = (q: Question, text: string) => {
     const l = displayOption(q, text, lang)
@@ -518,8 +534,7 @@ function Result({ source, session, outcome, onRetry, onReload }: { source: Sourc
       </main>
       <div className="mt-6 flex flex-col gap-3">
         {canContinue ? (
-          // The next chapter opens on its lesson page; a level test starts straight away.
-          <PrimaryButton onClick={() => navigate(isBossId(next) ? `/play/${next}` : `/lesson/${next}`)}>{t('continue')}</PrimaryButton>
+          <PrimaryButton onClick={() => navigate(next.to)}>{t('continue')}</PrimaryButton>
         ) : source.mode === 'review' ? (
           dueCount > 0 ? <PrimaryButton onClick={onReload}>{t('review')} ({t('dueCount', { n: dueCount })})</PrimaryButton> : <PrimaryButton onClick={() => navigate(source.exit ?? '/')}>{t('back')}</PrimaryButton>
         ) : isTA ? (
@@ -557,12 +572,12 @@ function Stat({ label, value }: { label: string; value: string }) {
   )
 }
 
-function Hearts({ lives }: { lives: number }) {
+function Hearts({ lives, total }: { lives: number; total: number }) {
   const { t } = useT()
   return (
-    <span className="flex items-center gap-0.5 text-brand" role="img" aria-label={t('lives', { n: lives })}>
-      {Array.from({ length: LIVES_PER_ATTEMPT }, (_, i) => (
-        <Heart key={`${i}-${i < lives}`} filled={i < lives} width={22} height={22} className={i < lives ? '' : 'animate-shake text-line'} />
+    <span className="flex items-center gap-0.5 text-brand" role="img" aria-label={t('lives', { n: lives, m: total })}>
+      {Array.from({ length: total }, (_, i) => (
+        <Heart key={`${i}-${i < lives}`} filled={i < lives} width={total > 3 ? 18 : 22} height={total > 3 ? 18 : 22} className={i < lives ? '' : 'animate-shake text-line'} />
       ))}
     </span>
   )

@@ -4,7 +4,7 @@ import { drawQuestions, withShuffledOptions } from './draw'
 import { seededRng } from './random'
 import { normalizeRomaji } from './romaji'
 import { createSession, isCorrect, sessionReducer } from './quizSession'
-import { comboBonus, rankFor, scorePercent, starsFor } from './scoring'
+import { comboBonus, livesFor, rankFor, scorePercent, starsFor } from './scoring'
 import { accuracy, masteryOf, tallyAnswers, weakest } from './stats'
 import { drawTimeAttack, TIME_ATTACK_TYPES, timeLeft } from './timeAttack'
 
@@ -27,6 +27,13 @@ describe('romaji', () => {
 })
 
 describe('scoring', () => {
+  it('hearts run out only when the pass mark is out of reach', () => {
+    expect(livesFor(12)).toBe(3)
+    for (const n of [20, 25]) {
+      expect(scorePercent(n - (livesFor(n) - 1), n)).toBeGreaterThanOrEqual(80)
+      expect(scorePercent(n - livesFor(n), n)).toBeLessThan(80)
+    }
+  })
   it('gives stars only from the pass mark', () => {
     expect(starsFor(79)).toBe(0)
     expect(starsFor(80)).toBe(1)
@@ -85,6 +92,16 @@ describe('session', () => {
 })
 
 describe('draw', () => {
+  it('honours the mix and fills the rest from other types', () => {
+    const q = (type: string, i: number) => ({ id: `${type}${i}`, type, prompt: `${type}${i}`, level: 'n5', stage: 's', answer: 'a', options: ['a', 'b'], tags: [] }) as unknown as Question
+    const pool = ['particle', 'vocab_jp_id', 'translate'].flatMap((t) => Array.from({ length: 20 }, (_, i) => q(t, i)))
+    const count = (d: Question[], t: string) => d.filter((x) => x.type === t).length
+    const d = drawQuestions(pool, 20, { mix: { particle: 6, vocab_jp_id: 3 }, rng: seededRng(4) })
+    expect([d.length, count(d, 'particle'), count(d, 'vocab_jp_id'), count(d, 'translate')]).toEqual([20, 6, 3, 11])
+    // Other types run short: the quiz is still full.
+    const short = drawQuestions(pool.filter((x) => x.type !== 'translate'), 20, { mix: { particle: 6, vocab_jp_id: 3 }, rng: seededRng(5) })
+    expect(short.length).toBe(20)
+  })
   const pool = Array.from({ length: 30 }, (_, i) => q(`q${i}`, { prompt: `p${i % 15}` }))
   it('draws the requested count with unique prompts', () => {
     const d = drawQuestions(pool, 12, { rng: seededRng(1) })

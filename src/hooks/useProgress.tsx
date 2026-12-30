@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react'
-import { curriculum, previousLevel } from '../content/loader'
+import { curriculum, partId, partsOf, previousLevel, splitPart } from '../content/loader'
 import type { LevelId } from '../content/schema'
 import { db, getDaily, getGrammarBests, getGrammarDaily, getProfile, getTimeAttackBest, localDay, nextDayStreak, nextStreak, DEFAULT_PROFILE, type DailyState, type GrammarBests, type GrammarDailyState, type Profile, type StageProgress } from '../db/db'
 import { DAILY_BONUS_XP } from '../engine/daily'
@@ -49,6 +49,8 @@ interface ProgressCtx {
   recordAttempt: (r: AttemptResult) => Promise<AttemptOutcome>
   isPassed: (id: string) => boolean
   isUnlocked: (id: string) => boolean
+  /** Whether a quiz can be played: a chapter's own quiz waits for all its sub-chapters. */
+  isQuizOpen: (id: string) => boolean
   isLevelUnlocked: (levelIndex: number) => boolean
   /** Every stage id the learner can currently open, in map order (no bosses). */
   unlockedStageIds: () => string[]
@@ -100,7 +102,13 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
   )
 
   const isUnlocked = useCallback(
-    (id: string) => {
+    (id: string): boolean => {
+      const p = splitPart(id)
+      if (p) {
+        // Sub-chapters open one after another; all are open once the chapter itself is passed.
+        if (p.part < 1 || p.part > partsOf(p.stageId).length || !isUnlocked(p.stageId)) return false
+        return p.part === 1 || isPassed(p.stageId) || isPassed(id) || isPassed(partId(p.stageId, p.part - 1))
+      }
       for (const [li, level] of curriculum.levels.entries()) {
         const si = level.stages.findIndex((s) => s.id === id)
         // A stage passed earlier stays open even if the map around it changed.
@@ -116,6 +124,8 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     },
     [isLevelUnlocked, isPassed],
   )
+
+  const isQuizOpen = useCallback((id: string) => isUnlocked(id) && (isPassed(id) || partsOf(id).every((p) => isPassed(p.id))), [isUnlocked, isPassed])
 
   const unlockedStageIds = useCallback(
     () => curriculum.levels.flatMap((l) => l.stages.map((s) => s.id)).filter((id) => isUnlocked(id)),
@@ -228,7 +238,7 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
   }, [])
 
   return (
-    <Ctx.Provider value={{ ready, stages, profile, daily, dueCount, timeAttackBest, grammarBests, grammarDaily, recordAttempt, isPassed, isUnlocked, isLevelUnlocked, unlockedStageIds, refreshDue }}>
+    <Ctx.Provider value={{ ready, stages, profile, daily, dueCount, timeAttackBest, grammarBests, grammarDaily, recordAttempt, isPassed, isUnlocked, isQuizOpen, isLevelUnlocked, unlockedStageIds, refreshDue }}>
       {children}
     </Ctx.Provider>
   )

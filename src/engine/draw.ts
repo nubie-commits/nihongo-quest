@@ -6,6 +6,8 @@ export interface DrawOptions {
   recent?: ReadonlySet<string>
   /** Question types to leave out (e.g. listening when no Japanese voice is installed). */
   excludeTypes?: ReadonlySet<QuestionType>
+  /** Questions per type to include (e.g. six particle blanks); other types fill the rest. */
+  mix?: Partial<Record<QuestionType, number>>
   rng?: Rng
 }
 
@@ -34,13 +36,22 @@ export function drawQuestions(pool: readonly Question[], count: number, opts: Dr
   const seen = shuffle(usable.filter((q) => opts.recent?.has(q.id)), rng)
   const picked: Question[] = []
   const prompts = new Set<string>()
-  for (const q of [...fresh, ...seen]) {
-    if (picked.length >= count) break
-    const key = `${q.type}:${q.prompt}`
-    if (prompts.has(key)) continue
-    prompts.add(key)
-    picked.push(q)
+  const take = (from: readonly Question[], n: number) => {
+    for (const q of from) {
+      if (n <= 0 || picked.length >= count) break
+      const key = `${q.type}:${q.prompt}`
+      if (prompts.has(key)) continue
+      prompts.add(key)
+      picked.push(q)
+      n--
+    }
   }
+  const all = [...fresh, ...seen]
+  const mix = Object.entries(opts.mix ?? {})
+  for (const [type, n] of mix) take(all.filter((q) => q.type === type), n)
+  if (mix.length) take(all.filter((q) => !opts.mix?.[q.type]), count)
+  // Without a mix, or when the other types run short, draw from everything.
+  take(all, count)
   // Same kana shown twice in a row feels repetitive: nudge such neighbours apart.
   for (let i = 1; i < picked.length; i++) {
     if (picked[i].prompt === picked[i - 1].prompt) {
@@ -50,6 +61,9 @@ export function drawQuestions(pool: readonly Question[], count: number, opts: Dr
   }
   return picked.map((q) => withShuffledOptions(q, rng))
 }
+
+/** Questions in one sub-chapter quiz: 10, or 12 when it has plenty to choose from. */
+export const partQuizSize = (poolSize: number) => Math.min(poolSize, poolSize >= 20 ? 12 : 10)
 
 export interface BossQuestion extends Question {
   section: BossFile['sections'][number]['key']

@@ -85,7 +85,7 @@ export function Home() {
             <span className="min-w-0 flex-1">
               <span className="block text-sm font-bold">{t('continueAt', { where: pick(step.level.title) })}</span>
               <span className="block truncate font-extrabold text-ink">
-                {step.chapter ? `${t('chapterLabel', { n: step.chapter })} · ` : ''}<JpText text={pick(step.title)} />
+                {step.chapter ? `${step.part ? t('partLabel', { n: step.chapter, m: step.part }) : `${t('chapterLabel', { n: step.chapter })} · ${t('chapterQuiz')}`} · ` : ''}<JpText text={pick(step.title)} />
               </span>
             </span>
             <ChevronRight width={20} height={20} className="shrink-0" />

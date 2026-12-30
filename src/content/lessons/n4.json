@@ -3,6 +3,7 @@
     "stage": "n4-01",
     "sections": [
       {
+        "part": 2,
         "h": { "id": "Bentuk sopan dan bentuk biasa", "en": "Polite and plain forms" },
         "p": [{ "id": "Bentuk biasa dipakai dengan teman dan keluarga, dan di dalam banyak pola N4. Artinya sama dengan bentuk sopan; hanya tingkat kesopanannya yang berbeda.", "en": "The plain form is used with friends and family, and inside many N4 patterns. It means the same as the polite form; only the politeness differs." }],
         "table": {
@@ -21,6 +22,7 @@
         }
       },
       {
+        "part": 3,
         "h": { "id": "Percakapan santai", "en": "Casual conversation" },
         "ex": [
           { "jp": "A：あした ひま？", "id": "A: Besok senggang?", "en": "A: Free tomorrow?" },
@@ -28,6 +30,192 @@
           { "jp": "A：えいが、見[み]に 行[い]かない？", "id": "A: Mau nonton film?", "en": "A: Want to go and see a film?" }
         ],
         "p": [{ "id": "Dalam percakapan santai, か pertanyaan biasanya diganti nada naik, dan だ sering dihilangkan di akhir pertanyaan.", "en": "In casual speech, question か is usually replaced by rising intonation, and だ is often dropped at the end of questions." }]
+      },
+      {
+        "part": 1,
+        "h": {
+          "id": "Kata baru",
+          "en": "New words"
+        },
+        "p": [
+          {
+            "id": "Kata-kata ini juga muncul di kuis bab ini.",
+            "en": "These words also appear in this chapter’s quiz."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "うん",
+            "id": "ya (santai)",
+            "en": "yeah"
+          },
+          {
+            "jp": "ううん",
+            "id": "tidak (santai)",
+            "en": "nope"
+          },
+          {
+            "jp": "けど",
+            "id": "tapi (santai)",
+            "en": "but (casual)"
+          },
+          {
+            "jp": "ぼく",
+            "id": "aku (laki-laki)",
+            "en": "I (male, casual)"
+          },
+          {
+            "jp": "いる",
+            "id": "ada (makhluk hidup)",
+            "en": "be (living things)"
+          },
+          {
+            "jp": "じゃない",
+            "id": "bukan (santai)",
+            "en": "is not (casual)"
+          }
+        ]
+      },
+      {
+        "part": 4,
+        "h": {
+          "id": "Partikel di bab ini",
+          "en": "Particles in this chapter"
+        },
+        "p": [
+          {
+            "id": "Partikel menempel di belakang kata dan menunjukkan tugas kata itu. Cari dulu tugasnya, baru pilih partikelnya.",
+            "en": "A particle follows a word and shows that word’s job. Find the job first, then choose the particle."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "partikel",
+              "en": "particle"
+            },
+            {
+              "id": "tugasnya",
+              "en": "its job"
+            }
+          ],
+          "rows": [
+            [
+              "で",
+              {
+                "id": "menandai tempat melakukan kegiatan",
+                "en": "marks where an action happens"
+              }
+            ],
+            [
+              "は",
+              {
+                "id": "menandai topik: \"kalau soal …\"",
+                "en": "marks the topic: \"as for …\""
+              }
+            ],
+            [
+              "が",
+              {
+                "id": "menandai yang ada atau dimiliki, bersama あります/います",
+                "en": "marks what exists or is owned, with あります/います"
+              }
+            ],
+            [
+              "で",
+              {
+                "id": "menandai jumlah orang yang melakukan: ひとりで = sendirian",
+                "en": "marks how many people act: ひとりで = alone"
+              }
+            ],
+            [
+              "を",
+              {
+                "id": "menandai objek: yang dikenai kegiatan",
+                "en": "marks the object: what receives the action"
+              }
+            ],
+            [
+              "が",
+              {
+                "id": "menempel pada kata tanya yang menjadi subjek (だれ, なに, いつ)",
+                "en": "follows a question word used as the subject (だれ, なに, いつ)"
+              }
+            ]
+          ]
+        },
+        "ex": [
+          {
+            "jp": "あした、どこで 会[あ]う？",
+            "id": "Besok ketemu di mana?",
+            "en": "Where shall we meet tomorrow?"
+          },
+          {
+            "jp": "この 本[ほん]は もう よんだ？",
+            "id": "Buku ini sudah dibaca?",
+            "en": "Have you read this book yet?"
+          },
+          {
+            "jp": "うちに テレビが ない。",
+            "id": "Di rumahku tidak ada TV.",
+            "en": "There’s no TV at my place."
+          },
+          {
+            "jp": "きのう ひとりで 行[い]った。",
+            "id": "Kemarin aku pergi sendirian.",
+            "en": "I went alone yesterday."
+          },
+          {
+            "jp": "いっしょに コーヒーを のむ？",
+            "id": "Mau minum kopi bareng?",
+            "en": "Want to have a coffee together?"
+          },
+          {
+            "jp": "だれが 来[く]る？",
+            "id": "Siapa yang datang?",
+            "en": "Who’s coming?"
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "h": {
+          "id": "Kalimat contoh",
+          "en": "Example sentences"
+        },
+        "p": [
+          {
+            "id": "Baca setiap kalimat, tebak artinya, lalu periksa. Kuis berikutnya memakai kalimat-kalimat ini.",
+            "en": "Read each sentence, guess its meaning, then check. The next quiz uses these sentences."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "きのう なに した？",
+            "id": "Kemarin ngapain?",
+            "en": "What did you do yesterday?"
+          },
+          {
+            "jp": "うちで ねてた。",
+            "id": "Tidur di rumah.",
+            "en": "I was sleeping at home."
+          },
+          {
+            "jp": "この ケーキ、おいしい！",
+            "id": "Kue ini enak!",
+            "en": "This cake is good!"
+          },
+          {
+            "jp": "あしたは やすみじゃない。",
+            "id": "Besok bukan hari libur.",
+            "en": "Tomorrow isn’t a day off."
+          },
+          {
+            "jp": "もう たべた？",
+            "id": "Sudah makan?",
+            "en": "Have you eaten yet?"
+          }
+        ]
       }
     ]
   },
@@ -35,6 +223,7 @@
     "stage": "n4-02",
     "sections": [
       {
+        "part": 2,
         "h": { "id": "Membuat bentuk potensial", "en": "Making the potential form" },
         "table": {
           "head": [{ "id": "grup", "en": "group" }, { "id": "aturan", "en": "rule" }, { "id": "contoh", "en": "example" }],
@@ -47,10 +236,173 @@
         "p": [{ "id": "Hasilnya adalah kata kerja grup 2 baru: のめる → のめます, のめない. Objek biasanya berpindah dari を ke が: 日本語[にほんご]が はなせます.", "en": "The result is a new group 2 verb: のめる → のめます, のめない. The object usually switches from を to が: 日本語[にほんご]が はなせます." }]
       },
       {
+        "part": 3,
         "h": { "id": "Contoh", "en": "Examples" },
         "ex": [
           { "jp": "わたしは およげません。", "id": "Saya tidak bisa berenang.", "en": "I can't swim." },
           { "jp": "この アプリで きっぷが かえます。", "id": "Dengan aplikasi ini kamu bisa beli tiket.", "en": "You can buy tickets with this app." }
+        ]
+      },
+      {
+        "part": 1,
+        "h": {
+          "id": "Kata baru",
+          "en": "New words"
+        },
+        "p": [
+          {
+            "id": "Kata-kata ini juga muncul di kuis bab ini.",
+            "en": "These words also appear in this chapter’s quiz."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "はなせる",
+            "id": "bisa bicara",
+            "en": "can speak"
+          },
+          {
+            "jp": "よめる",
+            "id": "bisa membaca",
+            "en": "can read"
+          },
+          {
+            "jp": "およげる",
+            "id": "bisa berenang",
+            "en": "can swim"
+          },
+          {
+            "jp": "かける",
+            "id": "bisa menulis",
+            "en": "can write"
+          },
+          {
+            "jp": "みえる",
+            "id": "terlihat",
+            "en": "be visible"
+          },
+          {
+            "jp": "きこえる",
+            "id": "terdengar",
+            "en": "be audible"
+          }
+        ]
+      },
+      {
+        "part": 4,
+        "h": {
+          "id": "Partikel di bab ini",
+          "en": "Particles in this chapter"
+        },
+        "p": [
+          {
+            "id": "Partikel menempel di belakang kata dan menunjukkan tugas kata itu. Cari dulu tugasnya, baru pilih partikelnya.",
+            "en": "A particle follows a word and shows that word’s job. Find the job first, then choose the particle."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "partikel",
+              "en": "particle"
+            },
+            {
+              "id": "tugasnya",
+              "en": "its job"
+            }
+          ],
+          "rows": [
+            [
+              "が",
+              {
+                "id": "menandai objek kata kerja potensial (bisa …)",
+                "en": "marks the object of a potential verb (can …)"
+              }
+            ],
+            [
+              "で",
+              {
+                "id": "menandai tempat melakukan kegiatan",
+                "en": "marks where an action happens"
+              }
+            ],
+            [
+              "が",
+              {
+                "id": "menandai subjek: yang melakukan atau mengalami",
+                "en": "marks the subject: what does or undergoes something"
+              }
+            ],
+            [
+              "で",
+              {
+                "id": "menandai alat atau cara: \"dengan …, naik …\"",
+                "en": "marks a tool or means: \"with …, by …\""
+              }
+            ]
+          ]
+        },
+        "ex": [
+          {
+            "jp": "いもうとは ピアノが ひけます。",
+            "id": "Adik saya bisa main piano.",
+            "en": "My younger sister can play the piano."
+          },
+          {
+            "jp": "コンビニで きっぷが かえます。",
+            "id": "Tiket bisa dibeli di minimarket.",
+            "en": "You can buy tickets at a convenience store."
+          },
+          {
+            "jp": "となりの へやから こえが 聞[き]こえます。",
+            "id": "Dari kamar sebelah terdengar suara.",
+            "en": "I can hear voices from the next room."
+          },
+          {
+            "jp": "スマホで しゃしんが とれます。",
+            "id": "Bisa memotret dengan ponsel.",
+            "en": "You can take photos with a smartphone."
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "h": {
+          "id": "Kalimat contoh",
+          "en": "Example sentences"
+        },
+        "p": [
+          {
+            "id": "Baca setiap kalimat, tebak artinya, lalu periksa. Kuis berikutnya memakai kalimat-kalimat ini.",
+            "en": "Read each sentence, guess its meaning, then check. The next quiz uses these sentences."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "にほんごが すこし はなせます。",
+            "id": "Saya bisa sedikit berbicara bahasa Jepang.",
+            "en": "I can speak a little Japanese."
+          },
+          {
+            "jp": "かんじが よめません。",
+            "id": "Saya tidak bisa membaca kanji.",
+            "en": "I can’t read kanji."
+          },
+          {
+            "jp": "あした はやく おきられますか。",
+            "id": "Besok bisa bangun pagi?",
+            "en": "Can you get up early tomorrow?"
+          },
+          {
+            "jp": "ここで きっぷが かえます。",
+            "id": "Tiket bisa dibeli di sini.",
+            "en": "You can buy tickets here."
+          },
+          {
+            "jp": "あした こられますか。",
+            "id": "Besok bisa datang?",
+            "en": "Can you come tomorrow?"
+          }
         ]
       }
     ]
@@ -59,6 +411,7 @@
     "stage": "n4-03",
     "sections": [
       {
+        "part": 2,
         "h": { "id": "Menceritakan pengalaman", "en": "Talking about experiences" },
         "table": {
           "head": [{ "id": "pola", "en": "pattern" }, { "id": "arti", "en": "meaning" }],
@@ -72,12 +425,175 @@
         }
       },
       {
+        "part": 3,
         "h": { "id": "Percakapan", "en": "Conversation" },
         "ex": [
           { "jp": "A：日本[にほん]へ 行[い]った ことが ありますか。", "id": "A: Pernah ke Jepang?", "en": "A: Have you been to Japan?" },
           { "jp": "B：いいえ、まだ ありません。でも、いつか 行[い]って みたいです。", "id": "B: Belum. Tapi suatu hari saya ingin mencoba ke sana.", "en": "B: Not yet. But I'd like to go some day." },
           { "jp": "A：やすみの 日[ひ]は 何[なに]を しますか。", "id": "A: Di hari libur ngapain?", "en": "A: What do you do on days off?" },
           { "jp": "B：本[ほん]を 読[よ]んだり、さんぽしたり します。", "id": "B: Baca buku, jalan-jalan, dan lain-lain.", "en": "B: I read, go for walks, that kind of thing." }
+        ]
+      },
+      {
+        "part": 1,
+        "h": {
+          "id": "Kata baru",
+          "en": "New words"
+        },
+        "p": [
+          {
+            "id": "Kata-kata ini juga muncul di kuis bab ini.",
+            "en": "These words also appear in this chapter’s quiz."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "けいけん",
+            "id": "pengalaman",
+            "en": "experience"
+          },
+          {
+            "jp": "いちど",
+            "id": "satu kali",
+            "en": "once"
+          },
+          {
+            "jp": "なんども",
+            "id": "berkali-kali",
+            "en": "many times"
+          },
+          {
+            "jp": "まだ",
+            "id": "belum, masih",
+            "en": "not yet, still"
+          },
+          {
+            "jp": "そうじ",
+            "id": "bersih-bersih",
+            "en": "cleaning"
+          },
+          {
+            "jp": "せんたく",
+            "id": "mencuci baju",
+            "en": "laundry"
+          }
+        ]
+      },
+      {
+        "part": 4,
+        "h": {
+          "id": "Partikel di bab ini",
+          "en": "Particles in this chapter"
+        },
+        "p": [
+          {
+            "id": "Partikel menempel di belakang kata dan menunjukkan tugas kata itu. Cari dulu tugasnya, baru pilih partikelnya.",
+            "en": "A particle follows a word and shows that word’s job. Find the job first, then choose the particle."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "partikel",
+              "en": "particle"
+            },
+            {
+              "id": "tugasnya",
+              "en": "its job"
+            }
+          ],
+          "rows": [
+            [
+              "に",
+              {
+                "id": "menandai tempat atau benda yang dimasuki, dinaiki, diduduki, atau disentuh",
+                "en": "marks what you enter, board, climb, sit on or touch"
+              }
+            ],
+            [
+              "が",
+              {
+                "id": "menandai yang ada atau dimiliki, bersama あります/います",
+                "en": "marks what exists or is owned, with あります/います"
+              }
+            ],
+            [
+              "を",
+              {
+                "id": "menandai objek: yang dikenai kegiatan",
+                "en": "marks the object: what receives the action"
+              }
+            ],
+            [
+              "で",
+              {
+                "id": "menandai tempat melakukan kegiatan",
+                "en": "marks where an action happens"
+              }
+            ]
+          ]
+        },
+        "ex": [
+          {
+            "jp": "うまに のった ことが ありますか。",
+            "id": "Pernah naik kuda?",
+            "en": "Have you ever ridden a horse?"
+          },
+          {
+            "jp": "日本[にほん]へ 行[い]った ことが あります。",
+            "id": "Saya pernah pergi ke Jepang.",
+            "en": "I have been to Japan."
+          },
+          {
+            "jp": "休[やす]みの 日[ひ]は 本[ほん]を よんだり、おんがくを 聞[き]いたり します。",
+            "id": "Hari libur saya membaca buku, mendengarkan musik, dan sebagainya.",
+            "en": "On days off I read, listen to music and so on."
+          },
+          {
+            "jp": "外国[がいこく]で はたらいた ことが あります。",
+            "id": "Saya pernah bekerja di luar negeri.",
+            "en": "I have worked abroad."
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "h": {
+          "id": "Kalimat contoh",
+          "en": "Example sentences"
+        },
+        "p": [
+          {
+            "id": "Baca setiap kalimat, tebak artinya, lalu periksa. Kuis berikutnya memakai kalimat-kalimat ini.",
+            "en": "Read each sentence, guess its meaning, then check. The next quiz uses these sentences."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "にほんへ いった ことが あります。",
+            "id": "Saya pernah pergi ke Jepang.",
+            "en": "I have been to Japan."
+          },
+          {
+            "jp": "すしを たべた ことが ありません。",
+            "id": "Saya belum pernah makan sushi.",
+            "en": "I have never eaten sushi."
+          },
+          {
+            "jp": "おんせんに はいった ことが ありますか。",
+            "id": "Pernah berendam di pemandian air panas?",
+            "en": "Have you ever been in a hot spring?"
+          },
+          {
+            "jp": "やすみの ひは そうじしたり、せんたくしたり します。",
+            "id": "Hari libur saya bersih-bersih, mencuci baju, dan sebagainya.",
+            "en": "On days off I clean, do laundry and so on."
+          },
+          {
+            "jp": "その えいがは なんども みました。",
+            "id": "Film itu sudah berkali-kali saya tonton.",
+            "en": "I’ve seen that film many times."
+          }
         ]
       }
     ]
@@ -86,6 +602,7 @@
     "stage": "n4-04",
     "sections": [
       {
+        "part": 2,
         "h": { "id": "Izin, larangan, kewajiban", "en": "Permission, prohibition, obligation" },
         "table": {
           "head": [{ "id": "pola", "en": "pattern" }, { "id": "arti", "en": "meaning" }, { "id": "contoh", "en": "example" }],
@@ -97,6 +614,168 @@
           ]
         },
         "p": [{ "id": "Dua pola pertama dari bentuk て; dua pola terakhir dari bentuk ない: のまない → のまなければ / のまなくても.", "en": "The first two come from the て-form; the last two from the ない-form: のまない → のまなければ / のまなくても." }]
+      },
+      {
+        "part": 1,
+        "h": {
+          "id": "Kata baru",
+          "en": "New words"
+        },
+        "p": [
+          {
+            "id": "Kata-kata ini juga muncul di kuis bab ini.",
+            "en": "These words also appear in this chapter’s quiz."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "きそく",
+            "id": "peraturan",
+            "en": "rule"
+          },
+          {
+            "jp": "だめ",
+            "id": "tidak boleh",
+            "en": "not allowed"
+          },
+          {
+            "jp": "きんえん",
+            "id": "dilarang merokok",
+            "en": "no smoking"
+          },
+          {
+            "jp": "ちゅうしゃ",
+            "id": "parkir",
+            "en": "parking"
+          },
+          {
+            "jp": "ひつよう",
+            "id": "perlu",
+            "en": "necessary"
+          },
+          {
+            "jp": "かならず",
+            "id": "pasti, harus",
+            "en": "without fail"
+          }
+        ]
+      },
+      {
+        "part": 4,
+        "h": {
+          "id": "Partikel di bab ini",
+          "en": "Particles in this chapter"
+        },
+        "p": [
+          {
+            "id": "Partikel menempel di belakang kata dan menunjukkan tugas kata itu. Cari dulu tugasnya, baru pilih partikelnya.",
+            "en": "A particle follows a word and shows that word’s job. Find the job first, then choose the particle."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "partikel",
+              "en": "particle"
+            },
+            {
+              "id": "tugasnya",
+              "en": "its job"
+            }
+          ],
+          "rows": [
+            [
+              "を",
+              {
+                "id": "menandai objek: yang dikenai kegiatan",
+                "en": "marks the object: what receives the action"
+              }
+            ],
+            [
+              "に",
+              {
+                "id": "menandai tempat atau benda yang dimasuki, dinaiki, diduduki, atau disentuh",
+                "en": "marks what you enter, board, climb, sit on or touch"
+              }
+            ],
+            [
+              "で",
+              {
+                "id": "menandai alat atau cara: \"dengan …, naik …\"",
+                "en": "marks a tool or means: \"with …, by …\""
+              }
+            ],
+            [
+              "までに",
+              {
+                "id": "menandai batas waktu: \"paling lambat …\"",
+                "en": "marks a deadline: \"by …\""
+              }
+            ]
+          ]
+        },
+        "ex": [
+          {
+            "jp": "この じしょを つかっても いいですか。",
+            "id": "Boleh memakai kamus ini?",
+            "en": "May I use this dictionary?"
+          },
+          {
+            "jp": "この へやに 入[はい]っては いけません。",
+            "id": "Tidak boleh masuk ke ruangan ini.",
+            "en": "You must not enter this room."
+          },
+          {
+            "jp": "えんぴつで 書[か]いても いいですか。",
+            "id": "Boleh menulis dengan pensil?",
+            "en": "May I write in pencil?"
+          },
+          {
+            "jp": "金曜日[きんようび]までに しゅくだいを 出[だ]さなければ なりません。",
+            "id": "PR harus dikumpulkan paling lambat hari Jumat.",
+            "en": "Homework must be handed in by Friday."
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "h": {
+          "id": "Kalimat contoh",
+          "en": "Example sentences"
+        },
+        "p": [
+          {
+            "id": "Baca setiap kalimat, tebak artinya, lalu periksa. Kuis berikutnya memakai kalimat-kalimat ini.",
+            "en": "Read each sentence, guess its meaning, then check. The next quiz uses these sentences."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "ここで しゃしんを とっても いいですか。",
+            "id": "Boleh memotret di sini?",
+            "en": "May I take photos here?"
+          },
+          {
+            "jp": "ここに くるまを とめては いけません。",
+            "id": "Tidak boleh parkir mobil di sini.",
+            "en": "You must not park here."
+          },
+          {
+            "jp": "くすりを のまなければ なりません。",
+            "id": "Harus minum obat.",
+            "en": "I have to take medicine."
+          },
+          {
+            "jp": "あしたは こなくても いいです。",
+            "id": "Besok tidak perlu datang.",
+            "en": "You don’t have to come tomorrow."
+          },
+          {
+            "jp": "もう かえっても いいです。",
+            "id": "Sudah boleh pulang.",
+            "en": "You may go home now."
+          }
+        ]
       }
     ]
   },
@@ -104,6 +783,7 @@
     "stage": "n4-05",
     "sections": [
       {
+        "part": 2,
         "h": { "id": "Siapa memberi kepada siapa?", "en": "Who gives to whom?" },
         "table": {
           "head": [{ "id": "kata kerja", "en": "verb" }, { "id": "arah", "en": "direction" }, { "id": "contoh", "en": "example" }],
@@ -114,6 +794,180 @@
           ]
         },
         "p": [{ "id": "Bentuk sopan: さしあげる (memberi kepada atasan), くださる (atasan memberi kepada saya), いただく (menerima dari atasan). Dengan bentuk て, kata-kata ini berarti melakukan sesuatu untuk orang lain: てつだって くれました = (dia) membantu saya.", "en": "Polite forms: さしあげる (give to a superior), くださる (a superior gives me), いただく (receive from a superior). With the て-form they mean doing something for someone: てつだって くれました = (they) helped me." }]
+      },
+      {
+        "part": 1,
+        "h": {
+          "id": "Kata baru",
+          "en": "New words"
+        },
+        "p": [
+          {
+            "id": "Kata-kata ini juga muncul di kuis bab ini.",
+            "en": "These words also appear in this chapter’s quiz."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "くれます",
+            "id": "memberi (kepada saya)",
+            "en": "give (to me)"
+          },
+          {
+            "jp": "あげます",
+            "id": "memberi (kepada orang lain)",
+            "en": "give (to others)"
+          },
+          {
+            "jp": "もらいます",
+            "id": "menerima",
+            "en": "receive"
+          },
+          {
+            "jp": "おれい",
+            "id": "ucapan terima kasih",
+            "en": "thanks, token of thanks"
+          },
+          {
+            "jp": "おいわい",
+            "id": "perayaan, hadiah ucapan selamat",
+            "en": "celebration, congratulatory gift"
+          },
+          {
+            "jp": "しんせつ",
+            "id": "baik hati",
+            "en": "kind"
+          }
+        ]
+      },
+      {
+        "part": 4,
+        "h": {
+          "id": "Partikel di bab ini",
+          "en": "Particles in this chapter"
+        },
+        "p": [
+          {
+            "id": "Partikel menempel di belakang kata dan menunjukkan tugas kata itu. Cari dulu tugasnya, baru pilih partikelnya.",
+            "en": "A particle follows a word and shows that word’s job. Find the job first, then choose the particle."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "partikel",
+              "en": "particle"
+            },
+            {
+              "id": "tugasnya",
+              "en": "its job"
+            }
+          ],
+          "rows": [
+            [
+              "が",
+              {
+                "id": "menandai pemberi, bersama くれます",
+                "en": "marks the giver, with くれます"
+              }
+            ],
+            [
+              "に",
+              {
+                "id": "menandai pemberi pada もらいます: \"dari …\"",
+                "en": "marks the giver with もらいます: \"from …\""
+              }
+            ],
+            [
+              "に",
+              {
+                "id": "menandai penerima: \"kepada …\"",
+                "en": "marks the receiver: \"to …\""
+              }
+            ],
+            [
+              "が",
+              {
+                "id": "menempel pada kata tanya yang menjadi subjek (だれ, なに, いつ)",
+                "en": "follows a question word used as the subject (だれ, なに, いつ)"
+              }
+            ],
+            [
+              "を",
+              {
+                "id": "menandai objek: yang dikenai kegiatan",
+                "en": "marks the object: what receives the action"
+              }
+            ]
+          ]
+        },
+        "ex": [
+          {
+            "jp": "あねが わたしに ケーキを 作[つく]って くれました。",
+            "id": "Kakak perempuan membuatkan saya kue.",
+            "en": "My older sister made me a cake."
+          },
+          {
+            "jp": "友[とも]だちに てつだって もらいました。",
+            "id": "Saya dibantu oleh teman.",
+            "en": "I had a friend help me."
+          },
+          {
+            "jp": "先生[せんせい]が わたしに じしょを くれました。",
+            "id": "Guru memberi saya kamus.",
+            "en": "My teacher gave me a dictionary."
+          },
+          {
+            "jp": "だれが この 花[はな]を くれましたか。",
+            "id": "Siapa yang memberi bunga ini?",
+            "en": "Who gave you these flowers?"
+          },
+          {
+            "jp": "ちちに お金[かね]を かして もらいました。",
+            "id": "Saya dipinjami uang oleh ayah.",
+            "en": "My father lent me money."
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "h": {
+          "id": "Kalimat contoh",
+          "en": "Example sentences"
+        },
+        "p": [
+          {
+            "id": "Baca setiap kalimat, tebak artinya, lalu periksa. Kuis berikutnya memakai kalimat-kalimat ini.",
+            "en": "Read each sentence, guess its meaning, then check. The next quiz uses these sentences."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "ともだちが ほんを くれました。",
+            "id": "Teman memberi saya buku.",
+            "en": "A friend gave me a book."
+          },
+          {
+            "jp": "ともだちに ほんを あげました。",
+            "id": "Saya memberi teman buku.",
+            "en": "I gave a friend a book."
+          },
+          {
+            "jp": "ちちに くるまを かって もらいました。",
+            "id": "Saya dibelikan mobil oleh ayah.",
+            "en": "My father bought me a car."
+          },
+          {
+            "jp": "あねが てつだって くれました。",
+            "id": "Kakak perempuan membantu saya.",
+            "en": "My older sister helped me."
+          },
+          {
+            "jp": "おとうとに かんじを おしえて あげました。",
+            "id": "Saya mengajari adik laki-laki kanji.",
+            "en": "I taught my younger brother kanji."
+          }
+        ]
       }
     ]
   },
@@ -121,6 +975,7 @@
     "stage": "n4-06",
     "sections": [
       {
+        "part": 2,
         "h": { "id": "Empat cara berkata \"kalau\"", "en": "Four ways to say \"if\"" },
         "table": {
           "head": [{ "id": "pola", "en": "pattern" }, { "id": "dipakai untuk", "en": "used for" }, { "id": "contoh", "en": "example" }],
@@ -132,6 +987,180 @@
           ]
         },
         "p": [{ "id": "Kalau ragu, pakai ～たら. ～と tidak bisa diikuti permintaan, ajakan, atau keinginan.", "en": "When in doubt, use ～たら. ～と can't be followed by a request, invitation or wish." }]
+      },
+      {
+        "part": 1,
+        "h": {
+          "id": "Kata baru",
+          "en": "New words"
+        },
+        "p": [
+          {
+            "id": "Kata-kata ini juga muncul di kuis bab ini.",
+            "en": "These words also appear in this chapter’s quiz."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "もし",
+            "id": "kalau, seandainya",
+            "en": "if"
+          },
+          {
+            "jp": "おす",
+            "id": "menekan",
+            "en": "push"
+          },
+          {
+            "jp": "まがる",
+            "id": "berbelok",
+            "en": "turn"
+          },
+          {
+            "jp": "つく",
+            "id": "tiba",
+            "en": "arrive"
+          },
+          {
+            "jp": "さく",
+            "id": "mekar",
+            "en": "bloom"
+          },
+          {
+            "jp": "はれる",
+            "id": "menjadi cerah",
+            "en": "clear up (weather)"
+          }
+        ]
+      },
+      {
+        "part": 4,
+        "h": {
+          "id": "Partikel di bab ini",
+          "en": "Particles in this chapter"
+        },
+        "p": [
+          {
+            "id": "Partikel menempel di belakang kata dan menunjukkan tugas kata itu. Cari dulu tugasnya, baru pilih partikelnya.",
+            "en": "A particle follows a word and shows that word’s job. Find the job first, then choose the particle."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "partikel",
+              "en": "particle"
+            },
+            {
+              "id": "tugasnya",
+              "en": "its job"
+            }
+          ],
+          "rows": [
+            [
+              "に",
+              {
+                "id": "menandai hasil perubahan, bersama なります",
+                "en": "marks the result of a change, with なります"
+              }
+            ],
+            [
+              "が",
+              {
+                "id": "menandai subjek: yang melakukan atau mengalami",
+                "en": "marks the subject: what does or undergoes something"
+              }
+            ],
+            [
+              "が",
+              {
+                "id": "menandai yang ada atau dimiliki, bersama あります/います",
+                "en": "marks what exists or is owned, with あります/います"
+              }
+            ],
+            [
+              "を",
+              {
+                "id": "menandai objek: yang dikenai kegiatan",
+                "en": "marks the object: what receives the action"
+              }
+            ],
+            [
+              "に",
+              {
+                "id": "menandai tujuan: pergi, pulang, tiba, berbelok ke …",
+                "en": "marks the destination: go, return, arrive, turn to …"
+              }
+            ]
+          ]
+        },
+        "ex": [
+          {
+            "jp": "春[はる]に なると、さくらが さきます。",
+            "id": "Kalau musim semi tiba, sakura mekar.",
+            "en": "When spring comes, the cherry trees bloom."
+          },
+          {
+            "jp": "あめが ふったら、行[い]きません。",
+            "id": "Kalau hujan turun, saya tidak pergi.",
+            "en": "If it rains, I won’t go."
+          },
+          {
+            "jp": "時間[じかん]が あったら、来[き]て ください。",
+            "id": "Kalau ada waktu, datanglah.",
+            "en": "If you have time, please come."
+          },
+          {
+            "jp": "この ボタンを おすと、ドアが あきます。",
+            "id": "Kalau tombol ini ditekan, pintu terbuka.",
+            "en": "If you press this button, the door opens."
+          },
+          {
+            "jp": "駅[えき]に ついたら、でんわして ください。",
+            "id": "Kalau sudah tiba di stasiun, tolong telepon.",
+            "en": "Please call me when you arrive at the station."
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "h": {
+          "id": "Kalimat contoh",
+          "en": "Example sentences"
+        },
+        "p": [
+          {
+            "id": "Baca setiap kalimat, tebak artinya, lalu periksa. Kuis berikutnya memakai kalimat-kalimat ini.",
+            "en": "Read each sentence, guess its meaning, then check. The next quiz uses these sentences."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "あめが ふったら、いきません。",
+            "id": "Kalau hujan, saya tidak pergi.",
+            "en": "If it rains, I won’t go."
+          },
+          {
+            "jp": "やすければ、かいます。",
+            "id": "Kalau murah, saya beli.",
+            "en": "If it’s cheap, I’ll buy it."
+          },
+          {
+            "jp": "みぎに まがると、えきが あります。",
+            "id": "Kalau belok kanan, ada stasiun.",
+            "en": "If you turn right, there’s the station."
+          },
+          {
+            "jp": "にほんへ いくなら、はるが いいです。",
+            "id": "Kalau mau ke Jepang, musim semi yang bagus.",
+            "en": "If you’re going to Japan, spring is good."
+          },
+          {
+            "jp": "えきに ついたら、でんわして ください。",
+            "id": "Kalau sudah tiba di stasiun, tolong telepon.",
+            "en": "Call me when you get to the station."
+          }
+        ]
       }
     ]
   },
@@ -139,6 +1168,7 @@
     "stage": "n4-07",
     "sections": [
       {
+        "part": 2,
         "h": { "id": "Bentuk ajakan (volitional)", "en": "The volitional form" },
         "table": {
           "head": [{ "id": "grup", "en": "group" }, { "id": "aturan", "en": "rule" }, { "id": "contoh", "en": "example" }],
@@ -150,6 +1180,7 @@
         }
       },
       {
+        "part": 3,
         "h": { "id": "Membicarakan rencana", "en": "Talking about plans" },
         "table": {
           "head": [{ "id": "pola", "en": "pattern" }, { "id": "nuansa", "en": "nuance" }],
@@ -163,6 +1194,180 @@
           { "jp": "らいねん 日本[にほん]で はたらこうと 思[おも]って います。", "id": "Saya berpikir untuk bekerja di Jepang tahun depan.", "en": "I'm thinking of working in Japan next year." },
           { "jp": "かいぎは 三時[さんじ]に おわる 予定[よてい]です。", "id": "Rapat dijadwalkan selesai jam tiga.", "en": "The meeting is scheduled to end at three." }
         ]
+      },
+      {
+        "part": 1,
+        "h": {
+          "id": "Kata baru",
+          "en": "New words"
+        },
+        "p": [
+          {
+            "id": "Kata-kata ini juga muncul di kuis bab ini.",
+            "en": "These words also appear in this chapter’s quiz."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "つもり",
+            "id": "niat",
+            "en": "intention"
+          },
+          {
+            "jp": "よてい",
+            "id": "rencana, jadwal",
+            "en": "plan, schedule"
+          },
+          {
+            "jp": "けいかく",
+            "id": "rencana (terperinci)",
+            "en": "(detailed) plan"
+          },
+          {
+            "jp": "ひっこし",
+            "id": "pindah rumah",
+            "en": "moving house"
+          },
+          {
+            "jp": "やめる",
+            "id": "berhenti",
+            "en": "quit"
+          },
+          {
+            "jp": "きめる",
+            "id": "memutuskan",
+            "en": "decide"
+          }
+        ]
+      },
+      {
+        "part": 4,
+        "h": {
+          "id": "Partikel di bab ini",
+          "en": "Particles in this chapter"
+        },
+        "p": [
+          {
+            "id": "Partikel menempel di belakang kata dan menunjukkan tugas kata itu. Cari dulu tugasnya, baru pilih partikelnya.",
+            "en": "A particle follows a word and shows that word’s job. Find the job first, then choose the particle."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "partikel",
+              "en": "particle"
+            },
+            {
+              "id": "tugasnya",
+              "en": "its job"
+            }
+          ],
+          "rows": [
+            [
+              "に",
+              {
+                "id": "menandai tujuan: pergi, pulang, tiba, berbelok ke …",
+                "en": "marks the destination: go, return, arrive, turn to …"
+              }
+            ],
+            [
+              "と",
+              {
+                "id": "menandai isi pikiran, ucapan, atau nama",
+                "en": "marks the content of a thought, speech or name"
+              }
+            ],
+            [
+              "に",
+              {
+                "id": "menandai waktu tertentu: jam, hari, tanggal, momen",
+                "en": "marks a specific time: hour, day, date, moment"
+              }
+            ],
+            [
+              "を",
+              {
+                "id": "menandai objek: yang dikenai kegiatan",
+                "en": "marks the object: what receives the action"
+              }
+            ],
+            [
+              "から",
+              {
+                "id": "menandai titik awal: \"dari …, mulai …\"",
+                "en": "marks the starting point: \"from …\""
+              }
+            ]
+          ]
+        },
+        "ex": [
+          {
+            "jp": "来年[らいねん] 日本[にほん]に りゅうがくする つもりです。",
+            "id": "Tahun depan saya berniat belajar ke Jepang.",
+            "en": "I intend to go and study in Japan next year."
+          },
+          {
+            "jp": "あした 早[はや]く おきようと 思[おも]います。",
+            "id": "Besok saya berniat bangun pagi.",
+            "en": "I think I’ll get up early tomorrow."
+          },
+          {
+            "jp": "かいぎは 三時[さんじ]に はじまる よていです。",
+            "id": "Rapat dijadwalkan mulai jam tiga.",
+            "en": "The meeting is due to start at three."
+          },
+          {
+            "jp": "たばこを やめようと 思[おも]っています。",
+            "id": "Saya berpikir untuk berhenti merokok.",
+            "en": "I’m thinking of giving up smoking."
+          },
+          {
+            "jp": "来月[らいげつ]から 新[あたら]しい 会社[かいしゃ]で はたらく よていです。",
+            "id": "Mulai bulan depan saya dijadwalkan bekerja di perusahaan baru.",
+            "en": "I’m due to work at a new company from next month."
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "h": {
+          "id": "Kalimat contoh",
+          "en": "Example sentences"
+        },
+        "p": [
+          {
+            "id": "Baca setiap kalimat, tebak artinya, lalu periksa. Kuis berikutnya memakai kalimat-kalimat ini.",
+            "en": "Read each sentence, guess its meaning, then check. The next quiz uses these sentences."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "らいねん けっこんする つもりです。",
+            "id": "Tahun depan saya berniat menikah.",
+            "en": "I plan to get married next year."
+          },
+          {
+            "jp": "あした はやく おきようと おもいます。",
+            "id": "Saya berpikir akan bangun pagi besok.",
+            "en": "I think I’ll get up early tomorrow."
+          },
+          {
+            "jp": "たばこを やめる ことに しました。",
+            "id": "Saya memutuskan berhenti merokok.",
+            "en": "I’ve decided to quit smoking."
+          },
+          {
+            "jp": "いっしょに かえろう。",
+            "id": "Ayo pulang bareng.",
+            "en": "Let’s go home together."
+          },
+          {
+            "jp": "らいげつ ひっこす よていです。",
+            "id": "Bulan depan saya dijadwalkan pindah rumah.",
+            "en": "I’m due to move next month."
+          }
+        ]
       }
     ]
   },
@@ -170,6 +1375,7 @@
     "stage": "n4-08",
     "sections": [
       {
+        "part": 2,
         "h": { "id": "Dari mana informasinya?", "en": "Where does the information come from?" },
         "table": {
           "head": [{ "id": "pola", "en": "pattern" }, { "id": "dasar", "en": "basis" }, { "id": "contoh", "en": "example" }],
@@ -183,6 +1389,180 @@
           ]
         },
         "p": [{ "id": "Perhatikan bedanya: おいしそう (kelihatannya enak) vs おいしいそう (katanya enak).", "en": "Mind the difference: おいしそう (looks tasty) vs おいしいそう (I hear it's tasty)." }]
+      },
+      {
+        "part": 1,
+        "h": {
+          "id": "Kata baru",
+          "en": "New words"
+        },
+        "p": [
+          {
+            "id": "Kata-kata ini juga muncul di kuis bab ini.",
+            "en": "These words also appear in this chapter’s quiz."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "じしん",
+            "id": "gempa bumi",
+            "en": "earthquake"
+          },
+          {
+            "jp": "じこ",
+            "id": "kecelakaan",
+            "en": "accident"
+          },
+          {
+            "jp": "うわさ",
+            "id": "gosip, kabar burung",
+            "en": "rumour"
+          },
+          {
+            "jp": "てんきよほう",
+            "id": "ramalan cuaca",
+            "en": "weather forecast"
+          },
+          {
+            "jp": "くもる",
+            "id": "menjadi mendung",
+            "en": "get cloudy"
+          },
+          {
+            "jp": "るす",
+            "id": "tidak ada di rumah",
+            "en": "not at home"
+          }
+        ]
+      },
+      {
+        "part": 4,
+        "h": {
+          "id": "Partikel di bab ini",
+          "en": "Particles in this chapter"
+        },
+        "p": [
+          {
+            "id": "Partikel menempel di belakang kata dan menunjukkan tugas kata itu. Cari dulu tugasnya, baru pilih partikelnya.",
+            "en": "A particle follows a word and shows that word’s job. Find the job first, then choose the particle."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "partikel",
+              "en": "particle"
+            },
+            {
+              "id": "tugasnya",
+              "en": "its job"
+            }
+          ],
+          "rows": [
+            [
+              "に",
+              {
+                "id": "bagian dari ～に よると = \"menurut …\"",
+                "en": "part of ～に よると = \"according to …\""
+              }
+            ],
+            [
+              "は",
+              {
+                "id": "menandai topik: \"kalau soal …\"",
+                "en": "marks the topic: \"as for …\""
+              }
+            ],
+            [
+              "が",
+              {
+                "id": "menandai subjek: yang melakukan atau mengalami",
+                "en": "marks the subject: what does or undergoes something"
+              }
+            ],
+            [
+              "と",
+              {
+                "id": "menandai isi pikiran, ucapan, atau nama",
+                "en": "marks the content of a thought, speech or name"
+              }
+            ],
+            [
+              "の",
+              {
+                "id": "menghubungkan kata benda dengan ようです (\"seperti …\")",
+                "en": "links a noun to ようです (\"like …\")"
+              }
+            ]
+          ]
+        },
+        "ex": [
+          {
+            "jp": "てんきよほうに よると、あしたは はれだそうです。",
+            "id": "Menurut ramalan cuaca, besok cerah.",
+            "en": "According to the forecast, it will be sunny tomorrow."
+          },
+          {
+            "jp": "この ケーキは おいしそうですね。",
+            "id": "Kue ini kelihatannya enak, ya.",
+            "en": "This cake looks delicious."
+          },
+          {
+            "jp": "だれかが 来[き]たようです。",
+            "id": "Sepertinya ada seseorang yang datang.",
+            "en": "It seems someone has come."
+          },
+          {
+            "jp": "田中[たなか]さんは らいねん けっこんすると 聞[き]きました。",
+            "id": "Saya dengar Tanaka akan menikah tahun depan.",
+            "en": "I heard that Tanaka is getting married next year."
+          },
+          {
+            "jp": "あの くもは いぬの ようです。",
+            "id": "Awan itu seperti anjing.",
+            "en": "That cloud looks like a dog."
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "h": {
+          "id": "Kalimat contoh",
+          "en": "Example sentences"
+        },
+        "p": [
+          {
+            "id": "Baca setiap kalimat, tebak artinya, lalu periksa. Kuis berikutnya memakai kalimat-kalimat ini.",
+            "en": "Read each sentence, guess its meaning, then check. The next quiz uses these sentences."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "あめが ふりそうです。",
+            "id": "Kelihatannya akan hujan.",
+            "en": "It looks like it will rain."
+          },
+          {
+            "jp": "あしたは あめだそうです。",
+            "id": "Katanya besok hujan.",
+            "en": "I hear it will rain tomorrow."
+          },
+          {
+            "jp": "この りんごは おいしそうです。",
+            "id": "Apel ini kelihatannya enak.",
+            "en": "This apple looks delicious."
+          },
+          {
+            "jp": "たなかさんは びょうきの ようです。",
+            "id": "Tanaka sepertinya sakit.",
+            "en": "Tanaka seems to be ill."
+          },
+          {
+            "jp": "あの くもは さかなみたいです。",
+            "id": "Awan itu mirip ikan.",
+            "en": "That cloud looks like a fish."
+          }
+        ]
       }
     ]
   },
@@ -190,6 +1570,7 @@
     "stage": "n4-09",
     "sections": [
       {
+        "part": 2,
         "h": { "id": "Pasif dan kausatif", "en": "Passive and causative" },
         "table": {
           "head": [{ "id": "grup", "en": "group" }, { "id": "pasif (di-)", "en": "passive" }, { "id": "kausatif (menyuruh)", "en": "causative" }],
@@ -201,6 +1582,168 @@
           ]
         },
         "p": [{ "id": "Pada kalimat pasif, pelaku ditandai に: 先生[せんせい]に ほめられた (dipuji guru). Pada kausatif, orang yang disuruh juga ditandai に: こどもに やさいを たべさせた.", "en": "In passive sentences the doer takes に: 先生[せんせい]に ほめられた (praised by the teacher). In causatives, the person made to act also takes に: こどもに やさいを たべさせた." }]
+      },
+      {
+        "part": 1,
+        "h": {
+          "id": "Kata baru",
+          "en": "New words"
+        },
+        "p": [
+          {
+            "id": "Kata-kata ini juga muncul di kuis bab ini.",
+            "en": "These words also appear in this chapter’s quiz."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "しかる",
+            "id": "memarahi",
+            "en": "scold"
+          },
+          {
+            "jp": "ほめる",
+            "id": "memuji",
+            "en": "praise"
+          },
+          {
+            "jp": "ぬすむ",
+            "id": "mencuri",
+            "en": "steal"
+          },
+          {
+            "jp": "ふむ",
+            "id": "menginjak",
+            "en": "step on"
+          },
+          {
+            "jp": "こわす",
+            "id": "merusak",
+            "en": "break (something)"
+          },
+          {
+            "jp": "わらう",
+            "id": "tertawa",
+            "en": "laugh"
+          }
+        ]
+      },
+      {
+        "part": 4,
+        "h": {
+          "id": "Partikel di bab ini",
+          "en": "Particles in this chapter"
+        },
+        "p": [
+          {
+            "id": "Partikel menempel di belakang kata dan menunjukkan tugas kata itu. Cari dulu tugasnya, baru pilih partikelnya.",
+            "en": "A particle follows a word and shows that word’s job. Find the job first, then choose the particle."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "partikel",
+              "en": "particle"
+            },
+            {
+              "id": "tugasnya",
+              "en": "its job"
+            }
+          ],
+          "rows": [
+            [
+              "に",
+              {
+                "id": "menandai pelaku dalam kalimat pasif: \"oleh …\"",
+                "en": "marks the doer in a passive sentence: \"by …\""
+              }
+            ],
+            [
+              "に",
+              {
+                "id": "menandai orang yang disuruh dalam kalimat kausatif",
+                "en": "marks the person made to act in a causative sentence"
+              }
+            ],
+            [
+              "に",
+              {
+                "id": "menandai waktu tertentu: jam, hari, tanggal, momen",
+                "en": "marks a specific time: hour, day, date, moment"
+              }
+            ],
+            [
+              "で",
+              {
+                "id": "menandai tempat melakukan kegiatan",
+                "en": "marks where an action happens"
+              }
+            ]
+          ]
+        },
+        "ex": [
+          {
+            "jp": "ともだちに わらわれました。",
+            "id": "Saya ditertawakan teman.",
+            "en": "I was laughed at by my friend."
+          },
+          {
+            "jp": "おかあさんは こどもに やさいを 食[た]べさせました。",
+            "id": "Ibu itu menyuruh anaknya makan sayur.",
+            "en": "The mother made her child eat vegetables."
+          },
+          {
+            "jp": "この おてらは 千年[せんねん]まえに たてられました。",
+            "id": "Kuil ini dibangun seribu tahun yang lalu.",
+            "en": "This temple was built a thousand years ago."
+          },
+          {
+            "jp": "この 本[ほん]は いろいろな 国[くに]で よまれています。",
+            "id": "Buku ini dibaca di berbagai negara.",
+            "en": "This book is read in many countries."
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "h": {
+          "id": "Kalimat contoh",
+          "en": "Example sentences"
+        },
+        "p": [
+          {
+            "id": "Baca setiap kalimat, tebak artinya, lalu periksa. Kuis berikutnya memakai kalimat-kalimat ini.",
+            "en": "Read each sentence, guess its meaning, then check. The next quiz uses these sentences."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "せんせいに ほめられました。",
+            "id": "Saya dipuji guru.",
+            "en": "I was praised by my teacher."
+          },
+          {
+            "jp": "ははに しかられました。",
+            "id": "Saya dimarahi ibu.",
+            "en": "I was scolded by my mother."
+          },
+          {
+            "jp": "でんしゃで あしを ふまれました。",
+            "id": "Kaki saya terinjak di kereta.",
+            "en": "My foot was stepped on in the train."
+          },
+          {
+            "jp": "こどもに やさいを たべさせます。",
+            "id": "Saya menyuruh anak makan sayur.",
+            "en": "I make my child eat vegetables."
+          },
+          {
+            "jp": "いもうとを わらわせました。",
+            "id": "Saya membuat adik perempuan tertawa.",
+            "en": "I made my younger sister laugh."
+          }
+        ]
       }
     ]
   },
@@ -208,6 +1751,7 @@
     "stage": "n4-10",
     "sections": [
       {
+        "part": 2,
         "h": { "id": "Dua arah keigo", "en": "Two directions of keigo" },
         "p": [{ "id": "Sonkeigo (bahasa hormat) meninggikan perbuatan orang lain. Kenjougo (bahasa merendah) merendahkan perbuatan diri sendiri. Keduanya sama-sama menghormati lawan bicara.", "en": "Sonkeigo (honorific) raises other people's actions. Kenjougo (humble) lowers your own. Both show respect to the listener." }],
         "table": {
@@ -224,6 +1768,192 @@
         "ex": [
           { "jp": "しゃちょうは なんじに いらっしゃいますか。", "id": "Pukul berapa direktur datang?", "en": "What time will the president come?" },
           { "jp": "はじめまして。リナと もうします。", "id": "Salam kenal. Nama saya Rina.", "en": "How do you do. My name is Rina." }
+        ]
+      },
+      {
+        "part": 1,
+        "h": {
+          "id": "Kata baru",
+          "en": "New words"
+        },
+        "p": [
+          {
+            "id": "Kata-kata ini juga muncul di kuis bab ini.",
+            "en": "These words also appear in this chapter’s quiz."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "いらっしゃいます",
+            "id": "ada/pergi/datang (hormat)",
+            "en": "be/go/come (honorific)"
+          },
+          {
+            "jp": "めしあがります",
+            "id": "makan/minum (hormat)",
+            "en": "eat/drink (honorific)"
+          },
+          {
+            "jp": "おっしゃいます",
+            "id": "berkata (hormat)",
+            "en": "say (honorific)"
+          },
+          {
+            "jp": "まいります",
+            "id": "pergi/datang (merendah)",
+            "en": "go/come (humble)"
+          },
+          {
+            "jp": "もうします",
+            "id": "berkata, bernama (merendah)",
+            "en": "say, be called (humble)"
+          },
+          {
+            "jp": "うかがいます",
+            "id": "berkunjung/bertanya (merendah)",
+            "en": "visit/ask (humble)"
+          }
+        ]
+      },
+      {
+        "part": 4,
+        "h": {
+          "id": "Partikel di bab ini",
+          "en": "Particles in this chapter"
+        },
+        "p": [
+          {
+            "id": "Partikel menempel di belakang kata dan menunjukkan tugas kata itu. Cari dulu tugasnya, baru pilih partikelnya.",
+            "en": "A particle follows a word and shows that word’s job. Find the job first, then choose the particle."
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "id": "partikel",
+              "en": "particle"
+            },
+            {
+              "id": "tugasnya",
+              "en": "its job"
+            }
+          ],
+          "rows": [
+            [
+              "に",
+              {
+                "id": "menandai tujuan: pergi, pulang, tiba, berbelok ke …",
+                "en": "marks the destination: go, return, arrive, turn to …"
+              }
+            ],
+            [
+              "に",
+              {
+                "id": "menandai penerima: \"kepada …\"",
+                "en": "marks the receiver: \"to …\""
+              }
+            ],
+            [
+              "に",
+              {
+                "id": "menandai tempat atau benda yang dimasuki, dinaiki, diduduki, atau disentuh",
+                "en": "marks what you enter, board, climb, sit on or touch"
+              }
+            ],
+            [
+              "と",
+              {
+                "id": "menandai isi pikiran, ucapan, atau nama",
+                "en": "marks the content of a thought, speech or name"
+              }
+            ],
+            [
+              "に",
+              {
+                "id": "menandai waktu tertentu: jam, hari, tanggal, momen",
+                "en": "marks a specific time: hour, day, date, moment"
+              }
+            ],
+            [
+              "を",
+              {
+                "id": "menandai objek: yang dikenai kegiatan",
+                "en": "marks the object: what receives the action"
+              }
+            ]
+          ]
+        },
+        "ex": [
+          {
+            "jp": "社長[しゃちょう]は あした 大阪[おおさか]に いらっしゃいます。",
+            "id": "Direktur akan pergi ke Osaka besok.",
+            "en": "The president is going to Osaka tomorrow."
+          },
+          {
+            "jp": "おきゃくさまに おちゃを お出[だ]しします。",
+            "id": "Saya menyajikan teh kepada tamu.",
+            "en": "I will serve tea to the guest."
+          },
+          {
+            "jp": "どうぞ、こちらに おかけ ください。",
+            "id": "Silakan duduk di sini.",
+            "en": "Please have a seat here."
+          },
+          {
+            "jp": "はじめまして。山田[やまだ]と もうします。",
+            "id": "Salam kenal. Nama saya Yamada.",
+            "en": "How do you do. My name is Yamada."
+          },
+          {
+            "jp": "三時[さんじ]に うかがいます。",
+            "id": "Saya akan berkunjung jam tiga.",
+            "en": "I will visit at three."
+          },
+          {
+            "jp": "おにもつを お持[も]ちします。",
+            "id": "Saya bawakan barang Anda.",
+            "en": "I’ll carry your luggage."
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "h": {
+          "id": "Kalimat contoh",
+          "en": "Example sentences"
+        },
+        "p": [
+          {
+            "id": "Baca setiap kalimat, tebak artinya, lalu periksa. Kuis berikutnya memakai kalimat-kalimat ini.",
+            "en": "Read each sentence, guess its meaning, then check. The next quiz uses these sentences."
+          }
+        ],
+        "ex": [
+          {
+            "jp": "せんせいは いらっしゃいますか。",
+            "id": "Apakah Bapak/Ibu guru ada?",
+            "en": "Is the teacher in?"
+          },
+          {
+            "jp": "なにを めしあがりますか。",
+            "id": "Anda ingin makan apa?",
+            "en": "What would you like to eat?"
+          },
+          {
+            "jp": "おにもつを おもちします。",
+            "id": "Saya bawakan barang Anda.",
+            "en": "I’ll carry your luggage."
+          },
+          {
+            "jp": "あした うかがいます。",
+            "id": "Besok saya akan berkunjung.",
+            "en": "I will visit tomorrow."
+          },
+          {
+            "jp": "しょうしょう おまち ください。",
+            "id": "Mohon tunggu sebentar.",
+            "en": "Please wait a moment."
+          }
         ]
       }
     ]

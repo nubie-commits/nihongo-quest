@@ -1,5 +1,10 @@
 export const STAGE_PASS_PERCENT = 80
 export const LIVES_PER_ATTEMPT = 3
+
+/** Longer quizzes get more hearts: they run out only once the pass mark is out of reach. */
+export function livesFor(count: number): number {
+  return Math.max(LIVES_PER_ATTEMPT, count < 20 ? 0 : Math.floor((count * (100 - STAGE_PASS_PERCENT)) / 100) + 1)
+}
 export const XP_PER_CORRECT = 10
 export const FIRST_CLEAR_BONUS = 50
 
